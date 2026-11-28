@@ -93,19 +93,16 @@ For each entry:
   target. Do not infer dependencies from every word in its example or
   create extra entries solely to satisfy a dependency. Omit when unused.
 - Follow existing tag conventions and omit unused optional fields.
-- For common English words and everyday phrases, look up reliable IPA.
-  Prefer American English; if a reasonable lookup cannot establish it,
-  accept verified British English and record the reason. A failed page
-  request does not prove that American pronunciation does not exist.
-  Unprefixed English IPA defaults to American English: write /…/ without
-  a US prefix. Keep other accent prefixes, such as UK /…/. Match meaning,
-  part of speech, and word form. Record the dictionary title, URL, accent, and
-  access date in Notes without duplicate provenance. Source phrases as
-  wholes; do not splice accents, transcription systems, or word readings.
-  Preserve existing IPA unless separately authorized. British IPA may
-  accompany existing American audio; do not regenerate that recording
-  merely to match the displayed IPA. Report unresolved pronunciation
-  gaps. For Japanese, use kana rather than romaji.
+- For common English words and everyday phrases, use reliable written IPA.
+  Prefer American /…/ without a US prefix, then British UK /…/. If a
+  reasonable lookup cannot verify either, accept another verified English
+  variety with an explicit label such as AU /…/, CA /…/, or NZ /…/.
+  Match the exact form, sense, and part of speech. Use a single
+  transcription for the complete phrase from the source. A blocked
+  page, pronunciation spelling, or recording alone leaves the written IPA
+  unresolved. Record the source title, URL, accent, access date, and fallback
+  reason in Notes without duplicating provenance. Preserve existing IPA and
+  audio unless separately authorized. For Japanese, use kana.
 - Preserve unrelated content and existing audio.
 
 Use only fields and language capabilities supported by the current
@@ -171,7 +168,7 @@ Draft content:
 - Include Chinese Context and an example in the entry's language only when useful. Reuse existing vocabulary naturally, without forcing overlap.
 - Use Notes for detailed reasoning, limitations, source wording, and provenance. Preserve useful depth and avoid duplicate clauses.
 - Verify each local source against the supplied files. In entry Notes, cite it as `Source: parent/filename.md.` using only the immediate parent directory and filename. If an existing reference is missing or ambiguous, leave it as written and report it. Preserve source wording separately from normalized headwords where that distinction matters.
-- Look up reliable IPA for common English words and everyday phrases. Prefer American English; if a reasonable lookup cannot establish it, accept verified British English and record the reason without claiming that American pronunciation does not exist. Unprefixed English IPA defaults to American English: write /…/ without a US prefix and keep other accent prefixes, such as UK /…/. Match meaning, part of speech, and word form, and include the exact proposed Notes source line with dictionary title, URL, accent, and access date. Source phrases as wholes without splicing accents, transcription systems, or component readings. Preserve existing IPA unless an update is separately proposed. British IPA may accompany existing American audio; IPA enrichment alone does not authorize replacing recordings. Use kana for Japanese and report specific unresolved gaps.
+- Look up reliable written IPA for common English words and everyday phrases. Prefer American /…/ without a US prefix, then British UK /…/. If neither can be verified after a reasonable lookup, accept another verified English variety and label it, such as AU /…/, CA /…/, or NZ /…/. Match the exact sense, part of speech, and form. For phrases, use the source's complete transcription. Record the exact proposed Notes line with source title, URL, accent, access date, and fallback reason. Preserve existing IPA and recordings unless separately authorized. Use verified kana for Japanese and record unresolved gaps.
 - Add etymology, word formation, or mnemonics only when they provide value. Include concrete proposed text, distinguish historical facts from invented memory aids, and record reliable source titles and URLs.
 - Preserve uncertainty in names, readings, identities, and naming origins. Distinguish user-provided clarification from independent verification.
 - Choose learning_priority by usefulness and complexity: 1 for foundations, 2 for standard or applied material, 3 for specialized material; omit when uncertain.
@@ -221,14 +218,19 @@ separately. Prioritize common words and everyday phrases, then group technical
 terms, names, abbreviations, and symbols for review. Let the evidence and
 learning value determine batch size.
 
-- For English, prefer verified American IPA and write /…/ without a US prefix.
-  If a reasonable lookup yields a reliable British form but no verified
-  American form, write UK /…/ and record why you used it. A blocked or missing
-  source page does not establish that an American form does not exist.
+- For English, prefer verified American IPA and write /…/ without a US prefix,
+  then use verified UK /…/. If a reasonable lookup cannot establish either,
+  use another verified variety and label it explicitly, such as AU /…/,
+  CA /…/, or NZ /…/. Verify that the source labels the written transcription
+  with that pronunciation variety. Choose by context and quality of evidence.
+  Record the reason for any non-US selection. A blocked or missing source page
+  leaves that lookup unresolved.
 - Match the exact word form, sense, and part of speech. For phrases, source
   the complete phrase. Preserve the source's transcription conventions and
   use complete, consistently labeled forms. Avoid assembling IPA from
-  separate words or suffixes, mixing accents, or deriving IPA from audio.
+  separate words or suffixes, mixing accents, or deriving IPA from audio or
+  automated conversion of another notation. Defer entries supported only by
+  recordings or pronunciation spellings.
 - For Japanese, use verified kana readings. For other languages, follow the
   repository's documented conventions. Defer items whose reading, identity,
   or relevant convention cannot be established with reliable evidence.

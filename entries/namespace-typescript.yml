@@ -1,6 +1,7 @@
 id: namespace-typescript
 language: en
 word: "namespace"
+pronunciation: "UK /ˈneɪmspeɪs/"
 part_of_speech: "noun"
 meaning: "命名空间；组织一组命名成员、通过限定名称访问的作用域结构。"
 example: "The namespace contains an exported class."
@@ -17,6 +18,8 @@ notes: |-
   Source: /Users/mazey/Web/web/server/docs/PR/typescript/reports/typescript-frioct30.md. Source form: namespace.
 
   Reference: TypeScript Handbook: Declaration Merging: https://www.typescriptlang.org/docs/handbook/declaration-merging.html
+
+  Pronunciation source: Youdao Dictionary — namespace, computing noun. https://dict.youdao.com/w/namespace/ (accent: UK; accessed 2026-11-28). The inspected sources did not establish an explicitly US-labeled written transcription.
 learning_priority: 2
 prerequisites:
   - scope-lexical

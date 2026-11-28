@@ -55,7 +55,7 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 
 ### Pronunciation
 
-Use verified IPA for English and kana for Japanese. For common English words and phrases, prefer verified American IPA written `/…/`. Use explicitly labeled `UK /…/` after a reasonable lookup cannot establish an American form. Match the exact sense, part of speech, and word form, and use a verified whole-phrase transcription. Append the dictionary title, URL, accent, and access date to Notes. Leave unverified readings absent. Preserve existing pronunciations and recordings unless their update is separately authorized. Read the [pronunciation conventions](guides/ENTRY_SCHEMA.md#pronunciation) before adding or backfilling readings.
+Use verified IPA for English and kana for Japanese. Prefer American IPA written `/…/`, then British IPA written `UK /…/`. If a reasonable lookup cannot establish either, accept another verified English variety and label it, such as `AU /…/`, `CA /…/`, or `NZ /…/`. Match the exact sense, part of speech, and word form, and verify the complete phrase when applicable. Record the source title, URL, accent, access date, and any fallback reason in Notes. Leave unverified readings absent. Preserve existing pronunciations and recordings unless their update is separately authorized. Read the [pronunciation conventions](guides/ENTRY_SCHEMA.md#pronunciation) before adding or backfilling readings.
 
 ## Learning Order
 
