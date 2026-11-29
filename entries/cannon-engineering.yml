@@ -16,7 +16,7 @@ notes: |-
   配图来源：[3]
 
   用 Cannon 攻击目标时，先调整炮口角度再启动。炮弹会间隔射出，命中后爆炸。
-  玩法来源：Cannon（Kiranico 游戏内说明）（链接见本条上文）。
+  玩法来源：[3]
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_Cannon_Capsule_A_01_Name; version: 1.2.1.

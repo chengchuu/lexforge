@@ -90,7 +90,7 @@ Z205–Z228，共 24 项。
 | Z219 | [landing-general](../entries/landing-general.yml)                   | 滑翔时一直消耗精力。发现精力不够飞到原定目的地时，可以换一个较近的着陆点。                                   | [N3][N3]            |
 | Z220 | [waterfall-terrain](../entries/waterfall-terrain.yml)               | 穿着卓拉铠甲遇到瀑布时，可以往瀑布脚下游，利用铠甲沿水流往上。这个场景能直观记住 waterfall。                 | [ZORA][ZORA]        |
 | Z221 | [rupee-game](../entries/rupee-game.yml)                             | 想换些卢比时，可以打碎矿床，再把得到的琥珀等宝石卖到店里。准备一把能敲矿的武器会更方便。                     | [N1][N1]            |
-| Z222 | [mine-architecture](../entries/mine-architecture.yml)               | 在地底探索矿区时，可以留意是否有交易用的 Forge Construct。有的会用能源结晶换左纳尼乌姆。                     | [N3][N3]            |
+| Z222 | [mine-architecture](../entries/mine-architecture.yml)               | 在地底矿区找到可交易的 Forge Construct 后，支付左纳尼乌姆（Zonaite），换取能源结晶（Crystallized Charges）。 | [N3][N3]            |
 | Z223 | [refinery-architecture](../entries/refinery-architecture.yml)       | 能源结晶攒够以后，可以去地图上标作 Crystal Refinery 的设施扩充随身电池。把这个词和加工材料的地点联系起来。   | [N3][N3]            |
 | Z224 | [josha-zelda](../entries/josha-zelda.yml)                           | 想继续了解地底时，到监视堡垒找乔舒亚。官方攻略把 Camera Work in the Depths 和后续地底调查都与她联系起来。    | [N1][N1] · [N3][N3] |
 | Z225 | [purah-zelda](../entries/purah-zelda.yml)                           | 在监视堡垒先找普尔亚推进取得滑翔帆的主线。拿到滑翔帆后，还可以再次去找她了解四地区的异变。                   | [N1][N1]            |

@@ -71,6 +71,7 @@ notes: |-
 ```
 
 - Give each record a short title and an absolute HTTP(S) URL. Use ` | ` to separate the title, URL, and optional details. Keep this delimiter out of the title and details.
+- In Notes with a References block, put a backslash before a literal bracketed number. In a YAML literal block, `\[3]int` displays as `[3]int`. Use unescaped numbers such as `[1]` for citations.
 - Reuse the number when citing the same URL again. Keep different query strings and fragments as distinct targets. Preserve the details that tie each source to a claim, such as accent, access date, game text key, version, or license.
 - Keep local file references and URLs that are part of an example in the prose. Reserve the exact block marker for source lists. Notes without the marker render as plain text.
 - The exported Notes field shows a numbered References list with linked titles and hostnames. Invalid marked blocks fail validation.

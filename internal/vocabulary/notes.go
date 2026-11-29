@@ -13,7 +13,7 @@ import (
 
 const referencesMarker = "--- References ---"
 
-var referenceNumber = regexp.MustCompile(`\[([0-9]+)\]`)
+var referenceNumber = regexp.MustCompile(`\\?\[([0-9]+)\]`)
 var referenceHostLabel = regexp.MustCompile(`^[\p{L}\p{N}](?:[\p{L}\p{N}-]*[\p{L}\p{N}])?$`)
 
 type noteReference struct {
@@ -59,6 +59,11 @@ func parseNoteReferences(notes string) (string, []noteReference, error) {
 			strings.ContainsAny(address, `<>"\|`) || strings.ContainsFunc(address, unicode.IsSpace) {
 			return "", nil, fmt.Errorf("reference [%d]: expected an absolute HTTP(S) URL with a hostname", number)
 		}
+		if port := link.Port(); port != "" {
+			if _, err := strconv.ParseUint(port, 10, 16); err != nil {
+				return "", nil, fmt.Errorf("reference [%d]: URL port must be between 0 and 65535", number)
+			}
+		}
 		if addresses[address] {
 			return "", nil, fmt.Errorf("reference [%d]: duplicate URL; reuse its existing number", number)
 		}
@@ -75,6 +80,9 @@ func parseNoteReferences(notes string) (string, []noteReference, error) {
 
 	seen := make(map[int]bool)
 	for _, match := range referenceNumber.FindAllStringSubmatch(body, -1) {
+		if strings.HasPrefix(match[0], "\\") {
+			continue
+		}
 		number, err := strconv.Atoi(match[1])
 		if err != nil || number == 0 || strconv.Itoa(number) != match[1] || number > len(references) {
 			return "", nil, fmt.Errorf("Notes citation %s has no References record", match[0])
@@ -87,6 +95,9 @@ func parseNoteReferences(notes string) (string, []noteReference, error) {
 	if len(seen) != len(references) {
 		return "", nil, fmt.Errorf("reference [%d] has no Notes citation", len(seen)+1)
 	}
+	body = referenceNumber.ReplaceAllStringFunc(body, func(number string) string {
+		return strings.TrimPrefix(number, "\\")
+	})
 	return body, references, nil
 }
 

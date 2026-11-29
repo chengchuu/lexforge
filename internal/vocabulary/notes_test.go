@@ -39,6 +39,9 @@ func TestRejectInvalidNoteReferences(t *testing.T) {
 		"unsafe scheme":    "[1]\n\n--- References ---\n[1] Unsafe | javascript:alert(1)",
 		"invalid hostname": "[1]\n\n--- References ---\n[1] Invalid | https://.example.org",
 		"unsafe attribute": "[1]\n\n--- References ---\n[1] Invalid | https://example.org/\"onclick",
+		"port exceeds max": "[1]\n\n--- References ---\n[1] Invalid | https://example.org:65536/docs",
+		"overflowing port": "[1]\n\n--- References ---\n[1] Invalid | https://[::1]:99999999999999999999/docs",
+		"literal citation": "\\[1]\n\n--- References ---\n" + record,
 	}
 	for name, notes := range tests {
 		t.Run(name, func(t *testing.T) {
@@ -46,6 +49,30 @@ func TestRejectInvalidNoteReferences(t *testing.T) {
 				t.Fatal("invalid Notes did not return an error")
 			}
 		})
+	}
+}
+
+func TestLiteralBracketedNumbersInNoteReferences(t *testing.T) {
+	entry, err := parse([]byte(validEntry + `notes: |-
+  Use \[3]int for a fixed-size array. Index \[1] starts the example. Source: [1].
+
+  --- References ---
+  [1] Arrays | https://example.org:65535/docs
+`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	got, err := renderNotes(entry.Notes)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.HasPrefix(got, "Use &#91;3]int for a fixed-size array. Index &#91;1] starts the example. Source: &#91;1].") ||
+		!strings.Contains(got, `href="https://example.org:65535/docs"`) {
+		t.Fatalf("unexpected Notes rendering: %s", got)
+	}
+	plain := `Use \[3]int without a References block.`
+	if got, err := renderNotes(plain); err != nil || got != displayText(plain) {
+		t.Fatalf("plain Notes rendered as %q with error %v", got, err)
 	}
 }
 
