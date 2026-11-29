@@ -9,7 +9,10 @@ code_example: |-
 notes: |-
   运行此命令需要 Docker Engine；如本地缺少镜像，Docker 会先拉取它。
 
-  Source: Docker Docs — Docker overview. https://docs.docker.com/get-started/docker-overview/
+  Source: [1]
+
+  --- References ---
+  [1] Docker Docs — Docker overview | https://docs.docker.com/get-started/docker-overview/
 learning_priority: 1
 audio: docker-platform.mp3
 tags:

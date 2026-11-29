@@ -7,9 +7,13 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Wind Temple.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json; key: LargeDungeonWind; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：GGRecon《王国之泪》风之神殿截图。https://www.ggrecon.com/guides/zelda-tears-of-the-kingdom-wind-temple-walkthrough-five-locks-puzzle/
+  配图来源：[2]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: LargeDungeonWind; version: 1.2.1.
+  [2] GGRecon《王国之泪》风之神殿截图 | https://www.ggrecon.com/guides/zelda-tears-of-the-kingdom-wind-temple-walkthrough-five-locks-puzzle/
 learning_priority: 2
 prerequisites:
   - "wind-terrain"

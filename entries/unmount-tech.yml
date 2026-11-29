@@ -19,7 +19,10 @@ code_example: |-
 notes: |-
   Source: react/react-37721.md.
 
-  来源: Merriam-Webster Dictionary: un-。https://www.merriam-webster.com/dictionary/un-
+  来源：[1]
+
+  --- References ---
+  [1] Merriam-Webster Dictionary: un- | https://www.merriam-webster.com/dictionary/un-
 word_formation: "un- + mount。un- 在这里表示撤销原动作；组件 unmount 是从渲染环境中移除，不是卸载软件包。"
 mnemonic: "mount 把组件接入渲染环境，unmount 移除并清理；这里不是软件包的安装与卸载。"
 audio: unmount-tech.mp3

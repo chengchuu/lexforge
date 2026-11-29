@@ -11,7 +11,10 @@ code_example: |-
   console.log(get({ title: "Notes", pages: 4 }, "pages")); // 4
   // Only "title" or "pages" is a valid key for this object type.
 notes: |-
-  Source: TypeScript Handbook — Keyof Type Operator. https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Keyof Type Operator | https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
 learning_priority: 3
 prerequisites:
   - property-tech

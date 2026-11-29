@@ -28,9 +28,13 @@ code_example: |-
 notes: |-
   recover 必须由正在延迟执行的函数直接调用，并且仅处理同一 goroutine 中的 panic。
 
-  Source: Go specification — Handling panics. https://go.dev/ref/spec#Handling_panics
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — recover (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/recover
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go specification — Handling panics | https://go.dev/ref/spec#Handling_panics
+  [2] Cambridge Dictionary — recover (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/recover
 learning_priority: 3
 prerequisites:
   - panic-go

@@ -10,7 +10,10 @@ code_example: |-
   const id: UserId = 7;
   console.log(id.toFixed(0));
 notes: |-
-  Source: TypeScript Handbook — Indexed Access Types. https://www.typescriptlang.org/docs/handbook/2/indexed-access-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Indexed Access Types | https://www.typescriptlang.org/docs/handbook/2/indexed-access-types.html
 learning_priority: 3
 prerequisites:
   - property-tech

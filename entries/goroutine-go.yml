@@ -20,7 +20,10 @@ code_example: |-
       <-done // Wait so main cannot exit first.
   }
 notes: |-
-  Source: Go specification — Go statements. https://go.dev/ref/spec#Go_statements
+  Source: [1]
+
+  --- References ---
+  [1] Go specification — Go statements | https://go.dev/ref/spec#Go_statements
 learning_priority: 2
 prerequisites:
   - function-tech

@@ -9,10 +9,18 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Tough.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json; key: DefenseUp_Name; version: 1.2.1.
-  Pronunciation source: Collins Dictionary — tough; tough in American English; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/tough (accent: US; accessed 2026-11-18).
+  Game text reference: [1]
+  Pronunciation source: [2]
 
   配图：AI 生成的原创助记图，以能承受拉扯的厚皮革联想坚韧。
+
+  药剂名 Tough Elixir 中的 Tough 对应防御提升。可以用 Rugged Rhino Beetle 加怪物素材来做。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: DefenseUp_Name; version: 1.2.1.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/tough | Collins Dictionary — tough; tough in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Tough Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tough_Elixir
 learning_priority: 2
 audio: tough-general.mp3
 image: tough-general.png

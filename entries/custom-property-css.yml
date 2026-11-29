@@ -10,7 +10,10 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Source: W3C — CSS Custom Properties for Cascading Variables. https://www.w3.org/TR/css-variables-1/
+  Source: [1]
+
+  --- References ---
+  [1] W3C — CSS Custom Properties for Cascading Variables | https://www.w3.org/TR/css-variables-1/
 learning_priority: 2
 prerequisites:
   - property-css

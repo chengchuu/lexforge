@@ -14,7 +14,10 @@ code_example: |-
 notes: |-
   项目名称通常写作 React。React.js 也常用于指代同一个库。
 
-  Source: React docs — Quick Start. https://react.dev/learn
+  Source: [1]
+
+  --- References ---
+  [1] React docs — Quick Start | https://react.dev/learn
 learning_priority: 1
 audio: react-library.mp3
 tags:

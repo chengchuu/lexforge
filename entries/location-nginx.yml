@@ -13,8 +13,12 @@ notes: |-
   /match/item 匹配此块。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: NGINX documentation — location. https://nginx.org/en/docs/http/ngx_http_core_module.html#location
-  Pronunciation source: Cambridge Dictionary — location. https://dictionary.cambridge.org/dictionary/english/location (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] NGINX documentation — location | https://nginx.org/en/docs/http/ngx_http_core_module.html#location
+  [2] Cambridge Dictionary — location | https://dictionary.cambridge.org/dictionary/english/location | (US, accessed 2026-11-20).
 learning_priority: 1
 prerequisites:
   - server-block-nginx

@@ -7,11 +7,20 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Autobuild.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json; key: Obj_AutoBuilder_Name; version: 1.2.1.
+  Game text reference: [1]
 
-  Memory-aid source: Merriam-Webster.com Dictionary — auto-. https://www.merriam-webster.com/dictionary/auto-
+  Memory-aid source: [2]
 
-  配图来源：nintendo.com《王国之泪》游戏画面。https://www.nintendo.com/en-za/Games/Smart-device-games/ZELDA-NOTES-2790439.html
+  配图来源：[3]
+
+  反复要用同一种交通工具时，可以用蓝图重建之前用究极手做过的设计，省下重新对齐零件的时间。
+  玩法来源：[4]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_AutoBuilder_Name; version: 1.2.1.
+  [2] Merriam-Webster.com Dictionary — auto- | https://www.merriam-webster.com/dictionary/auto-
+  [3] nintendo.com《王国之泪》游戏画面 | https://www.nintendo.com/en-za/Games/Smart-device-games/ZELDA-NOTES-2790439.html
+  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
 word_formation: "auto- (自动) + build (建造)。这是可辨认的英语构成说明，不表示已核实命名史。"
 learning_priority: 1
 prerequisites:

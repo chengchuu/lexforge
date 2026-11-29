@@ -7,7 +7,10 @@ example: "Use .container-fluid for a fluid container."
 code_example: |-
   <div class="container-fluid border">Full-width page content</div>
 notes: |-
-  Source: Bootstrap 5.3 documentation — containers. https://getbootstrap.com/docs/5.3/layout/containers/
+  Source: [1]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — containers | https://getbootstrap.com/docs/5.3/layout/containers/
 learning_priority: 2
 prerequisites:
   - container-bootstrap

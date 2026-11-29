@@ -9,9 +9,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Zonai Device.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json; key: Gadget; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：thenerdstash.com《王国之泪》截图，展示物品栏中的多种左纳乌装置。https://thenerdstash.com/can-you-sell-zonai-devices-in-zelda-tears-of-the-kingdom/
+  配图来源：[2]
+
+  想找某一种左纳乌装置时，先在地图上查已使用的装置制造机。每台的供应种类可以不同。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json | key: Gadget; version: 1.2.1.
+  [2] thenerdstash.com《王国之泪》截图，展示物品栏中的多种左纳乌装置 | https://thenerdstash.com/can-you-sell-zonai-devices-in-zelda-tears-of-the-kingdom/
+  [3] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
 learning_priority: 1
 prerequisites:
   - "zonai-zelda"

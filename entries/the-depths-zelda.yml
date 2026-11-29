@@ -9,9 +9,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: the Depths.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0009.json; key: MinusField; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：nintendolife.com《王国之泪》游戏画面。https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-gloom-resistance-how-to-avoid-and-heal-gloom-damage
+  配图来源：[2]
+
+  下地底前准备照明种子。到了黑暗处，可以先照亮要走的方向，再决定往哪边探索。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0009.json | key: MinusField; version: 1.2.1.
+  [2] nintendolife.com《王国之泪》游戏画面 | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-gloom-resistance-how-to-avoid-and-heal-gloom-damage
+  [3] 任天堂 · 12 条进阶技巧 | https://www.nintendo.com/en-gb/News/2023/August/12-advanced-tips-for-The-Legend-of-Zelda-Tears-of-the-Kingdom-players--2428580.html
 learning_priority: 1
 audio: the-depths-zelda.mp3
 image: the-depths-zelda.jpg

@@ -12,7 +12,10 @@ code_example: |-
     <tr><th scope="row">Tuesday</th><td>8</td></tr>
   </table>
 notes: |-
-  Source: W3C WAI — Tables Tutorial. https://www.w3.org/WAI/tutorials/tables/
+  Source: [1]
+
+  --- References ---
+  [1] W3C WAI — Tables Tutorial | https://www.w3.org/WAI/tutorials/tables/
 learning_priority: 2
 prerequisites:
   - element-html

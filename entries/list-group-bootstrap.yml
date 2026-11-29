@@ -10,7 +10,10 @@ code_example: |-
     <li class="list-group-item">Arrivals</li>
   </ul>
 notes: |-
-  Source: Bootstrap 5.3 documentation — list group. https://getbootstrap.com/docs/5.3/components/list-group/
+  Source: [1]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — list group | https://getbootstrap.com/docs/5.3/components/list-group/
 learning_priority: 2
 prerequisites:
   - bootstrap-framework

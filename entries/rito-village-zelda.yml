@@ -9,9 +9,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Rito Village.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json; key: Rito; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Thonky《王国之泪》利特村截图。https://www.thonky.com/zelda-tears-of-the-kingdom/rito-village
+  配图来源：[2]
+
+  从监视堡垒前往利特村，可以沿向西的道路走。海布拉寒冷，出发前准备保暖衣物或耐寒料理。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: Rito; version: 1.2.1.
+  [2] Thonky《王国之泪》利特村截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/rito-village
+  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
 learning_priority: 2
 prerequisites:
   - "rito-zelda"

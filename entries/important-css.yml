@@ -13,7 +13,10 @@ code_example: |-
 notes: |-
   这是声明上的标记，不是选择器权重的一部分。
 
-  Source: W3C — CSS Cascading and Inheritance Level 5. https://www.w3.org/TR/css-cascade-5/
+  Source: [1]
+
+  --- References ---
+  [1] W3C — CSS Cascading and Inheritance Level 5 | https://www.w3.org/TR/css-cascade-5/
 learning_priority: 2
 prerequisites:
   - cascade-css

@@ -14,9 +14,13 @@ code_example: |-
     return <><Ticket city="Osaka" /><Ticket city="Kyoto" /></>;
   }
 notes: |-
-  Source: React docs — Quick Start. https://react.dev/learn
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — component (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/component
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] React docs — Quick Start | https://react.dev/learn
+  [2] Cambridge Dictionary — component (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/component
 learning_priority: 1
 prerequisites:
   - react-library

@@ -8,7 +8,10 @@ code_example: |-
   <img src="/blue.svg" srcset="/blue.svg 1x, /blue-large.svg 2x"
        width="48" height="48" alt="Blue status marker">
 notes: |-
-  Source: WHATWG HTML — Embedded content. https://html.spec.whatwg.org/multipage/embedded-content.html
+  Source: [1]
+
+  --- References ---
+  [1] WHATWG HTML — Embedded content | https://html.spec.whatwg.org/multipage/embedded-content.html
 learning_priority: 2
 prerequisites:
   - responsive-image-html

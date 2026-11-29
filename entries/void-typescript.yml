@@ -16,9 +16,13 @@ code_example: |-
 notes: |-
   回调类型 () => void 表示调用方忽略返回值，因此可以赋值给它一个返回具体值的函数。函数定义本身若显式标注 : void，则不能返回 true 等具体结果。undefined 是一个具体值，never 表示没有可能的值。
 
-  Source: TypeScript Handbook — More on Functions. https://www.typescriptlang.org/docs/handbook/2/functions.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — void (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/void
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
+  [2] Cambridge Dictionary — void (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/void
 learning_priority: 1
 prerequisites:
   - function-tech

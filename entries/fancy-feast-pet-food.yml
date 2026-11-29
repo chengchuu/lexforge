@@ -7,7 +7,10 @@ example: "She bought a few cans of Fancy Feast."
 notes: |-
   作为记忆提示，fancy 是「讲究的」，feast 是「盛宴」。
 
-  Source: 雀巢中国 — 雀巢深化可持续发展，助力“双循环”进程。 https://www.nestle.com.cn/media/pressreleases/20211105-nestle-deepens-sustainable-development-to-boost-dual-circulation
+  Source: [1]
+
+  --- References ---
+  [1] 雀巢中国 — 雀巢深化可持续发展，助力“双循环”进程 | https://www.nestle.com.cn/media/pressreleases/20211105-nestle-deepens-sustainable-development-to-boost-dual-circulation
 learning_priority: 3
 prerequisites:
   - fancy-adjective

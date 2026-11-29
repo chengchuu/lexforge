@@ -33,7 +33,10 @@ code_example: |-
 notes: |-
   检测器只报告实际运行时遇到的数据竞争。
 
-  Source: Data Race Detector. https://go.dev/doc/articles/race_detector
+  Source: [1]
+
+  --- References ---
+  [1] Data Race Detector | https://go.dev/doc/articles/race_detector
 learning_priority: 3
 prerequisites:
   - data-race-go

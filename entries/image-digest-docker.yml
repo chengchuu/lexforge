@@ -13,7 +13,10 @@ code_example: |-
 notes: |-
   先通过标签拉取镜像，再取出注册中心提供的摘要引用并用它拉取。标签可以移动，摘要由内容决定。
 
-  Source: Docker Docs — docker image pull. https://docs.docker.com/reference/cli/docker/image/pull/
+  Source: [1]
+
+  --- References ---
+  [1] Docker Docs — docker image pull | https://docs.docker.com/reference/cli/docker/image/pull/
 learning_priority: 3
 prerequisites:
   - image-tag-docker

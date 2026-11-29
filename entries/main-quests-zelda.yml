@@ -7,9 +7,18 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Main Quests.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/ChallengeLog_00/0000.json; key: 0000; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：nintendo.com《王国之泪》游戏画面。https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  配图来源：[2]
+
+  在冒险笔记中想恢复主线进度时，进入 Main Quests，重新选中正在做的任务查看目标。
+  玩法来源：[3]
+  玩法来源：任天堂《王国之泪》入门指南（链接见本条上文）。
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/ChallengeLog_00/0000.json | key: 0000; version: 1.2.1.
+  [2] nintendo.com《王国之泪》游戏画面 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [3] 任天堂 · 12 条无剧透入门技巧 | https://www.nintendo.com/en-gb/News/2023/May/12-spoiler-free-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventure-2385024.html
 learning_priority: 1
 prerequisites:
   - "quest-game"

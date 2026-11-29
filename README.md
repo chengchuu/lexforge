@@ -441,6 +441,8 @@ Make vocabulary corrections in YAML. Reimporting can overwrite edits made only i
 
 The exporter escapes plain text for HTML display and converts line breaks to `<br>`. Technical examples such as `<div>` display literally. Tabs are preserved in the TSV using quoting. The exporter generates media markup from the `audio` and `image` references.
 
+Notes with a [marked reference block](guides/ENTRY_SCHEMA.md#notes-references) show a numbered list of linked sources at the end of the Notes field.
+
 ### Images
 
 Add one JPEG or PNG at `media/<id>.jpg` or `media/<id>.png`, then set the entry's `image` to the filename. Use the stable entry ID for the filename. Record the source in Notes, and label illustrative images there when they depict a mnemonic. Verify redistribution terms before adding third-party images to the repository or a shared deck.

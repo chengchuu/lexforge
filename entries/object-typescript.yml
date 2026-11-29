@@ -14,9 +14,13 @@ code_example: |-
 notes: |-
   小写 object 表示任意非原始值。{ name: string } 则描述具有特定属性的对象形状。
 
-  Source: TypeScript Handbook — Everyday Types. https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — object (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/object
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  [2] Cambridge Dictionary — object (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/object
 learning_priority: 1
 prerequisites:
   - type-tech

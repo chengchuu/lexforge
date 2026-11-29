@@ -10,7 +10,10 @@ code_example: |-
   const event: ChangeEvent = "emailChanged";
   console.log(event);
 notes: |-
-  Source: TypeScript Handbook — Template Literal Types. https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Template Literal Types | https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html
 learning_priority: 3
 prerequisites:
   - literal-type-typescript

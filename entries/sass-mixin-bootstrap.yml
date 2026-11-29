@@ -20,7 +20,10 @@ code_example: |-
     }
   }
 notes: |-
-  Source: Bootstrap 5.3 documentation — sass. https://getbootstrap.com/docs/5.3/customize/sass/
+  Source: [1]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — sass | https://getbootstrap.com/docs/5.3/customize/sass/
 learning_priority: 3
 prerequisites:
   - sass-variable-bootstrap

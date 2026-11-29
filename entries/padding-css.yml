@@ -11,9 +11,13 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Source: W3C — CSS Box Model Module Level 4. https://www.w3.org/TR/css-box-4/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — padding (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/padding
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] W3C — CSS Box Model Module Level 4 | https://www.w3.org/TR/css-box-4/
+  [2] Cambridge Dictionary — padding (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/padding
 learning_priority: 1
 prerequisites:
   - box-model-css

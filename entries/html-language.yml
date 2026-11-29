@@ -16,9 +16,13 @@ code_example: |-
 notes: |-
   HTML 是 HyperText Markup Language 的缩写。
 
-  Source: MDN — Structuring content with HTML. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — HTML (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/html
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — Structuring content with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+  [2] Cambridge Dictionary — HTML (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/html
 learning_priority: 1
 audio: html-language.mp3
 tags:

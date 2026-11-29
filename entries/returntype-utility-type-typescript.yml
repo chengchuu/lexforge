@@ -11,7 +11,10 @@ code_example: |-
   const result: ReturnType<typeof build> = { ok: false, count: 0 };
   console.log(result.count);
 notes: |-
-  Source: TypeScript Handbook — Utility Types. https://www.typescriptlang.org/docs/handbook/utility-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
 learning_priority: 3
 prerequisites:
   - utility-type-typescript

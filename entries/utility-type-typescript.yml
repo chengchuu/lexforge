@@ -10,7 +10,10 @@ code_example: |-
   const published: Readonly<Config> = { timeout: 500, retries: 1, ...update };
   console.log(published.retries); // 3
 notes: |-
-  Source: TypeScript Handbook — Utility Types. https://www.typescriptlang.org/docs/handbook/utility-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
 learning_priority: 3
 prerequisites:
   - generic-typescript

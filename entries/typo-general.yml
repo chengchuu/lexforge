@@ -9,7 +9,10 @@ example: "Fix the typo in the example's variable name."
 notes: |-
   Source: go101/go101-321.md.
 
-  来源: Merriam-Webster Dictionary: typo。https://www.merriam-webster.com/dictionary/typo
+  来源：[1]
+
+  --- References ---
+  [1] Merriam-Webster Dictionary: typo | https://www.merriam-webster.com/dictionary/typo
 word_formation: "typo 是 typographical error 的缩略形式，指输入或排印造成的错误；不是所有代码缺陷都叫 typo。"
 audio: typo-general.mp3
 learning_priority: 1

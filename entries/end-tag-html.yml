@@ -7,7 +7,10 @@ example: "The end tag closes the paragraph in the markup."
 code_example: |-
   <p>Arrive <em>early</em> to check in.</p>
 notes: |-
-  Source: WHATWG HTML — Syntax. https://html.spec.whatwg.org/multipage/syntax.html
+  Source: [1]
+
+  --- References ---
+  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
 learning_priority: 1
 prerequisites:
   - tag-html

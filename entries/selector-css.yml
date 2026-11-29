@@ -11,9 +11,13 @@ code_example: |-
   </style>
   <p class="sample"><strong>Arrival:</strong> 9 a.m.</p>
 notes: |-
-  Source: W3C — Selectors Level 4. https://www.w3.org/TR/selectors-4/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — selector (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/selector
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] W3C — Selectors Level 4 | https://www.w3.org/TR/selectors-4/
+  [2] Cambridge Dictionary — selector (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/selector
 learning_priority: 1
 prerequisites:
   - css-language

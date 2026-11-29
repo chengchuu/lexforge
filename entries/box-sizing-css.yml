@@ -12,7 +12,10 @@ code_example: |-
 notes: |-
   content-box 按内容盒计算宽高。border-box 将内边距和边框计入指定宽高，但不计入外边距。
 
-  Source: MDN — CSS reference. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  Source: [1]
+
+  --- References ---
+  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
 learning_priority: 2
 prerequisites:
   - content-box-css

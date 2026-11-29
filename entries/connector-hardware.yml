@@ -8,7 +8,10 @@ example: Check whether the connector is fully inserted.
 notes: |-
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Pronunciation source: Cambridge Dictionary — connector. https://dictionary.cambridge.org/us/dictionary/english/connector (US, accessed 2026-11-20).
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — connector | https://dictionary.cambridge.org/us/dictionary/english/connector | (US, accessed 2026-11-20).
 learning_priority: 2
 prerequisites:
   - connect-general

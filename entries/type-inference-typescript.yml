@@ -9,7 +9,10 @@ code_example: |-
   const doubled = values.map(value => value * 2); // value is inferred as number.
   console.log(doubled.join(","));
 notes: |-
-  Source: TypeScript Handbook — Everyday Types. https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
 learning_priority: 1
 prerequisites:
   - type-tech

@@ -235,6 +235,9 @@ func validate(entry Entry, root string) error {
 	if !kebabCase.MatchString(entry.ID) {
 		return errors.New(`field "id": must use lowercase kebab-case (letters, digits, and single hyphens)`)
 	}
+	if _, _, err := parseNoteReferences(entry.Notes); err != nil {
+		return fmt.Errorf("field %q: %w", "notes", err)
+	}
 	seen := make(map[string]bool)
 	for _, tag := range entry.Tags {
 		if !kebabCase.MatchString(tag) {

@@ -13,7 +13,10 @@ code_example: |-
   </style>
   <div class="sample"><span class="front">Front</span><span class="back">Back</span></div>
 notes: |-
-  Source: MDN — CSS reference. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  Source: [1]
+
+  --- References ---
+  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
 learning_priority: 3
 prerequisites:
   - stacking-context-css

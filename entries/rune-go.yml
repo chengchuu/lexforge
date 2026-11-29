@@ -20,9 +20,13 @@ code_example: |-
 notes: |-
   rune 通常表示码点。一个用户感知的字符可能包含多个码点。
 
-  Source: Go specification — Types. https://go.dev/ref/spec#Types
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — rune (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/rune
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go specification — Types | https://go.dev/ref/spec#Types
+  [2] Cambridge Dictionary — rune (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/rune
 learning_priority: 1
 prerequisites:
   - int-go

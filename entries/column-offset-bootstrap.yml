@@ -11,7 +11,10 @@ code_example: |-
     </div>
   </div>
 notes: |-
-  Source: Bootstrap 5.3 documentation — columns. https://getbootstrap.com/docs/5.3/layout/columns/
+  Source: [1]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — columns | https://getbootstrap.com/docs/5.3/layout/columns/
 learning_priority: 2
 prerequisites:
   - column-bootstrap

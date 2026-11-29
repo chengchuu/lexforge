@@ -7,9 +7,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Horriblin.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0002.json; key: Enemy_Horablin_Junior_Name; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Kiranico《王国之泪》条目图。https://zelda.kiranico.com/totk/data/enemies/Enemy_Horablin_Junior
+  配图来源：[2]
+
+  应对：霍拉布林倒挂在洞顶时，可以用箭射头，让它掉下来。趁它还没恢复行动，上前追击。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0002.json | key: Enemy_Horablin_Junior_Name; version: 1.2.1.
+  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Horablin_Junior
+  [3] Horriblin 战斗说明 | https://www.zeldadungeon.net/wiki/Horriblin
 learning_priority: 3
 audio: horriblin-zelda.mp3
 image: horriblin-zelda.png

@@ -9,7 +9,10 @@ code_example: |-
   const canEdit: Record<Role, boolean> = { reader: false, editor: true };
   console.log(canEdit.editor); // true
 notes: |-
-  Source: TypeScript Handbook — Utility Types. https://www.typescriptlang.org/docs/handbook/utility-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
 learning_priority: 3
 prerequisites:
   - utility-type-typescript

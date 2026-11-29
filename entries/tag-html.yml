@@ -10,9 +10,13 @@ code_example: |-
 notes: |-
   例如 <p> 是开始标签，</p> 是结束标签。DOM 中表示这一段落的是 p 元素。
 
-  Source: WHATWG HTML — Syntax. https://html.spec.whatwg.org/multipage/syntax.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — tag (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/tag
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
+  [2] Cambridge Dictionary — tag (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/tag
 learning_priority: 1
 prerequisites:
   - markup-html

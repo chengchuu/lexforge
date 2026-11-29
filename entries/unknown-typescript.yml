@@ -14,9 +14,13 @@ code_example: |-
 notes: |-
   对比：any 允许跳过对值的相关检查，unknown 在多数操作前需要收窄类型，never 表示没有可能的值。
 
-  Source: TypeScript Handbook — More on Functions. https://www.typescriptlang.org/docs/handbook/2/functions.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — unknown (US, accessed 2026-11-19). https://dictionary.cambridge.org/dictionary/english/unknown
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
+  [2] Cambridge Dictionary — unknown (US, accessed 2026-11-19) | https://dictionary.cambridge.org/dictionary/english/unknown
 learning_priority: 2
 prerequisites:
   - type-tech

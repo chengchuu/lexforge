@@ -64,10 +64,15 @@ func render(entries []Entry) ([]byte, error) {
 	// Equal-width ranks sort numerically in Anki's text-based Sort Field column.
 	width := len(fmt.Sprint(len(entries)))
 	for index, entry := range entries {
-		fields := []string{entry.ID, entry.Language, entry.Word, entry.Pronunciation, entry.PartOfSpeech, entry.Meaning, entry.Context, entry.Example, entry.Notes}
+		fields := []string{entry.ID, entry.Language, entry.Word, entry.Pronunciation, entry.PartOfSpeech, entry.Meaning, entry.Context, entry.Example}
 		for i := range fields {
 			fields[i] = displayText(fields[i])
 		}
+		notes, err := renderNotes(entry.Notes)
+		if err != nil {
+			return nil, fmt.Errorf("entry %q: field %q: %w", entry.ID, "notes", err)
+		}
+		fields = append(fields, notes)
 		audio := ""
 		if entry.Audio != "" {
 			audio = "[sound:" + entry.Audio + "]"

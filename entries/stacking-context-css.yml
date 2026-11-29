@@ -15,7 +15,10 @@ code_example: |-
 notes: |-
   不同的层叠上下文各自排序。局部 z-index 无法直接跨上下文比较。
 
-  Source: MDN — CSS layout. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
+  Source: [1]
+
+  --- References ---
+  [1] MDN — CSS layout | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
 learning_priority: 3
 prerequisites:
   - layout-browser-rendering

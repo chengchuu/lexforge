@@ -7,9 +7,16 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Demon King's Bow.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0024.json; key: Weapon_Bow_166_Name; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Kiranico《王国之泪》条目图。https://zelda.kiranico.com/totk/data/bows/Weapon_Bow_166
+  配图来源：[2]
+
+  看 Demon King's Bow 的攻击力时，要联系林克的最大红心数。最大红心数越高，这把弓的攻击力就越高。
+  玩法来源：Demon King's Bow（Kiranico 游戏内说明）（链接见本条上文）。
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0024.json | key: Weapon_Bow_166_Name; version: 1.2.1.
+  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/bows/Weapon_Bow_166
 learning_priority: 2
 prerequisites:
   - "demon-king-zelda"

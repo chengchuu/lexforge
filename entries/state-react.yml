@@ -13,9 +13,13 @@ code_example: |-
     return <><button onClick={() => setEnabled(!enabled)}>Toggle</button><output>{enabled ? 'On' : 'Off'}</output></>;
   }
 notes: |-
-  Source: React docs — Managing State. https://react.dev/learn/managing-state
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — state (US, accessed 2026-11-19). https://dictionary.cambridge.org/us/pronunciation/english/state
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] React docs — Managing State | https://react.dev/learn/managing-state
+  [2] Cambridge Dictionary — state (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/state
 learning_priority: 1
 prerequisites:
   - component-react

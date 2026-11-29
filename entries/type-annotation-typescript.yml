@@ -11,7 +11,10 @@ code_example: |-
   }
   console.log(delay(retries)); // 300
 notes: |-
-  Source: TypeScript Handbook — Everyday Types. https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
 learning_priority: 1
 prerequisites:
   - type-tech

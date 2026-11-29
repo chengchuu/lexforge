@@ -10,10 +10,18 @@ notes: |-
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Recall.
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json; key: Obj_ReverseRecorder_Name; version: 1.2.1.
-  Pronunciation source: Collins Dictionary — recall; recall in American English; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/recall (accent: US; accessed 2026-11-18).
+  Game text reference: [1]
+  Pronunciation source: [2]
 
   配图：AI 生成的原创助记图，用门口回想落在桌上的钥匙联想回忆。
+
+  遇到转动方向不利于通过的机械，可以用 Recall 让它沿先前的运动倒转，再趁机穿过。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_ReverseRecorder_Name; version: 1.2.1.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/recall | Collins Dictionary — recall; recall in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
 learning_priority: 2
 audio: recall-general.mp3
 image: recall-general.png

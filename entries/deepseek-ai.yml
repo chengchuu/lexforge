@@ -5,12 +5,18 @@ part_of_speech: proper noun
 meaning: "深度求索；提供 AI 模型及相关服务的品牌。"
 context: "在编程智能体语境中，需要区分 DeepSeek 模型、API 与 DeepSeek Harness 等运行工具。"
 example: "Configure the harness to use a DeepSeek model."
-notes: |
+notes: |-
   名称中可识别 deep 与 seek，分别学习深的、深入的，以及寻找、寻求。DeepSeek 保留品牌拼写，不当作普通英语的固定短语，也不把字面拆解当作已核实的命名史。
   先学习两个普通子项，再学习整体名称。已有 deep-copy-javascript 指深拷贝，不代替普通形容词 deep 的学习。
   学习语境: AI Coding Agent and Harness。
-  来源: DeepSeek《深度求索》官网和《Your First API Call》。https://www.deepseek.com/ https://api-docs.deepseek.com/
-  构成词参考: Merriam-Webster《deep》和《seek》。https://www.merriam-webster.com/dictionary/deep https://www.merriam-webster.com/dictionary/seek
+  来源: DeepSeek《深度求索》官网和《Your First API Call》。[1] [2]
+  构成词参考: Merriam-Webster《deep》和《seek》。[3] [4]
+
+  --- References ---
+  [1] DeepSeek 官网 | https://www.deepseek.com/
+  [2] DeepSeek · Your First API Call | https://api-docs.deepseek.com/
+  [3] Merriam-Webster · deep | https://www.merriam-webster.com/dictionary/deep
+  [4] Merriam-Webster · seek | https://www.merriam-webster.com/dictionary/seek
 word_formation: "DeepSeek 的拼写中可识别 deep (深的、深入的) 与 seek (寻找、寻求)。这里只提供普通词义线索，不将\"深入寻找\"当作已核实的品牌命名来历。"
 learning_priority: 2
 prerequisites:

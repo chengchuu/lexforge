@@ -12,9 +12,13 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Source: W3C — CSS Cascading and Inheritance Level 5. https://www.w3.org/TR/css-cascade-5/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — cascade (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/cascade
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] W3C — CSS Cascading and Inheritance Level 5 | https://www.w3.org/TR/css-cascade-5/
+  [2] Cambridge Dictionary — cascade (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/cascade
 learning_priority: 1
 prerequisites:
   - declaration-css

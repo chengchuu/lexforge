@@ -12,7 +12,10 @@ notes: |-
   在本实验中，两台后端权重相同，默认轮询。重复请求可观察两种响应。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: NGINX documentation — Using nginx as HTTP load balancer. https://nginx.org/en/docs/http/load_balancing.html
+  Source: [1]
+
+  --- References ---
+  [1] NGINX documentation — Using nginx as HTTP load balancer | https://nginx.org/en/docs/http/load_balancing.html
 learning_priority: 3
 prerequisites:
   - upstream-nginx

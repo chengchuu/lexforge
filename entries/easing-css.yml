@@ -13,9 +13,13 @@ code_example: |-
   </style>
   <button class="sample">Preview</button>
 notes: |-
-  Source: MDN — CSS reference. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  Source: [1]
 
-  Pronunciation source: Collins Dictionary — easing (British English). https://www.collinsdictionary.com/dictionary/english/easing (accent: UK; accessed 2026-11-22).
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [2] Collins Dictionary — easing (British English) | https://www.collinsdictionary.com/dictionary/english/easing | (accent: UK; accessed 2026-11-22).
 learning_priority: 3
 prerequisites:
   - transition-css

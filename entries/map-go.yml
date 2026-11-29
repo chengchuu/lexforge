@@ -19,9 +19,13 @@ code_example: |-
       fmt.Println(n, found, missing) // 2 true false
   }
 notes: |-
-  Source: Go specification — Types. https://go.dev/ref/spec#Types
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — map (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/map
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go specification — Types | https://go.dev/ref/spec#Types
+  [2] Cambridge Dictionary — map (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/map
 learning_priority: 1
 prerequisites:
   - type-tech

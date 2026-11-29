@@ -17,7 +17,10 @@ code_example: |-
       fmt.Println(count, ready) // 3 true
   }
 notes: |-
-  Source: Go specification — Short variable declarations. https://go.dev/ref/spec#Short_variable_declarations
+  Source: [1]
+
+  --- References ---
+  [1] Go specification — Short variable declarations | https://go.dev/ref/spec#Short_variable_declarations
 learning_priority: 2
 prerequisites:
   - variable-go

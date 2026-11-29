@@ -11,9 +11,13 @@ code_example: |-
 notes: |-
   可用 label 的 for 属性关联具有对应 id 的控件，也可把适用的控件放在 label 内。
 
-  Source: W3C WAI — Labeling Controls. https://www.w3.org/WAI/tutorials/forms/labels/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — label (US, accessed 2026-11-19). https://dictionary.cambridge.org/us/pronunciation/english/label
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] W3C WAI — Labeling Controls | https://www.w3.org/WAI/tutorials/forms/labels/
+  [2] Cambridge Dictionary — label (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/label
 learning_priority: 2
 prerequisites:
   - form-control-bootstrap

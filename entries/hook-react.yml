@@ -13,9 +13,13 @@ code_example: |-
     return <button onClick={() => setSeats(1)}>{seats} seat reserved</button>;
   }
 notes: |-
-  Source: React docs — Rules of React. https://react.dev/reference/rules
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — hook (US, accessed 2026-11-19). https://dictionary.cambridge.org/us/pronunciation/english/hook
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] React docs — Rules of React | https://react.dev/reference/rules
+  [2] Cambridge Dictionary — hook (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/hook
 learning_priority: 1
 prerequisites:
   - function-component-react

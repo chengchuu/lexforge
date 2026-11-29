@@ -7,7 +7,10 @@ example: "Use the character reference &amp; for a literal ampersand in this exam
 code_example: |-
   <p>&lt;strong&gt; &amp; caf&#233;</p>
 notes: |-
-  Source: WHATWG HTML — Syntax. https://html.spec.whatwg.org/multipage/syntax.html
+  Source: [1]
+
+  --- References ---
+  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
 learning_priority: 2
 prerequisites:
   - markup-html

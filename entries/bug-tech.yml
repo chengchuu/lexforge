@@ -9,9 +9,13 @@ notes: |-
   这里采用软件含义。
 
   Source: react/react-37871-rust-compiler.md. Source form: bug.
-  Pronunciation source: Collins Dictionary — bug; bug in American English 1. https://www.collinsdictionary.com/dictionary/english/bug (accent: US; accessed 2026-11-18).
+  Pronunciation source: [1]
 
-  Memory-aid source: Online Etymology Dictionary — bug. https://www.etymonline.com/word/bug
+  Memory-aid source: [2]
+
+  --- References ---
+  [1] Collins Dictionary — bug; bug in American English 1 | https://www.collinsdictionary.com/dictionary/english/bug | (accent: US; accessed 2026-11-18).
+  [2] Online Etymology Dictionary — bug | https://www.etymonline.com/word/bug
 etymology: "bug 的机器故障义在十九世纪已出现，后来也用于软件缺陷。早期机械义的确切造词过程仍不确定。"
 learning_priority: 1
 audio: bug-tech.mp3

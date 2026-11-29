@@ -10,8 +10,12 @@ code_example: |-
 notes: |-
   docker.io 是 Docker Hub 的镜像注册中心地址。该命令从 Docker Hub 拉取公开镜像。
 
-  Source: Docker Docs — What is a registry?. https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-registry/
-  Pronunciation source: Cambridge Dictionary — registry. https://dictionary.cambridge.org/dictionary/english/registry (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Docker Docs — What is a registry? | https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-registry/
+  [2] Cambridge Dictionary — registry | https://dictionary.cambridge.org/dictionary/english/registry | (US, accessed 2026-11-20).
 mnemonic: "记忆画面：一边放镜像供拉取，一边放源码和版本历史。前者对应当前 Docker registry 卡，后者对应 Git repository 卡。"
 related_entries:
   - repository-git

@@ -10,7 +10,10 @@ code_example: |-
   </style>
   <div class="sample">Sample</div>
 notes: |-
-  Source: W3C — CSS Box Model Module Level 4. https://www.w3.org/TR/css-box-4/
+  Source: [1]
+
+  --- References ---
+  [1] W3C — CSS Box Model Module Level 4 | https://www.w3.org/TR/css-box-4/
 learning_priority: 1
 prerequisites:
   - layout-browser-rendering

@@ -7,9 +7,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gleeok.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0002.json; key: Drake; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Kiranico《王国之泪》图鉴，图为 Flame Gleeok。https://zelda.kiranico.com/totk/data/enemies/Enemy_Drake_Fire
+  配图来源：[2]
+
+  应对：以火焰古栗欧克（Flame Gleeok）为例，用箭依次打倒三个头。等它坠地，再上前用近战武器追击。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0002.json | key: Drake; version: 1.2.1.
+  [2] Kiranico《王国之泪》图鉴，图为 Flame Gleeok | https://zelda.kiranico.com/totk/data/enemies/Enemy_Drake_Fire
+  [3] Flame Gleeok 实战攻略 | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/guide/bosses/central-hyrule/how-to-beat-flame-gleeok-in-tears-of-the-kingdom
 learning_priority: 3
 audio: gleeok-zelda.mp3
 image: gleeok-zelda.png

@@ -10,9 +10,13 @@ code_example: |-
 notes: |-
   常用写法是带 href 的 <a>。可跳转到另一文档，也可链接到当前文档的片段。
 
-  Source: WHATWG HTML — Links. https://html.spec.whatwg.org/multipage/links.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — hyperlink (US, accessed 2026-11-19). https://dictionary.cambridge.org/us/pronunciation/english/hyperlink
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] WHATWG HTML — Links | https://html.spec.whatwg.org/multipage/links.html
+  [2] Cambridge Dictionary — hyperlink (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/hyperlink
 learning_priority: 1
 prerequisites:
   - attribute-html

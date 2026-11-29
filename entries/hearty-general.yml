@@ -9,10 +9,19 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hearty.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json; key: LifeMaxUp_Name; version: 1.2.1.
-  Pronunciation source: Collins Dictionary — hearty; hearty in American English; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/hearty (accent: US; accessed 2026-11-18).
+  Game text reference: [1]
+  Pronunciation source: [2]
 
-  配图来源：nintenderos.com《王国之泪》游戏画面，以标为 Hearty 的补给品为例，联想词条记录的游戏效果前缀。https://www.nintenderos.com/2023/06/mejores-recetas-para-corazones-extra-en-zelda-tears-of-the-kingdom/
+  配图来源：[3]
+
+  Hearty Truffle 做进料理后，会回满红心并暂时增加最大红心数。看到 Hearty 时，可以用这个物品回忆游戏中的效果。
+  玩法来源：[4]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: LifeMaxUp_Name; version: 1.2.1.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hearty | Collins Dictionary — hearty; hearty in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] nintenderos.com《王国之泪》游戏画面，以标为 Hearty 的补给品为例，联想词条记录的游戏效果前缀 | https://www.nintenderos.com/2023/06/mejores-recetas-para-corazones-extra-en-zelda-tears-of-the-kingdom/
+  [4] Hearty Truffle（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/materials/Item_Mushroom_F
 learning_priority: 2
 audio: hearty-general.mp3
 image: hearty-general.jpg

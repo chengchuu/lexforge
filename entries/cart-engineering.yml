@@ -10,10 +10,18 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Cart.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json; key: SpObj_Cart_Capsule_A_01_Name; version: 1.2.1.
-  Pronunciation source: Collins Dictionary — cart; cart in American English; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/cart (accent: US; accessed 2026-11-18).
+  Game text reference: [1]
+  Pronunciation source: [2]
 
-  配图来源：Kiranico《王国之泪》左纳乌装置示例，图为 Cart。https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Cart_A_01
+  配图来源：[3]
+
+  在较平坦的地面搬东西时，可以用 Cart 做移动底座。给它一个动力来源，让平台开始移动。
+  玩法来源：Cart（Kiranico 游戏内说明）（链接见本条上文）。
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_Cart_Capsule_A_01_Name; version: 1.2.1.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cart | Collins Dictionary — cart; cart in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》左纳乌装置示例，图为 Cart | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Cart_A_01
 learning_priority: 1
 audio: cart-engineering.mp3
 image: cart-engineering.png

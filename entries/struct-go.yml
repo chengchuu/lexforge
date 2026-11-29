@@ -20,7 +20,10 @@ code_example: |-
       fmt.Println(u.Name, u.Active) // Ada true
   }
 notes: |-
-  Source: Go specification — Types. https://go.dev/ref/spec#Types
+  Source: [1]
+
+  --- References ---
+  [1] Go specification — Types | https://go.dev/ref/spec#Types
 learning_priority: 1
 prerequisites:
   - type-tech

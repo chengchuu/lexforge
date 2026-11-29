@@ -17,8 +17,12 @@ notes: |-
   后端 A 监听 127.0.0.1:18081。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: NGINX documentation — listen. https://nginx.org/en/docs/http/ngx_http_core_module.html#listen
-  Pronunciation source: Cambridge Dictionary — listen. https://dictionary.cambridge.org/dictionary/english/listen (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] NGINX documentation — listen | https://nginx.org/en/docs/http/ngx_http_core_module.html#listen
+  [2] Cambridge Dictionary — listen | https://dictionary.cambridge.org/dictionary/english/listen | (US, accessed 2026-11-20).
 learning_priority: 1
 prerequisites:
   - server-block-nginx

@@ -13,9 +13,13 @@ code_example: |-
   </style>
   <p class="sample">Train <strong>arriving</strong></p>
 notes: |-
-  Source: MDN — CSS styling basics. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — style sheet (English pronunciation). https://dictionary.cambridge.org/pronunciation/english/style-sheet (accent: US; accessed 2026-11-22).
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — CSS styling basics | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+  [2] Cambridge Dictionary — style sheet (English pronunciation) | https://dictionary.cambridge.org/pronunciation/english/style-sheet | (accent: US; accessed 2026-11-22).
 learning_priority: 1
 prerequisites:
   - css-language

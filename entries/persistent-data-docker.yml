@@ -16,7 +16,10 @@ code_example: |-
 notes: |-
   第一个容器写入卷后被删除。第二个容器挂载同一个卷，仍可读取数据。
 
-  Source: Docker Docs — Volumes. https://docs.docker.com/engine/storage/volumes/
+  Source: [1]
+
+  --- References ---
+  [1] Docker Docs — Volumes | https://docs.docker.com/engine/storage/volumes/
 learning_priority: 2
 prerequisites:
   - volume-docker

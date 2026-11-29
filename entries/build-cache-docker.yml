@@ -17,7 +17,10 @@ code_example: |-
 notes: |-
   使用支持 BuildKit 的 Docker。连续两次执行相同的构建，观察第二次输出是否将 RUN 标记为 CACHED。
 
-  Source: Docker Docs — Build cache. https://docs.docker.com/build/cache/
+  Source: [1]
+
+  --- References ---
+  [1] Docker Docs — Build cache | https://docs.docker.com/build/cache/
 learning_priority: 3
 prerequisites:
   - cache-tech

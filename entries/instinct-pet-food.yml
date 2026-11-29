@@ -7,7 +7,10 @@ example: "The pet store stocks Instinct cat food."
 notes: |-
   Instinct 是品牌名。普通名词 instinct 意为「本能；直觉」。
 
-  Source: Instinct Pet Food — International. https://www.instinctpetfood.com/pages/international
+  Source: [1]
+
+  --- References ---
+  [1] Instinct Pet Food — International | https://www.instinctpetfood.com/pages/international
 learning_priority: 3
 prerequisites:
   - instinct-general

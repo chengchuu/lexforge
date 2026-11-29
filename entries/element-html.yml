@@ -13,9 +13,13 @@ code_example: |-
 notes: |-
   元素是文档树中的结构单元。开始标签与结束标签属于源码语法。元素还可以由浏览器在解析时补出，或在运行时创建。
 
-  Source: WHATWG DOM Standard. https://dom.spec.whatwg.org/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — element (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/element
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] WHATWG DOM Standard | https://dom.spec.whatwg.org/
+  [2] Cambridge Dictionary — element (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/element
 learning_priority: 1
 prerequisites:
   - document-html

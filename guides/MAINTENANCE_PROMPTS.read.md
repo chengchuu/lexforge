@@ -2,6 +2,8 @@
 
 Start your coding agent in the repository root and copy the prompt for the task you intend to run. Replace its placeholders before submitting it. Collection and enrichment prompts produce plans and wait for explicit implementation approval.
 
+When a prompt includes a web source for Notes, follow the [numbered reference format](ENTRY_SCHEMA.md#notes-references). Include the proposed citation, source record, and any evidence details in the review plan. Keep ordinary prose above the reference block and reuse the number for an existing URL.
+
 **Contents**
 
 - [Add vocabulary](#add-vocabulary)

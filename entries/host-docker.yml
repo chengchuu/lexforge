@@ -17,8 +17,12 @@ code_example: |-
 notes: |-
   这里假定使用本机 Docker 环境。绑定挂载的源路径由 Docker 守护进程访问；远程守护进程无法直接读取本地客户端的文件。
 
-  Source: Docker Docs — Bind mounts. https://docs.docker.com/engine/storage/bind-mounts/
-  Pronunciation source: Cambridge Dictionary — host. https://dictionary.cambridge.org/dictionary/english/host (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Docker Docs — Bind mounts | https://docs.docker.com/engine/storage/bind-mounts/
+  [2] Cambridge Dictionary — host | https://dictionary.cambridge.org/dictionary/english/host | (US, accessed 2026-11-20).
 learning_priority: 1
 prerequisites:
   - container-docker

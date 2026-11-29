@@ -11,7 +11,10 @@ notes: |-
 
   The connection drops 表示连接中断。The monitor loses the HDMI signal 表示显示器失去 HDMI 信号。
 
-  Pronunciation source: Cambridge Dictionary — drop. https://dictionary.cambridge.org/pronunciation/english/drop (US, accessed 2026-11-20).
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — drop | https://dictionary.cambridge.org/pronunciation/english/drop | (US, accessed 2026-11-20).
 learning_priority: 2
 prerequisites:
   - connect-general

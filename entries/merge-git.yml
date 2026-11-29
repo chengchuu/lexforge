@@ -9,7 +9,10 @@ notes: |-
   合并不等于提交审查；原文 merged 为过去式或状态用法。
 
   Source: reports/react-candidates.md. Source form: merge.
-  Pronunciation source: Collins Dictionary — merge; merge in American English. https://www.collinsdictionary.com/dictionary/english/merge (accent: US; accessed 2026-11-18).
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — merge; merge in American English | https://www.collinsdictionary.com/dictionary/english/merge | (accent: US; accessed 2026-11-18).
 learning_priority: 1
 prerequisites:
   - branch-git

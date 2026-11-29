@@ -9,7 +9,10 @@ code_example: |-
   const point: Pair<number> = [2, 5];
   console.log(point.join(","));
 notes: |-
-  Source: TypeScript Handbook — Generics. https://www.typescriptlang.org/docs/handbook/2/generics.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Generics | https://www.typescriptlang.org/docs/handbook/2/generics.html
 learning_priority: 2
 prerequisites:
   - generic-typescript

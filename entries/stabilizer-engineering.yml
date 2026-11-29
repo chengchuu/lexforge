@@ -10,13 +10,23 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Stabilizer.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json; key: SpObj_TiltingDoll_Capsule_A_01_Name; version: 1.2.1.
+  Game text reference: [1]
 
-  Memory-aid source: Online Etymology Dictionary — stabilizer. https://www.etymonline.com/word/stabilizer
-  Memory-aid source: Merriam-Webster.com Dictionary — -er. https://www.merriam-webster.com/dictionary/-er
-  Pronunciation source: Collins Dictionary — stabilizer; stabilizer in American English; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/stabilizer (accent: US; accessed 2026-11-18).
+  Memory-aid source: [2]
+  Memory-aid source: [3]
+  Pronunciation source: [4]
 
-  配图来源：Kiranico《王国之泪》左纳乌装置示例，图为 Stabilizer。https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_TiltingDoll_A_01
+  配图来源：[5]
+
+  搭出来的结构容易倾倒时，可以试着接上 Stabilizer。装置启动后会竖直立起。
+  玩法来源：Stabilizer（Kiranico 游戏内说明）（链接见本条上文）。
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_TiltingDoll_Capsule_A_01_Name; version: 1.2.1.
+  [2] Online Etymology Dictionary — stabilizer | https://www.etymonline.com/word/stabilizer
+  [3] Merriam-Webster.com Dictionary — -er | https://www.merriam-webster.com/dictionary/-er
+  [4] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stabilizer | Collins Dictionary — stabilizer; stabilizer in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [5] Kiranico《王国之泪》左纳乌装置示例，图为 Stabilizer | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_TiltingDoll_A_01
 word_formation: "stabilize (使稳定) 去掉词尾 e 后接 -er (执行者或装置)，构成 stabilizer；这里表示稳定装置。"
 learning_priority: 2
 audio: stabilizer-engineering.mp3

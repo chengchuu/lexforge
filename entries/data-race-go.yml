@@ -28,7 +28,10 @@ code_example: |-
       // Expected: a DATA RACE report.
   }
 notes: |-
-  Source: The Go Memory Model. https://go.dev/ref/mem
+  Source: [1]
+
+  --- References ---
+  [1] The Go Memory Model | https://go.dev/ref/mem
 learning_priority: 2
 prerequisites:
   - goroutine-go

@@ -11,9 +11,13 @@ code_example: |-
   label = "ready";
   console.log(label);
 notes: |-
-  Source: TypeScript Handbook — Everyday Types. https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — undefined (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/undefined
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  [2] Cambridge Dictionary — undefined (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/undefined
 learning_priority: 1
 audio: undefined-typescript.mp3
 tags:

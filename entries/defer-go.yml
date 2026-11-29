@@ -21,9 +21,13 @@ code_example: |-
 notes: |-
   安排 defer 调用时会求值函数值及实参，实际调用在外围函数退出前执行。
 
-  Source: Go specification — Defer statements. https://go.dev/ref/spec#Defer_statements
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — defer (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/defer
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go specification — Defer statements | https://go.dev/ref/spec#Defer_statements
+  [2] Cambridge Dictionary — defer (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/defer
 mnemonic: "用法助记：普通 defer 可泛指推迟。读 Go 代码时，看到 defer 就去找外围函数何时结束，多个已安排的调用按后进先出执行。"
 related_entries:
   - defer-tech

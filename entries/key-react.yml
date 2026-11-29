@@ -22,9 +22,13 @@ code_example: |-
 notes: |-
   key 应在同级项之间保持唯一且稳定。React 不把 key 当作普通 prop 传给子组件。
 
-  Source: React docs — Quick Start. https://react.dev/learn
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — key (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/key
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] React docs — Quick Start | https://react.dev/learn
+  [2] Cambridge Dictionary — key (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/key
 learning_priority: 1
 prerequisites:
   - list-rendering-react

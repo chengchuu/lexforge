@@ -26,7 +26,10 @@ code_example: |-
       fmt.Println(errors.Is(err, errEmpty)) // true
   }
 notes: |-
-  Source: Working with Errors in Go 1.13. https://go.dev/blog/go1.13-errors
+  Source: [1]
+
+  --- References ---
+  [1] Working with Errors in Go 1.13 | https://go.dev/blog/go1.13-errors
 learning_priority: 2
 prerequisites:
   - error-go

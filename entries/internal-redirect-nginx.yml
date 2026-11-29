@@ -12,7 +12,10 @@ notes: |-
   访问 /fallback/missing.txt 时重新选择 /fallback.html 的精确位置，并返回 HTTP 200 和该位置设置的响应头。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: NGINX documentation — try_files. https://nginx.org/en/docs/http/ngx_http_core_module.html#try_files
+  Source: [1]
+
+  --- References ---
+  [1] NGINX documentation — try_files | https://nginx.org/en/docs/http/ngx_http_core_module.html#try_files
 learning_priority: 3
 prerequisites:
   - try-files-nginx

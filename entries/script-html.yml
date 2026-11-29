@@ -13,9 +13,13 @@ code_example: |-
 notes: |-
   script 元素还可承载特定类型的数据，例如 JSON。此处学习的是可执行代码的义项。
 
-  Source: WHATWG HTML — Scripting. https://html.spec.whatwg.org/multipage/scripting.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — script (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/script
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] WHATWG HTML — Scripting | https://html.spec.whatwg.org/multipage/scripting.html
+  [2] Cambridge Dictionary — script (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/script
 learning_priority: 2
 prerequisites:
   - document-html

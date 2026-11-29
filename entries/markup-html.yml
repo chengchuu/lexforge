@@ -8,9 +8,13 @@ example: "Review the markup for the navigation section."
 code_example: |-
   <p>Submit the form by <strong>Friday</strong>.</p>
 notes: |-
-  Source: WHATWG HTML — Syntax. https://html.spec.whatwg.org/multipage/syntax.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — markup (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/markup
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
+  [2] Cambridge Dictionary — markup (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/markup
 learning_priority: 1
 prerequisites:
   - html-language

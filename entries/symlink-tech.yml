@@ -8,7 +8,10 @@ example: "Create a symlink only when the tool requires that path."
 notes: |-
   Source: react/react-37995.md.
 
-  来源: Linux manual pages: symlink(7)。https://man7.org/linux/man-pages/man7/symlink.7.html
+  来源：[1]
+
+  --- References ---
+  [1] Linux manual pages: symlink(7) | https://man7.org/linux/man-pages/man7/symlink.7.html
 word_formation: "symlink 是 symbolic link 的缩略形式；它指向另一个路径，不是把目标文件内容复制一份。"
 audio: symlink-tech.mp3
 learning_priority: 2

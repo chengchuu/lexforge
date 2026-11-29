@@ -13,7 +13,10 @@ code_example: |-
 
   console.log(renderToString(<Ticket />));
 notes: |-
-  Source: React docs — Server React DOM APIs. https://react.dev/reference/react-dom/server
+  Source: [1]
+
+  --- References ---
+  [1] React docs — Server React DOM APIs | https://react.dev/reference/react-dom/server
 learning_priority: 3
 prerequisites:
   - render-react

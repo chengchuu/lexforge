@@ -14,7 +14,7 @@ LexForge is a Git-native multilingual vocabulary and concept-learning tool. It e
 - Use standard BCP 47 language tags with hyphens as separators and no project-specific allowlist. Use `ja` for Japanese and `ko` for Korean. Validation canonicalizes valid tags for comparison and export without rewriting source spelling.
 - Write concise Chinese meanings and optional Chinese context. Use the entry's language for natural examples. Keep Chinese walkthroughs in Notes, outside Example TTS.
 - Preserve Japanese expressions and use kana for their readings. Japanese cards show the expression and available reading on both sides, with meanings on the back and optional word audio once per side.
-- Source language validity, an exported TTS locale, and an installed voice are separate checks. Use a voice that matches the entry's language. Keep language metadata separate from topic tags. The exporter derives `lang-<canonical-tag>`.
+- Source language validity, an exported TTS locale, and an installed voice are separate checks. Use a voice that matches the entry's language. Keep language metadata separate from topic tags. The exporter derives `lang-<canonical-tag>` in lowercase and warns when a valid language tag has no Example TTS locale mapping.
 
 ## Guides by task
 
@@ -26,6 +26,7 @@ Read the applicable guides before editing.
 | Collect vocabulary, backfill pronunciation, generate audio, or enrich memory aids in batches | [Maintenance prompts](guides/MAINTENANCE_PROMPTS.read.md) and the relevant topic's `*_VOCABULARY_IMPORT_PLAN.md`, when present |
 | Set priorities, prerequisites, or standalone topic tags | [Learning order](guides/LEARNING_ORDER.md) |
 | Add or verify HTML, CSS, Bootstrap, or React snippets | [Frontend code example lab](guides/FRONTEND_CODE_EXAMPLE_LAB.md) |
+| Add or verify NGINX location and routing examples | [NGINX location lab](guides/NGINX_LOCATION_LAB.md) |
 | Change card fields, templates, CSS, or imports | [README](README.md#set-up-anki-once) and [Anki migration guide](guides/ANKI_MIGRATION_GUIDE.md) |
 | Prepare images or recordings | [Images](README.md#images) or [Audio](README.md#audio) |
 
@@ -49,13 +50,14 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 - Choose useful modern senses, natural collocations, and examples suited to actual use. Prefer the technical sense where the entry is technical. Reuse existing vocabulary in examples when it fits naturally.
 - Prefer dictionary headwords and keep useful fixed expressions, grammatical forms, and naturally plural forms. Put freely assembled sentences in examples or Notes unless the phrase is itself a learning target. For compounds, reuse useful standalone components and add only meaningful missing targets within the approved scope.
 - Word can name a concept and Meaning can state its principle. Keep detailed explanation in plain-text Notes. Omit optional sections that add no value, and keep their labels and spacing conditional in templates. Add no question-and-answer fields or Notes length limit.
-- Use sourced `etymology`, supported `word_formation`, and clearly identified `mnemonic` content. Preserve uncertainty and source provenance in Notes. Cite verified local sources with the immediate parent and filename, as in `Source: Prompt/20261104-lexforge.md.` Omit line numbers and report missing or ambiguous sources.
+- Use sourced `etymology`, supported `word_formation`, and clearly identified `mnemonic` content. Preserve uncertainty and provenance in Notes.
+- Verify local sources before citing them. Use the immediate parent and filename, as in `Source: Prompt/20261104-lexforge.md.` Keep absolute checkout paths and line numbers out of Notes because the exporter carries this text into Anki. Verify renamed sources against their history, record a Git revision for sources verified only in history, and report unresolved references.
 - Add `related_entries` only for human-approved pairs. Present both stable IDs, the words and meanings, rationale, and confusion risks for review. Keep mnemonic rewrites under their own approval. Associations display in both directions and do not affect learning order.
 - Put runnable snippets in `code_example` when they demonstrate the concept. Use a literal YAML block (`|-`) for multiline code, without Markdown fences. Keep prose examples separate for Read Aloud.
 
 ### Pronunciation
 
-Use verified IPA for English and kana for Japanese. Prefer American IPA written `/…/`, then British IPA written `UK /…/`. If a reasonable lookup cannot establish either, accept another verified English variety and label it, such as `AU /…/`, `CA /…/`, or `NZ /…/`. Match the exact sense, part of speech, and word form, and verify the complete phrase when applicable. Record the source title, URL, accent, access date, and any fallback reason in Notes. Leave unverified readings absent. Preserve existing pronunciations and recordings unless their update is separately authorized. Read the [pronunciation conventions](guides/ENTRY_SCHEMA.md#pronunciation) before adding or backfilling readings.
+Use verified IPA for English and kana for Japanese. Prefer American IPA written `/…/`, then British IPA written `UK /…/`. If a reasonable lookup cannot establish either, accept another verified English variety and label it, such as `AU /…/`, `CA /…/`, or `NZ /…/`. Match the exact sense, part of speech, and word form, and verify the complete phrase when applicable. Record the source title, URL, accent, access date, and any fallback reason in Notes. Leave unverified readings absent. Accent labels apply to written IPA. Preserve existing pronunciations, language metadata, and recordings unless their update is separately authorized. Read the [pronunciation conventions](guides/ENTRY_SCHEMA.md#pronunciation) before adding or backfilling readings.
 
 ## Learning Order
 
@@ -72,11 +74,12 @@ The build places prerequisites before dependents, then uses priority and stable 
 
 ## Images
 
-Use one `media/<id>.jpg` or `media/<id>.png` per illustrated entry and record provenance in Notes. Use the [image workflow](README.md#images) for resizing and import. The optimizer limits images to 200 pixels wide and 250 KiB. Validation checks the filename, regular-file status, and format header. Check dimensions, byte size, and decoding separately when reviewing actual assets.
+- Use one `media/<id>.jpg` or `media/<id>.png` per illustrated entry. Record provenance in Notes, identify original mnemonic illustrations, and verify redistribution terms for third-party assets before adding them. Check that the image conveys the entry's meaning at card size.
+- Use the [image workflow](README.md#images) for resizing and import. The optimizer fully decodes inputs and writes files at most 200 pixels wide and 250 KiB to a new output directory. Collection validation checks the filename, nonempty regular-file status, and format header. Check dimensions, byte size, and full decoding when reviewing actual assets.
 
 ## Audio
 
-- Generate pronunciation audio only when requested. Use `media/<id>.mp3` and preserve existing recordings unless explicitly replacing them. Reuse a matching recording through the generator so an unreferenced file is decoded before metadata is attached.
+- Generate pronunciation audio only when requested. Use `media/<id>.mp3` and preserve existing recordings unless explicitly replacing them. Use the generator to attach an existing unreferenced recording after it decodes to audio samples. The generator skips already referenced recordings by default without decoding them.
 - The generator uses local macOS tools `say`, `lame`, and `mpg123` and an installed matching voice. Keep voice and rate overrides in CLI options. Validation and export do not require a voice or synthesis tools.
 - The generator validates the whole collection before selecting entries. Repair invalid references before generation. For mixed-language work, use `--id` and add `--text-source pronunciation` for Japanese entries that should be read from supplied kana. Read [Generate missing pronunciation audio](guides/MAINTENANCE_PROMPTS.read.md#generate-missing-pronunciation-audio) before a batch.
 - Preserve unrelated YAML bytes and existing media. Handle concurrent edits and publish failures without leaving inconsistent references. A failed batch can retain completed entries. Rebuild after successful audio changes.
@@ -103,4 +106,5 @@ git diff --check
 
 - Test changed behavior at the affected boundaries. For export changes, build twice and compare the bytes. For asset changes, check the actual referenced files and preserve unrelated media.
 - If you change a frontend code example, run the exact snippet using the [lab](guides/FRONTEND_CODE_EXAMPLE_LAB.md). Check its browser behavior and the exported CodeExample, and install lab dependencies in a scratch directory.
+- For NGINX location or routing examples, use the [lab](guides/NGINX_LOCATION_LAB.md) to check the documented route behavior.
 - For documentation-only changes, check links, anchors, and preserved commands. Report what was verified. Static template checks and simulated speech tests leave live Anki behavior and pronunciation quality unverified.

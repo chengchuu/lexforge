@@ -10,7 +10,10 @@ code_example: |-
   </style>
   <div class="sample"><div>One</div><div>Two</div></div>
 notes: |-
-  Source: W3C — CSS Grid Layout Module Level 2. https://www.w3.org/TR/css-grid-2/
+  Source: [1]
+
+  --- References ---
+  [1] W3C — CSS Grid Layout Module Level 2 | https://www.w3.org/TR/css-grid-2/
 learning_priority: 2
 prerequisites:
   - grid-container-css

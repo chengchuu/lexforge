@@ -14,9 +14,13 @@ code_example: |-
     return <Notice><strong>Bring your ticket.</strong></Notice>;
   }
 notes: |-
-  Source: React docs — Quick Start. https://react.dev/learn
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — children (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/children
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] React docs — Quick Start | https://react.dev/learn
+  [2] Cambridge Dictionary — children (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/children
 learning_priority: 1
 prerequisites:
   - props-react

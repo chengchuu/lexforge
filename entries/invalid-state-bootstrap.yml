@@ -10,7 +10,10 @@ code_example: |-
          aria-describedby="email-feedback" aria-invalid="true" value="bad-email">
   <div id="email-feedback" class="invalid-feedback">Enter a valid email address.</div>
 notes: |-
-  Source: Bootstrap 5.3 documentation — validation. https://getbootstrap.com/docs/5.3/forms/validation/
+  Source: [1]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — validation | https://getbootstrap.com/docs/5.3/forms/validation/
 learning_priority: 2
 prerequisites:
   - validation-feedback-bootstrap

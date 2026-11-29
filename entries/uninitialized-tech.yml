@@ -9,7 +9,10 @@ example: "The test distinguishes uninitialized reads from assignments."
 notes: |-
   Source: typescript/typescript-64965.md.
 
-  来源: Merriam-Webster Dictionary: un-。https://www.merriam-webster.com/dictionary/un-
+  来源：[1]
+
+  --- References ---
+  [1] Merriam-Webster Dictionary: un- | https://www.merriam-webster.com/dictionary/un-
 word_formation: "un- + initialized。un- 在这里否定已初始化的状态；uninitialized 表示尚未初始化，不等于已经初始化为 null。"
 audio: uninitialized-tech.mp3
 learning_priority: 2

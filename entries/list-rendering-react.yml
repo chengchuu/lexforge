@@ -11,7 +11,10 @@ code_example: |-
     return <ul>{departures.map(city => <li key={city}>{city}</li>)}</ul>;
   }
 notes: |-
-  Source: React docs — Quick Start. https://react.dev/learn
+  Source: [1]
+
+  --- References ---
+  [1] React docs — Quick Start | https://react.dev/learn
 learning_priority: 1
 prerequisites:
   - jsx-react

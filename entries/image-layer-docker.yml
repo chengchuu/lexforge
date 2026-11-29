@@ -10,7 +10,10 @@ code_example: |-
 notes: |-
   RootFS.Layers 列出镜像文件系统各层的标识。容器运行时产生的写入位于独立的可写层。
 
-  Source: Docker Docs — Understanding image layers. https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/
+  Source: [1]
+
+  --- References ---
+  [1] Docker Docs — Understanding image layers | https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/
 learning_priority: 2
 prerequisites:
   - image-docker

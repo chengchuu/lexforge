@@ -10,7 +10,10 @@ code_example: |-
   const b: Wrap<number> = { value: 5 };
   console.log(a.text, b.value);
 notes: |-
-  Source: TypeScript Handbook — Conditional Types. https://www.typescriptlang.org/docs/handbook/2/conditional-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Conditional Types | https://www.typescriptlang.org/docs/handbook/2/conditional-types.html
 learning_priority: 3
 prerequisites:
   - assignability-typescript

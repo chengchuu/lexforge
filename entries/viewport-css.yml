@@ -11,9 +11,13 @@ code_example: |-
   </style>
   <div class="sample">Sample</div>
 notes: |-
-  Source: MDN — CSS layout. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
+  Source: [1]
 
-  Pronunciation source: Oxford Advanced Learner’s Dictionary — viewport. https://www.oxfordlearnersdictionaries.com/definition/english/viewport (accent: US; accessed 2026-11-22).
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — CSS layout | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
+  [2] Oxford Advanced Learner’s Dictionary — viewport | https://www.oxfordlearnersdictionaries.com/definition/english/viewport | (accent: US; accessed 2026-11-22).
 learning_priority: 1
 audio: viewport-css.mp3
 tags:

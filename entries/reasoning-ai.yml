@@ -9,8 +9,12 @@ example: "This task may require more reasoning."
 notes: |-
   /model 的本机版本描述包含模型和 reasoning effort 的选择。reasoning effort 表达推理投入设置，不等于已完成的工作量，也不保证结论正确。可见回复不代表完整内部推理记录。
   学习语境: Codex CLI 0.169.0。
-  操作参考: OpenAI Codex — SlashCommand. https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/slash_command.rs
-  Pronunciation source: Collins Dictionary — reasoning; reasoning in American English. https://www.collinsdictionary.com/dictionary/english/reasoning (accent: US; accessed 2026-11-19).
+  操作参考：[1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] OpenAI Codex — SlashCommand | https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/slash_command.rs
+  [2] Collins Dictionary — reasoning; reasoning in American English | https://www.collinsdictionary.com/dictionary/english/reasoning | (accent: US; accessed 2026-11-19).
 learning_priority: 2
 prerequisites:
   - agent-ai

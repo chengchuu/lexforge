@@ -13,9 +13,13 @@ code_example: |-
 notes: |-
   CSS 是 Cascading Style Sheets 的缩写。
 
-  Source: MDN — CSS styling basics. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — CSS (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/css
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — CSS styling basics | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+  [2] Cambridge Dictionary — CSS (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/css
 learning_priority: 1
 audio: css-language.mp3
 tags:

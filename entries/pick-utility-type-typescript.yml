@@ -10,7 +10,10 @@ code_example: |-
   const label: Label = { id: 7, title: "Notebook" };
   console.log(label.title);
 notes: |-
-  Source: TypeScript Handbook — Utility Types. https://www.typescriptlang.org/docs/handbook/utility-types.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
 learning_priority: 3
 prerequisites:
   - utility-type-typescript

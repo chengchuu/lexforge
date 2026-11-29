@@ -13,9 +13,13 @@ code_example: |-
       <-ch // No goroutine can send. The runtime reports a deadlock.
   }
 notes: |-
-  Source: The Go Memory Model. https://go.dev/ref/mem
+  Source: [1]
 
-  Pronunciation source: Collins Dictionary — deadlock; American English. https://www.collinsdictionary.com/dictionary/english/deadlock (accent: US; accessed 2026-11-22).
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] The Go Memory Model | https://go.dev/ref/mem
+  [2] Collins Dictionary — deadlock; American English | https://www.collinsdictionary.com/dictionary/english/deadlock | (accent: US; accessed 2026-11-22).
 learning_priority: 3
 prerequisites:
   - goroutine-go

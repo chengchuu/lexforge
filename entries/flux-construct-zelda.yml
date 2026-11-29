@@ -7,9 +7,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Flux Construct.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json; key: Obj_DefeatHonor_04_Name; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Kiranico《王国之泪》图鉴，图为 Flux Construct I。https://zelda.kiranico.com/totk/data/enemies/Enemy_Zonau_BlockMaster_Junior
+  配图来源：[2]
+
+  应对：方块魔像变成人形时，找出发光的方块，用究极手（Ultrahand）把它拉出来。趁结构散开，攻击那块核心。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_DefeatHonor_04_Name; version: 1.2.1.
+  [2] Kiranico《王国之泪》图鉴，图为 Flux Construct I | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zonau_BlockMaster_Junior
+  [3] Flux Construct 战斗说明 | https://www.zeldadungeon.net/wiki/Flux_Construct
 learning_priority: 3
 prerequisites:
   - "construct-being-zelda"

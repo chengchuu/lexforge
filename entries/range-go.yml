@@ -19,9 +19,13 @@ code_example: |-
       // Output: 0 go, then 1 run.
   }
 notes: |-
-  Source: Go specification — For statements with range clause. https://go.dev/ref/spec#For_range
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — range (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/range
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go specification — For statements with range clause | https://go.dev/ref/spec#For_range
+  [2] Cambridge Dictionary — range (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/range
 learning_priority: 2
 prerequisites:
   - slice-go

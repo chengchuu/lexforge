@@ -8,11 +8,19 @@ notes: |-
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
   phenomena 是 phenomenon 的不规则复数。
-  Nintendo — The Legend of Zelda: Tears of the Kingdom – Beginning Your Journey. https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  Nintendo — The Legend of Zelda: Tears of the Kingdom – Beginning Your Journey. [1]
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_SurveyOfFourVillages/0000.json; key: Name; version: 1.2.1.
+  Game text reference: [2]
 
-  配图来源：Shacknews《王国之泪》地图截图，展示 Regional Phenomena 任务标记。https://www.shacknews.com/article/135732/yunobo-goron-city-zelda-totk
+  配图来源：[3]
+
+  接到 Regional Phenomena 后，可以从地图上的四个目标中挑一个先去。官方入门指南建议新手可以先往西北走去利特村。
+  玩法来源：任天堂《王国之泪》入门指南（链接见本条上文）。
+
+  --- References ---
+  [1] Nintendo — The Legend of Zelda: Tears of the Kingdom – Beginning Your Journey | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_SurveyOfFourVillages/0000.json | key: Name; version: 1.2.1.
+  [3] Shacknews《王国之泪》地图截图，展示 Regional Phenomena 任务标记 | https://www.shacknews.com/article/135732/yunobo-goron-city-zelda-totk
 learning_priority: 3
 prerequisites:
   - regional-general

@@ -9,7 +9,10 @@ example: "Prefer a small, maintainable fix."
 notes: |-
   Source: schedulers/daily-1am-issue-investigation.md.
 
-  来源: Merriam-Webster Dictionary: maintainable。https://www.merriam-webster.com/dictionary/maintainable
+  来源：[1]
+
+  --- References ---
+  [1] Merriam-Webster Dictionary: maintainable | https://www.merriam-webster.com/dictionary/maintainable
 word_formation: "maintain + -able。-able 表示能够被……的；maintainable 关注代码或系统能否方便地维护。"
 audio: maintainable-tech.mp3
 learning_priority: 1

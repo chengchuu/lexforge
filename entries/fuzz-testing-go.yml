@@ -25,7 +25,10 @@ code_example: |-
       })
   }
 notes: |-
-  Source: Go Fuzzing. https://go.dev/doc/security/fuzz/
+  Source: [1]
+
+  --- References ---
+  [1] Go Fuzzing | https://go.dev/doc/security/fuzz/
 learning_priority: 3
 prerequisites:
   - test-tech

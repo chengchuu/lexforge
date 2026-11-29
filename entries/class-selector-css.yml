@@ -10,7 +10,10 @@ code_example: |-
   </style>
   <p class="highlight">Deadline: Friday</p>
 notes: |-
-  Source: W3C — Selectors Level 4. https://www.w3.org/TR/selectors-4/
+  Source: [1]
+
+  --- References ---
+  [1] W3C — Selectors Level 4 | https://www.w3.org/TR/selectors-4/
 learning_priority: 1
 prerequisites:
   - selector-css

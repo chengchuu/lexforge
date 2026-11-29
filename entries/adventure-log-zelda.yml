@@ -7,9 +7,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Adventure Log.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json; key: Pocketbook; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：zeldawiki.wiki《王国之泪》游戏画面。https://zeldawiki.wiki/wiki/Main_Quest
+  配图来源：[2]
+
+  不知道下一步去哪时，按减号键打开 Adventure Log，选中想做的任务，再从地图找它的目标标记。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: Pocketbook; version: 1.2.1.
+  [2] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Main_Quest
+  [3] 任天堂 · 12 条无剧透入门技巧 | https://www.nintendo.com/en-gb/News/2023/May/12-spoiler-free-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventure-2385024.html
 learning_priority: 1
 prerequisites:
   - "adventure-general"

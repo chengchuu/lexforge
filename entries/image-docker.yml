@@ -11,8 +11,12 @@ code_example: |-
 notes: |-
   拉取 Alpine 镜像后，查看该镜像的操作系统和架构。
 
-  Source: Docker Docs — Docker overview. https://docs.docker.com/get-started/docker-overview/
-  Pronunciation source: Cambridge Dictionary — image. https://dictionary.cambridge.org/dictionary/english/image (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Docker Docs — Docker overview | https://docs.docker.com/get-started/docker-overview/
+  [2] Cambridge Dictionary — image | https://dictionary.cambridge.org/dictionary/english/image | (US, accessed 2026-11-20).
 related_entries:
   - container-docker
 learning_priority: 1

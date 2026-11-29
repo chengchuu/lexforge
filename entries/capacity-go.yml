@@ -19,9 +19,13 @@ code_example: |-
       fmt.Println(len(s), cap(s)) // 4 4
   }
 notes: |-
-  Source: Go specification — Built-in functions. https://go.dev/ref/spec#Built-in_functions
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — capacity (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/capacity
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go specification — Built-in functions | https://go.dev/ref/spec#Built-in_functions
+  [2] Cambridge Dictionary — capacity (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/capacity
 learning_priority: 2
 prerequisites:
   - length-go

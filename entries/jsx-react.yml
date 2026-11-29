@@ -12,7 +12,10 @@ code_example: |-
 notes: |-
   JSX 是语法扩展。React 是使用 JSX 的常见库。
 
-  Source: React docs — Quick Start. https://react.dev/learn
+  Source: [1]
+
+  --- References ---
+  [1] React docs — Quick Start | https://react.dev/learn
 learning_priority: 1
 prerequisites:
   - component-react

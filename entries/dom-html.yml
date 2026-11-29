@@ -14,9 +14,13 @@ code_example: |-
 notes: |-
   DOM 是解析后的树及其接口。源码中的标记与最终 DOM 树可能不同。
 
-  Source: WHATWG HTML — Parsing HTML documents. https://html.spec.whatwg.org/multipage/parsing.html
+  Source: [1]
 
-  Source: WHATWG DOM Standard. https://dom.spec.whatwg.org/
+  Source: [2]
+
+  --- References ---
+  [1] WHATWG HTML — Parsing HTML documents | https://html.spec.whatwg.org/multipage/parsing.html
+  [2] WHATWG DOM Standard | https://dom.spec.whatwg.org/
 learning_priority: 1
 prerequisites:
   - document-html

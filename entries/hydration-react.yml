@@ -22,9 +22,13 @@ code_example: |-
 notes: |-
   hydrateRoot 将客户端 React 树接入已有 HTML。首次客户端输出应与服务器 HTML 对应。
 
-  Source: React docs — hydrateRoot. https://react.dev/reference/react-dom/client/hydrateRoot
+  Source: [1]
 
-  Pronunciation source: Wiktionary — hydration (English pronunciation). https://en.wiktionary.org/wiki/hydration (accent: US; accessed 2026-11-22).
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] React docs — hydrateRoot | https://react.dev/reference/react-dom/client/hydrateRoot
+  [2] Wiktionary — hydration (English pronunciation) | https://en.wiktionary.org/wiki/hydration | (accent: US; accessed 2026-11-22).
 learning_priority: 3
 prerequisites:
   - server-rendering-react

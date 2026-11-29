@@ -10,10 +10,19 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Wing.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json; key: SpObj_LiftGeneratorWing_Capsule_A_01_Name; version: 1.2.1.
-  Pronunciation source: Collins Dictionary — wing; wing in American English; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/wing (accent: US; accessed 2026-11-18).
+  Game text reference: [1]
+  Pronunciation source: [2]
 
-  配图来源：Kiranico《王国之泪》游戏图鉴，以形似机翼的左纳乌装置 Wing 为例。https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_LiftGeneratorWing_A_01
+  配图来源：[3]
+
+  用 Wing 飞往时之神殿时，可以先把翼放进跑道的凹槽，再趁它滑动时登上去。
+  玩法来源：[4]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_LiftGeneratorWing_Capsule_A_01_Name; version: 1.2.1.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/wing | Collins Dictionary — wing; wing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》游戏图鉴，以形似机翼的左纳乌装置 Wing 为例 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_LiftGeneratorWing_A_01
+  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
 learning_priority: 1
 audio: wing-engineering.mp3
 image: wing-engineering.png

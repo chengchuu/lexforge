@@ -13,9 +13,13 @@ code_example: |-
     </div>
   </article>
 notes: |-
-  Source: Bootstrap 5.3 documentation — card. https://getbootstrap.com/docs/5.3/components/card/
+  Source: [1]
 
-  Pronunciation source: Collins Dictionary — card; American English. https://www.collinsdictionary.com/dictionary/english/card (accent: US; accessed 2026-11-22).
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — card | https://getbootstrap.com/docs/5.3/components/card/
+  [2] Collins Dictionary — card; American English | https://www.collinsdictionary.com/dictionary/english/card | (accent: US; accessed 2026-11-22).
 learning_priority: 2
 prerequisites:
   - bootstrap-framework

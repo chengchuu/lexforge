@@ -8,7 +8,10 @@ code_example: |-
   <!-- The start tag opens the paragraph and specifies its class. -->
   <p class="notice">Service resumes at noon.</p>
 notes: |-
-  Source: WHATWG HTML — Syntax. https://html.spec.whatwg.org/multipage/syntax.html
+  Source: [1]
+
+  --- References ---
+  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
 learning_priority: 1
 prerequisites:
   - tag-html

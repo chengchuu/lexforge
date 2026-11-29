@@ -14,9 +14,13 @@ code_example: |-
     </label>
   </form>
 notes: |-
-  Source: WHATWG HTML — Forms. https://html.spec.whatwg.org/multipage/forms.html
+  Source: [1]
 
-  Source: Bootstrap 5.3 documentation — form control. https://getbootstrap.com/docs/5.3/forms/form-control/
+  Source: [2]
+
+  --- References ---
+  [1] WHATWG HTML — Forms | https://html.spec.whatwg.org/multipage/forms.html
+  [2] Bootstrap 5.3 documentation — form control | https://getbootstrap.com/docs/5.3/forms/form-control/
 learning_priority: 2
 prerequisites:
   - form-html

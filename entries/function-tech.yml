@@ -11,9 +11,13 @@ code_example: |-
   }
   console.log(double(6)); // 12
 notes: |-
-  Source: TypeScript Handbook — More on Functions. https://www.typescriptlang.org/docs/handbook/2/functions.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — function (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/function
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
+  [2] Cambridge Dictionary — function (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/function
 learning_priority: 1
 audio: function-tech.mp3
 tags:

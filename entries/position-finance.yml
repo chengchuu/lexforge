@@ -8,9 +8,14 @@ example: "The account has a position in the ETF."
 notes: |-
   此处不是元素位置或代码位置。不要由持仓一词推断一定是多头。
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6、S8；原标签: Positions；Total Position P/L。
-  Reference: Investor.gov — An Introduction to Options. https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63
-  Reference: Moomoo API — Get Account Funds. https://openapi.moomoo.com/moomoo-api-doc/en/trade/get-funds.html
-  Pronunciation source: Collins Dictionary — position; position in American English. https://www.collinsdictionary.com/dictionary/english/position (accent: US; accessed 2026-11-18).
+  Reference: [1]
+  Reference: [2]
+  Pronunciation source: [3]
+
+  --- References ---
+  [1] Investor.gov — An Introduction to Options | https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63
+  [2] Moomoo API — Get Account Funds | https://openapi.moomoo.com/moomoo-api-doc/en/trade/get-funds.html
+  [3] Collins Dictionary — position; position in American English | https://www.collinsdictionary.com/dictionary/english/position | (accent: US; accessed 2026-11-18).
 mnemonic: "记忆画面：表格的一行写一项持仓，整张表放进投资组合文件夹。看一项用 position，看这一组用 portfolio。"
 learning_priority: 1
 audio: position-finance.mp3

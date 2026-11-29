@@ -13,7 +13,10 @@ code_example: |-
 notes: |-
   尺寸查询使用符合条件的容器。典型用途是根据组件可用空间改变其布局。
 
-  Source: MDN — CSS container queries. https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries
+  Source: [1]
+
+  --- References ---
+  [1] MDN — CSS container queries | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries
 learning_priority: 3
 prerequisites:
   - responsive-design-css

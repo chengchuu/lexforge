@@ -18,7 +18,10 @@ code_example: |-
   const user: User = { name: "Ada" };
   console.log(user.name); // The import is absent from main.js.
 notes: |-
-  Source: TypeScript Handbook — Modules. https://www.typescriptlang.org/docs/handbook/2/modules.html
+  Source: [1]
+
+  --- References ---
+  [1] TypeScript Handbook — Modules | https://www.typescriptlang.org/docs/handbook/2/modules.html
 learning_priority: 2
 prerequisites:
   - module-typescript

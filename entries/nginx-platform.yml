@@ -14,9 +14,13 @@ notes: |-
   官方将名称读作 engine X。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: NGINX documentation — NGINX overview. https://nginx.org/en/
+  Source: [1]
 
-  Pronunciation source: xAI API Documentation — Text to Speech, Pronunciation Replacements (nginx). https://docs.x.ai/developers/model-capabilities/audio/text-to-speech#pronunciation-replacements (accent: US; accessed 2026-11-22).
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] NGINX documentation — NGINX overview | https://nginx.org/en/
+  [2] xAI API Documentation — Text to Speech, Pronunciation Replacements (nginx) | https://docs.x.ai/developers/model-capabilities/audio/text-to-speech#pronunciation-replacements | (accent: US; accessed 2026-11-22).
 learning_priority: 1
 prerequisites:
   - configuration-tech

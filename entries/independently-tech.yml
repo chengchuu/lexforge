@@ -9,8 +9,12 @@ example: "The reported cause was not independently reproduced."
 notes: |-
   Source: reports/typescript-tueoct27.md. Pattern: was not independently reproduced. The reported failure was not independently reproduced.
 
-  来源: Merriam-Webster Dictionary: independently。https://www.merriam-webster.com/dictionary/independently
-  来源: University of Glasgow, STELLA: Unit 4.3 Affixes。https://stella.glasgow.ac.uk/grammar/unit-4-3-affixes.html
+  来源：[1]
+  来源：[2]
+
+  --- References ---
+  [1] Merriam-Webster Dictionary: independently | https://www.merriam-webster.com/dictionary/independently
+  [2] University of Glasgow, STELLA: Unit 4.3 Affixes | https://stella.glasgow.ac.uk/grammar/unit-4-3-affixes.html
 word_formation: "independent + -ly。-ly 将形容词转为副词；independently 表示独立地执行或判断，不依赖所讨论的另一项。"
 audio: independently-tech.mp3
 learning_priority: 1

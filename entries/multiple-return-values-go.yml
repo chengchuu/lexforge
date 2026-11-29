@@ -18,7 +18,10 @@ code_example: |-
       fmt.Println(q, remainder) // 3 2
   }
 notes: |-
-  Source: Go specification — Function types. https://go.dev/ref/spec#Function_types
+  Source: [1]
+
+  --- References ---
+  [1] Go specification — Function types | https://go.dev/ref/spec#Function_types
 learning_priority: 2
 prerequisites:
   - return-type-tech

@@ -14,7 +14,10 @@ code_example: |-
 notes: |-
   使用 prefers-reduced-motion 媒体特征尊重系统偏好，减少非必要动画。
 
-  Source: MDN — prefers-reduced-motion. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+  Source: [1]
+
+  --- References ---
+  [1] MDN — prefers-reduced-motion | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
 learning_priority: 2
 prerequisites:
   - media-query-css

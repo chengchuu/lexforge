@@ -10,7 +10,10 @@ code_example: |-
     <p>Returns are accepted within 30 days.</p>
   </details>
 notes: |-
-  Source: WHATWG HTML — Content models. https://html.spec.whatwg.org/multipage/dom.html#content-models
+  Source: [1]
+
+  --- References ---
+  [1] WHATWG HTML — Content models | https://html.spec.whatwg.org/multipage/dom.html#content-models
 learning_priority: 3
 prerequisites:
   - content-model-html

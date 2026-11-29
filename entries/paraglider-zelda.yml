@@ -10,10 +10,19 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Paraglider.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0022.json; key: Parasail_Name; version: 1.2.1.
-  Pronunciation source: Collins Dictionary — Paraglider; paraglider in American English; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/paraglider (accent: US; accessed 2026-11-18; ordinary English noun pronunciation, not a verified game-voice transcription).
+  Game text reference: [1]
+  Pronunciation source: [2]
 
-  配图来源：Kiranico《王国之泪》条目图。https://zelda.kiranico.com/totk/data/key_items/Parasail
+  配图来源：[3]
+
+  从高处打开滑翔帆后，要同时看落点和剩余精力。距离太远时，可以先选一个较近的落脚点。
+  玩法来源：[4]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0022.json | key: Parasail_Name; version: 1.2.1.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/paraglider | Collins Dictionary — Paraglider; paraglider in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18; ordinary English noun pronunciation, not a verified game-voice transcription).
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/key_items/Parasail
+  [4] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
 learning_priority: 1
 prerequisites:
   - glide-general

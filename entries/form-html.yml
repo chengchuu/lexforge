@@ -11,9 +11,13 @@ code_example: |-
     <button>Search</button>
   </form>
 notes: |-
-  Source: WHATWG HTML — Forms. https://html.spec.whatwg.org/multipage/forms.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — form (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/form
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] WHATWG HTML — Forms | https://html.spec.whatwg.org/multipage/forms.html
+  [2] Cambridge Dictionary — form (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/form
 learning_priority: 1
 prerequisites:
   - element-html

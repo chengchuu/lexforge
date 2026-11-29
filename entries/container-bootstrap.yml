@@ -8,9 +8,13 @@ example: "Wrap the page content in a container."
 code_example: |-
   <div class="container border">Centered page content</div>
 notes: |-
-  Source: Bootstrap 5.3 documentation — containers. https://getbootstrap.com/docs/5.3/layout/containers/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — container (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/container
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — containers | https://getbootstrap.com/docs/5.3/layout/containers/
+  [2] Cambridge Dictionary — container (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/container
 learning_priority: 1
 prerequisites:
   - bootstrap-framework

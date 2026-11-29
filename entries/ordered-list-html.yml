@@ -10,7 +10,10 @@ code_example: |-
     <li>Turn on the computer.</li>
   </ol>
 notes: |-
-  Source: MDN — Structuring content with HTML. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+  Source: [1]
+
+  --- References ---
+  [1] MDN — Structuring content with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
 learning_priority: 1
 prerequisites:
   - element-html

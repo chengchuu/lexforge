@@ -58,6 +58,23 @@ prerequisites
 tags
 ```
 
+## Notes references
+
+Use numbered citations for web sources in Notes. Put `[1]`, `[2]`, and subsequent numbers beside the text they support. Start a final block with the exact line `--- References ---` after a blank line. Write one record per line and number the records in the order their citations first appear.
+
+```yaml
+notes: |-
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — crash | https://www.collinsdictionary.com/dictionary/english/crash | American English; accessed 2026-11-18
+```
+
+- Give each record a short title and an absolute HTTP(S) URL. Use ` | ` to separate the title, URL, and optional details. Keep this delimiter out of the title and details.
+- Reuse the number when citing the same URL again. Keep different query strings and fragments as distinct targets. Preserve the details that tie each source to a claim, such as accent, access date, game text key, version, or license.
+- Keep local file references and URLs that are part of an example in the prose. Reserve the exact block marker for source lists. Notes without the marker render as plain text.
+- The exported Notes field shows a numbered References list with linked titles and hostnames. Invalid marked blocks fail validation.
+
 ## Pronunciation
 
 `pronunciation` remains an optional plain-text string. Look up reliable IPA for common English words and everyday phrases. Prefer a verified American transcription, followed by a verified British transcription. If a reasonable lookup cannot establish either, use another English variety with a reliable written IPA transcription. Among those varieties, choose the form that best fits the entry's context and has the clearest evidence. A blocked or missing page leaves that lookup unresolved.

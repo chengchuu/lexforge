@@ -12,7 +12,10 @@ notes: |-
   /match/guarded/item.json 在本实验中由受保护前缀处理。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: NGINX documentation — location. https://nginx.org/en/docs/http/ngx_http_core_module.html#location
+  Source: [1]
+
+  --- References ---
+  [1] NGINX documentation — location | https://nginx.org/en/docs/http/ngx_http_core_module.html#location
 learning_priority: 3
 prerequisites:
   - regex-match-nginx

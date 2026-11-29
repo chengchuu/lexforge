@@ -27,9 +27,13 @@ code_example: |-
 notes: |-
   例如使用 useTransition 标记非紧急更新。这里的 transition 是调度概念，与 CSS 动画过渡不同。
 
-  Source: React docs — useTransition. https://react.dev/reference/react/useTransition
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — transition (US, accessed 2026-11-19). https://dictionary.cambridge.org/us/pronunciation/english/transition
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] React docs — useTransition | https://react.dev/reference/react/useTransition
+  [2] Cambridge Dictionary — transition (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/transition
 learning_priority: 3
 prerequisites:
   - state-setter-react

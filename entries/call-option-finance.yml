@@ -8,8 +8,12 @@ example: "A call option gives its buyer a right to buy."
 notes: |-
   Call 是期权类型缩写，不是打电话或函数调用。不能把 call 等同于一定看涨的完整持仓策略，卖出 call 的敞口不同。
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S5、S8；原标签: Call；CALL。
-  Reference: Investor.gov — An Introduction to Options. https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63
-  Pronunciation source: Collins Dictionary — call option; call option in British English. https://www.collinsdictionary.com/dictionary/english/call-option (accent: UK; accessed 2026-11-18).
+  Reference: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Investor.gov — An Introduction to Options | https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63
+  [2] Collins Dictionary — call option; call option in British English | https://www.collinsdictionary.com/dictionary/english/call-option | (accent: UK; accessed 2026-11-18).
 related_entries:
   - put-option-finance
 learning_priority: 3

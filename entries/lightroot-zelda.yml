@@ -7,9 +7,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Lightroot.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/DmF_SY_CheckPoint/0000.json; key: Text_00; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Shacknews 的游戏内近景截图。https://www.shacknews.com/article/135747/zelda-tears-of-the-kingdom-depths-feature
+  配图来源：[2]
+
+  地底找破魔之根时，可以切到地表地图看已经找到的破魔神庙。地底对应的位置往往就是下一处值得找的地方。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/DmF_SY_CheckPoint/0000.json | key: Text_00; version: 1.2.1.
+  [2] Shacknews 的游戏内近景截图 | https://www.shacknews.com/article/135747/zelda-tears-of-the-kingdom-depths-feature
+  [3] 任天堂 · 12 条进阶技巧 | https://www.nintendo.com/en-gb/News/2023/August/12-advanced-tips-for-The-Legend-of-Zelda-Tears-of-the-Kingdom-players--2428580.html
 word_formation: "light（光）+ root（根）；这是拼写构成说明，不是历史词源。"
 learning_priority: 2
 prerequisites:

@@ -9,9 +9,13 @@ code_example: |-
   <p>The north entrance is open.</p>
   <p>Use the south entrance after 6 p.m.</p>
 notes: |-
-  Source: MDN — Structuring content with HTML. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — paragraph (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/paragraph
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — Structuring content with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+  [2] Cambridge Dictionary — paragraph (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/paragraph
 learning_priority: 1
 prerequisites:
   - element-html

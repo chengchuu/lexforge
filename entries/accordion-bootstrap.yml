@@ -20,9 +20,13 @@ code_example: |-
     </div>
   </div>
 notes: |-
-  Source: Bootstrap 5.3 documentation — accordion. https://getbootstrap.com/docs/5.3/components/accordion/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — accordion (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/accordion
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — accordion | https://getbootstrap.com/docs/5.3/components/accordion/
+  [2] Cambridge Dictionary — accordion (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/accordion
 learning_priority: 2
 prerequisites:
   - collapse-bootstrap

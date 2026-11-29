@@ -10,7 +10,10 @@ code_example: |-
   </style>
   <p>First block</p><p>Second block with <em>inline text</em></p>
 notes: |-
-  Source: MDN — CSS layout. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
+  Source: [1]
+
+  --- References ---
+  [1] MDN — CSS layout | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
 learning_priority: 1
 prerequisites:
   - layout-browser-rendering

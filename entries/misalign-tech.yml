@@ -9,7 +9,10 @@ example: "The formatter misaligns underlines after non-ASCII characters."
 notes: |-
   Source: react/react-37898.md.
 
-  来源: Merriam-Webster Dictionary: misalign。https://www.merriam-webster.com/dictionary/misalign
+  来源：[1]
+
+  --- References ---
+  [1] Merriam-Webster Dictionary: misalign | https://www.merriam-webster.com/dictionary/misalign
 word_formation: "mis- + align。mis- 在这里表示错误或不当；misalign 是没有正确对齐，既可用于位置，也可用于目标或假设。"
 audio: misalign-tech.mp3
 learning_priority: 2

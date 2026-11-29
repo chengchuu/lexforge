@@ -10,10 +10,18 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Battery.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json; key: SpObj_EnergyBank_Capsule_A_01_Name; version: 1.2.1.
-  Pronunciation source: Collins Dictionary — battery; battery in American English; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/battery (accent: US; accessed 2026-11-18).
+  Game text reference: [1]
+  Pronunciation source: [2]
 
-  配图来源：Kiranico《王国之泪》游戏图鉴，以 Battery 为例。https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_EnergyBank_A_01
+  配图来源：[3]
+
+  想给组装好的装置短时补电，可以接上 Battery。这里的 Battery 是可以接到装置上的供电部件。
+  玩法来源：Battery（Kiranico 游戏内说明）（链接见本条上文）。
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_EnergyBank_Capsule_A_01_Name; version: 1.2.1.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/battery | Collins Dictionary — battery; battery in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》游戏图鉴，以 Battery 为例 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_EnergyBank_A_01
 learning_priority: 2
 audio: battery-engineering.mp3
 image: battery-engineering.png

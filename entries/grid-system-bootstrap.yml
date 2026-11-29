@@ -14,7 +14,10 @@ code_example: |-
 notes: |-
   这里指 Bootstrap 5.3 的默认 Flexbox 栅格。CSS Grid 是不同的布局系统。
 
-  Source: Bootstrap 5.3 documentation — grid. https://getbootstrap.com/docs/5.3/layout/grid/
+  Source: [1]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — grid | https://getbootstrap.com/docs/5.3/layout/grid/
 learning_priority: 1
 prerequisites:
   - bootstrap-framework

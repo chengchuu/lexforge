@@ -7,9 +7,16 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gloom Sword.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json; key: Weapon_Sword_166_Name; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Kiranico《王国之泪》条目图。https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_166
+  配图来源：[2]
+
+  武器：使用 Gloom Sword 时留意自己的心之容器。这把剑带有瘴气，会消耗持有者的身体状态。
+  玩法来源：[2]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json | key: Weapon_Sword_166_Name; version: 1.2.1.
+  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_166 | Gloom Sword 武器说明（Kiranico）
 learning_priority: 2
 prerequisites:
   - "gloom-zelda"

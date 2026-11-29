@@ -10,10 +10,19 @@ notes: |-
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Fuse.
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json; key: Obj_OneTouchBond_Name; version: 1.2.1.
-  Pronunciation source: Collins Dictionary — fuse; fuse in American English 1; Webster’s New World College Dictionary, 5th Digital Edition. https://www.collinsdictionary.com/dictionary/english/fuse (accent: US; accessed 2026-11-18).
+  Game text reference: [1]
+  Pronunciation source: [2]
 
-  配图来源：gamesradar.com《王国之泪》用例，图为游戏中融合石头的操作。https://www.gamesradar.com/legend-of-zelda-tears-of-the-kingdom-fusions-fuse-ability/
+  配图来源：[3]
+
+  遇到能敲碎的岩壁时，可以把巨石附到武器上再敲。这个动作在本作叫 Fuse。
+  玩法来源：[4]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_OneTouchBond_Name; version: 1.2.1.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/fuse | Collins Dictionary — fuse; fuse in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] gamesradar.com《王国之泪》用例，图为游戏中融合石头的操作 | https://www.gamesradar.com/legend-of-zelda-tears-of-the-kingdom-fusions-fuse-ability/
+  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
 learning_priority: 1
 related_entries:
   - "unfuse-general"

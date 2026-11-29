@@ -17,8 +17,12 @@ notes: |-
   这里展示后端 A 的整个 server 块。用 http://127.0.0.1:18081/ 测试。upstream 内同名的 server 则是声明后端成员的指令。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: NGINX documentation — Beginner’s Guide. https://nginx.org/en/docs/beginners_guide.html
-  Pronunciation source: Cambridge Dictionary — server. https://dictionary.cambridge.org/dictionary/english/server (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] NGINX documentation — Beginner’s Guide | https://nginx.org/en/docs/beginners_guide.html
+  [2] Cambridge Dictionary — server | https://dictionary.cambridge.org/dictionary/english/server | (US, accessed 2026-11-20).
 learning_priority: 1
 prerequisites:
   - web-server-tech

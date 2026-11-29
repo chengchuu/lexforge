@@ -17,7 +17,7 @@ code_example: |-
 notes: |-
   模块说明符不保证是文件路径，也可能是包名。原文采用 module-specifier 的连字符形式。
 
-  Source: /Users/mazey/Web/web/server/docs/PR/typescript/reports/typescript-thuoct29.md. Source form: module-specifier.
+  Source: reports/typescript-20261029.md. Source form: module-specifier.
 learning_priority: 2
 prerequisites:
   - module-typescript

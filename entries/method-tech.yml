@@ -23,8 +23,11 @@ code_example: |-
 notes: |-
   这里采用编程含义。
 
-  Source: /Users/mazey/Web/web/server/docs/PR/typescript/typescript-a-62854.md. Source form: methods.
-  Pronunciation source: Collins Dictionary — method; method in American English. https://www.collinsdictionary.com/dictionary/english/method (accent: US; accessed 2026-11-18).
+  Source: typescript/typescript-a-62854-compiler.md. Source form: methods.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — method; method in American English | https://www.collinsdictionary.com/dictionary/english/method | (accent: US; accessed 2026-11-18).
 learning_priority: 1
 audio: method-tech.mp3
 tags:

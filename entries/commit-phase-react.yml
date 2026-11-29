@@ -15,7 +15,10 @@ code_example: |-
     </>;
   }
 notes: |-
-  Source: React docs — Render and Commit. https://react.dev/learn/render-and-commit
+  Source: [1]
+
+  --- References ---
+  [1] React docs — Render and Commit | https://react.dev/learn/render-and-commit
 learning_priority: 1
 prerequisites:
   - render-react

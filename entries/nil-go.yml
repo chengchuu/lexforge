@@ -21,9 +21,13 @@ code_example: |-
 notes: |-
   nil 适用于指针、函数、切片、映射、通道和接口等类型。包含具类型的 nil 值的接口不一定等于 nil。
 
-  Source: Go specification — Variables. https://go.dev/ref/spec#Variables
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — nil (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/nil
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go specification — Variables | https://go.dev/ref/spec#Variables
+  [2] Cambridge Dictionary — nil (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/nil
 learning_priority: 1
 prerequisites:
   - zero-value-go

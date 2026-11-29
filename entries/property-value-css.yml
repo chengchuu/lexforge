@@ -10,7 +10,10 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Source: MDN — CSS styling basics. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+  Source: [1]
+
+  --- References ---
+  [1] MDN — CSS styling basics | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
 learning_priority: 1
 prerequisites:
   - property-css

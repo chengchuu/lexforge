@@ -7,9 +7,17 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Goron Spice.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json; key: Item_Material_02_Name; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Kiranico《王国之泪》条目图。https://zelda.kiranico.com/totk/data/materials/Item_Material_02
+  配图来源：[2]
+
+  烹饪：Goron Spice 和 Hylian Rice 一起下锅，可做 Curry Rice。看到 curry 时，可以联想到这组基础配料。
+  玩法来源：[3]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Material_02_Name; version: 1.2.1.
+  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_Material_02
+  [3] Curry Rice 配方 | https://www.zeldadungeon.net/wiki/Curry_Rice
 learning_priority: 2
 prerequisites:
   - "goron-zelda"

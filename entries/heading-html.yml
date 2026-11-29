@@ -11,9 +11,13 @@ code_example: |-
     <p>You can bring one carry-on bag.</p>
   </section>
 notes: |-
-  Source: W3C WAI — Page Structure Tutorial. https://www.w3.org/WAI/tutorials/page-structure/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — heading (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/heading
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] W3C WAI — Page Structure Tutorial | https://www.w3.org/WAI/tutorials/page-structure/
+  [2] Cambridge Dictionary — heading (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/heading
 learning_priority: 1
 prerequisites:
   - element-html

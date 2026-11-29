@@ -15,8 +15,12 @@ code_example: |-
 notes: |-
   创建一个独立的卷，并把它挂载到容器的 /data。示例结束时删除该卷。
 
-  Source: Docker Docs — Volumes. https://docs.docker.com/engine/storage/volumes/
-  Pronunciation source: Cambridge Dictionary — volume. https://dictionary.cambridge.org/dictionary/english/volume (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Docker Docs — Volumes | https://docs.docker.com/engine/storage/volumes/
+  [2] Cambridge Dictionary — volume | https://dictionary.cambridge.org/dictionary/english/volume | (US, accessed 2026-11-20).
 learning_priority: 2
 prerequisites:
   - mount-point-docker

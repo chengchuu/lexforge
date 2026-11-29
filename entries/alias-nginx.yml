@@ -13,8 +13,12 @@ notes: |-
   /alias/asset.txt 对应 assets/asset.txt。末尾斜杠与此处的前缀写法对应。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: NGINX documentation — alias. https://nginx.org/en/docs/http/ngx_http_core_module.html#alias
-  Pronunciation source: Cambridge Dictionary — alias. https://dictionary.cambridge.org/dictionary/english/alias (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] NGINX documentation — alias | https://nginx.org/en/docs/http/ngx_http_core_module.html#alias
+  [2] Cambridge Dictionary — alias | https://dictionary.cambridge.org/dictionary/english/alias | (US, accessed 2026-11-20).
 related_entries:
   - root-nginx
 learning_priority: 2

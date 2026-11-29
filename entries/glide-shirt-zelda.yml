@@ -7,9 +7,16 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Glide Shirt.
 
-  Game text reference: https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0004.json; key: Armor_1010_Upper_Name; version: 1.2.1.
+  Game text reference: [1]
 
-  配图来源：Kiranico《王国之泪》条目图。https://zelda.kiranico.com/totk/data/armors/Armor_1006_Upper
+  配图来源：[2]
+
+  装备：从空岛跳下、需要在下落中调整方向时，可以穿 Glide Shirt。衣服上的布料帮助抓住气流，让空中移动更灵活。
+  玩法来源：[2]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0004.json | key: Armor_1010_Upper_Name; version: 1.2.1.
+  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/armors/Armor_1006_Upper | Glide Shirt 装备说明（Kiranico）
 learning_priority: 2
 prerequisites:
   - "glide-general"

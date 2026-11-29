@@ -9,9 +9,13 @@ code_example: |-
   <label for="email">Email</label>
   <input id="email" name="email" type="email" autocomplete="email">
 notes: |-
-  Source: WHATWG HTML — Form control infrastructure. https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — autocomplete (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/autocomplete
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
+  [2] Cambridge Dictionary — autocomplete (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/autocomplete
 learning_priority: 2
 prerequisites:
   - form-control-bootstrap

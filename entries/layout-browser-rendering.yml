@@ -16,11 +16,15 @@ code_example: |-
     const offset = second.getBoundingClientRect().left - first.getBoundingClientRect().left;
     document.querySelector('output').value = offset + 'px from the first item';
   </script>
-notes: |
+notes: |-
   布局依赖视口、内容和样式。尺寸或位置变化可能触发布局；布局后通常需要更新绘制。交替修改样式并读取几何信息可能导致反复同步布局，应先测量实际瓶颈。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: How browsers work: https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work
-  Pronunciation source: Collins Dictionary — layout; layout in American English. https://www.collinsdictionary.com/dictionary/english/layout (accent: US; accessed 2026-11-18).
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: How browsers work: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Verified reference: MDN: How browsers work | https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work
+  [2] Collins Dictionary — layout; layout in American English | https://www.collinsdictionary.com/dictionary/english/layout | (accent: US; accessed 2026-11-18).
 related_entries:
   - paint-browser-rendering
 learning_priority: 1

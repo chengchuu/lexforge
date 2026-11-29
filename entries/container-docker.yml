@@ -10,8 +10,12 @@ code_example: |-
 notes: |-
   容器运行 Alpine 中的 echo，退出后由 --rm 自动删除。镜像可以继续用于创建其他容器。
 
-  Source: Docker Docs — Docker overview. https://docs.docker.com/get-started/docker-overview/
-  Pronunciation source: Cambridge Dictionary — container. https://dictionary.cambridge.org/dictionary/english/container (US, accessed 2026-11-20).
+  Source: [1]
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Docker Docs — Docker overview | https://docs.docker.com/get-started/docker-overview/
+  [2] Cambridge Dictionary — container | https://dictionary.cambridge.org/dictionary/english/container | (US, accessed 2026-11-20).
 learning_priority: 1
 prerequisites:
   - image-docker

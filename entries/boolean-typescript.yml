@@ -11,9 +11,13 @@ code_example: |-
 notes: |-
   使用小写 boolean 表示原始布尔类型。Boolean 是 JavaScript 中的构造函数名称，也可指对应的包装对象类型。
 
-  Source: TypeScript Handbook — Everyday Types. https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  Source: [1]
 
-  Pronunciation source: Oxford Advanced Learner’s Dictionary — boolean (US, accessed 2026-11-19). https://www.oxfordlearnersdictionaries.com/definition/english/boolean
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  [2] Oxford Advanced Learner’s Dictionary — boolean (US, accessed 2026-11-19) | https://www.oxfordlearnersdictionaries.com/definition/english/boolean
 learning_priority: 1
 prerequisites:
   - type-tech

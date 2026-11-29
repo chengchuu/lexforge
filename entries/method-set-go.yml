@@ -26,7 +26,10 @@ code_example: |-
       fmt.Println(n) // 1
   }
 notes: |-
-  Source: Go specification — Method sets. https://go.dev/ref/spec#Method_sets
+  Source: [1]
+
+  --- References ---
+  [1] Go specification — Method sets | https://go.dev/ref/spec#Method_sets
 learning_priority: 2
 prerequisites:
   - receiver-go

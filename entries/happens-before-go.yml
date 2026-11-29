@@ -22,7 +22,10 @@ code_example: |-
       fmt.Println(message) // written
   }
 notes: |-
-  Source: The Go Memory Model. https://go.dev/ref/mem
+  Source: [1]
+
+  --- References ---
+  [1] The Go Memory Model | https://go.dev/ref/mem
 learning_priority: 3
 prerequisites:
   - goroutine-go

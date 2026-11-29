@@ -13,9 +13,13 @@ code_example: |-
     </div>
   </div>
 notes: |-
-  Source: Bootstrap 5.3 documentation — grid. https://getbootstrap.com/docs/5.3/layout/grid/
+  Source: [1]
 
-  Pronunciation source: Cambridge Dictionary — row (US, accessed 2026-11-19). https://dictionary.cambridge.org/pronunciation/english/row
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Bootstrap 5.3 documentation — grid | https://getbootstrap.com/docs/5.3/layout/grid/
+  [2] Cambridge Dictionary — row (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/row
 learning_priority: 1
 prerequisites:
   - grid-system-bootstrap
