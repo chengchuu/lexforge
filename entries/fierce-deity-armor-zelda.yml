@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  准备换一件带攻击力提升的防具时，可以考虑 Fierce Deity Armor。实战前可以看装备说明里的 Attack Up。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0011.json | key: Armor_227_Upper_Name; version: 1.2.1.
   [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/armors/Armor_225_Upper
+  [3] Fierce Deity Armor（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Fierce_Deity_Armor
 learning_priority: 2
 prerequisites:
   - "fierce-general"

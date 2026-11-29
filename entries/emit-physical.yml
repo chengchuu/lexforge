@@ -12,9 +12,13 @@ notes: |-
 
   配图来源：[2]
 
+  测试 Beam Emitter 时，记得先对准方向再启动。名字里的 emit 是发出光束的动作。
+  玩法来源：[3]
+
   --- References ---
   [1] Cambridge Dictionary — emit | https://dictionary.cambridge.org/us/dictionary/english/emit | (US, accessed 2026-11-20).
   [2] gamerguides.com《王国之泪》游戏截图，展示装置向外发出火焰 | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/guide/shrines/hebra-mountains-sky/how-to-complete-ijo-o-shrine
+  [3] Beam Emitter（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Beamos_A_01
 learning_priority: 1
 audio: emit-physical.mp3
 image: emit-physical.jpg

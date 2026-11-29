@@ -14,10 +14,14 @@ notes: |-
 
   配图来源：[3]
 
+  滑翔前先朝想去的方向对准。滑翔途中可以用丘栗的风之力向前推一段，帮助越过较远的缺口。
+  玩法来源：[4]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_HighMountain001_Name; version: 1.2.1.
   [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Tulin 与「チューリ」的名称对应; 查阅日期: 2026-11-18。
   [3] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Tulin
+  [4] Tulin's Power of Wind（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tulin%27s_Power_of_Wind
 mnemonic: "日文名称联想：Tulin 对应「チューリ」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: tulin-zelda.mp3

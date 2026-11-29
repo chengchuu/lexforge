@@ -18,9 +18,13 @@ notes: |-
 
   配图来源：[2]
 
+  在英语物品名里看到 Hylian 时，可以先检查它修饰什么。比如 Hylian Hood 是海利亚款的兜帽，Hylian 在这里用作形容词。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/CharaDirectory_00/0000.json | key: Race_Hyrule; version: 1.2.1.
   [2] nintendolife.com《王国之泪》游戏截图，以村庄中的海利亚居民为例 | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-how-to-complete-a-new-signature-food-side-adventure
+  [3] Hylian Hood（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/armors/Armor_001_Head
 learning_priority: 2
 audio: hylian-zelda.mp3
 image: hylian-zelda.jpg

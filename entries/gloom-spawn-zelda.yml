@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  看到地上的瘴气变成一群手时，先拉开距离。被手抓住会受到瘴气伤害，部分心之容器会暂时无法使用。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0002.json | key: Enemy_MiasmaSwarm_Name; version: 1.2.1.
   [2] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Gloom_Spawn
+  [3] Gloom Spawn（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Gloom_Spawn
 learning_priority: 3
 audio: gloom-spawn-zelda.mp3
 image: gloom-spawn-zelda.png

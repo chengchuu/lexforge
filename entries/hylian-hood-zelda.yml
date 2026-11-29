@@ -11,6 +11,9 @@ notes: |-
 
   配图来源：[2]
 
+  Hylian Hood 是头部装备。物品说明提到兜帽可以用来挡住风雨，适合据此区分同套装的衣服和兜帽。
+  玩法来源：[2]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0001.json | key: Armor_015_Head_Name; version: 1.2.1.
   [2] Kiranico《王国之泪》防具图标，图为戴起的兜帽 | https://zelda.kiranico.com/totk/data/armors/Armor_001_Head

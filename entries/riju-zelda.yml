@@ -14,10 +14,14 @@ notes: |-
 
   配图来源：[3]
 
+  等露珠的雷击范围盖到目标后，再用箭射中目标。命中点会引下闪电，适用于需要雷击的敌人或虫巢。
+  玩法来源：[4]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_oasis003_Name; version: 1.2.1.
   [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Riju 与「ルージュ」的名称对应; 查阅日期: 2026-11-18。
   [3] Nintendo-Master 刊载的《王国之泪》人物插画 | https://www.nintendo-master.com/news/zelda-tears-of-the-kingdom-nouvelles-images-artworks
+  [4] Riju's Power of Lightning（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Riju%27s_Power_of_Lightning
 mnemonic: "日文名称联想：Riju 对应「ルージュ」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: riju-zelda.mp3
