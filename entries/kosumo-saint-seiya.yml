@@ -6,9 +6,13 @@ part_of_speech: noun
 meaning: "小宇宙；作品中的宇宙能量"
 context: "《聖闘士星矢》中的作品专有概念，此处按所给读法读「コスモ」。"
 example: "「小宇宙」は、この作品では「コスモ」と読みます。"
-notes: "保留作品专有读法「コスモ」，不替换为一般汉字读法。 来源作品: 《聖闘士星矢》。"
+notes: |-
+  保留作品专有读法「コスモ」，不替换为一般汉字读法。 来源作品: 《聖闘士星矢》。
+
+  配图：原创生成的助记示意图，用从人体中心向外发散的光提示作品中的体内能量。设定参考东映动画《聖闘士星矢》作品介绍: https://lineup.toei-anim.co.jp/ja/tv/seiya/episode/ 。
 mnemonic: "这张卡的 小宇宙 来自《聖闘士星矢》，按作品读法读 コスモ；不要把这一读法推广到其他语境中的所有 小宇宙。"
 audio: kosumo-saint-seiya.mp3
+image: kosumo-saint-seiya.png
 learning_priority: 3
 tags:
   - noun
