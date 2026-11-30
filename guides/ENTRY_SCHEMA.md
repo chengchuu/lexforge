@@ -4,9 +4,9 @@
 
 The exporter adds a lowercase `lang-<canonical-tag>` Anki tag and removes duplicates from the combined tag list. IDs remain globally unique across languages. Use descriptive Latin kebab-case filenames for Japanese and Korean entries too.
 
-For Japanese, `word: 確認` and `pronunciation: かくにん` show 確認 and its kana reading on both sides. Use a Japanese example, such as 設定を確認してください。 Meanings remain concise Chinese. Romanized Japanese readings, furigana markup, and pitch-accent fields are not required.
+For Japanese, `word: 確認` and `pronunciation: かくにん` show 確認 and its kana reading on both sides. Use a Japanese example, such as 設定を確認してください。 Romanized Japanese readings, furigana markup, and pitch-accent fields are not required.
 
-Required string fields are `id`, `language`, `word`, and `meaning`. Word can name a word, expression, term, or concept. Meaning gives a self-contained Chinese definition or short explanation of its principle; no question-and-answer fields are needed.
+Required string fields are `id`, `language`, `word`, and `meaning`. Word can name a word, expression, term, or concept. For each new entry, choose Chinese or English for a self-contained definition or short explanation in Meaning. Preserve existing meanings unless a meaning edit is requested. Choose the meaning language independently of the entry's `language` tag. Validation requires a nonempty string and accepts either language.
 
 Optional string fields are `context`, `example`, `code_example`, `etymology`, `word_formation`, `mnemonic`, `pronunciation`, `part_of_speech`, `notes`, `audio`, and `image`. For the first six fields, omission, empty or whitespace-only strings, and YAML null mean absent. Other optional fields must be nonempty when supplied. The optional `tags`, `prerequisites`, and `related_entries` fields are nonempty lists of strings. `learning_priority` is an optional integer from 1 to 3 (default: 2).
 
@@ -20,7 +20,7 @@ For example, `related_entries: [disclosure-workflow]` on `closure-tech` supplies
 - Keep one YAML mapping in each file directly under `entries/`. Nested directories, symlinks, aliases, merge keys, unknown fields, and duplicate keys are rejected. Dot-prefixed files are ignored.
 - Quote text that YAML would interpret as a number or boolean, and text containing `: ` or other YAML syntax.
 - Tabs and line breaks are supported in text; other control characters are rejected.
-- Use concise Chinese meanings and optional practical context; examples, when present, use the entry’s language. Put Chinese walkthroughs or symbolic traces in Notes rather than sending them to Example TTS. Keep text as plain text, not HTML or Markdown formatting.
+- Keep meanings concise and use plain English for English definitions. Write optional practical context in Chinese and examples in the entry’s language. Put Chinese walkthroughs or symbolic traces in Notes rather than sending them to Example TTS. Keep text as plain text, not HTML or Markdown formatting.
 - Put runnable snippets or configuration examples in `code_example`. Use a literal YAML block (`|-`) for multiline code and omit Markdown fences. The exporter escapes the snippet as text. The back template preserves its indentation and displays it outside Read Aloud. Use `example` for a prose sentence.
 - Use verified IPA for English and kana readings for Japanese. Look up pronunciation for common English words and everyday phrases; follow the [pronunciation conventions](#pronunciation). Existing samples retain their original values.
 - Use `audio: <id>.mp3` only after adding the corresponding file to `media/`.

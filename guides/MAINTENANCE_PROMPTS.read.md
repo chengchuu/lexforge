@@ -73,7 +73,9 @@ cards based on Anki mastery. Associations require separate approval.
 
 For each entry:
 - Use a globally unique stable ID and lowercase kebab-case filename.
-- Add a self-contained Chinese meaning or short explanation of a principle.
+- For each new entry, choose Chinese or English for a self-contained meaning
+  or short explanation of a principle. Use plain English for English
+  definitions. Preserve existing meanings unless a meaning edit is requested.
   Include context and a natural example in the entry's language only when useful.
   Use Notes for detailed steps, reasoning, limitations, and sources; do not
   truncate useful notes. Put Chinese walkthroughs there, outside Example TTS.
@@ -166,7 +168,9 @@ Reuse and group:
 
 Draft content:
 - Use globally unique stable IDs and lowercase kebab-case filenames.
-- Write self-contained Chinese meanings or concise explanations of principles.
+- For each proposed new entry, choose Chinese or English for a self-contained
+  meaning or concise explanation of a principle. Use plain English for English
+  definitions. Preserve existing meanings unless a meaning edit is requested.
 - Include Chinese Context and an example in the entry's language only when useful. Reuse existing vocabulary naturally, without forcing overlap.
 - Use Notes for detailed reasoning, limitations, source wording, and provenance. Preserve useful depth and avoid duplicate clauses.
 - Verify each local source against the supplied files. In entry Notes, cite it as `Source: parent/filename.md.` using only the immediate parent directory and filename. If an existing reference is missing or ambiguous, leave it as written and report it. Preserve source wording separately from normalized headwords where that distinction matters.
@@ -183,7 +187,7 @@ Propose related_entries separately:
 
 Create the plan with:
 1. Status, scope, source inventory, and explicit planning-only authorization.
-2. Candidate tables containing proposed IDs, words, Chinese meanings, source locations, and new/reuse/update decisions.
+2. Candidate tables containing proposed IDs, words, meanings, source locations, and new/reuse/update decisions.
 3. Proposed examples, learning priorities, useful prerequisites, and selective memory-aid drafts.
 4. Grouping decisions, exclusions, unresolved questions, and source-to-target accounting.
 5. Related-entry candidates in a separate approval section.

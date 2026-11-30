@@ -12,7 +12,7 @@ LexForge is a Git-native multilingual vocabulary and concept-learning tool. It e
 ## Multilingual Entries
 
 - Use standard BCP 47 language tags with hyphens as separators and no project-specific allowlist. Use `ja` for Japanese and `ko` for Korean. Validation canonicalizes valid tags for comparison and export without rewriting source spelling.
-- Write concise Chinese meanings and optional Chinese context. Use the entry's language for natural examples. Keep Chinese walkthroughs in Notes, outside Example TTS.
+- For each new entry, write a concise meaning in Chinese or English. Use plain English when it explains the sense clearly. Preserve existing meanings unless a meaning edit is requested. Write optional context in Chinese and use the entry's language for natural examples. Keep Chinese walkthroughs in Notes, outside Example TTS.
 - Preserve Japanese expressions and use kana for their readings. Japanese cards show the expression and available reading on both sides, with meanings on the back and optional word audio once per side.
 - Source language validity, an exported TTS locale, and an installed voice are separate checks. Use a voice that matches the entry's language. Keep language metadata separate from topic tags. The exporter derives `lang-<canonical-tag>` in lowercase and warns when a valid language tag has no Example TTS locale mapping.
 
