@@ -1,0 +1,19 @@
+id: "altitude-general"
+language: "en"
+word: "altitude"
+pronunciation: "/ˈæltɪˌtuːd/"
+part_of_speech: "noun"
+meaning: "高度；物体或地点相对于参考面的高程"
+example: "The updraft helps you gain altitude."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §6.2.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — altitude (American English) | https://www.collinsdictionary.com/dictionary/english/altitude | accent: US; accessed 2026-11-29.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

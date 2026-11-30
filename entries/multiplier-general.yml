@@ -1,0 +1,19 @@
+id: "multiplier-general"
+language: "en"
+word: "multiplier"
+pronunciation: "/ˈmʌltəˌplaɪər/"
+part_of_speech: "noun"
+meaning: "乘数；与基准值相乘以得到结果的系数"
+example: "A multiplier changes the final amount."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — multiplier (American English) | https://www.collinsdictionary.com/dictionary/english/multiplier | accent: US; accessed 2026-11-29.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

@@ -1,0 +1,19 @@
+id: "shrink-general"
+language: "en"
+word: "shrink"
+pronunciation: "/ʃrɪŋk/"
+part_of_speech: "verb"
+meaning: "缩小；收缩"
+example: "The ice block shrinks as it melts."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — shrink (American English) | https://www.collinsdictionary.com/dictionary/english/shrink | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - verb

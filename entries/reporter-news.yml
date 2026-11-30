@@ -1,0 +1,19 @@
+id: "reporter-news"
+language: "en"
+word: "reporter"
+pronunciation: "/rɪˈpɔrtər/"
+part_of_speech: "noun"
+meaning: "记者；采访并报道事件的人"
+example: "Speak to the reporter at the stable."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — reporter (American English) | https://www.collinsdictionary.com/dictionary/english/reporter | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

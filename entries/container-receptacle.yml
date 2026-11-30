@@ -1,0 +1,16 @@
+id: "container-receptacle"
+language: "en"
+word: "container"
+part_of_speech: "noun"
+meaning: "容器；用来盛放物品的物件"
+example: "Put the dry ingredients in a container."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
+related_entries:
+  - vessel-container
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

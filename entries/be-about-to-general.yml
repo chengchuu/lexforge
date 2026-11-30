@@ -1,0 +1,13 @@
+id: "be-about-to-general"
+language: "en"
+word: "be about to"
+part_of_speech: "phrase"
+meaning: "即将；马上要做某事或发生某事"
+example: "My shield is about to break."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - phrase

@@ -1,0 +1,19 @@
+id: "swing-combat"
+language: "en"
+word: "swing"
+pronunciation: "/swɪŋ/"
+part_of_speech: "verb"
+meaning: "挥动；使武器等划弧线移动"
+example: "The Bokoblin swings its club."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — swing (American English) | https://www.collinsdictionary.com/dictionary/english/swing | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

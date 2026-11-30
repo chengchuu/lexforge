@@ -1,0 +1,21 @@
+id: "journalist-news"
+language: "en"
+word: "journalist"
+pronunciation: "/ˈdʒɜːrnlɪst/"
+part_of_speech: "noun"
+meaning: "新闻记者；从事新闻采集或报道的人"
+example: "The journalist interviewed several witnesses."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — journalist (American English) | https://www.collinsdictionary.com/dictionary/english/journalist | accent: US; accessed 2026-11-29.
+related_entries:
+  - reporter-news
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

@@ -1,0 +1,19 @@
+id: "purchase-general"
+language: "en"
+word: "purchase"
+pronunciation: "/ˈpɜːrtʃəs/"
+part_of_speech: "verb"
+meaning: "购买；付钱取得"
+example: "You can purchase the tunic in Rito Village."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — purchase (American English) | https://www.collinsdictionary.com/dictionary/english/purchase | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

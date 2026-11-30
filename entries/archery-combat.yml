@@ -1,0 +1,23 @@
+id: "archery-combat"
+language: "en"
+word: "archery"
+pronunciation: "/ˈɑrtʃəri/"
+part_of_speech: "noun"
+meaning: "射箭；弓箭术"
+example: "The shrine teaches basic archery."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+  Pronunciation source: [1]
+
+  在 Makurukis Shrine 的弓箭训练里，瞄准训练魔像的头部完成挑战。
+  玩法来源：[2]
+
+  --- References ---
+  [1] Collins English Dictionary — archery (American English) | https://www.collinsdictionary.com/dictionary/english/archery | accent: US; accessed 2026-11-29.
+  [2] Makurukis Shrine（QuestFern） | https://questfern.com/totk/shrines/makurukis-shrine/
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - noun

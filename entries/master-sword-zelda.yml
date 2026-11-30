@@ -13,9 +13,13 @@ notes: |-
 
   配图来源：[2]
 
+  尝试拔出白龙头上的大师之剑前，先准备至少两整圈常规精力。精力不足时，可继续做神庙挑战并提高上限后再来。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json | key: Weapon_Sword_070_Name; version: 1.2.1.
   [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_070
+  [3] Recovering the Hero's Sword（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Recovering_the_Hero%27s_Sword
 learning_priority: 2
 prerequisites:
   - "sword-weapon"

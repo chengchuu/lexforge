@@ -1,0 +1,14 @@
+id: "survivability-combat"
+language: "en"
+word: "survivability"
+part_of_speech: "noun"
+meaning: "生存能力；在伤害或危险中存活的能力"
+example: "Better armor can improve survivability."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - noun

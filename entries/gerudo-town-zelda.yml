@@ -13,9 +13,13 @@ notes: |-
 
   配图来源：[2]
 
+  在格鲁德小镇做露珠的相关任务时，先弄清当前指示是前往集市，还是回来防守小镇。两处目标在任务记录里分别更新。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: Gerudo; version: 1.2.1.
   [2] GIGA《王国之泪》格鲁德小镇截图 | https://www.giga.de/tipp/zelda-tears-of-the-kingdom-wuesten-set-finden/
+  [3] Riju of Gerudo Town（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Riju_of_Gerudo_Town
 learning_priority: 2
 prerequisites:
   - "gerudo-zelda"

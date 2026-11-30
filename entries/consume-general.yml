@@ -1,0 +1,19 @@
+id: "consume-general"
+language: "en"
+word: "consume"
+pronunciation: "/kənˈsuːm/"
+part_of_speech: "verb"
+meaning: "消耗；使用掉资源。也可指吃下或喝下"
+example: "The device consumes energy while it runs."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — consume (American English) | https://www.collinsdictionary.com/dictionary/english/consume | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

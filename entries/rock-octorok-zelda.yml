@@ -1,0 +1,22 @@
+id: "rock-octorok-zelda"
+language: "en"
+word: "Rock Octorok"
+part_of_speech: "noun"
+meaning: "岩八爪怪；《王国之泪》中能恢复部分装备耐久的怪物"
+example: "A Rock Octorok can repair some equipment."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.2.
+
+  把尚未损坏到消失的普通装备放在地上，等岩八爪怪吸入后吐出来。部分特殊装备无法这样直接修复。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Rock Octorok（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Rock_Octorok
+learning_priority: 3
+prerequisites:
+  - durability-equipment
+tags:
+  - game
+  - zelda-totk
+  - monster
+  - noun

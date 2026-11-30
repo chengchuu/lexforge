@@ -1,0 +1,20 @@
+id: "bomb-flower-zelda"
+language: "en"
+word: "Bomb Flower"
+part_of_speech: "noun"
+meaning: "炸弹花；可用于炸开障碍或攻击敌人的素材"
+example: "Use a Bomb Flower to break the rocks."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.12.
+
+  可用来炸开部分障碍。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Bomb Flower（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Bomb_Flower
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

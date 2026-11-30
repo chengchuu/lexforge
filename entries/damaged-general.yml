@@ -1,0 +1,14 @@
+id: "damaged-general"
+language: "en"
+word: "damaged"
+part_of_speech: "adjective"
+meaning: "受损的；已受破坏或磨损的"
+example: "Set the damaged shield aside for now."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.7.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - adjective

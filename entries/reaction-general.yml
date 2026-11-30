@@ -1,0 +1,21 @@
+id: "reaction-general"
+language: "en"
+word: "reaction"
+pronunciation: "/riˈækʃən/"
+part_of_speech: "noun"
+meaning: "反应；对动作或事件作出的回应"
+example: "Her first reaction was to raise her shield."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — reaction (American English) | https://www.collinsdictionary.com/dictionary/english/reaction | accent: US; accessed 2026-11-29.
+learning_priority: 1
+prerequisites:
+  - react-general
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - noun

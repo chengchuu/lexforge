@@ -1,0 +1,13 @@
+id: "exchange-for-general"
+language: "en"
+word: "exchange A for B"
+part_of_speech: "phrase"
+meaning: "用 A 交换或兑换 B；A 是交出的一方"
+example: "You can exchange four Lights of Blessing for a Heart Container."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - phrase

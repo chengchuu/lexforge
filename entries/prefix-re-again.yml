@@ -1,0 +1,21 @@
+id: "prefix-re-again"
+language: "en"
+word: "re-"
+part_of_speech: "prefix"
+meaning: "表示再次、重新做某事的前缀。"
+example: "Please retry the operation."
+notes: |-
+  常见组合有 retry（重试）、reuse（重复利用）、recharge（重新充电）和 reattach（重新连接）。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《re-》 | https://www.collinsdictionary.com/dictionary/english/re
+learning_priority: 1
+tags:
+  - prefix
+  - general
+  - zelda-totk
+  - codex-cli
+  - agent-harness
+  - react

@@ -1,0 +1,13 @@
+id: "keep-your-distance-general"
+language: "en"
+word: "keep your distance"
+part_of_speech: "phrase"
+meaning: "保持距离；避免靠得过近"
+example: "Keep your distance until the enemy finishes its attack."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - phrase

@@ -1,0 +1,23 @@
+id: "goddess-statue-zelda"
+language: "en"
+word: "Goddess Statue"
+part_of_speech: "noun"
+meaning: "女神像；可用祝福之光换取成长奖励的地点"
+example: "Offer your Lights of Blessing at a Goddess Statue."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
+
+  一般用 4 个 Lights of Blessing 换取心之容器或精力容器。初始空岛时之神殿的首次兑换固定为心之容器。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Goddess Statue（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Goddess_Statue
+learning_priority: 2
+prerequisites:
+  - goddess-general
+  - statue-architecture
+tags:
+  - game
+  - zelda-totk
+  - architecture
+  - noun

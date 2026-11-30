@@ -1,0 +1,14 @@
+id: "vessel-container"
+language: "en"
+word: "vessel"
+part_of_speech: "noun"
+meaning: "容器；器皿"
+example: "Pour the liquid into a clean vessel."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

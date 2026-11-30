@@ -15,6 +15,9 @@ notes: |-
 
   配图来源：[3]
 
+  要在沙地拼装滑行载具时，可以用 Sled 做底座。它的底面光滑，安装时先确认滑行面朝地。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_SlipBoard_Capsule_A_01_Name; version: 1.2.1.
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sled | Collins Dictionary — sled; sled in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).

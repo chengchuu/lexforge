@@ -18,11 +18,16 @@ notes: |-
   遇到能敲碎的岩壁时，可以把巨石附到武器上再敲。这个动作在本作叫 Fuse。
   玩法来源：[4]
 
+  物品栏的 Destroy fused material 会销毁附加物。想保留底材和附加物时，可以去一始村找 Pelison 付费拆分。
+  玩法来源：[5] [6]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_OneTouchBond_Name; version: 1.2.1.
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/fuse | Collins Dictionary — fuse; fuse in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [3] gamesradar.com《王国之泪》用例，图为游戏中融合石头的操作 | https://www.gamesradar.com/legend-of-zelda-tears-of-the-kingdom-fusions-fuse-ability/
   [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [5] 任天堂 · More tips for your The Legend of Zelda: Tears of the Kingdom adventures! | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [6] Pelison（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Pelison
 learning_priority: 1
 related_entries:
   - "unfuse-general"

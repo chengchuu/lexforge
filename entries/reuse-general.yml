@@ -28,6 +28,9 @@ word_formation: "re-（再次）+ use（使用）。同一件东西再用一次�
 learning_priority: 1
 audio: reuse-general.mp3
 image: reuse-general.jpg
+prerequisites:
+  - prefix-re-again
+  - use-general
 tags:
   - verb
   - general

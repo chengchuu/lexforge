@@ -1,0 +1,19 @@
+id: "strike-combat"
+language: "en"
+word: "strike"
+pronunciation: "/straɪk/"
+part_of_speech: "verb"
+meaning: "打击；用力击中"
+example: "Step back before the enemy strikes."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — strike (American English) | https://www.collinsdictionary.com/dictionary/english/strike | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

@@ -1,0 +1,14 @@
+id: "potential-general"
+language: "en"
+word: "potential"
+part_of_speech: "adjective"
+meaning: "潜在的；有可能发生或成立的"
+example: "The reporter followed up on a potential sighting."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - adjective

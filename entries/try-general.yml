@@ -1,0 +1,20 @@
+id: "try-general"
+language: "en"
+word: "try"
+pronunciation: "/traɪ/"
+part_of_speech: "verb"
+meaning: "尝试，试着做某事。"
+example: "Try again after a short break."
+notes: |-
+  retry 表示失败后再试一次。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《try》 | https://www.collinsdictionary.com/dictionary/english/try | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - verb
+  - general
+  - codex-cli
+  - agent-harness

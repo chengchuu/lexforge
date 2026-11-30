@@ -1,0 +1,20 @@
+id: "side-adventure-zelda"
+language: "en"
+word: "side adventure"
+part_of_speech: "noun"
+meaning: "支线冒险；《王国之泪》的独立任务类别，界面显示为 Side Adventures"
+example: "You can return to the side adventure later."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
+
+  Potential Princess Sightings! 属于 Side Adventure。冒险日志里的 Side Adventures 指这一任务类别。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Potential Princess Sightings!（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Potential_Princess_Sightings!
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - story
+  - noun

@@ -19,6 +19,7 @@ audio: unregister-tech.mp3
 learning_priority: 2
 prerequisites:
   - register-tech
+  - prefix-un-reversal
 tags:
   - tech
   - programming

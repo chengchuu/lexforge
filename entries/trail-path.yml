@@ -1,0 +1,19 @@
+id: "trail-path"
+language: "en"
+word: "trail"
+pronunciation: "/treɪl/"
+part_of_speech: "noun"
+meaning: "步道，常指山林或野外可步行的小路。"
+example: "Follow the trail to the lake."
+notes: |-
+  trailhead 指这条步道的入口。另一张卡 trail-story 学习踪迹和线索的用法。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《trail》 | https://www.collinsdictionary.com/dictionary/english/trail | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - noun
+  - terrain
+  - zelda-totk

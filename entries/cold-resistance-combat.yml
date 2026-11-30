@@ -14,9 +14,15 @@ notes: |-
   要去海布拉等寒冷地区，可以在出发前吃一份 Spicy Sautéed Peppers，先取得 Cold Resistance 效果。
   玩法来源：[2]
 
+  同时穿戴 Archaic Warm Greaves 与 Snowquill Tunic 时，两件防具各提供一级耐寒，合计二级。耐寒用于应对低温环境。冰属性攻击和冰冷水域有各自的伤害规则。
+  玩法来源：[3] [4] [5]
+
   --- References ---
   [1] Zelda Central《王国之泪》状态效果图标，图为 Cold Resistance | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
   [2] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [3] Archaic Warm Greaves（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Archaic_Warm_Greaves
+  [4] Snowquill Tunic（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Snowquill_Tunic
+  [5] Chill-Proof（Zelda Wiki，《王国之泪》段落） | https://zeldawiki.wiki/wiki/Chill-Proof#Tears_of_the_Kingdom
 learning_priority: 1
 prerequisites:
   - "resistance-general"

@@ -1,0 +1,19 @@
+id: "candle-general"
+language: "en"
+word: "candle"
+pronunciation: "/ˈkændl/"
+part_of_speech: "noun"
+meaning: "蜡烛"
+example: "Place the candle beneath the balloon."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — candle (American English) | https://www.collinsdictionary.com/dictionary/english/candle | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - noun

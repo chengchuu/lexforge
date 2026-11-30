@@ -1,0 +1,19 @@
+id: "archaic-general"
+language: "en"
+word: "archaic"
+pronunciation: "/ɑɹˈkeɪ.ɪk/"
+part_of_speech: "adjective"
+meaning: "古老的；在语言中也可指已不再通行的"
+example: "The passage uses an archaic expression for a sword."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.9.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — archaic (English Pronunciation, General American) | https://en.wiktionary.org/wiki/archaic | accent: US (General American); accessed 2026-11-29.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - adjective

@@ -1,0 +1,19 @@
+id: "afford-general"
+language: "en"
+word: "afford"
+pronunciation: "/əˈfoɹd/"
+part_of_speech: "verb"
+meaning: "买得起；有足够的金钱或其他资源承担某事"
+example: "I can afford the tunic now."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §6.2.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — afford (English Pronunciation, General American) | https://en.wiktionary.org/wiki/afford | accent: US (General American); accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

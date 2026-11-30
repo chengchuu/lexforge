@@ -1,0 +1,23 @@
+id: "fire-fruit-zelda"
+language: "en"
+word: "Fire Fruit"
+part_of_speech: "noun"
+meaning: "火焰果；可附在箭上用于点燃目标的素材"
+example: "Attach a Fire Fruit to an arrow."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.11.
+
+  在 In-isa Shrine，把 Fire Fruit 附在箭上，再射向枯叶以点燃它们。
+  玩法来源：[1] [2]
+
+  --- References ---
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] Fire Fruit（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Fire_Fruit
+learning_priority: 3
+prerequisites:
+  - fuse-general
+tags:
+  - game
+  - zelda-totk
+  - food
+  - noun

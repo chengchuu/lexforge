@@ -1,0 +1,19 @@
+id: "retrieve-general"
+language: "en"
+word: "retrieve"
+pronunciation: "/ɹɪˈtɹiv/"
+part_of_speech: "verb"
+meaning: "取回；找回原先存放或遗失的东西"
+example: "Return to the stable to retrieve your horse."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.5.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — retrieve (English Pronunciation, General American) | https://en.wiktionary.org/wiki/retrieve | accent: US (General American); accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

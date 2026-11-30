@@ -1,0 +1,18 @@
+id: "sekai"
+language: "ja"
+word: "世界"
+pronunciation: "せかい"
+part_of_speech: "noun"
+meaning: "世界，人们生活的天地或特定的领域。"
+example: "世界にはいろいろな言語がある。"
+notes: |-
+  新世界中的世界读せかい，指所谈论的世界。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] 小学馆《数字大辞泉》「世界」 | https://kotobank.jp/word/%E4%B8%96%E7%95%8C-546855
+learning_priority: 1
+tags:
+  - noun
+  - daily

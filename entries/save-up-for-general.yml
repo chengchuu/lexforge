@@ -1,0 +1,13 @@
+id: "save-up-for-general"
+language: "en"
+word: "save up for"
+part_of_speech: "phrase"
+meaning: "为某项目的攒钱"
+example: "I’m saving up for the Snowquill Tunic."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - phrase

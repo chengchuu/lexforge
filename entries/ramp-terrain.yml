@@ -1,0 +1,21 @@
+id: "ramp-terrain"
+language: "en"
+word: "ramp"
+pronunciation: "/ræmp/"
+part_of_speech: "noun"
+meaning: "坡道；供人、车辆或物体上下的倾斜通道"
+example: "Set the mine cart at the bottom of the ramp."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — ramp (American English) | https://www.collinsdictionary.com/dictionary/english/ramp | accent: US; accessed 2026-11-29.
+related_entries:
+  - slope-terrain
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - noun

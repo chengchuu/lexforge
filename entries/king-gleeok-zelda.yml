@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  古栗欧克王的三个头分别使用火、冰和雷。用箭集中打头，三个头都失去战斗能力后再利用坠地机会追击。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Drake_Mix_Name; version: 1.2.1.
   [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Drake_Mix
+  [3] Gleeok Strategy（Zelda Central） | https://zeldacentral.com/games/tears-of-the-kingdom/boss-strategies/gleeok/
 learning_priority: 3
 prerequisites:
   - "gleeok-zelda"

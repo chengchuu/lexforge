@@ -6,7 +6,14 @@ part_of_speech: verb
 meaning: "调查；研究问题"
 context: "检查报告、代码与实际行为，以确定问题及可行的下一步。"
 example: "Investigate the issue before proposing a patch."
-notes: "Source: schedulers/daily-1am-issue-investigation.md. Related form: investigation."
+notes: |-
+  Source: schedulers/daily-1am-issue-investigation.md. Related form: investigation.
+
+  在报社任务中，也可用 investigate 描述核查传闻。例句：Investigate the rumor before you report it.
+  玩法来源：[1]
+
+  --- References ---
+  [1] Potential Princess Sightings!（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Potential_Princess_Sightings!
 audio: investigate-tech.mp3
 learning_priority: 1
 tags:

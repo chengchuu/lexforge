@@ -1,0 +1,19 @@
+id: "sell-general"
+language: "en"
+word: "sell"
+pronunciation: "/sɛl/"
+part_of_speech: "verb"
+meaning: "出售；以货币换出物品"
+example: "Sell the cooked meals to earn Rupees."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — sell (American English) | https://www.collinsdictionary.com/dictionary/english/sell | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

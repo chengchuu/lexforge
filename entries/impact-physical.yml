@@ -1,0 +1,19 @@
+id: "impact-physical"
+language: "en"
+word: "impact"
+pronunciation: "/ˈɪmpækt/"
+part_of_speech: "noun"
+meaning: "撞击；物体相撞时产生的冲击"
+example: "The shield cracked on impact."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — impact (impact in American English（名词）) | https://www.collinsdictionary.com/dictionary/english/impact | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - noun

@@ -1,0 +1,20 @@
+id: "sunshroom-zelda"
+language: "en"
+word: "Sunshroom"
+part_of_speech: "noun"
+meaning: "暖暖蘑菇；可用于制作耐寒料理的蘑菇"
+example: "Save the Sunshrooms for a cold area."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.11.
+
+  料理中加入这种蘑菇可获得耐寒效果。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Sunshroom（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/materials/Item_Mushroom_C
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - food
+  - noun

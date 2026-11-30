@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  准备调查卡卡利科村的环卡遗迹时，可以从帕雅和陶洛的对话开始。看到入口附近有调查队时，先确认任务是否已经开放。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0007.json | key: Kakariko; version: 1.2.1.
   [2] Thonky《王国之泪》卡卡利科村截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/kakariko-village
+  [3] Secret of the Ring Ruins（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Secret_of_the_Ring_Ruins
 learning_priority: 2
 prerequisites:
   - "village-architecture"

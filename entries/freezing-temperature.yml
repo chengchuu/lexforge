@@ -1,0 +1,19 @@
+id: "freezing-temperature"
+language: "en"
+word: "freezing"
+pronunciation: "/ˈfrizɪŋ/"
+part_of_speech: "adjective"
+meaning: "极冷的；冷得让人难以忍受的"
+example: "The air outside is freezing."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.9.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — freezing (American English) | https://www.collinsdictionary.com/dictionary/english/freezing | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - adjective

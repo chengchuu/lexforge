@@ -1,0 +1,19 @@
+id: "use-general"
+language: "en"
+word: "use"
+pronunciation: "/juz/"
+part_of_speech: "verb"
+meaning: "使用，利用某物实现目的。"
+example: "We can use this box to carry the tools."
+notes: |-
+  reuse 表示同一件东西可以再次使用。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《use》 | https://www.collinsdictionary.com/dictionary/english/use | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - verb
+  - general
+  - zelda-totk

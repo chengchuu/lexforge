@@ -1,0 +1,19 @@
+id: "shore-terrain"
+language: "en"
+word: "shore"
+pronunciation: "/ʃɔr/"
+part_of_speech: "noun"
+meaning: "岸；水域与陆地相接的一带"
+example: "Steer the raft toward the opposite shore."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.5.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — shore (American English) | https://www.collinsdictionary.com/dictionary/english/shore | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - terrain
+  - noun

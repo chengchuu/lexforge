@@ -13,9 +13,13 @@ notes: |-
 
   配图来源：[2]
 
+  在冒险日志看到 Crisis at Hyrule Castle 后，可以跟着地图目标推进。拿到滑翔帆以前，这条主线值得先跟。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0007.json | key: LargeDungeonHyruleCastle; version: 1.2.1.
   [2] VoxGaming《王国之泪》海拉鲁城堡截图 | https://www.voxgaming.fr/blog/tuto/comment-avoir-la-tunique-du-prodige-tears-of-the-kingdom--115.php
+  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
 learning_priority: 2
 prerequisites:
   - "hyrule-zelda"

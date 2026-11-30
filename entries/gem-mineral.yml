@@ -1,0 +1,19 @@
+id: "gem-mineral"
+language: "en"
+word: "gem"
+pronunciation: "/dʒɛm/"
+part_of_speech: "noun"
+meaning: "宝石；可用作首饰或其他用途的珍贵石料"
+example: "Save a few gems for later."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.12.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — gem (American English) | https://www.collinsdictionary.com/dictionary/english/gem | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

@@ -1,0 +1,19 @@
+id: "rumor-general"
+language: "en"
+word: "rumor"
+pronunciation: "/ˈɹumɚ/"
+part_of_speech: "noun"
+meaning: "传闻；尚未证实的消息"
+example: "The reporter is investigating a rumor."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — rumor (English Pronunciation, General American) | https://en.wiktionary.org/wiki/rumor | accent: US (General American); accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

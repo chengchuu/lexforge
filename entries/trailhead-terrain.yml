@@ -1,0 +1,17 @@
+id: "trailhead-terrain"
+language: "en"
+word: "trailhead"
+part_of_speech: "noun"
+meaning: "步道入口；徒步路线的起点"
+example: "Meet the guide at the trailhead."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.5.
+word_formation: "trail（步道）+ head（起点），指进入一条徒步路线的起始地点。"
+learning_priority: 2
+prerequisites:
+  - trail-path
+tags:
+  - game
+  - zelda-totk
+  - terrain
+  - noun

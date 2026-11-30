@@ -1,0 +1,14 @@
+id: "anticipate-general"
+language: "en"
+word: "anticipate"
+part_of_speech: "verb"
+meaning: "预料；预判并为可能发生的事情做准备"
+example: "Anticipate the enemy's next move."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §6.2.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

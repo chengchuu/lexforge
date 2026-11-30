@@ -1,0 +1,19 @@
+id: "surplus-general"
+language: "en"
+word: "surplus"
+pronunciation: "/ˈsɝˌplʌs/"
+part_of_speech: "adjective"
+meaning: "多余的；超出当前所需的"
+example: "Sell your surplus ingredients."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — surplus (English Pronunciation, General American) | https://en.wiktionary.org/wiki/surplus | accent: US (General American); accessed 2026-11-29.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - adjective

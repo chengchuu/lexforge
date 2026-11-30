@@ -1,0 +1,19 @@
+id: "prefix-un-reversal"
+language: "en"
+word: "un-"
+part_of_speech: "prefix"
+meaning: "接在部分动词前，表示解除或逆转先前的动作。"
+example: "Please unlock the door."
+notes: |-
+  常见组合有 unlock（解锁）、unregister（取消注册）、unmount（卸载、卸下）和 unfuse（解除融合）。形容词中的 un- 还可表示否定。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《un-》 | https://www.collinsdictionary.com/dictionary/english/un
+learning_priority: 1
+tags:
+  - prefix
+  - general
+  - zelda-totk
+  - react

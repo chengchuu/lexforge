@@ -1,0 +1,19 @@
+id: "horn-anatomy"
+language: "en"
+word: "horn"
+pronunciation: "/hɔrn/"
+part_of_speech: "noun"
+meaning: "角；长在动物头上的硬质突起"
+example: "The monster dropped a horn."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.12.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — horn (American English) | https://www.collinsdictionary.com/dictionary/english/horn | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

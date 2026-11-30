@@ -1,0 +1,19 @@
+id: "flint-material"
+language: "en"
+word: "flint"
+pronunciation: "/flɪnt/"
+part_of_speech: "noun"
+meaning: "燧石；可打出火花的石料"
+example: "Strike the flint to start a fire."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.12.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — flint (American English) | https://www.collinsdictionary.com/dictionary/english/flint | accent: US; accessed 2026-11-29.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

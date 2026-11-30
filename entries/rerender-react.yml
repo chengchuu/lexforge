@@ -24,6 +24,7 @@ word_formation: "re-（再次）+ render（渲染）。re-render 是再次运行
 learning_priority: 1
 prerequisites:
   - render-react
+  - prefix-re-again
 audio: rerender-react.mp3
 tags:
   - tech

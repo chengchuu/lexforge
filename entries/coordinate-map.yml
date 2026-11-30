@@ -1,0 +1,14 @@
+id: "coordinate-map"
+language: "en"
+word: "coordinate"
+part_of_speech: "noun"
+meaning: "坐标；用于确定位置的数值"
+example: "The first coordinate shows the east–west position."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.5.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

@@ -1,0 +1,19 @@
+id: "investigation-general"
+language: "en"
+word: "investigation"
+pronunciation: "/ɪnˌvɛstəˈɡeɪʃən/"
+part_of_speech: "noun"
+meaning: "调查；为查明情况而搜集和核查信息"
+example: "The investigation began with a report from a stable."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — investigation (American English) | https://www.collinsdictionary.com/dictionary/english/investigation | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

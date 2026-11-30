@@ -1,0 +1,14 @@
+id: "editor-news"
+language: "en"
+word: "editor"
+part_of_speech: "noun"
+meaning: "编辑；负责审阅、修改或安排出版内容的人"
+example: "The editor assigned the story to a reporter."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

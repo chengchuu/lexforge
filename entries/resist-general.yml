@@ -1,0 +1,19 @@
+id: "resist-general"
+language: "en"
+word: "resist"
+pronunciation: "/rɪˈzɪst/"
+part_of_speech: "verb"
+meaning: "抵抗；抵御外来作用"
+example: "This clothing helps you resist the cold."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §6.2.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — resist (American English) | https://www.collinsdictionary.com/dictionary/english/resist | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

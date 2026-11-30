@@ -1,0 +1,19 @@
+id: "timing-combat"
+language: "en"
+word: "timing"
+pronunciation: "/ˈtaɪmɪŋ/"
+part_of_speech: "noun"
+meaning: "时机；选择或把握动作发生的时间"
+example: "Timing matters when you dodge an attack."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — timing (American English) | https://www.collinsdictionary.com/dictionary/english/timing | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - noun

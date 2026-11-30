@@ -1,0 +1,19 @@
+id: "puzzle-game"
+language: "en"
+word: "puzzle"
+pronunciation: "/ˈpʌzəl/"
+part_of_speech: "noun"
+meaning: "谜题；需要推理或试验才能解决的关卡问题"
+example: "Solve the puzzle to open the gate."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — puzzle (American English) | https://www.collinsdictionary.com/dictionary/english/puzzle | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - noun

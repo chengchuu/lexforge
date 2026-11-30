@@ -1,0 +1,14 @@
+id: "rail-engineering"
+language: "en"
+word: "rail"
+part_of_speech: "noun"
+meaning: "铁轨；引导车辆或装置移动的单根轨道"
+example: "Check that the cart is resting on both rails."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - noun

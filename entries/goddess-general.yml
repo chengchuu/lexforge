@@ -1,0 +1,19 @@
+id: "goddess-general"
+language: "en"
+word: "goddess"
+pronunciation: "/ˈɡɑdɪs/"
+part_of_speech: "noun"
+meaning: "女神；女性神祇"
+example: "The statue depicts a goddess."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — goddess (American English) | https://www.collinsdictionary.com/dictionary/english/goddess | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

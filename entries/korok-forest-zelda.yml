@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  从地表穿不过迷失森林时，可以尝试从地底绕到克洛格森林下方，再在相应的柱子处用通天术上去。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0003.json | key: Cokiri; version: 1.2.1.
   [2] GameWith《王国之泪》克洛格森林截图 | https://gamewith.net/zelda-totk/article/show/39187
+  [3] Gloom Spawn · Korok Forest（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Gloom_Spawn
 learning_priority: 2
 prerequisites:
   - "korok-zelda"

@@ -1,0 +1,19 @@
+id: "repair-general"
+language: "en"
+word: "repair"
+pronunciation: "/rɪˈpɛər/"
+part_of_speech: "verb"
+meaning: "修理；使损坏的物件恢复可用"
+example: "Can you repair this shield?"
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.7.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — repair (repair in American English 1（修理义）) | https://www.collinsdictionary.com/dictionary/english/repair | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - verb

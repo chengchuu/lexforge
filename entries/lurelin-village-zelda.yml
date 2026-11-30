@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  解放沃托里村后可以找 Bolson 开始重建。他会要求 20 份海拉鲁米和 15 根原木，原木可从附近山坡的树取得。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Taura; version: 1.2.1.
   [2] Zelda Wiki《王国之泪》沃托里村海岸截图 | https://zeldawiki.wiki/wiki/Lurelin_Village
+  [3] Lurelin Village Restoration Project（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Lurelin_Village_Restoration_Project
 learning_priority: 2
 prerequisites:
   - "village-architecture"

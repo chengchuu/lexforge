@@ -1,0 +1,19 @@
+id: "switch-engineering"
+language: "en"
+word: "switch"
+pronunciation: "/swɪtʃ/"
+part_of_speech: "noun"
+meaning: "开关；切换装置状态的部件"
+example: "Flip the switch to turn on the device."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — switch (American English) | https://www.collinsdictionary.com/dictionary/english/switch | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - noun

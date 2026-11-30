@@ -1,0 +1,16 @@
+id: "heart-health-game"
+language: "en"
+word: "heart"
+part_of_speech: "noun"
+meaning: "心形生命值单位；以红心显示的角色生命值"
+example: "The meal restores several hearts."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
+related_entries:
+  - stamina-general
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

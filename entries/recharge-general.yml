@@ -15,15 +15,21 @@ notes: |-
 
   配图来源：[4]
 
+  装置电量耗尽后，可以先让它停止使用，再等随身电池回充。recharge 指这段电量恢复的过程。
+  玩法来源：[5]
+
   --- References ---
   [1] Online Etymology Dictionary — recharge | https://www.etymonline.com/word/recharge
   [2] Merriam-Webster.com Dictionary — re- | https://www.merriam-webster.com/dictionary/re-
   [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/recharge | Collins Dictionary — recharge; recharge in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [4] sportskeeda.com《王国之泪》游戏截图，展示左纳乌能源可以恢复电池电量的物品说明 | https://www.sportskeeda.com/esports/how-use-zonai-charges-the-legend-zelda-tears-kingdom
+  [5] TotK Battery Upgrades（QuestFern） | https://questfern.com/totk/guides/battery-upgrades/
 word_formation: "re- (再次) + charge (充电、装载能量)，表示重新充能。"
 learning_priority: 1
 audio: recharge-general.mp3
 image: recharge-general.jpg
+prerequisites:
+  - prefix-re-again
 tags:
   - "game"
   - "zelda-totk"

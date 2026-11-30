@@ -1,0 +1,23 @@
+id: "archaic-warm-greaves-zelda"
+language: "en"
+word: "Archaic Warm Greaves"
+part_of_speech: "noun"
+meaning: "古代防寒裤；初始空岛可获得的防寒腿部装备"
+example: "Equip the Archaic Warm Greaves before heading into the snow."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.9.
+
+  这件腿部装备提供一级耐寒。archaic 表示古老，greaves 指腿部护具。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Archaic Warm Greaves（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Archaic_Warm_Greaves
+learning_priority: 3
+prerequisites:
+  - archaic-general
+  - greaves-clothing
+tags:
+  - game
+  - zelda-totk
+  - armor
+  - noun

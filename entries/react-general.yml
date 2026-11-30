@@ -1,0 +1,19 @@
+id: "react-general"
+language: "en"
+word: "react"
+pronunciation: "/riˈækt/"
+part_of_speech: "verb"
+meaning: "作出反应；受到刺激后采取行动或发生变化"
+example: "React to the warning before the next attack."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §6.2.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — react (American English) | https://www.collinsdictionary.com/dictionary/english/react | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

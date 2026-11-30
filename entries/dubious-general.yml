@@ -1,0 +1,19 @@
+id: "dubious-general"
+language: "en"
+word: "dubious"
+pronunciation: "/ˈduːbiəs/"
+part_of_speech: "adjective"
+meaning: "可疑的；可信度或质量令人怀疑的"
+example: "The claim sounds dubious."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — dubious (American English) | https://www.collinsdictionary.com/dictionary/english/dubious | accent: US; accessed 2026-11-29.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - adjective

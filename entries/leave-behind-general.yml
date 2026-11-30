@@ -1,0 +1,13 @@
+id: "leave-behind-general"
+language: "en"
+word: "leave behind"
+part_of_speech: "phrase"
+meaning: "把人或物留在原处；离开时未带走"
+example: "We left the horse behind at the stable."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - phrase

@@ -1,0 +1,14 @@
+id: "selling-price-commerce"
+language: "en"
+word: "selling price"
+part_of_speech: "noun"
+meaning: "售价；商品按此金额出售"
+example: "Check the selling price before you trade."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

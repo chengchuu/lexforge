@@ -1,0 +1,14 @@
+id: "melt-physical"
+language: "en"
+word: "melt"
+part_of_speech: "verb"
+meaning: "融化；使固体受热变成液体"
+example: "Heat will melt the ice."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - verb

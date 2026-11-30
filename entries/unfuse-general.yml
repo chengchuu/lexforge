@@ -23,6 +23,9 @@ word_formation: "un- (逆转某动作) + fuse (融合)，表示解除融合；�
 learning_priority: 1
 audio: unfuse-general.mp3
 image: unfuse-general.jpg
+prerequisites:
+  - prefix-un-reversal
+  - fuse-general
 tags:
   - "game"
   - "zelda-totk"

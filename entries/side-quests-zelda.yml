@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  手上有多项任务时，可以从冒险笔记挑一项迷你挑战，先看该任务的条件，再决定要不要顺路完成。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/ChallengeLog_00/0000.json | key: 0003; version: 1.2.1.
   [2] Zelda Dungeon Wiki《王国之泪》截图，展示山麓驿站绘画支线的 Side Quests 提示 | https://www.zeldadungeon.net/wiki/File:A_Picture_for_Foothill_Stable_-_TotK.jpg
+  [3] Tears of the Kingdom Side Quests（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Side_Quests
 learning_priority: 1
 prerequisites:
   - "quest-game"

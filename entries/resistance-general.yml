@@ -20,6 +20,8 @@ notes: |-
 learning_priority: 1
 audio: resistance-general.mp3
 image: resistance-general.png
+prerequisites:
+  - resist-general
 tags:
   - "game"
   - "zelda-totk"

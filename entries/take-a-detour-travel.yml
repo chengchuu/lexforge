@@ -1,0 +1,15 @@
+id: "take-a-detour-travel"
+language: "en"
+word: "take a detour"
+part_of_speech: "phrase"
+meaning: "绕行；改走偏离原路线的一段路"
+example: "We took a detour to avoid the broken bridge."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
+learning_priority: 2
+prerequisites:
+  - detour-general
+tags:
+  - game
+  - zelda-totk
+  - phrase

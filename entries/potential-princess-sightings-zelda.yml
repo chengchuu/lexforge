@@ -1,0 +1,21 @@
+id: "potential-princess-sightings-zelda"
+language: "en"
+word: "Potential Princess Sightings!"
+part_of_speech: "noun"
+meaning: "塞尔达公主的疑似目击传闻；在各驿站寻找线索的支线冒险"
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.16.
+
+  在报社与 Penn 和 Traysi 对话后，可到各驿站调查线索。保留标题中的叹号。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Potential Princess Sightings!（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Potential_Princess_Sightings!
+learning_priority: 3
+prerequisites:
+  - sighting-general
+tags:
+  - game
+  - zelda-totk
+  - story
+  - noun

@@ -1,0 +1,21 @@
+id: "pelison-zelda"
+language: "en"
+word: "Pelison"
+part_of_speech: "noun"
+meaning: "一始村负责拆分融合装备的鼓隆人"
+example: "Visit Pelison to separate the fused parts."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.14.
+
+  在一始村付费拆分融合装备时，可以保留底材与附加物。
+  玩法来源：[1] [2]
+
+  --- References ---
+  [1] Pelison（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Pelison
+  [2] 任天堂 · More tips for your The Legend of Zelda: Tears of the Kingdom adventures! | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - character
+  - noun

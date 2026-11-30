@@ -1,0 +1,22 @@
+id: "lucky-clover-gazette-zelda"
+language: "en"
+word: "Lucky Clover Gazette"
+part_of_speech: "noun"
+meaning: "白诘报社；接取塞尔达公主目击调查的地点"
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.13.
+
+  gazette 是报纸或公报。这里的全名指报纸及对话中前往的报社地点。
+  玩法来源：[1] [2]
+
+  --- References ---
+  [1] Lucky Clover Gazette（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Lucky_Clover_Gazette
+  [2] Potential Princess Sightings!（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Potential_Princess_Sightings!
+learning_priority: 3
+prerequisites:
+  - gazette-news
+tags:
+  - game
+  - zelda-totk
+  - location
+  - noun

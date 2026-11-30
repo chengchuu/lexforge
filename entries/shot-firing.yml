@@ -1,0 +1,19 @@
+id: "shot-firing"
+language: "en"
+word: "shot"
+pronunciation: "/ʃɑt/"
+part_of_speech: "noun"
+meaning: "一次射击。"
+example: "Her first shot hit the target."
+notes: |-
+  在 headshot 中表示一次射击，head 指命中部位。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《shot》 | https://www.collinsdictionary.com/dictionary/english/shot | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - noun
+  - combat
+  - zelda-totk

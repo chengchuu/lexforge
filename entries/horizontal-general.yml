@@ -1,0 +1,19 @@
+id: "horizontal-general"
+language: "en"
+word: "horizontal"
+pronunciation: "/ˌhoɹəˈzɑn.təl/"
+part_of_speech: "adjective"
+meaning: "水平的；横向的"
+example: "Watch for a horizontal swing."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — horizontal (English Pronunciation, General American) | https://en.wiktionary.org/wiki/horizontal | accent: US (General American); accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - adjective

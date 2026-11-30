@@ -1,0 +1,19 @@
+id: "vertical-general"
+language: "en"
+word: "vertical"
+pronunciation: "/ˈvɜrtɪkəl/"
+part_of_speech: "adjective"
+meaning: "垂直的；纵向的"
+example: "The room has a vertical shaft."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — vertical (American English) | https://www.collinsdictionary.com/dictionary/english/vertical | accent: US; accessed 2026-11-29.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - adjective

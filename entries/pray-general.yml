@@ -1,0 +1,14 @@
+id: "pray-general"
+language: "en"
+word: "pray"
+part_of_speech: "verb"
+meaning: "祈祷；向神灵祈求或表达敬意"
+example: "Pray at the statue to offer the blessings."
+notes: |-
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - verb
