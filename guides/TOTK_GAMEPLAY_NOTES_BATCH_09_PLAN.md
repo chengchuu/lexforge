@@ -1,8 +1,8 @@
 # 《王国之泪》玩法 Notes 第九批审阅计划
 
-状态为待批准。本批审阅剩余 55 条，拟追加 48 条（Z658–Z705），另有 7 条暂缓。上一次的实施结果见[第八批审阅计划](TOTK_GAMEPLAY_NOTES_BATCH_08_PLAN.md)。
+状态为已批准并实施。剩余 55 条中，已补充 48 条（Z658–Z705），另有 7 条暂缓。上一次的实施结果见[第八批审阅计划](TOTK_GAMEPLAY_NOTES_BATCH_08_PLAN.md)。
 
-当前词库共 1,968 条，736 条带 `zelda-totk` 标签，其中 681 条已有 `玩法来源` 标注。筛选以当前 YAML 和稳定 ID 为准。若本批全部获批并实施，带玩法来源的词条将达到 729 条。
+规划时词库共 1,968 条，736 条带 `zelda-totk` 标签，其中 681 条已有 `玩法来源` 标注。筛选以规划时的 YAML 和稳定 ID 为准。
 
 本批优先补能帮助辨认装备、地点、任务和人物的场景。普通性格词和形容词以游戏情节作为用法例子，标作游戏用语的只采用能够确认的装备名、界面标签和对白。涉及结局或人物身份的剧透集中在最后一组。来源包括游戏文本转录、社区攻略和剧情梗概，未在游戏内逐项实测。
 
@@ -23,7 +23,7 @@ Z658–Z670，共 13 项。
 | Z664 | [citadel-architecture](../entries/citadel-architecture.yml) | 寻找 Akkala Citadel Ruins 时，留意它在高处台地。这个地点名中的 citadel 指原有的城塞，ruins 指其遗迹。 | [AKKALA][AKKALA] |
 | Z665 | [fortress-architecture](../entries/fortress-architecture.yml) | 一路登上阿卡莱城塞的台地后，可以用 fortress 描述这类用来防守的堡垒。地图中仍以 Akkala Citadel Ruins 标记这里。 | [AKKALA][AKKALA] |
 | Z666 | [miner-general](../entries/miner-general.yml) | 去鼓隆城南边的 Southern Mine 时，可以找谈到矿场工作的 Bohrin。miner 指从事采矿的人，mine 在这个地名中指矿场。 | [GORON][GORON] |
-| Z667 | [abandoned-workflow](../entries/abandoned-workflow.yml) | 探索地底时，地图上会出现叫 Abandoned Mine 的地点。abandoned 在地名中指矿场被弃置，那里仍可能遇到能交易的魔像。 | [MINES][MINES] |
+| Z667 | [abandoned-workflow](../entries/abandoned-workflow.yml) | 探索地底时，可以在地图上找 Great Abandoned Central Mine。abandoned 指矿场曾被弃置，那里仍有可以交易的魔像。 | [MINES][MINES] |
 | Z668 | [traveler-general](../entries/traveler-general.yml) | 在海拉鲁旅行途中，可到驿站领出已登记的马，再继续上路。traveler 指在各地行进的旅人。 | [HORSE][HORSE] |
 | Z669 | [tree-terrain](../entries/tree-terrain.yml) | 如果在 Lindor’s Brow 遇到伯库林，可以查看他指的那几棵树。靠近后会发现它们是伪装成树的怪物，借此记住 tree 指树木。 | [HESTU][HESTU] |
 | Z670 | [intact-tech](../entries/intact-tech.yml) | 在地底可以找到未腐朽的武器。可借这种保存完好的状态记 intact，观察时以物品的实际外观和说明为准。 | [DEPTH][DEPTH] |
@@ -50,9 +50,9 @@ Z680–Z687，共 8 项。
 
 | 编号 | 稳定 ID | 拟追加的 Notes 原文 | 来源 |
 | --- | --- | --- | --- |
-| Z680 | [curious-general](../entries/curious-general.yml) | 在地底调查任务里，乔舒想弄清石板上图案的来历。以想找出答案的态度来记 curious。 | [CAM][CAM] |
-| Z681 | [diligent-general](../entries/diligent-general.yml) | 为乔舒查找石像时，要到地底拍下照片，再把照片带回去供研究。diligent 可以形容认真完成这些调查步骤的人。 | [CAM][CAM] |
-| Z682 | [enthusiastic-general](../entries/enthusiastic-general.yml) | 和乔舒谈起地底调查时，留意她对石板图案的兴趣。用 enthusiastic 形容一个人积极投入某项研究时表现出的热情。 | [CAM][CAM] |
+| Z680 | [curious-general](../entries/curious-general.yml) | 在地底调查任务里，乔舒亚想弄清石板上图案的来历。以想找出答案的态度来记 curious。 | [CAM][CAM] |
+| Z681 | [diligent-general](../entries/diligent-general.yml) | 为乔舒亚查找石像时，要到地底拍下照片，再把照片带回去供研究。diligent 可以形容认真完成这些调查步骤的人。 | [CAM][CAM] |
+| Z682 | [enthusiastic-general](../entries/enthusiastic-general.yml) | 和乔舒亚谈起地底调查时，留意她对石板图案的兴趣。用 enthusiastic 形容一个人积极投入某项研究时表现出的热情。 | [CAM][CAM] |
 | Z683 | [determined-general](../entries/determined-general.yml) | 利特村暴风雪任务中，丘栗和其他村民上山寻找食物。可以用 determined 描述遇到困难也继续寻找的态度。 | [ROAD][ROAD] |
 | Z684 | [forget-general](../entries/forget-general.yml) | 如果忘了某个主要角色的身份，可以打开普尔亚平板的人物名录，再读一次他的简介。 | [PROF][PROF] |
 | Z685 | [sheikah-zelda](../entries/sheikah-zelda.yml) | 做地上画调查时，可以在新玛丽塔驿站附近找到英帕。人物名录中的 Hylian (Sheikah) 包含族名 Sheikah，可借英帕的场景记住它。 | [SHEIKAH][SHEIKAH] · [IMPA][IMPA] |
@@ -152,6 +152,13 @@ git diff --check
 ## 计划检查
 
 已对照当前 YAML 核对 55 个稳定 ID 的分配、48 个连续编号、本地链接及来源编号。计划阶段仅新增本文，未运行测试或构建。
+
+## 实施结果
+
+- 按获批原文补充了 48 条 Notes，涉及 28 个来源 URL。新增 44 条引用记录，复用 5 条。保留了原有正文、引用元数据、其他 YAML 字段和媒体文件。
+- `go test ./...`、`go vet ./...`、`go run scripts/validate/main.go` 和 `git diff --check` 均通过。校验和构建仍报告原有的 46 条同词提示。
+- 两次 `go run scripts/build/main.go` 生成的 TSV 字节一致。与实施前的 1,968 条、19 列导出相比，仅获批的 48 条 Notes 有变化。已核对引用编号、链接目标和媒体哈希。学习顺序和音频引用保持原样。
+- 实施后，736 条 `zelda-totk` 词条中有 729 条标注玩法来源。其余 7 条按暂缓决定保留现有内容。未在游戏内逐项实测，也未验证 Anki 导入、显示或播放。
 
 [ARMORY]: https://www.zeldadungeon.net/wiki/Guards%27_Chamber#Tears_of_the_Kingdom
 [SHOULDER]: https://zelda.kiranico.com/totk/data/armors/Armor_008_Upper
