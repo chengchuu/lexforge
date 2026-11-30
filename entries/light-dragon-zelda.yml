@@ -13,9 +13,13 @@ notes: |-
 
   配图来源：[2]
 
+  想拔剑时，要抵达白龙头部并准备至少两整圈常规精力。精力不足时，可以先做神庙提高上限。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Dragon_Light_001_Name; version: 1.2.1.
   [2] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Dragon_Light_001
+  [3] Recovering the Hero’s Sword（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Recovering_the_Hero%27s_Sword
 learning_priority: 2
 prerequisites:
   - "light-engineering"

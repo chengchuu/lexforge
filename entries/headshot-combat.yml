@@ -6,6 +6,12 @@ meaning: "头部命中；射击游戏中的爆头"
 example: "Aim carefully if you want a headshot."
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
+
+  在 Makurukis Shrine，训练要求用箭击中魔像头部。若打中躯干，重新调整瞄准点再射。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Makurukis Shrine（QuestFern） | https://questfern.com/totk/shrines/makurukis-shrine/
 word_formation: "head（头部）+ shot（一次射击），合起来指打中头部的一枪或一箭。"
 related_entries:
   - archery-combat

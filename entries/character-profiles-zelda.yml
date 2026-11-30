@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  想回看主线人物资料时，从普尔亚平板打开 Character Profiles，再选名单中的人物。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: CharaDirectory; version: 1.2.1.
   [2] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Character_Profiles
+  [3] Character Profiles（Thonky） | https://www.thonky.com/zelda-tears-of-the-kingdom/character-profiles
 learning_priority: 1
 prerequisites:
   - "profile-ui"

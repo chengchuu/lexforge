@@ -6,6 +6,12 @@ meaning: "容器；用来盛放物品的物件"
 example: "Put the dry ingredients in a container."
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
+
+  魔像制造房的存放点会把部件装在箱中。搬运时把箱子当作 container 理解，到制造房再交付其中的部件。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Guidance From Ages Past（Nintendo Life） | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-guidance-from-ages-past-quest-construct-factory-spirit-temple-walkthrough
 related_entries:
   - vessel-container
 learning_priority: 1

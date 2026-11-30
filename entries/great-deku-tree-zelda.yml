@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  到克洛格森林后，可从德库树长老体内进入深穴，击败里面的瘴气之手和幻影加侬，再回到地面与长老交谈。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: DekuTree_Korok; version: 1.2.1.
   [2] pockettactics.com《王国之泪》游戏画面 | https://www.pockettactics.com/zelda-tears-of-the-kingdom/characters
+  [3] TotK Korok Forest: Getting Past the Fog and Saving the Deku Tree（QuestFern） | https://questfern.com/totk/guides/korok-forest/
 learning_priority: 2
 prerequisites:
   - "tree-terrain"

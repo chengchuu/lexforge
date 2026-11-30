@@ -14,9 +14,13 @@ notes: |-
 
   配图：AI 生成的原创助记图，展示从坐下休息到恢复活力继续骑行的变化。
 
+  需要在攀爬途中补精力时，可使用 Energizing Elixir。游戏把即时补回一部分精力的效果叫 Energizing。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: StaminaRecover_Name; version: 1.2.1.
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/energize | Collins Dictionary — energize; energize in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] TotK Energizing Recipes: Ingredients and Energizing Elixir（QuestFern） | https://questfern.com/totk/recipes/energizing/
 learning_priority: 2
 audio: energize-general.mp3
 image: energize-general.png

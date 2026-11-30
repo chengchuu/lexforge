@@ -11,9 +11,13 @@ notes: |-
 
   配图来源：[2]
 
+  依盖队的三件伪装分别来自不同地点。打算进入队伍据点时，先检查帽、衣和裤子是否都已收集。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Enemy_Assassin_Senior_Alias; version: 1.2.1.
   [2] gamerguides.com《王国之泪》敌人图，图为依盖队队员 | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/database/enemies/monsters/yiga-footsoldier
+  [3] How To Get The Yiga Clan Armour Set（Nintendo Life） | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-how-to-get-the-yiga-clan-armour-set
 learning_priority: 2
 audio: yiga-clan-zelda.mp3
 image: yiga-clan-zelda.jpg

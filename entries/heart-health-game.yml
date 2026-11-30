@@ -6,6 +6,12 @@ meaning: "心形生命值单位；以红心显示的角色生命值"
 example: "The meal restores several hearts."
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
+
+  需要提高生命值上限时，可到女神像换心之容器。这里的 hearts 指界面上的红心单位。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Goddess Statue（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Goddess_Statue
 related_entries:
   - stamina-general
 learning_priority: 1

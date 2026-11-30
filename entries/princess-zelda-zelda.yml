@@ -14,10 +14,14 @@ notes: |-
 
   配图来源：[3]
 
+  看任务目标时，用 Princess Zelda 辨认林克要寻找的海拉鲁公主。
+  玩法来源：[4]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Dm_Npc_Raul_Normal_Caption; version: 1.2.1.
   [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Princess Zelda 与「ゼルダ姫」的名称对应; 查阅日期: 2026-11-18。
   [3] 任天堂《王国之泪》角色页插画 | https://www.nintendo.com/sg/switch/axn7/character/index.html
+  [4] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
 mnemonic: "日文名称联想：Princess Zelda 对应「ゼルダ姫」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: princess-zelda-zelda.mp3

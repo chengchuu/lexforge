@@ -13,9 +13,13 @@ notes: |-
 
   配图来源：[2]
 
+  最终战后段，加侬多夫吞下秘石后会变成 Demon Dragon。此时战斗目标与上一个人形阶段不同。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Dragon_Darkness_Name; version: 1.2.1.
   [2] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Dragon_Darkness
+  [3] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
 learning_priority: 2
 prerequisites:
   - "demon-story"

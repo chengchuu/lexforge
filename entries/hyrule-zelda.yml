@@ -13,9 +13,13 @@ notes: |-
 
   配图来源：[2]
 
+  结束初始空岛的教学后，To the Kingdom of Hyrule 会带林克降到海拉鲁地表。这个任务标题用王国名指明了旅程的目的地。
+  玩法来源：[3]
+
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: KingdomOfHyrule; version: 1.2.1.
   [2] gamesradar.com《王国之泪》游戏画面 | https://www.gamesradar.com/zelda-tears-of-the-kingdom-map-full-hyrule-revealed/
+  [3] To the Kingdom of Hyrule（Zelda Central） | https://zeldacentral.com/games/tears-of-the-kingdom/main-quests/to-the-kingdom-of-hyrule/
 learning_priority: 2
 audio: hyrule-zelda.mp3
 image: hyrule-zelda.jpg

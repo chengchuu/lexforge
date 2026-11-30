@@ -6,6 +6,12 @@ meaning: "坐标；用于确定位置的数值"
 example: "The first coordinate shows the east–west position."
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.5.
+
+  查攻略时，可把三个坐标抄下来，对照地表地图确认大致方位，再用最后一个数判断目标高度。找洞中神庙时，还要区分神庙坐标和洞口位置。
+  玩法来源：[1]
+
+  --- References ---
+  [1] Kiuyoyou Shrine（QuestFern） | https://questfern.com/totk/shrines/kiuyoyou-shrine/
 learning_priority: 1
 audio: coordinate-map.mp3
 tags:
