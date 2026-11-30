@@ -16,5 +16,8 @@ notes: |-
 word_formation: "読む → 読み + 方 (かた)。読み 是 読む 的连用形；方 在这里表示方式，整体指读法或阅读方式。"
 audio: yomikata.mp3
 learning_priority: 1
+prerequisites:
+  - yomu
+  - kata-method-suffix
 tags:
   - noun

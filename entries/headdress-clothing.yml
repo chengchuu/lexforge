@@ -25,6 +25,8 @@ word_formation: "head (头) + dress (装束)，表示头部的覆盖物或装饰
 learning_priority: 2
 audio: headdress-clothing.mp3
 image: headdress-clothing.png
+prerequisites:
+  - head-general
 tags:
   - "game"
   - "zelda-totk"

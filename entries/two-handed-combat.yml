@@ -26,6 +26,8 @@ word_formation: "two (二) + hand (手) + -ed (具有……的)，表示双手�
 learning_priority: 1
 audio: two-handed-combat.mp3
 image: two-handed-combat.jpg
+prerequisites:
+  - hand-general
 tags:
   - "game"
   - "zelda-totk"

@@ -16,6 +16,8 @@ notes: |-
 word_formation: "action + -able。-able 在这里表示可被采取行动处理的；actionable 强调信息能转化为具体行动，不只是值得关注。"
 audio: actionable-tech.mp3
 learning_priority: 1
+prerequisites:
+  - suffix-able-capacity
 tags:
   - tech
   - programming

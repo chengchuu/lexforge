@@ -1,0 +1,18 @@
+id: "suffix-less-without"
+language: "en"
+word: "-less"
+part_of_speech: "suffix"
+meaning: "后缀，构成形容词，表示没有或缺少前面的事物。"
+example: "The map shows a bottomless pit."
+notes: |-
+  bottomless（无底的）、fearless（无畏的）、selfless（无私的）。独立词 less 表示更少。部分组合需要结合整词理解，如 selfless 指不把自身利益放在首位。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《-less》 | https://www.collinsdictionary.com/dictionary/english/less
+learning_priority: 1
+tags:
+  - suffix
+  - general
+  - zelda-totk

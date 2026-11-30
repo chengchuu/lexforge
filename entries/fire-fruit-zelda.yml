@@ -16,6 +16,8 @@ notes: |-
 learning_priority: 3
 prerequisites:
   - fuse-general
+  - fire-general
+  - fruit-food
 audio: fire-fruit-zelda.mp3
 tags:
   - game

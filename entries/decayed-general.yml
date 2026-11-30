@@ -27,6 +27,8 @@ related_entries:
   - "pristine-general"
 audio: decayed-general.mp3
 image: decayed-general.jpg
+prerequisites:
+  - decay-general
 tags:
   - "game"
   - "zelda-totk"

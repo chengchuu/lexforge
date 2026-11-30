@@ -1,0 +1,17 @@
+id: "verify-general"
+language: "en"
+word: "verify"
+part_of_speech: "verb"
+meaning: "核实，确认信息是否真实或结果是否正确。"
+example: "Verify the address before you send the package."
+notes: |-
+  verification 是核实的动作或过程。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《verify》 | https://www.collinsdictionary.com/dictionary/english/verify
+learning_priority: 1
+tags:
+  - verb
+  - general

@@ -26,6 +26,8 @@ word_formation: "foot (山脚、底部) + hill (丘陵)，表示高山或山脉�
 learning_priority: 1
 audio: foothill-terrain.mp3
 image: foothill-terrain.jpg
+prerequisites:
+  - hill-terrain
 tags:
   - "game"
   - "zelda-totk"

@@ -28,6 +28,7 @@ audio: unlock-general.mp3
 image: unlock-general.jpg
 prerequisites:
   - prefix-un-reversal
+  - lock-fastening
 tags:
   - "game"
   - "zelda-totk"

@@ -27,6 +27,8 @@ related_entries:
 learning_priority: 2
 audio: courageous-general.mp3
 image: courageous-general.png
+prerequisites:
+  - courage-general
 tags:
   - "game"
   - "zelda-totk"

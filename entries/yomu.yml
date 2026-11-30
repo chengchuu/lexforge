@@ -1,0 +1,18 @@
+id: "yomu"
+language: "ja"
+word: "読む"
+pronunciation: "よむ"
+part_of_speech: "verb"
+meaning: "读，阅读文字。"
+example: "毎晩、本を読む。"
+notes: |-
+  読む 的连用形是 読み。加上表示方式的 方，可构成 読み方。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] 小学馆《数字大辞泉》「読む」 | https://kotobank.jp/word/%E8%AA%AD%E3%82%80-655005
+learning_priority: 1
+tags:
+  - verb
+  - daily

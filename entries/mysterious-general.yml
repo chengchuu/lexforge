@@ -24,6 +24,8 @@ word_formation: "词形对应: mystery (谜、神秘之事) → mysterious (神�
 learning_priority: 2
 audio: mysterious-general.mp3
 image: mysterious-general.jpg
+prerequisites:
+  - mystery-story
 tags:
   - "game"
   - "zelda-totk"

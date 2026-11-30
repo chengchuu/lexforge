@@ -28,6 +28,8 @@ word_formation: "one (一) + hand (手) + -ed (具有……的)，表示单手�
 learning_priority: 1
 audio: one-handed-combat.mp3
 image: one-handed-combat.jpg
+prerequisites:
+  - hand-general
 tags:
   - "game"
   - "zelda-totk"

@@ -1,0 +1,19 @@
+id: "shitsurei"
+language: "ja"
+word: "失礼"
+pronunciation: "しつれい"
+part_of_speech: "noun"
+meaning: "失礼，礼数不周。也可用于简短道歉或礼貌地引出请求。"
+example: "先ほどは失礼しました。"
+notes: |-
+  失礼ですが 常置于问题前，先说明冒昧，再说要问的内容。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] 小学馆《数字大辞泉》「失礼」 | https://kotobank.jp/word/%E5%A4%B1%E7%A4%BC-521020
+learning_priority: 1
+tags:
+  - noun
+  - polite
+  - daily

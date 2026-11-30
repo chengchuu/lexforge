@@ -1,0 +1,18 @@
+id: "suffix-able-capacity"
+language: "en"
+word: "-able"
+part_of_speech: "suffix"
+meaning: "后缀，构成形容词，常表示能被做或适合做。"
+example: "Keep the code simple and maintainable."
+notes: |-
+  maintainable（易维护的）、actionable（可据以采取行动的）、withdrawable（可提取的）。独立形容词 able 表示有能力的。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《-able》 | https://www.collinsdictionary.com/dictionary/english/able
+learning_priority: 1
+tags:
+  - suffix
+  - general
+  - finance

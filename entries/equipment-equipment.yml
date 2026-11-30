@@ -27,6 +27,8 @@ related_entries:
 learning_priority: 1
 audio: equipment-equipment.mp3
 image: equipment-equipment.jpg
+prerequisites:
+  - equip-general
 tags:
   - "game"
   - "zelda-totk"

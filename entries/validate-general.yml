@@ -1,0 +1,17 @@
+id: "validate-general"
+language: "en"
+word: "validate"
+part_of_speech: "verb"
+meaning: "确认是否有效，或检验是否符合规定的条件。"
+example: "Validate the input before saving it."
+notes: |-
+  validation 是确认有效性或检验条件的过程。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《validate》 | https://www.collinsdictionary.com/dictionary/english/validate
+learning_priority: 1
+tags:
+  - verb
+  - general

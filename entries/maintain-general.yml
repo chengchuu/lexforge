@@ -1,0 +1,17 @@
+id: "maintain-general"
+language: "en"
+word: "maintain"
+part_of_speech: "verb"
+meaning: "维护，使某物持续运作或维持良好状态。"
+example: "We maintain the software as it evolves."
+notes: |-
+  maintainable 描述代码、设备或系统能否方便地维护。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《maintain》 | https://www.collinsdictionary.com/dictionary/english/maintain
+learning_priority: 1
+tags:
+  - verb
+  - general

@@ -1,0 +1,19 @@
+id: "region-general"
+language: "en"
+word: "region"
+pronunciation: "/ˈridʒən/"
+part_of_speech: "noun"
+meaning: "地区，按地理或其他特征划分的范围。"
+example: "This region is known for its mountain trails."
+notes: |-
+  regional 表示与某个或某些地区有关。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《region》 | https://www.collinsdictionary.com/dictionary/english/region | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - noun
+  - general
+  - zelda-totk

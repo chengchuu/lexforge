@@ -1,0 +1,18 @@
+id: "mine-extract"
+language: "en"
+word: "mine"
+part_of_speech: "verb"
+meaning: "采矿，从地下开采矿石等资源。"
+example: "Workers used to mine copper here."
+notes: |-
+  miner 指采矿的人。现有 mine-architecture 学习矿场这一地点义。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《mine》 | https://www.collinsdictionary.com/dictionary/english/mine
+learning_priority: 1
+tags:
+  - verb
+  - general
+  - zelda-totk

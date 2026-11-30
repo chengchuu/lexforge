@@ -1,0 +1,19 @@
+id: "bottom-general"
+language: "en"
+word: "bottom"
+pronunciation: "/ˈbɑtəm/"
+part_of_speech: "noun"
+meaning: "底部，物体或空间的最低处。"
+example: "A few stones lay at the bottom of the stream."
+notes: |-
+  bottomless 可表示无底或深得看不见底。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《bottom》 | https://www.collinsdictionary.com/dictionary/english/bottom | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - noun
+  - general
+  - zelda-totk

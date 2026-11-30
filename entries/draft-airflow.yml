@@ -1,0 +1,19 @@
+id: "draft-airflow"
+language: "en"
+word: "draft"
+pronunciation: "/dræft/"
+part_of_speech: "noun"
+meaning: "气流，尤指经室内、门窗或通道流动的空气。"
+example: "A cold draft came in under the door."
+notes: |-
+  updraft 指向上流动的空气。现有 draft-workflow 收录草稿义。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《draft》 | https://www.collinsdictionary.com/dictionary/english/draft | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - noun
+  - general
+  - zelda-totk

@@ -1,0 +1,19 @@
+id: "enhance-general"
+language: "en"
+word: "enhance"
+pronunciation: "/ɛnˈhæns/"
+part_of_speech: "verb"
+meaning: "增强，提高某种特性、价值或效果。"
+example: "Better lighting enhances the detail in this image."
+notes: |-
+  enhancement 是对特性的增强，也可指带来增强的改动。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《enhance》 | https://www.collinsdictionary.com/dictionary/english/enhance | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - verb
+  - general
+  - zelda-totk

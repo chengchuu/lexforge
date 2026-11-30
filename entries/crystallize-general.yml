@@ -21,6 +21,8 @@ word_formation: "crystal（晶体）+ -ize（使成为或变成）。crystallize
 learning_priority: 1
 audio: crystallize-general.mp3
 image: crystallize-general.png
+prerequisites:
+  - crystal-general
 tags:
   - verb
   - game

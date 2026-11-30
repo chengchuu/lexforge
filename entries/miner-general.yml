@@ -22,6 +22,8 @@ word_formation: "mine (开矿) + -er (从事者)，去掉词尾 e，表示矿工
 learning_priority: 1
 audio: miner-general.mp3
 image: miner-general.jpg
+prerequisites:
+  - mine-extract
 tags:
   - "game"
   - "zelda-totk"

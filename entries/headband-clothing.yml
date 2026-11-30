@@ -23,6 +23,8 @@ related_entries:
 learning_priority: 2
 audio: headband-clothing.mp3
 image: headband-clothing.png
+prerequisites:
+  - head-general
 tags:
   - "game"
   - "zelda-totk"

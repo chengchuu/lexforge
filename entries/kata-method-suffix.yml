@@ -1,0 +1,18 @@
+id: "kata-method-suffix"
+language: "ja"
+word: "～方"
+pronunciation: "かた"
+part_of_speech: "suffix"
+meaning: "接在动词连用形后，表示做某事的方法。"
+example: "この漢字の読み方を教えてください。"
+notes: |-
+  常见组合有 読み方（读法）、書き方（写法）和 作り方（做法）。此处的 方 读 かた。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] 小学馆《数字大辞泉》「方」 | https://kotobank.jp/word/%E6%96%B9-442815
+learning_priority: 1
+tags:
+  - suffix
+  - grammar

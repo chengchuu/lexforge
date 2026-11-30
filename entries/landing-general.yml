@@ -24,6 +24,8 @@ related_entries:
 learning_priority: 1
 audio: landing-general.mp3
 image: landing-general.png
+prerequisites:
+  - land-motion
 tags:
   - "game"
   - "zelda-totk"

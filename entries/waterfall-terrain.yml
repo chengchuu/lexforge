@@ -25,6 +25,9 @@ word_formation: "water (水) + fall (落下)，表示从高处跌落的水流，
 learning_priority: 1
 audio: waterfall-terrain.mp3
 image: waterfall-terrain.jpg
+prerequisites:
+  - water-general
+  - fall-general
 tags:
   - "game"
   - "zelda-totk"

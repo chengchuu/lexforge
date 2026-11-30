@@ -1,8 +1,8 @@
 # LexForge 构词与先修学习后续计划
 
-状态为待审批。基线是 [首批构词计划](WORD_FORMATION_LEARNING_PLAN.md) 实施后的工作树，共 1,946 条词条。英语 1,702 条，日语 244 条。本文保存第二批可直接审阅的草案，也记录余下项目的复核顺序。首批实施记录保留原样。
+C01～C22、P01～P48 和 T04 已获批并实施。基线是 [首批构词计划](WORD_FORMATION_LEARNING_PLAN.md) 实施后的工作树，共 1,946 条词条。英语 1,702 条，日语 244 条。本文保存第二批可直接审阅的草案，也记录余下项目的复核顺序。首批实施记录保留原样。
 
-本批拟新增 22 张成分卡，为 48 条现有词追加 55 条先修，并另有 1 条现有卡待补主题标签。T01～T03 的 6 个标签已随审查修正实施。已有构词、读音、例句、关联和优先级继续保留。所有拟新增成分均设 `learning_priority: 1`。本批不安排音频。待审条目以 C、P、T 审阅编号为准。
+本批新增 22 张成分卡，为 48 条现有词追加 55 条先修，并给 `fear-general` 补充 `zelda-totk` 标签。T01～T03 的 6 个标签已随审查修正实施。已有构词、读音、例句、关联和优先级继续保留。所有拟新增成分均设 `learning_priority: 1`。本批不安排音频。表格保留已获批的 C、P、T 审阅编号。
 
 ## 筛查范围与后续安排
 
@@ -39,7 +39,7 @@ Word 保留词缀附着记号。Meaning 给出核心用法，Notes 列常见组�
 | C07  | maintain-general     | en   | maintain | verb           | 维护，使某物持续运作或维持良好状态。               | maintainable 描述代码、设备或系统能否方便地维护。                                                                                                  | We maintain the software as it evolves.                                | 省略          | `verb`、`general`                  | [Collins《maintain》](https://www.collinsdictionary.com/dictionary/english/maintain)                                                                                   |
 | C08  | verify-general       | en   | verify   | verb           | 核实，确认信息是否真实或结果是否正确。             | verification 是核实的动作或过程。                                                                                                                  | Verify the address before you send the package.                        | 省略          | `verb`、`general`                  | [Collins《verify》](https://www.collinsdictionary.com/dictionary/english/verify)                                                                                       |
 | C09  | validate-general     | en   | validate | verb           | 确认是否有效，或检验是否符合规定的条件。           | validation 是确认有效性或检验条件的过程。                                                                                                          | Validate the input before saving it.                                   | 省略          | `verb`、`general`                  | [Collins《validate》](https://www.collinsdictionary.com/dictionary/english/validate)                                                                                   |
-| C10  | courage-general      | en   | courage  | noun           | 勇气，面对困难或危险时仍能行动的力量。             | courageous 描述表现出勇气的人或行为。                                                                                                              | It took courage to speak up.                                           | /ˈkɜːrɪdʒ/    | `noun`、`general`、`zelda-totk`    | [Collins《courage》](https://www.collinsdictionary.com/dictionary/english/courage)                                                                                     |
+| C10  | courage-general      | en   | courage  | noun           | 勇气，面对困难或危险时仍能行动的力量。             | courageous 描述表现出勇气的人或行为。                                                                                                              | It took courage to speak up.                                           | /ˈkɜrɪdʒ/     | `noun`、`general`、`zelda-totk`    | [Collins《courage》](https://www.collinsdictionary.com/dictionary/english/courage)                                                                                     |
 | C11  | power-capacity       | en   | power    | noun           | 力量，或产生某种作用的能力。                       | powerful 表示强大的。attack power 在游戏里指攻击力。                                                                                               | The small motor has enough power to move the cart.                     | /ˈpaʊ̯.ɚ/      | `noun`、`general`、`zelda-totk`    | [Wiktionary《power》英语 General American 读音](https://en.wiktionary.org/wiki/power) · [Collins《power》](https://www.collinsdictionary.com/dictionary/english/power) |
 | C12  | region-general       | en   | region   | noun           | 地区，按地理或其他特征划分的范围。                 | regional 表示与某个或某些地区有关。                                                                                                                | This region is known for its mountain trails.                          | /ˈridʒən/     | `noun`、`general`、`zelda-totk`    | [Collins《region》](https://www.collinsdictionary.com/dictionary/english/region)                                                                                       |
 | C13  | bottom-general       | en   | bottom   | noun           | 底部，物体或空间的最低处。                         | bottomless 可表示无底或深得看不见底。                                                                                                              | A few stones lay at the bottom of the stream.                          | /ˈbɑtəm/      | `noun`、`general`、`zelda-totk`    | [Collins《bottom》](https://www.collinsdictionary.com/dictionary/english/bottom)                                                                                       |
@@ -115,7 +115,7 @@ Word 保留词缀附着记号。Meaning 给出核心用法，Notes 列常见组�
 
 ## 主题标签草案
 
-首批留下的筛选缺口已由 T01～T03 补齐。下表保留这三项的实施记录和修正前投影。第二批仅待审 T04，随 fearless 的先修一并处理。复用同一基础 ID，避免按主题复制卡片。
+首批留下的筛选缺口已由 T01～T03 补齐。下表保留这三项的实施记录和修正前投影。T04 已随 fearless 的先修一并实施。复用同一基础 ID，避免按主题复制卡片。
 
 
 | 编号 | 稳定 ID                                                   | 拟追加标签                            | 用途                                               |
@@ -167,3 +167,10 @@ Word 保留词缀附着记号。Meaning 给出核心用法，Notes 列常见组�
 2. 保留现有 Notes、构词、学习优先级、关联、媒体和未指定标签。按计划追加先修、标签和成分卡。普通词、词缀和专用词义保持独立稳定 ID。
 3. 运行 `go test ./...`、`go vet ./...`、`go run scripts/validate/main.go`、`go run scripts/build/main.go` 和 `git diff --check`。单独检查新文件。重复构建并比较字节。
 4. 验证全库和主题筛选中的直接、间接先修，以及全部获批顺序。比较 YAML 及导出字段、确认只出现获批变化和派生顺序调整。Anki 依照 [学习顺序指南](LEARNING_ORDER.md#apply-the-order-in-anki) 应用新卡顺序，实机验证另行记录。
+
+## 第二批实施结果
+
+- 新增 22 个 YAML 文件。另更新 49 个现有词条，其中 48 个追加先修，1 个追加主题标签。T01～T03 已存在并保留。验证器新增的三个同形提示分别对应 `un-`、`mine` 和 `draft` 的不同义项。
+- Go 测试、`go vet`、词库验证和 `git diff --check` 均通过。另行检查了新 YAML 的格式。两次正式构建与临时构建的 TSV 字节一致。导出包含 1,968 条记录、19 列。比较实施前后的导出，已有词条的变化限于 `fear-general` 的主题标签和 1,927 项 `StudyOrder`。
+- 55 条新增先修均早于对应整词。用实际 TSV 核对了 `zelda-totk`、`codex-cli`、`agent-harness`、`react`、`finance`、`html`、`git` 和 `unicode`。八个筛选标签均覆盖直接与间接先修，且实际顺序正确。
+- 2,559 个已有媒体文件的哈希保持一致。本批未生成音频，未验证真实 Anki 导入、重排和播放。余下 64 个 ID 仍在复核队列。

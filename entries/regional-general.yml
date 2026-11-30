@@ -23,6 +23,8 @@ word_formation: "region (地区) + -al (与……有关的)，表示地区性的
 learning_priority: 2
 audio: regional-general.mp3
 image: regional-general.jpg
+prerequisites:
+  - region-general
 tags:
   - "game"
   - "zelda-totk"

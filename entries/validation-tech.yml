@@ -17,6 +17,8 @@ related_entries:
   - verification-tech
 audio: validation-tech.mp3
 learning_priority: 1
+prerequisites:
+  - validate-general
 tags:
   - tech
   - testing

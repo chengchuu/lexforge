@@ -16,6 +16,8 @@ notes: |-
 word_formation: "pre- + existing。pre- 表示在前；pre-existing 指在当前事件或改动之前就已经存在的。"
 audio: pre-existing-tech.mp3
 learning_priority: 1
+prerequisites:
+  - prefix-pre-before
 tags:
   - tech
   - programming

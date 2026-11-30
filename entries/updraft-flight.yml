@@ -30,6 +30,8 @@ word_formation: "up（向上）+ draft（气流）。这里的 draft 取气流�
 learning_priority: 2
 audio: updraft-flight.mp3
 image: updraft-flight.jpg
+prerequisites:
+  - draft-airflow
 tags:
   - noun
   - game

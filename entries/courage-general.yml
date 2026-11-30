@@ -1,0 +1,19 @@
+id: "courage-general"
+language: "en"
+word: "courage"
+pronunciation: "/ˈkɜrɪdʒ/"
+part_of_speech: "noun"
+meaning: "勇气，面对困难或危险时仍能行动的力量。"
+example: "It took courage to speak up."
+notes: |-
+  courageous 描述表现出勇气的人或行为。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《courage》 | https://www.collinsdictionary.com/dictionary/english/courage | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - noun
+  - general
+  - zelda-totk

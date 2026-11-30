@@ -16,6 +16,8 @@ notes: |-
 word_formation: "multi- + byte。multi- 表示多个；multibyte 指由多个字节表示或处理，字节数不等于字符数。"
 audio: multibyte-tech.mp3
 learning_priority: 3
+prerequisites:
+  - prefix-multi-many
 tags:
   - tech
   - unicode

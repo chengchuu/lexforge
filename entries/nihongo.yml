@@ -16,5 +16,8 @@ related_entries:
   - nihonjin
 audio: nihongo.mp3
 learning_priority: 1
+prerequisites:
+  - nihon
+  - go-language-suffix
 tags:
   - noun

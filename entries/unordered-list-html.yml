@@ -20,6 +20,7 @@ related_entries:
 learning_priority: 1
 prerequisites:
   - element-html
+  - prefix-un-negative
 audio: unordered-list-html.mp3
 tags:
   - tech

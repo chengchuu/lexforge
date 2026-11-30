@@ -1,0 +1,19 @@
+id: "decay-general"
+language: "en"
+word: "decay"
+pronunciation: "/dɪˈkeɪ/"
+part_of_speech: "verb"
+meaning: "逐渐腐烂、衰损或失去原有状态。"
+example: "Wood can decay in damp conditions."
+notes: |-
+  decayed 可描述已经腐朽或衰损的事物。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《decay》 | https://www.collinsdictionary.com/dictionary/english/decay | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - verb
+  - general
+  - zelda-totk

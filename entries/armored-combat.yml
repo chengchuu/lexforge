@@ -25,6 +25,8 @@ word_formation: "armor (护甲) + -ed (具有……的)，表示覆盖护甲的�
 learning_priority: 2
 audio: armored-combat.mp3
 image: armored-combat.jpg
+prerequisites:
+  - armor-equipment
 tags:
   - "game"
   - "zelda-totk"

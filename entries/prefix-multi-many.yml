@@ -1,0 +1,17 @@
+id: "prefix-multi-many"
+language: "en"
+word: "multi-"
+part_of_speech: "combining form"
+meaning: "构词成分，表示多个或涉及多个。"
+example: "Some characters require a multibyte encoding."
+notes: |-
+  multiline（多行的）、multibyte（多字节的）、multilingual（多语言的）。这些词用它提示数量。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《multi-》 | https://www.collinsdictionary.com/dictionary/english/multi
+learning_priority: 1
+tags:
+  - general
+  - unicode

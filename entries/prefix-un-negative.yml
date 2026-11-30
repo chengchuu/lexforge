@@ -1,0 +1,19 @@
+id: "prefix-un-negative"
+language: "en"
+word: "un-"
+part_of_speech: "prefix"
+meaning: "否定前缀，表示不具备某种性质或尚未处于某种状态。"
+example: "The new file is still untracked."
+notes: |-
+  untracked（未被跟踪的）、unstaged（未暂存的）、uninitialized（未初始化的）、unordered（无序的）。unlock 中的解除义已有另一张 un- 卡。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] Collins《un-》 | https://www.collinsdictionary.com/dictionary/english/un
+learning_priority: 1
+tags:
+  - prefix
+  - general
+  - git
+  - html

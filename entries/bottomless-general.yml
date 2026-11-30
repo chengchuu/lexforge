@@ -21,6 +21,9 @@ word_formation: "bottom（底部）+ -less（没有……的）。用来形容�
 learning_priority: 2
 audio: bottomless-general.mp3
 image: bottomless-general.png
+prerequisites:
+  - bottom-general
+  - suffix-less-without
 tags:
   - adjective
   - game

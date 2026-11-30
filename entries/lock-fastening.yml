@@ -1,0 +1,19 @@
+id: "lock-fastening"
+language: "en"
+word: "lock"
+pronunciation: "/lɑk/"
+part_of_speech: "verb"
+meaning: "锁住，用锁或锁定装置固定。"
+example: "Lock the door before you leave."
+notes: |-
+  unlock 表示打开锁或解除锁定。lockfile 中的 lock 可提供固定版本的词义线索，具体作用看 lockfile。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins《lock》 | https://www.collinsdictionary.com/dictionary/english/lock | accent: US; accessed 2026-11-30.
+learning_priority: 1
+tags:
+  - verb
+  - general
+  - zelda-totk

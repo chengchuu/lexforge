@@ -1,0 +1,18 @@
+id: "go-language-suffix"
+language: "ja"
+word: "～語"
+pronunciation: "ご"
+part_of_speech: "suffix"
+meaning: "接在国名、地区名或相关简称后，表示某种语言。"
+example: "日本語を勉強しています。"
+notes: |-
+  日本語（にほんご）、英語（えいご）、中国語（ちゅうごくご）都用 語 指明语言。本卡集中练习这种组合。
+
+  Dictionary source: [1]
+
+  --- References ---
+  [1] 小学馆《数字大辞泉》「語」 | https://kotobank.jp/word/%E8%AA%9E-3236
+learning_priority: 1
+tags:
+  - suffix
+  - grammar

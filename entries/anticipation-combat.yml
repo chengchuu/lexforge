@@ -16,6 +16,8 @@ related_entries:
   - reaction-general
 learning_priority: 2
 audio: anticipation-combat.mp3
+prerequisites:
+  - anticipate-general
 tags:
   - game
   - zelda-totk

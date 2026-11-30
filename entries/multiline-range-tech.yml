@@ -10,6 +10,8 @@ notes: "Source: react/react-37898.md."
 word_formation: "multi-（多）+ line（行）构成 multiline，再加 range（范围）。指跨越不止一行的范围。"
 audio: multiline-range-tech.mp3
 learning_priority: 3
+prerequisites:
+  - prefix-multi-many
 tags:
   - tech
   - unicode
