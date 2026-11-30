@@ -3,6 +3,7 @@ language: "en"
 word: "Hearty Truffle"
 part_of_speech: "noun"
 meaning: "生命松露；《王国之泪》中的材料名称。"
+example: "Save a Hearty Truffle for a meal that restores health and adds extra hearts."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hearty Truffle.

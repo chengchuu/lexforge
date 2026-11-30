@@ -3,6 +3,7 @@ language: "en"
 word: "Homing Cart"
 part_of_speech: "noun"
 meaning: "追踪平台车；《王国之泪》中的左纳乌装置。"
+example: "Once it is running, the Homing Cart heads toward nearby enemies."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Homing Cart.

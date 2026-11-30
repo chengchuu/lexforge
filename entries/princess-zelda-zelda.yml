@@ -3,6 +3,7 @@ language: "en"
 word: "Princess Zelda"
 part_of_speech: "noun"
 meaning: "塞尔达公主；海拉鲁的公主。"
+example: "Link sets out to find Princess Zelda."
 notes: |-
   来源组合或标题: Find Princess Zelda。
 

@@ -3,6 +3,7 @@ language: "en"
 word: "critical hit"
 part_of_speech: "phrase"
 meaning: "暴击"
+example: "The first arrow scored a critical hit."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: critical hit.

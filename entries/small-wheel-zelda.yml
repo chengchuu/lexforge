@@ -3,6 +3,7 @@ language: "en"
 word: "Small Wheel"
 part_of_speech: "noun"
 meaning: "小轮胎；《王国之泪》中的左纳乌装置。"
+example: "Use Small Wheels for a cart on a smooth road."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Small Wheel.

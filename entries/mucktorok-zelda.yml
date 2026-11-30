@@ -3,6 +3,7 @@ language: "en"
 word: "Mucktorok"
 part_of_speech: "noun"
 meaning: "八爪怪章；《王国之泪》中的怪物或首领名称。"
+example: "Wash away the sludge to expose Mucktorok."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Mucktorok.

@@ -4,7 +4,7 @@ word: "merge"
 pronunciation: "/mɜrdʒ/"
 part_of_speech: "verb"
 meaning: "合并；把不同开发历史的改动整合到一起。"
-example: "Merge the branch after review."
+example: "Merge the branch after the regression tests pass."
 notes: |-
   合并不等于提交审查；原文 merged 为过去式或状态用法。
 

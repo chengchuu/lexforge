@@ -3,6 +3,7 @@ language: "en"
 word: "Yona"
 part_of_speech: "noun"
 meaning: "优娜；卓拉族人，希多的伴侣。"
+example: "Yona asks Link to bring her an Ancient Arowana."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Yona.

@@ -3,7 +3,7 @@ language: en
 word: "fallback UI"
 part_of_speech: noun phrase
 meaning: "后备界面，内容暂不可用时显示的替代内容"
-example: "The fallback UI shows a loading indicator while the content is pending."
+example: "Show a fallback UI while the search results component is still loading."
 code_example: |-
   import { useState } from 'react';
 

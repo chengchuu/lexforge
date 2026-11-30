@@ -3,6 +3,7 @@ language: "en"
 word: "Captain Construct"
 part_of_speech: "noun"
 meaning: "队长魔像；《王国之泪》中的怪物或首领名称。"
+example: "Watch the Captain Construct fuse a material to its weapon."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Captain Construct.

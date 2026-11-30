@@ -3,6 +3,7 @@ language: "en"
 word: "Magic Rod"
 part_of_speech: "noun"
 meaning: "魔法杖；《王国之泪》中的装备名称。"
+example: "Fuse a gem to the Magic Rod for an elemental effect."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: magic rod.

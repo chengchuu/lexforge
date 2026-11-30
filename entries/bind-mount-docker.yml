@@ -3,7 +3,7 @@ language: en
 word: "bind mount"
 part_of_speech: noun
 meaning: "绑定挂载；把宿主机中的具体文件或目录接入容器。"
-example: "A bind mount lets the container read files from the host."
+example: "Use a bind mount to share a directory from the host with the container."
 code_example: |-
   (
     work=$(mktemp -d) || exit

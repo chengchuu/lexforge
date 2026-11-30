@@ -3,6 +3,7 @@ language: "en"
 word: "New Serenne Stable"
 part_of_speech: "noun"
 meaning: "新玛丽塔驿站；从海拉鲁平原向西北旅行时可经过的驿站"
+example: "Look for Impa in the field near New Serenne Stable."
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.13.
 

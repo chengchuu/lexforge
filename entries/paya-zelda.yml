@@ -3,6 +3,7 @@ language: "en"
 word: "Paya"
 part_of_speech: "noun"
 meaning: "帕雅；卡卡利科村的领导者。"
+example: "Show Paya the photo of the stone slab in Kakariko Village."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Paya.

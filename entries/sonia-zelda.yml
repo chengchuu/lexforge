@@ -3,6 +3,7 @@ language: "en"
 word: "Sonia"
 part_of_speech: "noun"
 meaning: "索尼娅；古代海拉鲁的王后。"
+example: "Sonia was the first queen of Hyrule."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Sonia.

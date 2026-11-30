@@ -3,6 +3,7 @@ language: "en"
 word: "Evermean"
 part_of_speech: "noun"
 meaning: "巨霸柏古；《王国之泪》中的怪物或首领名称。"
+example: "The Evermean looked like an ordinary tree."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Evermean.

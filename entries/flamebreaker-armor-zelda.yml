@@ -3,6 +3,7 @@ language: "en"
 word: "Flamebreaker Armor"
 part_of_speech: "noun"
 meaning: "耐火石铠；《王国之泪》中的防具名称。"
+example: "Equip Flamebreaker Armor before entering a cave with scorching air."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Flamebreaker Armor.

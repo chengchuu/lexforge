@@ -3,6 +3,7 @@ language: "en"
 word: "Lynel"
 part_of_speech: "noun"
 meaning: "莱尼尔；《王国之泪》中的怪物或首领名称。"
+example: "Give yourself room to dodge when you face a Lynel."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Lynel.

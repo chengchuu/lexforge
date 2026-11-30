@@ -3,6 +3,7 @@ language: "en"
 word: "Horriblin"
 part_of_speech: "noun"
 meaning: "霍拉布林；《王国之泪》中的怪物或首领名称。"
+example: "Look at the cave ceiling if you hear a Horriblin nearby."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Horriblin.

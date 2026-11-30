@@ -3,6 +3,7 @@ language: "en"
 word: "Rauru"
 part_of_speech: "noun"
 meaning: "劳鲁；古代海拉鲁的国王，左纳乌族人。"
+example: "Rauru was the first king of Hyrule."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Rauru.

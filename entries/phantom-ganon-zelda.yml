@@ -3,6 +3,7 @@ language: "en"
 word: "Phantom Ganon"
 part_of_speech: "noun"
 meaning: "幻影加侬；本作中加侬多夫的幻影敌人。"
+example: "Phantom Ganon appears after you defeat the hands beneath the Great Deku Tree."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Phantom Ganon.

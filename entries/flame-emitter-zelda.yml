@@ -3,6 +3,7 @@ language: "en"
 word: "Flame Emitter"
 part_of_speech: "noun"
 meaning: "火龙头；《王国之泪》中的左纳乌装置。"
+example: "Turn on the Flame Emitter to see which way the flame goes."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Flame Emitter.

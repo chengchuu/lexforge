@@ -3,6 +3,7 @@ language: "en"
 word: "Hyrule Castle"
 part_of_speech: "noun"
 meaning: "海拉鲁城堡；《王国之泪》中的地点或设施。"
+example: "Follow the quest marker toward Hyrule Castle."
 notes: |-
   来源组合或标题: Crisis at Hyrule Castle。
 

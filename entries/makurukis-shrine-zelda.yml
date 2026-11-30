@@ -3,6 +3,7 @@ language: "en"
 word: "Makurukis Shrine"
 part_of_speech: "noun"
 meaning: "《王国之泪》中的神庙；挑战主题为 Combat Training: Archery"
+example: "Practice archery in Makurukis Shrine."
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.15.
 

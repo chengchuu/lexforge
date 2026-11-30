@@ -3,6 +3,7 @@ language: "en"
 word: "sky island"
 part_of_speech: "noun"
 meaning: "空岛；悬浮在空中的岛屿。"
+example: "We glided from one sky island to another."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Sky Island.

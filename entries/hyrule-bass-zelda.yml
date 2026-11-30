@@ -3,6 +3,7 @@ language: "en"
 word: "Hyrule Bass"
 part_of_speech: "noun"
 meaning: "海拉鲁鲈鱼；《王国之泪》中的材料名称。"
+example: "Cook a Hyrule Bass on its own to make a fish skewer."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hyrule Bass.

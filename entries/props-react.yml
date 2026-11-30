@@ -3,7 +3,7 @@ language: en
 word: "props"
 part_of_speech: noun
 meaning: "组件属性，父组件传给子组件的输入"
-example: "Pass the label through props."
+example: "Pass the selected item to the child component through props."
 code_example: |-
   function Departure({ city, platform }) {
     return <p>{city} · Platform {platform}</p>;

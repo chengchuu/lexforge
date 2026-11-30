@@ -3,6 +3,7 @@ language: "en"
 word: "Miner's Mask"
 part_of_speech: "noun"
 meaning: "采矿面罩；《王国之泪》中的防具名称。"
+example: "Wear the Miner's Mask for a little light in the Depths."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Miner's Mask.

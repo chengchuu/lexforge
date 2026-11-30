@@ -3,6 +3,7 @@ language: "en"
 word: "Big Wheel"
 part_of_speech: "noun"
 meaning: "大轮胎；《王国之泪》中的左纳乌装置。"
+example: "Use Big Wheels on a cart that needs to cross rough ground."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Big Wheel.

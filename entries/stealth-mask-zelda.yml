@@ -3,6 +3,7 @@ language: "en"
 word: "Stealth Mask"
 part_of_speech: "noun"
 meaning: "潜行面罩；《王国之泪》中的防具名称。"
+example: "Put on the Stealth Mask before you sneak past the enemy."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Stealth Mask.

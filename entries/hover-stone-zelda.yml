@@ -3,6 +3,7 @@ language: "en"
 word: "Hover Stone"
 part_of_speech: "noun"
 meaning: "浮游石；《王国之泪》中的左纳乌装置。"
+example: "A Hover Stone can stay suspended in the air."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hover Stone.

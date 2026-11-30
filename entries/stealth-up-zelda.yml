@@ -3,6 +3,7 @@ language: "en"
 word: "Stealth Up"
 part_of_speech: "noun"
 meaning: "安静性提升；《王国之泪》中的能力效果名称。"
+example: "Eat a meal with Stealth Up to move more quietly."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Stealth Up.

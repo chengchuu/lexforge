@@ -3,6 +3,7 @@ language: "en"
 word: "Gloom Recovery"
 part_of_speech: "noun"
 meaning: "瘴气伤害回复；《王国之泪》中的能力效果名称。"
+example: "Use a meal with Gloom Recovery after gloom damages your hearts."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gloom Recovery.

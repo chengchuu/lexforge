@@ -3,7 +3,7 @@ language: "en"
 word: "tool result"
 part_of_speech: "noun phrase"
 meaning: "工具结果；工具执行后返回给调用方的内容或错误信息。"
-example: "The tool result contains an error message."
+example: "The tool result shows that the regression test failed."
 notes: |-
   区分请求执行的 tool call 与执行后返回的 tool result。结果可以包含文本或其他结构化内容；收到结果不等于操作成功。
   Reference: [1]

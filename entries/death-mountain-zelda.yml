@@ -3,6 +3,7 @@ language: "en"
 word: "Death Mountain"
 part_of_speech: "noun"
 meaning: "死亡之山；《王国之泪》中的地点或设施。"
+example: "Check your armor before entering the hot caves near Death Mountain."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Death Mountain.

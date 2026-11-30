@@ -3,6 +3,7 @@ language: "en"
 word: "Special Controls"
 part_of_speech: "noun"
 meaning: "特殊动作；《王国之泪》中的界面类别或功能名称。"
+example: "Check Special Controls in the System menu if you forget a move."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Special Controls.

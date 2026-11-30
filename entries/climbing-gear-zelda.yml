@@ -3,6 +3,7 @@ language: "en"
 word: "Climbing Gear"
 part_of_speech: "noun"
 meaning: "攀登护手；《王国之泪》中的防具名称。"
+example: "Put on your Climbing Gear before climbing the cliff."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Climbing Gear.

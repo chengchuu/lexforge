@@ -3,6 +3,7 @@ language: "en"
 word: "Rito"
 part_of_speech: "noun"
 meaning: "利特族；《王国之泪》中的族群或组织。"
+example: "Tulin is one of the Rito."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Rito.

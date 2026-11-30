@@ -3,6 +3,7 @@ language: "en"
 word: "Side Quests"
 part_of_speech: "noun"
 meaning: "迷你挑战；《王国之泪》中的界面类别或功能名称。"
+example: "Check Side Quests in the Adventure Log before leaving the village."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Side Quests.

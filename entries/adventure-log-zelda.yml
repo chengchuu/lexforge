@@ -3,6 +3,7 @@ language: "en"
 word: "Adventure Log"
 part_of_speech: "noun"
 meaning: "冒险笔记；《王国之泪》中的界面类别或功能名称。"
+example: "Open the Adventure Log and select a quest."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Adventure Log.

@@ -3,6 +3,7 @@ language: "en"
 word: "Great Abandoned Central Mine"
 part_of_speech: "noun"
 meaning: "中央大废矿；《王国之泪》中的地点或设施。"
+example: "Look for a Construct at the Great Abandoned Central Mine."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Great Abandoned Central Mine.

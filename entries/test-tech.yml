@@ -4,7 +4,7 @@ word: "test"
 pronunciation: "/tɛst/"
 part_of_speech: noun
 meaning: "测试；用规定的检查评估软件行为或属性。"
-example: "Run the test before changing the implementation."
+example: "Run the regression tests before you commit the patch."
 code_example: |-
   package example
 

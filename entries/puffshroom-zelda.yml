@@ -3,6 +3,7 @@ language: "en"
 word: "Puffshroom"
 part_of_speech: "noun"
 meaning: "烟雾蘑菇；《王国之泪》中的材料名称。"
+example: "Throw a Puffshroom to hide in a cloud of spores."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Puffshroom.

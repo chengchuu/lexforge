@@ -5,7 +5,7 @@ pronunciation: "/ˈriˌkæp/"
 part_of_speech: "noun; verb"
 meaning: "回顾；对前文要点的简要概述，或概述这些要点。"
 context: "在 Codex CLI 中回顾对话要点。"
-example: "Recap the decisions before starting the next task."
+example: "Recap the review feedback before you revise the patch."
 notes: |-
   /recap 生成当前对话摘要，适合重新进入一段对话时使用。与 /compact 的用途不同，/recap 不用于压缩当前上下文。这里采用概述义，不采用翻新轮胎义。
   学习语境: Codex CLI 0.169.0。

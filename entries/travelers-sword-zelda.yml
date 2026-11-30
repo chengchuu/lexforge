@@ -3,6 +3,7 @@ language: "en"
 word: "Traveler's Sword"
 part_of_speech: "noun"
 meaning: "旅人之剑；《王国之泪》中的装备名称。"
+example: "Fuse a material to the Traveler's Sword to give it a new effect."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Traveler's Sword.

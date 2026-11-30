@@ -3,6 +3,7 @@ language: "en"
 word: "Lookout Landing"
 part_of_speech: "noun"
 meaning: "监视堡垒；《王国之泪》中的地点或设施。"
+example: "Return to Lookout Landing to speak with Purah."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Lookout Landing.

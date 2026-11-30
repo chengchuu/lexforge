@@ -3,6 +3,7 @@ language: "en"
 word: "Autobuild"
 part_of_speech: "noun"
 meaning: "蓝图；复现已记录组合设计的能力。"
+example: "Use Autobuild to rebuild the cart."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Autobuild.

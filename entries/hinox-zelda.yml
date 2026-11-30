@@ -3,6 +3,7 @@ language: "en"
 word: "Hinox"
 part_of_speech: "noun"
 meaning: "西诺克斯；《王国之泪》中的怪物或首领名称。"
+example: "We spotted a sleeping Hinox with weapons hanging from its neck."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hinox.

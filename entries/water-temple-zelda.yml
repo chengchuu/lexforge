@@ -3,6 +3,7 @@ language: "en"
 word: "Water Temple"
 part_of_speech: "noun"
 meaning: "水之神殿；《王国之泪》中的地点或设施。"
+example: "Use Sidon's water to wash away sludge in the Water Temple."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Water Temple.

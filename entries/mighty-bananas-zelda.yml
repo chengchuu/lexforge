@@ -3,6 +3,7 @@ language: "en"
 word: "Mighty Bananas"
 part_of_speech: "noun"
 meaning: "大剑香蕉；《王国之泪》中的材料名称。"
+example: "Cook Mighty Bananas for a meal that boosts attack power."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Mighty Bananas.

@@ -3,6 +3,7 @@ language: "en"
 word: "Lightroot"
 part_of_speech: "noun"
 meaning: "破魔之根；地底可激活并照亮周围的特殊根状地点。"
+example: "Activate the Lightroot to light up the area."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Lightroot.

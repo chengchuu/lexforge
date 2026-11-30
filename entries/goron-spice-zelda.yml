@@ -3,6 +3,7 @@ language: "en"
 word: "Goron Spice"
 part_of_speech: "noun"
 meaning: "鼓隆的调味粉；《王国之泪》中的材料名称。"
+example: "Cook rice with Goron Spice to make curry."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Goron Spice.

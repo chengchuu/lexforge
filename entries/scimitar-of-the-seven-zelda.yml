@@ -3,6 +3,7 @@ language: "en"
 word: "Scimitar of the Seven"
 part_of_speech: "noun"
 meaning: "七宝匕首；《王国之泪》中的装备名称。"
+example: "Talk to Isha in Gerudo Town about making the Scimitar of the Seven."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Scimitar of the Seven.

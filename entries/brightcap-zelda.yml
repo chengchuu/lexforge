@@ -3,6 +3,7 @@ language: "en"
 word: "Brightcap"
 part_of_speech: "noun"
 meaning: "光亮蘑菇；《王国之泪》中的材料名称。"
+example: "Cook a Brightcap with rice to make a meal that helps you glow."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Brightcap.

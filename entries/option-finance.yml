@@ -4,7 +4,7 @@ word: "option"
 pronunciation: "/ˈɑpʃən/"
 part_of_speech: "noun"
 meaning: "期权；给予买方按合约条件买入或卖出标的权利的合约。"
-example: "The option has a specified strike price."
+example: "The option chain lists options with different strike prices."
 notes: |-
   此处不是程序选项或偏好设置。Single Option 留作组合用例，不另建一张卡。
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S1、S5；原标签: Options；Single Option。

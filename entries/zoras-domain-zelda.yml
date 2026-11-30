@@ -3,6 +3,7 @@ language: "en"
 word: "Zora's Domain"
 part_of_speech: "noun"
 meaning: "卓拉领地；《王国之泪》中的地点或设施。"
+example: "Look for Yona in Zora's Domain if you want to restore the Zora Armor."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Zora's Domain.

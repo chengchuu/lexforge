@@ -3,6 +3,7 @@ language: "en"
 word: "Light of Blessing"
 part_of_speech: "noun"
 meaning: "祝福之光；通过神庙挑战后获得的重要物品。"
+example: "You receive a Light of Blessing after completing a shrine."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Light of Blessing.

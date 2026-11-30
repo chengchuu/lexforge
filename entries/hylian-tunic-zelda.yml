@@ -3,6 +3,7 @@ language: "en"
 word: "Hylian Tunic"
 part_of_speech: "noun"
 meaning: "海利亚服；《王国之泪》中的防具名称。"
+example: "Equip the Hylian Tunic and the Hylian Hood before you set out."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge-background.md. Source form: Hylian Tunic.

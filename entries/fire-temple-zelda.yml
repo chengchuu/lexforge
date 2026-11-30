@@ -3,6 +3,7 @@ language: "en"
 word: "Fire Temple"
 part_of_speech: "noun"
 meaning: "火之神殿；《王国之泪》中的地点或设施。"
+example: "Check which floor you need to reach before taking a mine cart through the Fire Temple."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Fire Temple.

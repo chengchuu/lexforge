@@ -3,6 +3,7 @@ language: "en"
 word: "Queen Gibdo"
 part_of_speech: "noun"
 meaning: "吉波得女王；《王国之泪》中的怪物或首领名称。"
+example: "Use Riju's lightning to weaken Queen Gibdo."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Queen Gibdo.

@@ -3,6 +3,7 @@ language: "en"
 word: "Hudson"
 part_of_speech: "noun"
 meaning: "松达；从事建造事业的人物。"
+example: "Talk to Hudson in Tarrey Town about the balloon."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hudson.

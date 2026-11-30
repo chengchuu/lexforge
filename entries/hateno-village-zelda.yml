@@ -3,6 +3,7 @@ language: "en"
 word: "Hateno Village"
 part_of_speech: "noun"
 meaning: "哈特诺村；《王国之泪》中的地点或设施。"
+example: "Follow the road out of Hateno Village to the research lab."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hateno Village.

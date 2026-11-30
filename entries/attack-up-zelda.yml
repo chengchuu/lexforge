@@ -3,6 +3,7 @@ language: "en"
 word: "Attack Up"
 part_of_speech: "noun"
 meaning: "攻击力提升；《王国之泪》中的能力效果名称。"
+example: "Eat a meal with Attack Up before the fight."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Attack Up.

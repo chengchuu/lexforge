@@ -3,6 +3,7 @@ language: "en"
 word: "Potential Princess Sightings!"
 part_of_speech: "noun"
 meaning: "塞尔达公主的疑似目击传闻；在各驿站寻找线索的支线冒险"
+example: "Talk to Traysi at the Lucky Clover Gazette to begin “Potential Princess Sightings!”"
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.16.
 

@@ -3,6 +3,7 @@ language: "en"
 word: "Hylian Hood"
 part_of_speech: "noun"
 meaning: "海利亚兜帽；《王国之泪》中的防具名称。"
+example: "The Hylian Hood is the piece you wear on your head."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hylian Hood.

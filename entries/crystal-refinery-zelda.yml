@@ -3,6 +3,7 @@ language: "en"
 word: "Crystal Refinery"
 part_of_speech: "noun"
 meaning: "电池制造机；《王国之泪》中的地点或设施。"
+example: "Take your Crystallized Charges to a Crystal Refinery."
 notes: |-
   refinery 的普通词义是精炼设施。本作 Crystal Refinery 对应简体中文名电池制造机，不应按字面误当作矿石开采点。
 

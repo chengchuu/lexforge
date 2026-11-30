@@ -3,6 +3,7 @@ language: "en"
 word: "Korok"
 part_of_speech: "noun"
 meaning: "克洛格族；《王国之泪》中的族群或组织。"
+example: "I marked the spot on the map so I could come back and look for the Korok."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Korok.

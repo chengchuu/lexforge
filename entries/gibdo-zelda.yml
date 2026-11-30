@@ -3,6 +3,7 @@ language: "en"
 word: "Gibdo"
 part_of_speech: "noun"
 meaning: "吉波得；《王国之泪》中的怪物或首领名称。"
+example: "The Gibdo turned white when the lightning hit it."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gibdo.

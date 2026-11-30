@@ -3,6 +3,7 @@ language: "en"
 word: "Frox"
 part_of_speech: "noun"
 meaning: "巨霸迦马；《王国之泪》中的怪物或首领名称。"
+example: "Look for ore deposits on the Frox's back."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Frox.

@@ -3,6 +3,7 @@ language: "en"
 word: "Knight's Broadsword"
 part_of_speech: "noun"
 meaning: "骑士之剑；《王国之泪》中的装备名称。"
+example: "The Knight's Broadsword does more damage when you have only one heart left."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Knight's Broadsword.

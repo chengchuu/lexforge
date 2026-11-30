@@ -3,7 +3,7 @@ language: en
 word: "error log"
 part_of_speech: noun
 meaning: "错误日志；按日志级别记录处理请求或运行服务时发生的事件。"
-example: "The error log shows the file path NGINX tried to open."
+example: "Check the error log if the reverse proxy cannot reach the backend server."
 code_example: |-
   location /root/ {
       error_log logs/static-errors.log;

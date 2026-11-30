@@ -3,6 +3,7 @@ language: "en"
 word: "Demon King's Bow"
 part_of_speech: "noun"
 meaning: "魔王之弓；《王国之泪》中的装备名称。"
+example: "The attack power of the Demon King's Bow depends on your maximum number of hearts."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Demon King's Bow.

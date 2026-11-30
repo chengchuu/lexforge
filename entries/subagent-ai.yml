@@ -4,7 +4,7 @@ word: "subagent"
 pronunciation: "/sʌbˈeɪdʒənt/"
 part_of_speech: "noun"
 meaning: "子智能体；受委派处理部分任务并返回结果的智能体。"
-example: "Ask the subagent to review one module."
+example: "Ask a subagent to inspect the fixture while you review the patch."
 notes: |-
   各工具的上下文继承、工具权限和通信机制不同。子智能体不必同时运行，也不自动拥有主智能体的全部权限；本条例句是学习示例，不授权实际委派。
   Reference: [1]

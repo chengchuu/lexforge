@@ -3,6 +3,7 @@ language: "en"
 word: "Hestu"
 part_of_speech: "noun"
 meaning: "伯库林；帮助扩充背包容量的克洛格。"
+example: "Give Hestu a Korok Seed to expand your inventory."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hestu.

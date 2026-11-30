@@ -3,6 +3,7 @@ language: "en"
 word: "Snowquill Tunic"
 part_of_speech: "noun"
 meaning: "利特的羽绒服；《王国之泪》中的防具名称。"
+example: "Wear the Snowquill Tunic for cold resistance."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Snowquill Tunic.

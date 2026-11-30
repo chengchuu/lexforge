@@ -3,6 +3,7 @@ language: "en"
 word: "Hearty Salmon"
 part_of_speech: "noun"
 meaning: "生命鲑鱼；《王国之泪》中的材料名称。"
+example: "Cook the Hearty Salmon to give yourself extra hearts for a while."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hearty Salmon.

@@ -3,6 +3,7 @@ language: "en"
 word: "Soldier's Broadsword"
 part_of_speech: "noun"
 meaning: "士兵之剑；《王国之泪》中的装备名称。"
+example: "The Soldier's Broadsword lets you charge attacks faster."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Soldier's Broadsword.

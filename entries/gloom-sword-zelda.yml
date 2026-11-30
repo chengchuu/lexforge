@@ -3,6 +3,7 @@ language: "en"
 word: "Gloom Sword"
 part_of_speech: "noun"
 meaning: "瘴气之剑；《王国之泪》中的装备名称。"
+example: "Keep an eye on your hearts when you use the Gloom Sword."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gloom Sword.

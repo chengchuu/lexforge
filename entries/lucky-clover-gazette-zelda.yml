@@ -3,6 +3,7 @@ language: "en"
 word: "Lucky Clover Gazette"
 part_of_speech: "noun"
 meaning: "白诘报社；接取塞尔达公主目击调查的地点"
+example: "Visit the Lucky Clover Gazette to ask about the princess sightings."
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.13.
 

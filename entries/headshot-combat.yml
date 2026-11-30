@@ -3,7 +3,7 @@ language: "en"
 word: "headshot"
 part_of_speech: "noun"
 meaning: "头部命中；射击游戏中的爆头"
-example: "Aim carefully if you want a headshot."
+example: "Aim at the target's head to score a headshot."
 notes: |-
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.1.
 

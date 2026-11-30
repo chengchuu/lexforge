@@ -3,6 +3,7 @@ language: "en"
 word: "Forgotten Temple"
 part_of_speech: "noun"
 meaning: "忘却神殿；《王国之泪》中的地点或设施。"
+example: "Check the map on the floor of the Forgotten Temple for clues to other geoglyphs."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Forgotten Temple.

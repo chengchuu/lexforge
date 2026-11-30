@@ -3,6 +3,7 @@ language: "en"
 word: "Fierce Deity Armor"
 part_of_speech: "noun"
 meaning: "鬼神服；《王国之泪》中的防具名称。"
+example: "The Fierce Deity Armor gives you Attack Up while you wear it."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge-background.md. Source form: Fierce Deity Armor.

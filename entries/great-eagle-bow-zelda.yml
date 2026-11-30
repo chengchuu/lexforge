@@ -3,6 +3,7 @@ language: "en"
 word: "Great Eagle Bow"
 part_of_speech: "noun"
 meaning: "大鹫弓；《王国之泪》中的装备名称。"
+example: "The Great Eagle Bow fires several arrows at once."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Great Eagle Bow.

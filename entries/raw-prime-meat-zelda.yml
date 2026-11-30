@@ -3,6 +3,7 @@ language: "en"
 word: "Raw Prime Meat"
 part_of_speech: "noun"
 meaning: "高级兽肉；《王国之泪》中的材料名称。"
+example: "A Prime Spiced Meat Skewer uses Raw Prime Meat and Goron Spice."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Raw Prime Meat.

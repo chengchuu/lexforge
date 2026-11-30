@@ -3,6 +3,7 @@ language: "en"
 word: "Demon King"
 part_of_speech: "noun"
 meaning: "魔王；加侬多夫在本作中的称号。"
+example: "In the memories, Ganondorf becomes the Demon King."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Demon King.

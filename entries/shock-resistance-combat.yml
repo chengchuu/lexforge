@@ -3,6 +3,7 @@ language: "en"
 word: "shock resistance"
 part_of_speech: "phrase"
 meaning: "抗电；抵抗电击影响的能力。"
+example: "This armor offers shock resistance."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Shock Resistance.

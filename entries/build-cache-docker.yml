@@ -3,7 +3,7 @@ language: en
 word: "build cache"
 part_of_speech: noun
 meaning: "构建缓存；复用未失效的镜像构建结果以减少重复工作。"
-example: "The second build reused the cached result of the run step."
+example: "If you change the base image, check which steps still benefit from the build cache."
 code_example: |-
   (
     build_demo() {

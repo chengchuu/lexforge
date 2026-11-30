@@ -3,6 +3,7 @@ language: "en"
 word: "Robbie"
 part_of_speech: "noun"
 meaning: "洛贝利；研究古代技术的研究人员。"
+example: "Meet Robbie in the Depths to unlock the camera on your Purah Pad."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Robbie.

@@ -3,6 +3,7 @@ language: "en"
 word: "Octorok"
 part_of_speech: "noun"
 meaning: "八爪怪；《王国之泪》中的怪物或首领名称。"
+example: "The Octorok surfaced and spat a rock at my shield."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Octorok.

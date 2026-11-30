@@ -3,6 +3,7 @@ language: "en"
 word: "Great Deku Tree"
 part_of_speech: "noun"
 meaning: "德库树长老；克洛格森林中的巨树。"
+example: "Talk to the Great Deku Tree after you clear the chasm beneath him."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Great Deku Tree.

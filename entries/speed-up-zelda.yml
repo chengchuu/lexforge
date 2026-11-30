@@ -3,6 +3,7 @@ language: "en"
 word: "Speed Up"
 part_of_speech: "noun"
 meaning: "移动力提升；《王国之泪》中的能力效果名称。"
+example: "Drink an elixir with Speed Up before a long run."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Speed Up.

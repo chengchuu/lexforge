@@ -3,6 +3,7 @@ language: "en"
 word: "Temple of Time"
 part_of_speech: "noun"
 meaning: "时之神殿；《王国之泪》中的地点或设施。"
+example: "Look for the Temple of Time on Great Sky Island."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Temple of Time.

@@ -3,6 +3,7 @@ language: "en"
 word: "Spicy Pepper"
 part_of_speech: "noun"
 meaning: "暖暖草果；《王国之泪》中的材料名称。"
+example: "Cook a Spicy Pepper for a meal that offers cold resistance."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Spicy Pepper.

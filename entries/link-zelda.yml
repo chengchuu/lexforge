@@ -3,6 +3,7 @@ language: "en"
 word: "Link"
 part_of_speech: "noun"
 meaning: "林克；《王国之泪》的主角。"
+example: "Link wakes up on Great Sky Island."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Link.

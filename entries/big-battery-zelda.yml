@@ -3,6 +3,7 @@ language: "en"
 word: "Big Battery"
 part_of_speech: "noun"
 meaning: "大容量电池；《王国之泪》中的左纳乌装置。"
+example: "Attach a Big Battery to keep the device running longer."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Big Battery.

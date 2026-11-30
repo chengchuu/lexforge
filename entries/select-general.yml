@@ -4,6 +4,7 @@ word: "select"
 pronunciation: "/səˈlɛkt/"
 part_of_speech: "verb"
 meaning: "选择"
+example: "Select the quest you want to track."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: select.

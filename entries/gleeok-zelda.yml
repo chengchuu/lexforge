@@ -3,6 +3,7 @@ language: "en"
 word: "Gleeok"
 part_of_speech: "noun"
 meaning: "古栗欧克；《王国之泪》中的怪物或首领名称。"
+example: "A Gleeok has three heads, so watch where each one is aiming."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gleeok.

@@ -3,6 +3,7 @@ language: "en"
 word: "Character Profiles"
 part_of_speech: "noun"
 meaning: "人物名录；《王国之泪》中的界面类别或功能名称。"
+example: "Open Character Profiles to read about a character you met."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Character Profiles.

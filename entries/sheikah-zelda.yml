@@ -3,6 +3,7 @@ language: "en"
 word: "Sheikah"
 part_of_speech: "noun"
 meaning: "希卡族；《王国之泪》中的族群或组织。"
+example: "Impa is a member of the Sheikah."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Sheikah.

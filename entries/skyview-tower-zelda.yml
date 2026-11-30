@@ -3,6 +3,7 @@ language: "en"
 word: "Skyview Tower"
 part_of_speech: "noun"
 meaning: "鸟望台；用于调查区域地图的塔状设施。"
+example: "Look for a Skyview Tower when you want to fill in more of the map."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Skyview Tower.

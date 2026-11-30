@@ -4,6 +4,7 @@ word: "quest"
 pronunciation: "/kwɛst/"
 part_of_speech: "noun"
 meaning: "任务；追寻或探索。"
+example: "Select a quest to see where you need to go."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Main Quests.

@@ -3,6 +3,7 @@ language: "en"
 word: "attack power"
 part_of_speech: "phrase"
 meaning: "攻击力"
+example: "Compare the attack power of the two swords before you choose one."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: attack power.

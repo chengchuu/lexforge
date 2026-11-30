@@ -5,7 +5,7 @@ pronunciation: "/əˈpruvəl/"
 part_of_speech: "noun"
 meaning: "批准；对某项提议或操作给予同意。"
 context: "理解执行前的审批请求。"
-example: "The command is waiting for your approval."
+example: "The tool call needs your approval before it can run."
 notes: |-
   approval 关注某次操作是否获准，permission 关注允许的访问和操作范围。审批方式受会话策略影响。这里学习批准操作的含义，不把某个审批策略作为所有会话的固定默认值。
   学习语境: Codex CLI 0.169.0。

@@ -3,6 +3,7 @@ language: "en"
 word: "Golden Apple"
 part_of_speech: "noun"
 meaning: "金苹果；《王国之泪》中的材料名称。"
+example: "Add a Golden Apple when you want a cooking bonus."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Golden Apple.

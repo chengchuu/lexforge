@@ -3,6 +3,7 @@ language: "en"
 word: "Gerudo Desert"
 part_of_speech: "noun"
 meaning: "格鲁德沙漠；《王国之泪》中的地点或设施。"
+example: "The dust made it hard to see the road through the Gerudo Desert."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gerudo Desert.

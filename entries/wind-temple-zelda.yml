@@ -3,6 +3,7 @@ language: "en"
 word: "Wind Temple"
 part_of_speech: "noun"
 meaning: "风之神殿；《王国之泪》中的地点或设施。"
+example: "Check the map to see which turbines still need to be activated in the Wind Temple."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Wind Temple.

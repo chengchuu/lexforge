@@ -3,6 +3,7 @@ language: "en"
 word: "heat resistance"
 part_of_speech: "phrase"
 meaning: "耐热；承受酷暑环境影响的能力。"
+example: "This gear offers heat resistance for trips across the desert."
 notes: |-
   耐热针对酷暑，与火山高温或火焰环境所需的耐火防护不是同一机制。
 

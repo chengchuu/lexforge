@@ -3,6 +3,7 @@ language: "en"
 word: "Raw Gourmet Meat"
 part_of_speech: "noun"
 meaning: "顶级兽肉；《王国之泪》中的材料名称。"
+example: "Cook Raw Gourmet Meat with Goron Spice for a Gourmet Spiced Meat Skewer."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Raw Gourmet Meat.

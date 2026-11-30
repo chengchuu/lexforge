@@ -3,6 +3,7 @@ language: "en"
 word: "Wizzrobe"
 part_of_speech: "noun"
 meaning: "长袍魔法师；《王国之泪》中的怪物或首领名称。"
+example: "The Fire Wizzrobe threw a fireball at Link."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Wizzrobe.

@@ -3,6 +3,7 @@ language: "en"
 word: "Moblin"
 part_of_speech: "noun"
 meaning: "莫力布林；《王国之泪》中的怪物或首领名称。"
+example: "Watch out when the Moblin picks up a Bokoblin."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Moblin.

@@ -3,6 +3,7 @@ language: "en"
 word: "Korok Forest"
 part_of_speech: "noun"
 meaning: "克洛格森林；《王国之泪》中的地点或设施。"
+example: "Use Ascend to reach Korok Forest from below."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Korok Forest.

@@ -4,7 +4,7 @@ word: "branch"
 pronunciation: "/bræntʃ/"
 part_of_speech: "noun"
 meaning: "分支；用于独立推进一条开发历史的引用。"
-example: "Create a branch for the fix."
+example: "Create a branch for the regression fix."
 notes: |-
   分支是版本历史中的引用，工作树是检出的文件目录；二者不同。
 

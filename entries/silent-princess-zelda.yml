@@ -3,6 +3,7 @@ language: "en"
 word: "Silent Princess"
 part_of_speech: "noun"
 meaning: "宁静公主；《王国之泪》中的材料名称。"
+example: "Cook Silent Princess to make a meal with Stealth Up."
 notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Silent Princess.

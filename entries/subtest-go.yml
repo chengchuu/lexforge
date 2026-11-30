@@ -3,7 +3,7 @@ language: en
 word: "subtest"
 part_of_speech: noun
 meaning: "子测试，在一个测试内用 Run 组织的具名测试"
-example: "Run a subtest for each input."
+example: "Run a subtest for each row in the table-driven test."
 code_example: |-
   package example
 
