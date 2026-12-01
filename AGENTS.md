@@ -24,7 +24,7 @@ Read the applicable guides before editing.
 | --- | --- |
 | Add or update entries | [Entry schema](guides/ENTRY_SCHEMA.md) and [Add vocabulary during work](guides/ADD_VOCABULARY_DURING_WORK.md) |
 | Collect vocabulary, backfill pronunciation, generate audio, or enrich memory aids in batches | [Maintenance prompts](guides/MAINTENANCE_PROMPTS.read.md) and the relevant topic's `*_VOCABULARY_IMPORT_PLAN.md`, when present |
-| Set priorities, prerequisites, or standalone topic tags | [Learning order](guides/LEARNING_ORDER.md) |
+| Set collection dates, priorities, prerequisites, or standalone topic tags | [Learning order](guides/LEARNING_ORDER.md) |
 | Add or verify HTML, CSS, Bootstrap, or React snippets | [Frontend code example lab](guides/FRONTEND_CODE_EXAMPLE_LAB.md) |
 | Add or verify NGINX location and routing examples | [NGINX location lab](guides/NGINX_LOCATION_LAB.md) |
 | Change card fields, templates, CSS, or imports | [README](README.md#set-up-anki-once) and [Anki migration guide](guides/ANKI_MIGRATION_GUIDE.md) |
@@ -38,7 +38,7 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 
 - `entries/*.yml` contains the canonical entries. `media/` contains active MP3s and card images. `archives/airline-media/` is outside build and audio lookup paths.
 - `scripts/validate/main.go`, `scripts/build/main.go`, and `scripts/audio/main.go` are entry points into `internal/vocabulary/`. `scripts/images/main.go` is the image optimizer.
-- `internal/vocabulary/entries.go` loads and validates YAML in stable-ID order. `learning.go` orders introductions, `related.go` resolves associations, and `export.go` writes the Anki TSV. `audio.go` manages local generation and source updates, and `speech.go` selects voices and prepares speech input.
+- `internal/vocabulary/entries.go` loads and validates entries in stable-ID order. `learning.go` orders introductions, `related.go` resolves associations, `notes.go` validates and renders numbered references, and `export.go` writes the Anki TSV. `audio.go` manages local generation and source updates, and `speech.go` selects voices and prepares speech input.
 - `README.md` holds the canonical command, import, and template documentation. Keep task guides under `guides/` and use uppercase snake-case filenames.
 
 ## Vocabulary schema and content
@@ -52,6 +52,7 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 - Word can name a concept and Meaning can state its principle. Keep detailed explanation in plain-text Notes. Omit optional sections that add no value, and keep their labels and spacing conditional in templates. Add no question-and-answer fields or Notes length limit.
 - Use sourced `etymology`, supported `word_formation`, and clearly identified `mnemonic` content. Preserve uncertainty and provenance in Notes.
 - Verify local sources before citing them. Use the immediate parent and filename, as in `Source: Prompt/20261104-lexforge.md.` Keep absolute checkout paths and line numbers out of Notes because the exporter carries this text into Anki. Verify renamed sources against their history, record a Git revision for sources verified only in history, and report unresolved references.
+- Put learning prose first in Notes. For Tears of the Kingdom entries, lead with gameplay and keep each `玩法来源` citation beside its paragraph. Put `Source:` provenance, including any associated source example or source form, after the learning prose and before the final `--- References ---` block. Keep claim-specific citations beside their claims and number them by first appearance. See [Notes references](guides/ENTRY_SCHEMA.md#notes-references).
 - Add `related_entries` only for human-approved pairs. Present both stable IDs, the words and meanings, rationale, and confusion risks for review. Keep mnemonic rewrites under their own approval. Associations display in both directions and do not affect learning order.
 - Put runnable snippets in `code_example` when they demonstrate the concept. Use a literal YAML block (`|-`) for multiline code, without Markdown fences. Keep prose examples separate for Read Aloud.
 
@@ -63,13 +64,13 @@ Use verified IPA for English and kana for Japanese. Prefer American IPA written 
 
 Use `learning_priority` from 1 to 3, with 2 as the default. Select useful `prerequisites` by meaning and learning value. Prefer existing direct foundations in the same language. For a standalone study topic, verify the topic tag contains all direct and indirect prerequisites and that each precedes its dependent in the filtered export.
 
-Set `added_on` to the first collection date for new entries as a quoted `YYYY-MM-DD` date. Preserve it when editing existing entries. The build places prerequisites before dependents, promotes prerequisites to the newest batch that needs them, and orders eligible entries by newest batch, priority, then stable ID. `StudyOrder` is a derived rank. Rebuild the complete export after changes that affect introduction order. Apply the ranks to new cards through the [Anki workflow](guides/LEARNING_ORDER.md#apply-the-order-in-anki).
+Set `added_on` to the first collection date for new entries as a quoted `YYYY-MM-DD` date. Preserve it in later edits and omit it when the original date is unknown. The build places prerequisites before dependents. Direct and indirect prerequisites inherit the newest batch that needs them. Among eligible entries, the build sorts by newest batch, then ascending priority and stable ID. Undated entries follow dated batches unless a dated batch needs them. `StudyOrder` is a derived rank. Rebuild the complete export after changes that affect introduction order. Apply the ranks to new cards through the [Anki workflow](guides/LEARNING_ORDER.md#apply-the-order-in-anki).
 
 ## Anki Export
 
 - Keep the stable `ID` first for import matching and use `StudyOrder` as the browser sort field. The TSV has 18 note fields ending with `CodeExample` and `Image`, followed by Anki tags in column 19. Map the remaining fields by name. Keep `ID` separate from Anki's internal GUID and use the built-in tags column.
 - Keep `TTSLanguage`, `StudyOrder`, and `RelatedWords` derived. Preserve deterministic order, escaping, and atomic export replacement. Invalid input must leave the previous export intact.
-- Render the front and back explicitly. Keep Meaning on the back and place `Image` between PartOfSpeech and Meaning. Hide empty sections, including the Example TTS control. Preserve the documented word playback, manual example speech, and hidden tag behavior.
+- Render the front and back explicitly. Keep Meaning on the back and place `Image` between PartOfSpeech and Meaning. Hide empty sections, including the Example TTS control. Preserve the documented word playback, manual example speech, and hidden tag behavior. Keep long code lines horizontally scrollable inside `CodeExample` and preserve its compact styling at viewport widths of 480px or less.
 - Reimport the complete export to refresh derived fields. Applying ranks to existing new cards requires repositioning in Anki. Removing YAML does not delete imported notes.
 
 ## Images
