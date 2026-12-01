@@ -385,6 +385,14 @@ Styling:
   font-size: clamp(16px, 4vw, 19px);
 }
 
+@media (max-width: 480px) {
+  .code-example {
+    padding: 8px;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+
 @media (min-width: 700px) {
   .card,
   .card.nightMode {
