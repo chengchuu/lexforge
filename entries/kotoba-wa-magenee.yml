@@ -9,6 +9,7 @@ example: "言葉は曲げねェ。"
 notes: "角色化否定「曲げねェ」对应「曲げない」，一般动词词条为「曲げる」。 来源作品: 《NARUTO -ナルト-》。"
 word_formation: "言葉 + は + 曲げねェ。曲げねェ 对应 曲げない，是所给台词中的粗犷口语写法；这里用\"不弯曲说过的话\"表达不违背承诺，不把 ねェ 当作通用书面否定。"
 audio: kotoba-wa-magenee.mp3
+added_on: "2026-10-29"
 learning_priority: 3
 prerequisites:
   - kotoba

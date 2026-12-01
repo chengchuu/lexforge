@@ -15,6 +15,7 @@ notes: |-
   [1] Merriam-Webster Dictionary: parity | https://www.merriam-webster.com/dictionary/parity
 etymology: "parity 源自拉丁语 paritas，其基础 par 表示相等。现代英语也用 parity 表示奇偶性；当前 escape parity 指反斜杠数量的奇偶，而不是两段代码的功能对等，不能仅凭历史原义推导技术含义。"
 audio: escape-parity-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 3
 prerequisites:
   - escape-tech

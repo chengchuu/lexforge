@@ -15,6 +15,7 @@ notes: |-
   --- References ---
   [1] Collins Dictionary — alert; American English | https://www.collinsdictionary.com/dictionary/english/alert | (accent: US; accessed 2026-11-22).
   [2] Bootstrap 5.3 documentation — alerts | https://getbootstrap.com/docs/5.3/components/alerts/
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - bootstrap-framework

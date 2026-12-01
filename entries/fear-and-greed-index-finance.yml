@@ -12,6 +12,7 @@ notes: |-
 
   --- References ---
   [1] Moomoo Open API — Crypto fear-and-greed history and overview | https://open.moomoo.com/api/quote/crypto-market/crypto-fear-greed-history
+added_on: "2026-11-06"
 learning_priority: 2
 prerequisites:
   - fear-general

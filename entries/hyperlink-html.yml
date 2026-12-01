@@ -16,6 +16,7 @@ notes: |-
   --- References ---
   [1] WHATWG HTML — Links | https://html.spec.whatwg.org/multipage/links.html
   [2] Cambridge Dictionary — hyperlink (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/hyperlink
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - attribute-html

@@ -17,6 +17,7 @@ notes: |-
 
   --- References ---
   [1] Docker Docs — docker image pull | https://docs.docker.com/reference/cli/docker/image/pull/
+added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:
   - image-tag-docker

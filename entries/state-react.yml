@@ -20,6 +20,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — state (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/state
   [2] React docs — Managing State | https://react.dev/learn/managing-state
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - component-react

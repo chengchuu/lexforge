@@ -21,6 +21,7 @@ notes: |-
   --- References ---
   [1] NGINX documentation — access_log | https://nginx.org/en/docs/http/ngx_http_log_module.html#access_log
   [2] S. M. H. Collin — Dictionary of Computing, 5th ed., p. 4 (access log) | https://image.slidesharecdn.com/dictionaryofcomputing-120601123423-phpapp02/75/Dictionary-of-computing-11-2048.jpg | (accent: UK; accessed 2026-11-22).
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - location-nginx

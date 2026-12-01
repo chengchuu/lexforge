@@ -15,6 +15,7 @@ notes: |-
   --- References ---
   [1] OpenAI Developers《Codex as a platform: build on the open agent harness》 | https://developers.openai.com/blog/codex-as-a-platform
   [2] Merriam-Webster《codex》 | https://www.merriam-webster.com/dictionary/codex
+added_on: "2026-11-01"
 learning_priority: 2
 prerequisites:
   - agent-ai

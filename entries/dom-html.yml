@@ -21,6 +21,7 @@ notes: |-
   --- References ---
   [1] WHATWG HTML — Parsing HTML documents | https://html.spec.whatwg.org/multipage/parsing.html
   [2] WHATWG DOM Standard | https://dom.spec.whatwg.org/
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - document-html

@@ -61,10 +61,38 @@ func validatePrerequisites(entries []Entry) error {
 }
 
 // learningOrder requires the complete, validated collection. At each step it
-// selects the lowest-priority-number ready entry, breaking ties by stable ID.
+// selects a ready entry by effective batch date, priority, and stable ID.
 func learningOrder(entries []Entry) []Entry {
 	pending := slices.Clone(entries)
+	byID := make(map[string]Entry, len(entries))
+	for _, entry := range entries {
+		byID[entry.ID] = entry
+	}
+	// Traverse newest first so the first batch assigned to each prerequisite is
+	// the newest one that needs it, including through indirect dependencies.
+	sort.Slice(pending, func(i, j int) bool { return pending[i].AddedOn > pending[j].AddedOn })
+	batch := make(map[string]string, len(entries))
+	var assignBatch func(string, string)
+	assignBatch = func(id, date string) {
+		if batch[id] != "" {
+			return
+		}
+		batch[id] = date
+		for _, prerequisite := range byID[id].Prerequisites {
+			assignBatch(prerequisite, date)
+		}
+	}
+	for _, entry := range pending {
+		if entry.AddedOn == "" {
+			break
+		}
+		assignBatch(entry.ID, entry.AddedOn)
+	}
+
 	sort.Slice(pending, func(i, j int) bool {
+		if a, b := batch[pending[i].ID], batch[pending[j].ID]; a != b {
+			return a > b
+		}
 		if pending[i].LearningPriority != pending[j].LearningPriority {
 			return pending[i].LearningPriority < pending[j].LearningPriority
 		}

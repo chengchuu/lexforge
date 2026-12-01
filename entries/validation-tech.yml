@@ -16,6 +16,7 @@ word_formation: "validate → validation: 动词与动作名词对应，结尾 -
 related_entries:
   - verification-tech
 audio: validation-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 1
 prerequisites:
   - validate-general

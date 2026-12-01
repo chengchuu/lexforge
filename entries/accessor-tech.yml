@@ -20,6 +20,7 @@ notes: |-
   [3] Youdao Dictionary — accessor, computing noun | https://dict.youdao.com/result?lang=en&word=accessor | (accent: US; accessed 2026-11-28).
 word_formation: "access + -or。-or 可构成执行某种操作的人或事物的名称；这里的 accessor 是提供属性访问的机制，结合 getter、setter 理解。"
 audio: accessor-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 2
 tags:
   - tech

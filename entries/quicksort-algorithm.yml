@@ -17,6 +17,7 @@ notes: |-
   [1] Verified reference: NIST DADS: quicksort | https://xlinux.nist.gov/dads/HTML/quicksort.html
   [2] Wiktionary — quicksort; English — Pronunciation — General American | https://en.wiktionary.org/w/index.php?title=quicksort&oldid=95458003 | (accent: US; accessed 2026-11-18).
 word_formation: "quick + sort。sort 表示排序，quick 是名称中的速度线索；quicksort 的核心是分区后继续处理子区间，不保证所有输入下都最快。"
+added_on: "2026-10-31"
 learning_priority: 2
 audio: quicksort-algorithm.mp3
 prerequisites:

@@ -13,6 +13,7 @@ notes: |-
   --- References ---
   [1] Moomoo API — Get Account Funds | https://openapi.moomoo.com/moomoo-api-doc/en/trade/get-funds.html
 word_formation: "withdraw + -able: 可以提取的。这里修饰资金，表示允许取出的金额，而不是账户所有现金。"
+added_on: "2026-11-06"
 learning_priority: 2
 prerequisites:
   - withdraw-finance

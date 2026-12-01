@@ -21,6 +21,7 @@ notes: |-
   --- References ---
   [1] Verified reference: MDN: Promise | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
   [2] Collins Dictionary — promise; American English | https://www.collinsdictionary.com/dictionary/english/promise | (accent: US; accessed 2026-11-22).
+added_on: "2026-10-31"
 learning_priority: 1
 audio: promise-javascript.mp3
 tags:

@@ -23,6 +23,7 @@ notes: |-
   [2] Royal Broadsword（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_124
   [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/DoCommand_00/0000.json | key: 0035; version: 1.2.1.
   [4] zeldadungeon.net《王国之泪》战斗操作截图 | https://www.zeldadungeon.net/forum/threads/totk-screenshot-thread.75485/
+added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:
   - perfect-dodge-zelda

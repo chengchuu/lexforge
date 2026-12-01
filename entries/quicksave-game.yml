@@ -17,6 +17,7 @@ notes: |-
 mnemonic: "记忆画面：游戏界面上有三个标签。QUICK 提醒你用快捷操作，MANUAL 提醒你主动保存，AUTO 提醒你由系统触发。前两项描述的操作可以重叠。"
 related_entries:
   - manual-save-game
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - save-game

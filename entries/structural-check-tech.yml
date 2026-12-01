@@ -8,6 +8,7 @@ notes: |-
   限定为源文比较器的语境；不是 TypeScript 结构类型兼容规则，也不承诺所有结构检查都采用同一种相等算法。
 
   Source: react/react-38302-compiler.md. Source form: structural checks.
+added_on: "2026-11-03"
 learning_priority: 3
 audio: structural-check-tech.mp3
 tags:

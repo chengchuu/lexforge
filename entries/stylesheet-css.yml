@@ -20,6 +20,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — style sheet (English pronunciation) | https://dictionary.cambridge.org/pronunciation/english/style-sheet | (accent: US; accessed 2026-11-22).
   [2] MDN — CSS styling basics | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - css-language

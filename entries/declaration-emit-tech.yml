@@ -14,6 +14,7 @@ code_example: |-
   // main.d.ts contains the exported signature, without the function body.
 notes: "Source: typescript/typescript-64952.md."
 audio: declaration-emit-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 3
 prerequisites:
   - emit-tech

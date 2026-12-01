@@ -21,6 +21,7 @@ notes: |-
   [2] Cambridge Dictionary — alias | https://dictionary.cambridge.org/dictionary/english/alias | (US, accessed 2026-11-20).
 related_entries:
   - root-nginx
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - root-nginx

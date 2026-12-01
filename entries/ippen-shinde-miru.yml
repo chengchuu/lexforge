@@ -8,6 +8,7 @@ context: "所给《地獄少女》短句，保留带威胁感的反问语气。"
 example: "いっぺん、死んでみる？"
 notes: "来源作品: 《地獄少女》。"
 audio: ippen-shinde-miru.mp3
+added_on: "2026-10-29"
 learning_priority: 3
 prerequisites:
   - ippen

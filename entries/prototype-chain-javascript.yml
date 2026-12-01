@@ -17,6 +17,7 @@ notes: |-
 
   --- References ---
   [1] Verified reference: MDN: Inheritance and the prototype chain | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain
+added_on: "2026-10-31"
 learning_priority: 2
 audio: prototype-chain-javascript.mp3
 tags:

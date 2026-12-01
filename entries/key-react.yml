@@ -28,6 +28,7 @@ notes: |-
   --- References ---
   [1] React docs — Quick Start | https://react.dev/learn
   [2] Cambridge Dictionary — key (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/key
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - list-rendering-react

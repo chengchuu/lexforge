@@ -15,6 +15,7 @@ notes: |-
   [1] MDN: Object.hasOwn() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwn
 mnemonic: "先问\"字段在不在\"，再问\"值是什么\"。即使值为 false、0、空字符串、null 或 undefined，字段仍可能存在；还要区分自身属性与继承属性。"
 audio: field-presence-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 2
 tags:
   - tech

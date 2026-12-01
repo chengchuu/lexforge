@@ -15,6 +15,7 @@ notes: |-
 
   --- References ---
   [1] TypeScript Handbook — Keyof Type Operator | https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - property-tech

@@ -9,6 +9,7 @@ example: "The compiler infers the class name from its surrounding expression."
 notes: "Source: typescript/typescript-a-62854.md. Related form: inferred."
 mnemonic: "imply 是表达者暗示，infer 是接收者根据线索推断；注意信息方向。"
 audio: infer-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 2
 related_entries:
   - imply-general

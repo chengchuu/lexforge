@@ -23,6 +23,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — fragment (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/fragment
   [2] React docs — React Reference Overview | https://react.dev/reference/react
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - jsx-react

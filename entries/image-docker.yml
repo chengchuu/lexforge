@@ -19,6 +19,7 @@ notes: |-
   [2] Cambridge Dictionary — image | https://dictionary.cambridge.org/dictionary/english/image | (US, accessed 2026-11-20).
 related_entries:
   - container-docker
+added_on: "2026-11-20"
 learning_priority: 1
 prerequisites:
   - docker-platform

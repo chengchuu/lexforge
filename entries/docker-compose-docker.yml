@@ -19,6 +19,7 @@ notes: |-
 
   --- References ---
   [1] Docker Docs — Docker Compose Quickstart | https://docs.docker.com/compose/gettingstarted/
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - container-docker

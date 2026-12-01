@@ -44,6 +44,7 @@ notes: |-
 
   --- References ---
   [1] Verified reference: Node.js: Worker threads | https://nodejs.org/api/worker_threads.html
+added_on: "2026-10-31"
 learning_priority: 3
 audio: worker-pool-concurrency.mp3
 tags:

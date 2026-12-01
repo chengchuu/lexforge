@@ -27,6 +27,7 @@ notes: |-
 
   --- References ---
   [1] Go specification — Type switches | https://go.dev/ref/spec#Type_switches
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - interface-go

@@ -63,7 +63,7 @@ Use verified IPA for English and kana for Japanese. Prefer American IPA written 
 
 Use `learning_priority` from 1 to 3, with 2 as the default. Select useful `prerequisites` by meaning and learning value. Prefer existing direct foundations in the same language. For a standalone study topic, verify the topic tag contains all direct and indirect prerequisites and that each precedes its dependent in the filtered export.
 
-The build places prerequisites before dependents, then uses priority and stable ID to order eligible entries. `StudyOrder` is a derived rank. Rebuild the complete export after changes that affect introduction order. Apply the ranks to new cards through the [Anki workflow](guides/LEARNING_ORDER.md#apply-the-order-in-anki).
+Set `added_on` to the first collection date for new entries as a quoted `YYYY-MM-DD` date. Preserve it when editing existing entries. The build places prerequisites before dependents, promotes prerequisites to the newest batch that needs them, and orders eligible entries by newest batch, priority, then stable ID. `StudyOrder` is a derived rank. Rebuild the complete export after changes that affect introduction order. Apply the ranks to new cards through the [Anki workflow](guides/LEARNING_ORDER.md#apply-the-order-in-anki).
 
 ## Anki Export
 

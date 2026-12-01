@@ -12,6 +12,7 @@ notes: |-
   [1] Claude Code — How Claude Code works | https://code.claude.com/docs/en/how-claude-code-works | (accessed 2026-11-19).
 related_entries:
   - memory-ai
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - context-language

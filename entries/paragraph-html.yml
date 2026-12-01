@@ -16,6 +16,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — paragraph (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/paragraph
   [2] MDN — Structuring content with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - element-html

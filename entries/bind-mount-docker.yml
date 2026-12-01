@@ -23,6 +23,7 @@ notes: |-
 mnemonic: "记忆画面：一根线从容器里连到宿主机上你指定的文件夹，这是 bind mount。另一根线连到由 Docker 管理的存储，这是 volume。"
 related_entries:
   - volume-docker
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - host-docker

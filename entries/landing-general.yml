@@ -23,6 +23,7 @@ word_formation: "land 在这里是“着陆”的动词。land + -ing 得到 lan
 mnemonic: "记忆画面：飞行器先往下降，再碰到地面。descent 是下降过程，landing 是最终的着陆阶段。"
 related_entries:
   - descent-flight
+added_on: "2026-11-04"
 learning_priority: 1
 audio: landing-general.mp3
 image: landing-general.png

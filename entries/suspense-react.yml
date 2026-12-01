@@ -24,6 +24,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — suspense (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/suspense
   [2] React docs — Suspense | https://react.dev/reference/react/Suspense
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - fallback-ui-react

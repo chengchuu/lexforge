@@ -17,6 +17,7 @@ notes: |-
   [1] OpenAI Codex — SlashCommand | https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/slash_command.rs
   [2] OpenAI — Developer commands (CLI) | https://learn.chatgpt.com/docs/developer-commands?surface=cli
   [3] Collins Dictionary — session; session in American English | https://www.collinsdictionary.com/dictionary/english/session | (accent: US; accessed 2026-11-19).
+added_on: "2026-11-19"
 learning_priority: 1
 audio: session-tech.mp3
 tags:

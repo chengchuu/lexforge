@@ -14,6 +14,7 @@ notes: |-
   [1] Claude Code — Create custom subagents | https://code.claude.com/docs/en/sub-agents | (accessed 2026-11-19).
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/subagent | Collins Dictionary — subagent; subagent in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
 word_formation: "sub- + agent 在此表示从属于某个任务分工的智能体。主智能体可把其中一部分工作交给 subagent。"
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - agent-ai

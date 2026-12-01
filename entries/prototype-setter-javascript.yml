@@ -20,6 +20,7 @@ notes: |-
 
   --- References ---
   [1] MDN: Object initializer | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer
+added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:
   - property-tech

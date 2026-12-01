@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] Bootstrap 5.3 documentation — color modes | https://getbootstrap.com/docs/5.3/customize/color-modes/
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - theming-bootstrap

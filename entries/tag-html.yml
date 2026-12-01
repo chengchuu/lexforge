@@ -16,6 +16,7 @@ notes: |-
   --- References ---
   [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
   [2] Cambridge Dictionary — tag (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/tag
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - markup-html

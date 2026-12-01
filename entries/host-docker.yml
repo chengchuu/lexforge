@@ -23,6 +23,7 @@ notes: |-
   --- References ---
   [1] Docker Docs — Bind mounts | https://docs.docker.com/engine/storage/bind-mounts/
   [2] Cambridge Dictionary — host | https://dictionary.cambridge.org/dictionary/english/host | (US, accessed 2026-11-20).
+added_on: "2026-11-20"
 learning_priority: 1
 prerequisites:
   - container-docker

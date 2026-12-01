@@ -24,6 +24,7 @@ word_formation: "三步记动作：attach 是装上，detach 是把已连接的�
 related_entries:
   - attach-general
   - reattach-general
+added_on: "2026-11-04"
 learning_priority: 1
 prerequisites:
   - attach-general

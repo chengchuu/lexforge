@@ -19,6 +19,7 @@ notes: |-
 mnemonic: "辨义助记: bid 先想买方出价，ask 先想卖方要价；两者是报价的两侧，不等于最近成交价。"
 related_entries:
   - ask-price-finance
+added_on: "2026-11-06"
 learning_priority: 2
 audio: bid-price-finance.mp3
 tags:

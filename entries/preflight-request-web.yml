@@ -12,6 +12,7 @@ notes: |-
   --- References ---
   [1] Verified reference: MDN: CORS | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS
 mnemonic: "预检用 OPTIONS 先询问允许的方法和请求头，实际请求随后另发；携带凭据与触发预检是两项不同判断。简单跨源请求也可能携带凭据，不能把两者绑定。"
+added_on: "2026-10-31"
 learning_priority: 2
 prerequisites:
   - cross-origin-resource-sharing-web

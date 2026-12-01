@@ -26,6 +26,7 @@ notes: |-
 mnemonic: "性能快不代表类型检查可靠；重点问是否把不安全用法放行。"
 related_entries:
   - correctness-tech
+added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:
   - type-tech

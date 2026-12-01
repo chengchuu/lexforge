@@ -24,6 +24,7 @@ notes: |-
   [1] Online Etymology Dictionary — compiler | https://www.etymonline.com/word/compiler
   [2] Collins Dictionary — compiler; compiler in American English | https://www.collinsdictionary.com/dictionary/english/compiler | (accent: US; accessed 2026-11-18).
 word_formation: "现代词形可按 compile 去掉词尾 e 再接 -er 来记忆，得到 compiler。-er 在这里指执行编译的软件，不限于人。"
+added_on: "2026-11-03"
 learning_priority: 1
 prerequisites:
   - compile-tech

@@ -21,6 +21,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — package (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/package
   [2] Create a Go module | https://go.dev/doc/tutorial/create-module
+added_on: "2026-11-19"
 learning_priority: 1
 audio: package-go.mp3
 tags:

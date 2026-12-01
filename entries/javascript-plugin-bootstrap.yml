@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] Bootstrap 5.3 documentation — javascript | https://getbootstrap.com/docs/5.3/getting-started/javascript/
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - bootstrap-framework

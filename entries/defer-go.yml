@@ -30,6 +30,7 @@ notes: |-
 mnemonic: "用法助记：普通 defer 可泛指推迟。读 Go 代码时，看到 defer 就去找外围函数何时结束，多个已安排的调用按后进先出执行。"
 related_entries:
   - defer-tech
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - function-tech

@@ -17,6 +17,7 @@ notes: |-
 
   --- References ---
   [1] MDN: BigInt | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt
+added_on: "2026-11-03"
 learning_priority: 2
 prerequisites:
   - primitive-javascript

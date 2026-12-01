@@ -26,6 +26,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — range (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/range
   [2] Go specification — For statements with range clause | https://go.dev/ref/spec#For_range
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - slice-go

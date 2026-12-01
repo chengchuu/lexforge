@@ -20,6 +20,7 @@ notes: |-
 
   --- References ---
   [1] Create a Go module | https://go.dev/doc/tutorial/create-module
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - package-go

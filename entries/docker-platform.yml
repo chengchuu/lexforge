@@ -13,6 +13,7 @@ notes: |-
 
   --- References ---
   [1] Docker Docs — Docker overview | https://docs.docker.com/get-started/docker-overview/
+added_on: "2026-11-20"
 learning_priority: 1
 audio: docker-platform.mp3
 tags:

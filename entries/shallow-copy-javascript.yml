@@ -16,6 +16,7 @@ notes: |-
 
   --- References ---
   [1] Verified reference: MDN: Shallow copy | https://developer.mozilla.org/en-US/docs/Glossary/Shallow_copy
+added_on: "2026-10-31"
 learning_priority: 1
 prerequisites:
   - copy-tech

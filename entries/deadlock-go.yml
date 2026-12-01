@@ -20,6 +20,7 @@ notes: |-
   --- References ---
   [1] Collins Dictionary — deadlock; American English | https://www.collinsdictionary.com/dictionary/english/deadlock | (accent: US; accessed 2026-11-22).
   [2] The Go Memory Model | https://go.dev/ref/mem
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - goroutine-go

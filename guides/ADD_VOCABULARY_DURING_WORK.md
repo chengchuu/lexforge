@@ -5,7 +5,7 @@ Capture useful words, expressions, or concepts as you encounter them. Run comman
 ## Workflow
 
 1. Search `entries/` for the word in the same language and check whether its meaning is already covered.
-2. Create one lowercase kebab-case `.yml` file for a new meaning, or update the existing entry without changing its ID.
+2. Create one lowercase kebab-case `.yml` file for a new meaning and set `added_on` to its first collection date as a quoted `YYYY-MM-DD` date. When updating an existing entry, preserve its ID and original date.
 3. [Validate](#validate-and-export), review the diff, and commit the source file.
 4. Build and import a batch when convenient.
 

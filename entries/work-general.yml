@@ -15,6 +15,7 @@ notes: |-
   --- References ---
   [1] OpenAI Codex — FinalMessageSeparator | https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/history_cell/separators.rs
   [2] Collins Dictionary — work; work in American English | https://www.collinsdictionary.com/dictionary/english/work | (accent: US; accessed 2026-11-19).
+added_on: "2026-11-19"
 learning_priority: 1
 audio: work-general.mp3
 tags:

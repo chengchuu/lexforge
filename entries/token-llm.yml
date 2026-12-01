@@ -16,6 +16,7 @@ notes: |-
   --- References ---
   [1] DeepSeek API Docs《Token & Token Usage》 | https://api-docs.deepseek.com/quick_start/token_usage/
   [2] Collins Dictionary — token; token in American English | https://www.collinsdictionary.com/dictionary/english/token | (accent: US; accessed 2026-11-18).
+added_on: "2026-11-01"
 learning_priority: 2
 audio: token-llm.mp3
 tags:

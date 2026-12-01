@@ -8,6 +8,7 @@ context: "用户确认所给名称写作「富士大学」。"
 example: "資料には「富士大学」と書いてあります。"
 notes: "用户补充确认 (2026-11-03): 原记录「ふじ大学」采用汉字写法「富士大学」。不自行补充所在地、官网、历史或命名来历。"
 audio: fuji-daigaku.mp3
+added_on: "2026-10-29"
 learning_priority: 2
 prerequisites:
   - daigaku

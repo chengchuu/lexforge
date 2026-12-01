@@ -12,6 +12,7 @@ notes: |-
 
   --- References ---
   [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - tag-html

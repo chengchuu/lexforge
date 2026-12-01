@@ -15,6 +15,7 @@ notes: |-
   [1] Merriam-Webster Dictionary: maintainable | https://www.merriam-webster.com/dictionary/maintainable
 word_formation: "maintain + -able。-able 表示能够被……的；maintainable 关注代码或系统能否方便地维护。"
 audio: maintainable-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 1
 prerequisites:
   - maintain-general

@@ -19,6 +19,7 @@ notes: |-
 mnemonic: "记忆画面：一边放镜像供拉取，一边放源码和版本历史。前者对应当前 Docker registry 卡，后者对应 Git repository 卡。"
 related_entries:
   - repository-git
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - image-docker

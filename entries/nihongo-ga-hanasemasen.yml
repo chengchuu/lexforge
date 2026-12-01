@@ -10,6 +10,7 @@ word_formation: "日本語 + が + 話せません。話せません 是表示�
 related_entries:
   - hanasemasen
 audio: nihongo-ga-hanasemasen.mp3
+added_on: "2026-10-29"
 learning_priority: 2
 prerequisites:
   - nihongo

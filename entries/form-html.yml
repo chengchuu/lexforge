@@ -18,6 +18,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — form (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/form
   [2] WHATWG HTML — Forms | https://html.spec.whatwg.org/multipage/forms.html
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - element-html

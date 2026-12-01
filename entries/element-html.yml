@@ -19,6 +19,7 @@ notes: |-
   --- References ---
   [1] WHATWG DOM Standard | https://dom.spec.whatwg.org/
   [2] Cambridge Dictionary — element (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/element
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - document-html

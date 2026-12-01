@@ -17,6 +17,7 @@ notes: |-
 word_formation: "un- + ordered 构成 unordered。这里指条目的先后对列表含义无关紧要，例如一组支持的文件格式。"
 related_entries:
   - ordered-list-html
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - element-html

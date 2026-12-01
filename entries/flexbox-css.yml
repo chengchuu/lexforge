@@ -18,6 +18,7 @@ notes: |-
   [1] Verified reference: MDN: Basic concepts of flexbox | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts
 related_entries:
   - grid-layout-css
+added_on: "2026-10-31"
 learning_priority: 1
 prerequisites:
   - layout-browser-rendering

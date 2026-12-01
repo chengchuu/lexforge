@@ -22,6 +22,7 @@ notes: |-
 
   --- References ---
   [1] Verified reference: MDN: let | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let
+added_on: "2026-10-31"
 learning_priority: 2
 prerequisites:
   - scope-lexical

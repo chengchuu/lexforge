@@ -24,6 +24,7 @@ notes: |-
   [1] Verified reference: MDN: JavaScript execution model | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model
 related_entries:
   - stack-trace-tech
+added_on: "2026-10-31"
 learning_priority: 1
 prerequisites:
   - stack-data-structure

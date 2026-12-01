@@ -14,6 +14,7 @@ notes: |-
   --- References ---
   [1] Claude Code — How Claude Code works | https://code.claude.com/docs/en/how-claude-code-works | (accessed 2026-11-19).
   [2] Cambridge Dictionary — orchestration (English pronunciation) | https://dictionary.cambridge.org/us/pronunciation/english/orchestration | (accent: US; accessed 2026-11-22).
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - delegation-workflow

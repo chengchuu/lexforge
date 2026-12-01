@@ -27,6 +27,7 @@ notes: |-
 word_formation: "dis- + assemble。这里 dis- 表示逆转 assemble（组装）的动作。同一词族的名词 disassembly 表示拆卸。"
 related_entries:
   - decompose-general
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - assemble-general

@@ -28,6 +28,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — error (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/error
   [2] Error handling and Go | https://go.dev/blog/error-handling-and-go
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - type-tech

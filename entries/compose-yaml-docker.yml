@@ -16,6 +16,7 @@ notes: |-
 
   --- References ---
   [1] Docker Docs — Compose file reference | https://docs.docker.com/reference/compose-file/
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - service-compose

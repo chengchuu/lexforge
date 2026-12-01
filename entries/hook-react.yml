@@ -20,6 +20,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — hook (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/hook
   [2] React docs — Rules of React | https://react.dev/reference/rules
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - function-component-react

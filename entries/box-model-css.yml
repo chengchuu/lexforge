@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] W3C — CSS Box Model Module Level 4 | https://www.w3.org/TR/css-box-4/
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - layout-browser-rendering

@@ -12,6 +12,7 @@ notes: |-
   --- References ---
   [1] Verified reference: Redis: Key eviction | https://redis.io/docs/latest/develop/reference/eviction/
 mnemonic: "LRU 看\"上次访问距今多久\"，LFU 看\"访问了多少次\"，TTL 看\"是否到期\"；最近最少使用不是使用次数最少，具体系统还可能采用近似 LRU。"
+added_on: "2026-10-31"
 learning_priority: 3
 audio: least-recently-used-cache.mp3
 tags:

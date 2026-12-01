@@ -30,6 +30,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — select (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/select
   [2] Go specification — Select statements | https://go.dev/ref/spec#Select_statements
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - channel-go

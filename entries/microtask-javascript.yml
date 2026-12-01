@@ -21,6 +21,7 @@ notes: |-
   [1] Verified reference: MDN: JavaScript execution model | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model
   [2] MDN: Using microtasks in JavaScript with queueMicrotask() | https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide
 word_formation: "micro- + task。micro- 提供\"小\"的词形线索；JavaScript 中 microtask 是调度类别，不保证任务执行时间很短。"
+added_on: "2026-10-31"
 learning_priority: 2
 prerequisites:
   - event-loop-javascript

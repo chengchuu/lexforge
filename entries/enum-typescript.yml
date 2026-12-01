@@ -23,6 +23,7 @@ notes: |-
   --- References ---
   [1] TypeScript Handbook: Enums | https://www.typescriptlang.org/docs/handbook/enums.html
   [2] Wiktionary — enum; English — Pronunciation — General American | https://en.wiktionary.org/w/index.php?title=enum&oldid=94581927 | (accent: US; accessed 2026-11-18).
+added_on: "2026-11-03"
 learning_priority: 2
 audio: enum-typescript.mp3
 tags:

@@ -19,6 +19,7 @@ notes: |-
 etymology: "来自北美法语 cache，意为藏物处；相关法语动词 cacher 表示隐藏。这个历史上的存放意象可以辅助记忆，但计算机缓存是否有效仍取决于缓存策略，不是只要存起来就能一直复用。"
 related_entries:
   - memoization-programming
+added_on: "2026-10-31"
 learning_priority: 1
 audio: cache-tech.mp3
 tags:

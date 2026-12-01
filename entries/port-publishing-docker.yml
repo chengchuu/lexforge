@@ -13,6 +13,7 @@ notes: |-
 
   --- References ---
   [1] Docker Docs — Publishing and exposing ports | https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - host-docker

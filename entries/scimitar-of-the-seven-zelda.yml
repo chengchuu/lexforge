@@ -20,6 +20,7 @@ notes: |-
   [1] Pride of the Gerudo（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Pride_of_the_Gerudo
   [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0027.json | key: Weapon_Sword_052_Name; version: 1.2.1.
   [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_052
+added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:
   - "scimitar-weapon"

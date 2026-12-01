@@ -24,6 +24,7 @@ notes: |-
   [1] Verified reference: Vue: Props | https://vuejs.org/guide/components/props.html
 related_entries:
   - two-way-binding-frontend
+added_on: "2026-10-31"
 learning_priority: 1
 audio: one-way-data-flow-frontend.mp3
 tags:

@@ -22,6 +22,7 @@ notes: |-
   --- References ---
   [1] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
   [2] Cambridge Dictionary — void (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/void
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - function-tech

@@ -19,6 +19,7 @@ notes: |-
 
   --- References ---
   [1] React docs — Suspense | https://react.dev/reference/react/Suspense
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - conditional-rendering-react

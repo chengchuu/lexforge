@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] W3C — Selectors Level 4 | https://www.w3.org/TR/selectors-4/
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - selector-css

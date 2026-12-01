@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] MDN — CSS styling basics | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - selector-css

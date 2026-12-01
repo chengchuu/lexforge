@@ -74,7 +74,7 @@ mechanically. Prerequisites order introductions; they do not unlock
 cards based on Anki mastery. Associations require separate approval.
 
 For each entry:
-- Use a globally unique stable ID and lowercase kebab-case filename.
+- Use a globally unique stable ID and lowercase kebab-case filename. Set `added_on` for new entries to their first collection date as a quoted `YYYY-MM-DD` date. Preserve existing dates.
 - For each new entry, choose Chinese or English for a self-contained meaning
   or short explanation of a principle. Use plain English for English
   definitions. Preserve existing meanings unless a meaning edit is requested.
@@ -169,7 +169,7 @@ Reuse and group:
 - Propose prerequisites only when the component helps explain the target. They order introductions, not mastery-based unlocking.
 
 Draft content:
-- Use globally unique stable IDs and lowercase kebab-case filenames.
+- Use globally unique stable IDs and lowercase kebab-case filenames. For new entries, record `added_on` as a quoted `YYYY-MM-DD` date when adding the entry to the collection. Preserve existing dates.
 - For each proposed new entry, choose Chinese or English for a self-contained
   meaning or concise explanation of a principle. Use plain English for English
   definitions. Preserve existing meanings unless a meaning edit is requested.

@@ -10,6 +10,7 @@ notes: "Source: react/react-c-rust-compiler.md."
 related_entries:
   - surrogate-pair-tech
 audio: lone-surrogate-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 3
 prerequisites:
   - surrogate-pair-tech

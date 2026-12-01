@@ -24,6 +24,7 @@ notes: |-
   --- References ---
   [1] Wiktionary — keyframe (English pronunciation) | https://en.wiktionary.org/w/index.php?title=keyframe&oldid=87981835 | (accent: US; accessed 2026-11-22).
   [2] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - animation-css

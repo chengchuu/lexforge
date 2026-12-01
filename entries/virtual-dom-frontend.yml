@@ -12,6 +12,7 @@ notes: |-
   --- References ---
   [1] Verified reference: Vue: Rendering mechanism | https://vuejs.org/guide/extras/rendering-mechanism.html
 mnemonic: "virtual DOM 是内存中的界面描述，更新后再同步真实 DOM；创建和比较这层描述也有成本，不能仅凭\"virtual\"断言它总比直接操作 DOM 更快。"
+added_on: "2026-10-31"
 learning_priority: 2
 audio: virtual-dom-frontend.mp3
 tags:

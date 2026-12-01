@@ -24,6 +24,7 @@ notes: |-
 
   --- References ---
   [1] Go specification — Types | https://go.dev/ref/spec#Types
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - type-tech

@@ -12,6 +12,7 @@ notes: |-
 
   --- References ---
   [1] Moomoo API — Get Account Funds | https://openapi.moomoo.com/moomoo-api-doc/en/trade/get-funds.html
+added_on: "2026-11-06"
 learning_priority: 2
 prerequisites:
   - cash-finance

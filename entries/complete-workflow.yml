@@ -15,6 +15,7 @@ notes: |-
   --- References ---
   [1] OpenAI Codex — goal_status_indicator_line | https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/bottom_pane/footer.rs
   [2] Collins Dictionary — complete; complete in American English | https://www.collinsdictionary.com/dictionary/english/complete | (accent: US; accessed 2026-11-19).
+added_on: "2026-11-19"
 learning_priority: 1
 audio: complete-workflow.mp3
 tags:

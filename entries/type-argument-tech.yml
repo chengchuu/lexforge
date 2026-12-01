@@ -14,6 +14,7 @@ code_example: |-
   console.log(item.value);
 notes: "Source: typescript/typescript-64952.md."
 audio: type-argument-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 3
 prerequisites:
   - type-parameter-typescript

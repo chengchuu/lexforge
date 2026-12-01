@@ -15,6 +15,7 @@ notes: |-
   来源形式只有 instantiation counts，结合映射类型语境规范化；不是创建运行时对象实例。
 
   Source: reports/typescript-20261029.md. Source form: instantiation counts.
+added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:
   - type-tech

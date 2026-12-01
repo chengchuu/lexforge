@@ -22,6 +22,7 @@ notes: |-
   [1] Verified reference: MDN: Block formatting context | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Block_formatting_context
   [2] MDN: Mastering margin collapsing | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model/Margin_collapsing
 mnemonic: "把 BFC 记成容器与内容的布局边界: 它能包含内部浮动，阻止容器与其流内子元素的外边距折叠；内部相邻普通块之间仍可能折叠。"
+added_on: "2026-10-31"
 learning_priority: 2
 audio: block-formatting-context-css.mp3
 tags:

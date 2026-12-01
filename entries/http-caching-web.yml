@@ -12,6 +12,7 @@ notes: |-
   --- References ---
   [1] Verified reference: MDN: HTTP caching | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching
 mnemonic: "no-cache 可存储，但作为 HTTP 缓存复用前要重新验证；no-store 要求不要存储该响应。记\"先验证\"和\"不存储\"，不要把 no-cache 理解成完全不缓存，也不要把 no-store 当作删除旧缓存的指令。"
+added_on: "2026-10-31"
 learning_priority: 1
 prerequisites:
   - cache-tech

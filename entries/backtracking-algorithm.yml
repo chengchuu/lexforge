@@ -19,6 +19,7 @@ notes: |-
   [2] Merriam-Webster Dictionary: backtrack | https://www.merriam-webster.com/dictionary/backtrack
   [3] Wiktionary — backtracking; English — Pronunciation — General American | https://en.wiktionary.org/w/index.php?title=backtracking&oldid=92737336 | (accent: US; accessed 2026-11-18).
 word_formation: "back + track + -ing。backtrack 是沿先前路径返回；算法中的 backtracking 会撤销当前选择，退回分支点再尝试其他选择。"
+added_on: "2026-10-31"
 learning_priority: 3
 audio: backtracking-algorithm.mp3
 tags:

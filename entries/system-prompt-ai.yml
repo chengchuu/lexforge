@@ -10,6 +10,7 @@ notes: |-
 
   --- References ---
   [1] Gemini CLI — System Prompt Override | https://geminicli.com/docs/cli/system-prompt/ | (accessed 2026-11-19).
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - prompt-ai

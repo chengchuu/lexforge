@@ -14,6 +14,7 @@ import (
 	"regexp"
 	"sort"
 	"strings"
+	"time"
 	"unicode"
 
 	"go.yaml.in/yaml/v3"
@@ -38,6 +39,7 @@ type Entry struct {
 	Audio            string
 	Image            string
 	Tags             []string
+	AddedOn          string
 	LearningPriority int
 	Prerequisites    []string
 	sourcePath       string
@@ -154,6 +156,17 @@ func parse(data []byte) (Entry, error) {
 			return entry, fmt.Errorf("line %d: duplicate field %q; keep one value", key.Line, name)
 		}
 		seen[name] = true
+		if name == "added_on" {
+			if value.Kind != yaml.ScalarNode || value.Tag != "!!str" {
+				return entry, errors.New(`field "added_on": expected a quoted date in YYYY-MM-DD format`)
+			}
+			date, err := time.Parse(time.DateOnly, value.Value)
+			if err != nil || date.Year() < 1 || date.Format(time.DateOnly) != value.Value {
+				return entry, errors.New(`field "added_on": expected a valid date in YYYY-MM-DD format`)
+			}
+			entry.AddedOn = value.Value
+			continue
+		}
 		if name == "learning_priority" {
 			if value.Kind != yaml.ScalarNode || value.Tag != "!!int" {
 				return entry, errors.New(`field "learning_priority": expected an integer from 1 to 3`)

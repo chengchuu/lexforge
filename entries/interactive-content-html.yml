@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] WHATWG HTML — Content models | https://html.spec.whatwg.org/multipage/dom.html#content-models
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - content-model-html

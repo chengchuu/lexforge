@@ -21,6 +21,7 @@ notes: |-
 
   --- References ---
   [1] Docker Docs — Build cache | https://docs.docker.com/build/cache/
+added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:
   - cache-tech

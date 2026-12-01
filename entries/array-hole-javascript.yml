@@ -19,6 +19,7 @@ notes: |-
   [1] MDN: Indexed collections | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections
 related_entries:
   - own-property-javascript
+added_on: "2026-11-03"
 learning_priority: 2
 prerequisites:
   - array-tech

@@ -23,6 +23,7 @@ notes: |-
 mnemonic: "记忆画面：盾牌标 Resistance，修补贴标 Recovery。先想到防护，再想到损伤后的回复。"
 related_entries:
   - gloom-resistance-zelda
+added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:
   - "gloom-zelda"

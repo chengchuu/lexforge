@@ -21,6 +21,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — children (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/children
   [2] React docs — Quick Start | https://react.dev/learn
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - props-react

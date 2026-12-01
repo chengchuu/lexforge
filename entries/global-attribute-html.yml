@@ -12,6 +12,7 @@ notes: |-
 
   --- References ---
   [1] WHATWG HTML — Global attributes | https://html.spec.whatwg.org/multipage/dom.html#global-attributes
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - attribute-html

@@ -20,6 +20,7 @@ notes: |-
   --- References ---
   [1] NGINX documentation — Beginner’s Guide | https://nginx.org/en/docs/beginners_guide.html
   [2] Cambridge Dictionary — directive | https://dictionary.cambridge.org/dictionary/english/directive | (US, accessed 2026-11-20).
+added_on: "2026-11-20"
 learning_priority: 1
 prerequisites:
   - configuration-tech

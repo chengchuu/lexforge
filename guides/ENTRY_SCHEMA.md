@@ -10,6 +10,8 @@ Required string fields are `id`, `language`, `word`, and `meaning`. Word can nam
 
 Optional string fields are `context`, `example`, `code_example`, `etymology`, `word_formation`, `mnemonic`, `pronunciation`, `part_of_speech`, `notes`, `audio`, and `image`. For the first six fields, omission, empty or whitespace-only strings, and YAML null mean absent. Other optional fields must be nonempty when supplied. The optional `tags`, `prerequisites`, and `related_entries` fields are nonempty lists of strings. `learning_priority` is an optional integer from 1 to 3 (default: 2).
 
+Use `added_on` for the date an entry first joined the collection. Write a quoted calendar date in `YYYY-MM-DD` format, such as `added_on: "2026-12-01"`. Omit it if the date is unknown and preserve it during ordinary edits. It is optional source metadata used to derive [StudyOrder](LEARNING_ORDER.md#model).
+
 Use `etymology` for verified historical origins, `word_formation` for supported construction patterns, and `mnemonic` for memory aids clearly distinguished from fact. Preserve uncertainty and put source titles and URLs in Notes. Notes can hold detailed explanations, steps, comparisons, and sources; it appears in full at the bottom of the back, without a length limit or collapse control. Keep the core explanation in Meaning. Context and Example can be omitted when they add no useful information.
 
 Use `related_entries` for human-approved associations with existing stable IDs. Declaring a pair once displays both entries' current Word and Meaning on each other's backs. Only direct neighbors appear, sorted by stable ID; cross-language neighbors include their language tag. Reciprocal declarations deduplicate, and cycles are allowed. Missing targets, self-links, duplicate list members, and malformed IDs fail validation. Associations do not change prerequisites or learning order. If both endpoints declare a pair, remove both declarations to remove it, then rebuild and reimport the complete collection. Codex can propose candidates, but only approved pairs enter source data; explanatory mnemonic edits need content approval too.
@@ -53,6 +55,7 @@ mnemonic
 related_entries
 audio
 image
+added_on
 learning_priority
 prerequisites
 tags

@@ -16,6 +16,7 @@ notes: |-
 mnemonic: "记忆画面：缓存柜上有两张标签。失效时把旧结果标成“先别用”，再验证时拿着旧凭据问“还能用吗”。"
 related_entries:
   - cache-revalidation-web
+added_on: "2026-11-03"
 learning_priority: 2
 prerequisites:
   - cache-tech

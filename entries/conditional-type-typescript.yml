@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] TypeScript Handbook — Conditional Types | https://www.typescriptlang.org/docs/handbook/2/conditional-types.html
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - assignability-typescript

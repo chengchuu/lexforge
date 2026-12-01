@@ -25,6 +25,7 @@ notes: |-
 mnemonic: "图像助记 (非词源): inventory 先想物品清单，pouch 先想装东西的袋子；游戏界面可能借袋子的名称表示物品栏。"
 related_entries:
   - "pouch-ui"
+added_on: "2026-11-04"
 learning_priority: 1
 audio: inventory-ui.mp3
 image: inventory-ui.jpg

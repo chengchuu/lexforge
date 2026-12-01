@@ -8,6 +8,7 @@ context: "在不执行目标程序的情况下检查代码和结构。"
 example: "Static inspection identified a likely lifecycle problem."
 notes: "Source: reports/react-candidates.md."
 audio: static-inspection-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 2
 prerequisites:
   - inspect-tech

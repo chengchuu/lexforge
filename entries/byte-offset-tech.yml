@@ -19,6 +19,7 @@ mnemonic: "计数助记: 对字符串 A😀B，从 0 开始计数时，B 的 UTF
 related_entries:
   - code-unit-tech
 audio: byte-offset-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 3
 tags:
   - tech

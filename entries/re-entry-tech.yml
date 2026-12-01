@@ -15,6 +15,7 @@ notes: |-
   [1] Merriam-Webster Dictionary: reentry | https://www.merriam-webster.com/dictionary/reentry
 word_formation: "re- + entry。re- 表示再次；re-entry 指再次进入，具体是否允许或安全要看程序状态与调用约定。"
 audio: re-entry-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 3
 prerequisites:
   - prefix-re-again

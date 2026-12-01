@@ -19,6 +19,7 @@ notes: |-
 
   --- References ---
   [1] React docs — Render and Commit | https://react.dev/learn/render-and-commit
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - render-react

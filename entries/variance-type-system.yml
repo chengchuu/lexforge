@@ -26,6 +26,7 @@ notes: |-
   --- References ---
   [1] TypeScript 4.7: Optional Variance Annotations for Type Parameters | https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-7.html#optional-variance-annotations-for-type-parameters
   [2] Collins Dictionary — variance; variance in American English | https://www.collinsdictionary.com/dictionary/english/variance | (accent: US; accessed 2026-11-18).
+added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:
   - type-tech

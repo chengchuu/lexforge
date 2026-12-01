@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] TypeScript Handbook — Indexed Access Types | https://www.typescriptlang.org/docs/handbook/2/indexed-access-types.html
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - property-tech

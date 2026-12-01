@@ -21,6 +21,7 @@ notes: |-
 
   --- References ---
   [1] TypeScript Handbook: Declaration Merging | https://www.typescriptlang.org/docs/handbook/declaration-merging.html
+added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:
   - type-tech

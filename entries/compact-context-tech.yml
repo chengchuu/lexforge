@@ -17,6 +17,7 @@ notes: |-
   [1] OpenAI Codex — SlashCommand | https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/slash_command.rs
   [2] OpenAI — Developer commands (CLI) | https://learn.chatgpt.com/docs/developer-commands?surface=cli
   [3] Collins Dictionary — compact; compact in American English 1; verb | https://www.collinsdictionary.com/dictionary/english/compact | (accent: US; accessed 2026-11-19).
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - context-language

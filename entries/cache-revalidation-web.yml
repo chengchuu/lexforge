@@ -12,6 +12,7 @@ notes: |-
   --- References ---
   [1] Verified reference: MDN: HTTP caching | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching
 word_formation: "cache（缓存）+ revalidation（再次验证）。把 re- 读成“再”，就能认出整个短语是在重新确认缓存能否继续使用。"
+added_on: "2026-10-31"
 learning_priority: 2
 prerequisites:
   - http-caching-web

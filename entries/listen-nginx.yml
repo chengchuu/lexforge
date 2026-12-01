@@ -23,6 +23,7 @@ notes: |-
   --- References ---
   [1] NGINX documentation — listen | https://nginx.org/en/docs/http/ngx_http_core_module.html#listen
   [2] Cambridge Dictionary — listen | https://dictionary.cambridge.org/dictionary/english/listen | (US, accessed 2026-11-20).
+added_on: "2026-11-20"
 learning_priority: 1
 prerequisites:
   - server-block-nginx

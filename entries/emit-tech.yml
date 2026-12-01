@@ -13,6 +13,7 @@ code_example: |-
   // Run: node main.js. The generated JS has no : string annotation.
 notes: "Source: typescript/typescript-64952.md. Related form: emission."
 audio: emit-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 1
 tags:
   - tech

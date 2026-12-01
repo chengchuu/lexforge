@@ -17,6 +17,7 @@ notes: |-
   --- References ---
   [1] Wiktionary — tuple; English Pronunciation, US | https://en.wiktionary.org/w/index.php?title=tuple&oldid=89359660 | (accent: US; accessed 2026-11-22).
   [2] TypeScript Handbook — Object Types | https://www.typescriptlang.org/docs/handbook/2/objects.html
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - array-tech

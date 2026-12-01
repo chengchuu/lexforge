@@ -22,6 +22,7 @@ notes: |-
   [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/key_items/Obj_EnergyUtuwa_A_01
   [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_EnergyUtuwa_A_01_Name; version: 1.2.1.
 mnemonic: "记忆画面：随身电池旁多出一格空容量。Energy Cell 是供能的电池，Energy Well 是让容量增加的那一格。"
+added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:
   - energy-cell-zelda

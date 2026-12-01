@@ -13,6 +13,7 @@ notes: |-
   --- References ---
   [1] Gemini CLI — Policy engine | https://geminicli.com/docs/reference/policy-engine/ | (accessed 2026-11-19).
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/policy | Collins Dictionary — policy; policy in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - permission-tech

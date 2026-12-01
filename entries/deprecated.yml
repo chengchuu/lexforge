@@ -15,6 +15,7 @@ notes: |-
   [1] MDN: Deprecated and obsolete features | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Deprecated_and_obsolete_features
 mnemonic: "deprecated 是\"不再推荐使用\"；可能仍然可用，不等于已经删除、不能运行或一定存在缺陷。"
 audio: deprecated-tech.mp3
+added_on: "2026-10-27"
 learning_priority: 1
 tags:
   - tech

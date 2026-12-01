@@ -17,6 +17,7 @@ notes: |-
   --- References ---
   [1] W3C WAI — Labeling Controls | https://www.w3.org/WAI/tutorials/forms/labels/
   [2] Cambridge Dictionary — label (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/label
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - form-control-bootstrap

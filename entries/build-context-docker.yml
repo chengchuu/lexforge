@@ -24,6 +24,7 @@ notes: |-
 
   --- References ---
   [1] Docker Docs — Build context | https://docs.docker.com/build/concepts/context/
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - dockerfile-docker

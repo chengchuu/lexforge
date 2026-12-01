@@ -32,6 +32,7 @@ notes: |-
 
   --- References ---
   [1] The Go Memory Model | https://go.dev/ref/mem
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - goroutine-go

@@ -22,6 +22,7 @@ notes: |-
 mnemonic: "parameter 在定义里，argument 在使用时传入；type argument 是类型实参，不是类型参数。"
 related_entries:
   - type-argument-tech
+added_on: "2026-11-03"
 learning_priority: 1
 prerequisites:
   - function-tech

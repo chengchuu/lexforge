@@ -16,6 +16,7 @@ notes: |-
   --- References ---
   [1] Docker Docs — Docker overview | https://docs.docker.com/get-started/docker-overview/
   [2] Cambridge Dictionary — container | https://dictionary.cambridge.org/dictionary/english/container | (US, accessed 2026-11-20).
+added_on: "2026-11-20"
 learning_priority: 1
 prerequisites:
   - image-docker

@@ -1,6 +1,6 @@
 # Learning Order
 
-Use introduction priorities and prerequisites to order new cards, then apply the generated ranks in Anki. Anki owns learning state and review scheduling; applying this order remains a manual step.
+Use collection dates, priorities, and prerequisites to order new cards, then apply the generated ranks in Anki. Anki owns learning state and review scheduling. Applying the order remains a manual step.
 
 ## Model
 
@@ -12,11 +12,14 @@ LexForge proposes an introduction order using editorial priorities and selected 
 
 `learning_priority` is an optional integer from 1 to 3 and defaults to 2.
 
+Set `added_on` to the date a new entry joins the LexForge collection. Use a quoted `YYYY-MM-DD` calendar date. Entries added on the same day share a batch. Keep the date when editing an existing entry and omit it when the original date is unknown. For the initial backfill, the date came from the committer date when each stable ID first appeared on the repository's first-parent history. Builds read the dates from YAML and work without Git history.
+
 `prerequisites` lists existing stable IDs. The validator rejects invalid or repeated IDs, missing references, self-references, and cycles. Dependencies describe useful foundations, not all vocabulary in an example. Cross-language references are allowed but should have an explicit learning reason; the initial classification uses only same-language links.
 
 Use prerequisites where learning another existing item first helps explain the target. For example, `mashed-potatoes-food` depends on `potato-food` and `mashed-food`:
 
 ```yaml
+added_on: "2026-12-01"
 learning_priority: 2
 prerequisites:
   - potato-food
@@ -25,7 +28,7 @@ prerequisites:
 
 A short technical term can be advanced; a longer greeting can be foundational. Do not split fixed expressions or link every word in an example. Select dependencies by meaning and grammatical relationship, not shared spelling. Keep example-vocabulary reuse optional.
 
-The build repeatedly selects an entry whose prerequisites have already been placed, preferring the lowest priority number and then stable ID for ties. Prerequisites take precedence over priority. Unrelated entries of equal priority still use ID order; the result is a deterministic starting curriculum, not a precisely measured difficulty scale or a guarantee that related cards are adjacent.
+The build repeatedly selects an entry whose prerequisites have already been placed. Among eligible entries, it prefers the newest batch, then the lowest priority number, then stable ID. Each direct or indirect prerequisite inherits the newest batch that needs it for sorting, even when the prerequisite has no `added_on` date. This lets an older foundation appear before its recent dependent and ahead of unrelated older cards. Undated entries that no dated batch needs follow the dated batches in priority and stable ID order, subject to their prerequisites.
 
 The exporter derives `StudyOrder`: a unique, zero-padded rank shared across all languages. It is not stored in YAML or shown on the cards. Ranks may change when entries or metadata change; IDs remain permanent. Import the complete rebuilt export to refresh ranks consistently. See the [initial classification record](#initial-classification).
 

@@ -24,6 +24,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — length (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/length
   [2] Go specification — Built-in functions | https://go.dev/ref/spec#Built-in_functions
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - slice-go

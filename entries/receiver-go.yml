@@ -28,6 +28,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — receiver (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/receiver
   [2] Go specification — Method sets | https://go.dev/ref/spec#Method_sets
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - method-tech

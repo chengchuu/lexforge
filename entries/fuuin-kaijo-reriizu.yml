@@ -17,6 +17,7 @@ word_formation: "封印 + 解除。普通汉字词组合读 ふういんかい�
 mnemonic: "这张卡按《カードキャプターさくら》的作品读法读 レリーズ；普通汉字词 封印解除 则读 ふういんかいじょ。看见相同汉字时先判断是否处于作品语境。"
 audio: fuuin-kaijo-reriizu.mp3
 image: fuuin-kaijo-reriizu.png
+added_on: "2026-10-29"
 learning_priority: 3
 prerequisites:
   - fuuin

@@ -17,6 +17,7 @@ notes: |-
 
   --- References ---
   [1] NGINX documentation — error_log | https://nginx.org/en/docs/ngx_core_module.html#error_log
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - root-nginx

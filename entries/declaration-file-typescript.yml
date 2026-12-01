@@ -23,6 +23,7 @@ notes: |-
 
   --- References ---
   [1] TypeScript Handbook — Modules | https://www.typescriptlang.org/docs/handbook/2/modules.html
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - module-typescript

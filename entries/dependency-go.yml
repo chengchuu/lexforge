@@ -27,6 +27,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — dependency (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/dependency
   [2] Managing dependencies | https://go.dev/doc/modules/managing-dependencies
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - go-module

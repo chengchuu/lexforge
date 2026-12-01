@@ -14,6 +14,7 @@ notes: |-
 
   --- References ---
   [1] W3C — CSS Grid Layout Module Level 2 | https://www.w3.org/TR/css-grid-2/
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - grid-track-css

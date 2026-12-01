@@ -17,6 +17,7 @@ notes: |-
   [2] Pro Git: Recording Changes to the Repository | https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
 word_formation: "un- + tracked。un- 在这里否定已跟踪状态；untracked 指 Git 尚未跟踪的文件，不能与已有文件的未暂存更改混为一谈。"
 audio: untracked-git.mp3
+added_on: "2026-10-28"
 learning_priority: 2
 prerequisites:
   - prefix-un-negative

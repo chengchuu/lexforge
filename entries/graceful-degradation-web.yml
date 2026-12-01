@@ -13,6 +13,7 @@ notes: |-
   [1] Verified reference: MDN: Graceful degradation | https://developer.mozilla.org/en-US/docs/Glossary/Graceful_degradation
 related_entries:
   - progressive-enhancement-web
+added_on: "2026-10-31"
 learning_priority: 2
 audio: graceful-degradation-web.mp3
 tags:

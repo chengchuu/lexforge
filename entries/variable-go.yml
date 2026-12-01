@@ -25,6 +25,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — variable (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/variable
   [2] Go specification — Variables | https://go.dev/ref/spec#Variables
+added_on: "2026-11-19"
 learning_priority: 1
 audio: variable-go.mp3
 tags:

@@ -13,6 +13,7 @@ notes: |-
 
   --- References ---
   [1] WHATWG HTML — The iframe element | https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-iframe-element
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - document-html

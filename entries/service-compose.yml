@@ -22,6 +22,7 @@ notes: |-
   --- References ---
   [1] Docker Docs — Compose services | https://docs.docker.com/reference/compose-file/services/
   [2] Cambridge Dictionary — service | https://dictionary.cambridge.org/dictionary/english/service | (US, accessed 2026-11-20).
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - docker-compose-docker

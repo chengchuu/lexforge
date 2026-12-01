@@ -8,6 +8,7 @@ notes: |-
   本地历史读取可能触发对象下载；原报告的网络限制不代表本机当前限制。
 
   Source: reports/typescript-20261030.md. Source form: partial clone. Historical source: server Git revision 47d01e69.
+added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:
   - repository-git

@@ -15,6 +15,7 @@ notes: |-
 
   --- References ---
   [1] W3C — CSS Cascading and Inheritance Level 5 | https://www.w3.org/TR/css-cascade-5/
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - cascade-css

@@ -16,6 +16,7 @@ notes: |-
   --- References ---
   [1] MDN: SpeechSynthesis | https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis | LexForge README.md, Audio.
   [2] www.oxfordlearnersdictionaries.com | https://www.oxfordlearnersdictionaries.com/definition/english/text-to-speech | Oxford Advanced Learner’s Dictionary — text-to-speech; text-to-speech — British English pronunciation · (accent: UK; accessed 2026-11-18).
+added_on: "2026-10-31"
 learning_priority: 2
 audio: text-to-speech-tech.mp3
 tags:

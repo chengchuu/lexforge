@@ -8,6 +8,7 @@ notes: |-
   调用栈快照提供调查线索，本身不证明当前版本仍有同一根因。
 
   Source: reports/typescript-20261030.md. Source form: stack trace. Historical source: server Git revision 47d01e69.
+added_on: "2026-11-03"
 learning_priority: 2
 prerequisites:
   - call-stack-javascript

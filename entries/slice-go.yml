@@ -27,6 +27,7 @@ notes: |-
   --- References ---
   [1] Go specification — Types | https://go.dev/ref/spec#Types
   [2] Cambridge Dictionary — slice (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/slice
+added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
   - array-tech

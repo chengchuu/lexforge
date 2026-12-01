@@ -20,6 +20,7 @@ notes: |-
   --- References ---
   [1] Docker Docs — Publishing and exposing ports | https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/
   [2] Cambridge Dictionary — port | https://dictionary.cambridge.org/dictionary/english/port | (US, accessed 2026-11-20).
+added_on: "2026-11-20"
 learning_priority: 1
 prerequisites:
   - container-docker

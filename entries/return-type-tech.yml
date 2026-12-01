@@ -13,6 +13,7 @@ notes: |-
   return-type queries 指针对返回类型的查询。函数抛出异常与返回一个异常对象不同。
 
   Source: reports/typescript-20261030.md. Source form: return-type. Historical source: server Git revision 47d01e69.
+added_on: "2026-11-03"
 learning_priority: 2
 prerequisites:
   - type-tech

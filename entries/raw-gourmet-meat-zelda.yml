@@ -20,6 +20,7 @@ notes: |-
   [1] Gourmet Spiced Meat Skewer 配方 | https://ragequit.gg/zelda/totk/recipes/gourmet-spiced-meat-skewer/
   [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Meat_11_Name; version: 1.2.1.
   [3] Kiranico《王国之泪》物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_Meat_11
+added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:
   - "raw-food"

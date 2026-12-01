@@ -13,6 +13,7 @@ notes: |-
   [1] Verified reference: MDN: CORS | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS
 related_entries:
   - same-origin-policy-web
+added_on: "2026-10-31"
 learning_priority: 2
 prerequisites:
   - same-origin-policy-web

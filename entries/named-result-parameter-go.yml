@@ -25,6 +25,7 @@ notes: |-
 
   --- References ---
   [1] Go specification — Function types | https://go.dev/ref/spec#Function_types
+added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - return-type-tech

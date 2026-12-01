@@ -8,6 +8,7 @@ context: "用户确认这是名为 A・K・C 的组织，日语读作「エー�
 example: "資料には「エー・ケー・シー」と書いてあります。"
 notes: "用户补充确认 (2026-11-03): 这是名为 A・K・C 的组织。保留给定读音与间隔点，不扩写缩写全称、业务或具体法律实体。"
 audio: ee-kee-shii.mp3
+added_on: "2026-10-29"
 learning_priority: 2
 tags:
   - proper-noun

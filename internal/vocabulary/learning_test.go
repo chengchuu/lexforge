@@ -11,8 +11,19 @@ import (
 
 func TestLearningMetadata(t *testing.T) {
 	entry, err := parse([]byte(validEntry))
-	if err != nil || entry.LearningPriority != 2 || len(entry.Prerequisites) != 0 {
+	if err != nil || entry.AddedOn != "" || entry.LearningPriority != 2 || len(entry.Prerequisites) != 0 {
 		t.Fatalf("omitted metadata: %+v, %v", entry, err)
+	}
+	entry, err = parse([]byte(validEntry + "added_on: \"2024-02-29\"\n"))
+	if err != nil || entry.AddedOn != "2024-02-29" {
+		t.Fatalf("valid date: %+v, %v", entry, err)
+	}
+	for _, value := range []string{`"2023-02-29"`, `"2024-2-09"`, `"0000-01-01"`, `"2024-01-01T00:00:00Z"`, `""`, "2024-02-29", "null", "true"} {
+		t.Run("added-on-"+value, func(t *testing.T) {
+			if _, err := parse([]byte(validEntry + "added_on: " + value + "\n")); err == nil || !strings.Contains(err.Error(), "added_on") {
+				t.Fatalf("invalid date accepted: %v", err)
+			}
+		})
 	}
 	for _, value := range []string{"0", "4", "-1", "2.0", `"1"`, "true", "null", "[]", "99999999999999999999999999"} {
 		t.Run("priority-"+value, func(t *testing.T) {
@@ -116,6 +127,39 @@ func TestStudyOrder(t *testing.T) {
 	learningOrder(entries)
 	if !reflect.DeepEqual(entries, before) {
 		t.Fatal("ordering mutated source entries")
+	}
+}
+
+func TestStudyOrderRecentBatches(t *testing.T) {
+	root := t.TempDir()
+	writeLearningEntry(t, root, "a-compound", "added_on: \"2026-12-01\"\nlearning_priority: 3\nprerequisites: [y-base]\n")
+	writeLearningEntry(t, root, "b-new", "added_on: \"2026-12-01\"\nlearning_priority: 1\n")
+	writeLearningEntry(t, root, "c-new", "added_on: \"2026-12-01\"\nlearning_priority: 1\n")
+	writeLearningEntry(t, root, "d-middle", "added_on: \"2026-11-29\"\nlearning_priority: 1\nprerequisites: [y-base]\n")
+	writeLearningEntry(t, root, "e-old", "added_on: \"2026-11-01\"\nlearning_priority: 1\n")
+	writeLearningEntry(t, root, "f-undated", "learning_priority: 1\n")
+	writeLearningEntry(t, root, "y-base", "added_on: \"2026-10-01\"\nlearning_priority: 3\nprerequisites: [z-root]\n")
+	writeLearningEntry(t, root, "z-root", "")
+	if _, _, err := Build(root); err != nil {
+		t.Fatal(err)
+	}
+	reader := csv.NewReader(bytes.NewReader(bytes.SplitN(readExport(t, root), []byte("\n"), 6)[5]))
+	reader.Comma = '\t'
+	reader.FieldsPerRecord = 19
+	rows, err := reader.ReadAll()
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := []string{"b-new", "c-new", "z-root", "y-base", "a-compound", "d-middle", "e-old", "f-undated"}
+	var got []string
+	for i, row := range rows {
+		got = append(got, row[0])
+		if row[11] != fmt.Sprint(i+1) {
+			t.Fatalf("row %d has rank %s", i, row[11])
+		}
+	}
+	if !reflect.DeepEqual(got, want) {
+		t.Fatalf("export order: got %v, want %v", got, want)
 	}
 }
 

@@ -33,6 +33,7 @@ notes: |-
   --- References ---
   [1] React docs — useTransition | https://react.dev/reference/react/useTransition
   [2] Cambridge Dictionary — transition (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/transition
+added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:
   - state-setter-react

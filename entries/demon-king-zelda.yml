@@ -20,6 +20,7 @@ notes: |-
   [1] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
   [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Enemy_Ganondorf_Name; version: 1.2.1.
   [3] shacknews.com《王国之泪》游戏画面，展示游戏里加侬多夫的 Demon King 称号 | https://www.shacknews.com/article/138144/tloz-tears-of-the-kingdom-review-score
+added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:
   - "demon-story"

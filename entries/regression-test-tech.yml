@@ -9,6 +9,7 @@ example: "Add a regression test that fails before the fix."
 notes: "Source: react/react-37898.md."
 word_formation: "regression（行为退化、回归问题）+ test（测试）。regression test 是用来检查已有行为在变更后是否退化的测试。"
 audio: regression-test-tech.mp3
+added_on: "2026-10-28"
 learning_priority: 2
 prerequisites:
   - regression-tech

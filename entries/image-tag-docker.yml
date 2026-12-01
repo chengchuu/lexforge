@@ -13,6 +13,7 @@ notes: |-
 
   --- References ---
   [1] Docker Docs — Build, tag, and publish an image | https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/
+added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:
   - image-repository-docker
