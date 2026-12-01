@@ -10,8 +10,7 @@ code_example: |-
   console.log(name.toUpperCase()); // ADA
 notes: |-
   使用小写 string 表示原始字符串类型。String 可指 JavaScript 的构造函数或包装对象类型。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

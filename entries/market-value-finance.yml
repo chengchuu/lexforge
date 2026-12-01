@@ -7,9 +7,10 @@ meaning: "市值；按市场价格衡量的资产价值。"
 example: "The market value of the position changed."
 notes: |-
   账户 Market Value 与某家公司或整个加密市场的 Market Cap 要结合计算对象区分；MV 是 market value 的缩写。
-  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6；原标签: Market Value；MV/QTY。
   Reference: [1]
   Pronunciation source: [2]
+
+  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6；原标签: Market Value；MV/QTY。
 
   --- References ---
   [1] Moomoo API — Get Account Funds | https://openapi.moomoo.com/moomoo-api-doc/en/trade/get-funds.html

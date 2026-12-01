@@ -10,8 +10,7 @@ code_example: |-
   <input id="city" name="city">
 notes: |-
   可用 label 的 for 属性关联具有对应 id 的控件，也可把适用的控件放在 label 内。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

@@ -16,8 +16,8 @@ code_example: |-
   )
 notes: |-
   这里假定使用本机 Docker 环境。绑定挂载的源路径由 Docker 守护进程访问；远程守护进程无法直接读取本地客户端的文件。
+  Reference: [1]
 
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

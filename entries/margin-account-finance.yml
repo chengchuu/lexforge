@@ -6,9 +6,10 @@ meaning: "保证金账户；允许按规则以账户资产作担保向券商借�
 example: "A margin account can involve borrowing."
 notes: |-
   账户具备融资能力不代表每一笔交易都已经借款，不从截图推断当前负债。
-  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6、S7、S8；原标签: Margin Account；US Margin Account。
   Reference: [1]
   Reference: [2]
+
+  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6、S7、S8；原标签: Margin Account；US Margin Account。
 
   --- References ---
   [1] Investor.gov — Understanding Margin Accounts | https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-29

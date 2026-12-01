@@ -7,13 +7,12 @@ meaning: "取舍"
 context: "选择方案时在不同收益和代价之间作出的平衡。"
 example: "Explain the tradeoff that affects maintainability."
 notes: |-
-  Source: AGENTS.md.
-
   trade-off 是 tradeoff 的另一种常见拼写。比较方案时明确收益、成本、约束和风险，并记录选择适用的条件。没有脱离场景的最优方案。面试中可说明未选方案及触发重新评估的条件。
 
-  Source: Interviews/AprilSkill.md. Practical workflow summary from the supplied interview notes; not a claimed universal standard.
-
   来源：[1]
+
+  Source: AGENTS.md.
+  Source: Interviews/AprilSkill.md. Practical workflow summary from the supplied interview notes; not a claimed universal standard.
 
   --- References ---
   [1] Merriam-Webster Dictionary: trade-off | https://www.merriam-webster.com/dictionary/trade-off

@@ -6,9 +6,9 @@ meaning: "符号链接"
 context: "指向另一文件系统路径的链接。"
 example: "Create a symlink only when the tool requires that path."
 notes: |-
-  Source: react/react-37995.md.
-
   来源：[1]
+
+  Source: react/react-37995.md.
 
   --- References ---
   [1] Linux manual pages: symlink(7) | https://man7.org/linux/man-pages/man7/symlink.7.html

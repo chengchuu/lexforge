@@ -21,8 +21,7 @@ code_example: |-
   hydrateRoot(document.querySelector('#root'), <Demo />);
 notes: |-
   hydrateRoot 将客户端 React 树接入已有 HTML。首次客户端输出应与服务器 HTML 对应。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

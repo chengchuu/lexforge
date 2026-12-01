@@ -7,9 +7,9 @@ meaning: "阻碍事项"
 context: "阻止当前任务继续完成的问题或缺失条件。"
 example: "Report the blocker without changing project state."
 notes: |-
-  Source: schedulers/daily-1am-issue-investigation.md.
-
   来源：[1]
+
+  Source: schedulers/daily-1am-issue-investigation.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: blocker | https://www.merriam-webster.com/dictionary/blocker

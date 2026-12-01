@@ -13,8 +13,7 @@ code_example: |-
   <p class="sample" id="notice">Delayed</p>
 notes: |-
   选择器权重只在适用的层叠条件相同时参与比较。先判断来源、重要性和层叠层等条件。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

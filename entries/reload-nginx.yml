@@ -10,9 +10,9 @@ code_example: |-
   nginx -p "$LAB/" -c nginx.conf -e stderr -s reload
 notes: |-
   对已经运行的同一个实验实例执行。测试通过后才发送 reload 信号。
+  Reference: [1]
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

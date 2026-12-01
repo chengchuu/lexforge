@@ -13,8 +13,9 @@ code_example: |-
 notes: |-
   parameter 在定义中，argument 在调用或实例化中；value parameter 与 type parameter 的层级不同。
 
-  Source: reports/typescript-20261028.md. Source form: parameters.
   Pronunciation source: [1]
+
+  Source: reports/typescript-20261028.md. Source form: parameters.
 
   --- References ---
   [1] Collins Dictionary — parameter; parameter in American English | https://www.collinsdictionary.com/dictionary/english/parameter | (accent: US; accessed 2026-11-18).

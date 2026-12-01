@@ -20,13 +20,13 @@ code_example: |-
   printf '%s\n' 'package main' 'import "example.com/greetings"' 'func main() { println(greetings.Hello) }' > main.go
   go run .
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] Managing dependencies | https://go.dev/doc/modules/managing-dependencies
-  [2] Cambridge Dictionary — dependency (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/dependency
+  [1] Cambridge Dictionary — dependency (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/dependency
+  [2] Managing dependencies | https://go.dev/doc/modules/managing-dependencies
 learning_priority: 2
 prerequisites:
   - go-module

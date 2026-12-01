@@ -7,9 +7,9 @@ meaning: "转义符数量的奇偶关系"
 context: "根据连续反斜杠的奇偶数量判断后续字符是否被转义。"
 example: "Checking one preceding character does not account for escape parity."
 notes: |-
-  Source: reports/react-candidates.md.
-
   来源：[1]
+
+  Source: reports/react-candidates.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: parity | https://www.merriam-webster.com/dictionary/parity

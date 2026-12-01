@@ -17,13 +17,13 @@ code_example: |-
     return <Suspense fallback={<p>Loading ticket…</p>}><Ticket /></Suspense>;
   }
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] React docs — Suspense | https://react.dev/reference/react/Suspense
-  [2] Cambridge Dictionary — suspense (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/suspense
+  [1] Cambridge Dictionary — suspense (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/suspense
+  [2] React docs — Suspense | https://react.dev/reference/react/Suspense
 learning_priority: 3
 prerequisites:
   - fallback-ui-react

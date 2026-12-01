@@ -7,9 +7,9 @@ example: "Cache invalidation prevents stale completion results."
 notes: |-
   这里指通用的缓存失效处理，不等同于 HTTP 缓存再验证。
 
-  Source: reports/typescript-20261029.md. Source form: cache invalidation.
-
   Memory-aid source: [1]
+
+  Source: reports/typescript-20261029.md. Source form: cache invalidation.
 
   --- References ---
   [1] MDN — HTTP caching | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching

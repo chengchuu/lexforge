@@ -13,9 +13,9 @@ code_example: |-
 notes: |-
   自有属性也可以是不可枚举属性；不要把 own 与 enumerable 等同。
 
-  Source: reports/react-candidates-pending.md. Source form: own property.
-
   Reference: [1]
+
+  Source: reports/react-candidates-pending.md. Source form: own property.
 
   --- References ---
   [1] MDN: Enumerability and ownership of properties | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Enumerability_and_ownership_of_properties

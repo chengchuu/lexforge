@@ -7,9 +7,9 @@ meaning: "工作负载"
 context: "程序或测试所处理的任务内容和规模。"
 example: "The benchmark workload does not represent every project."
 notes: |-
-  Source: AGENTS.md.
-
   来源：[1]
+
+  Source: AGENTS.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: workload | https://www.merriam-webster.com/dictionary/workload

@@ -14,9 +14,10 @@ code_example: |-
   }
   console.log(normalize(" go ").toUpperCase(), normalize(3.2).toFixed(0));
 notes: |-
-  Source: reports/typescript-wedoct28.md.
   Memory-aid source: [1]
   Memory-aid source: [2]
+
+  Source: reports/typescript-wedoct28.md.
 
   --- References ---
   [1] TypeScript Handbook — More on Functions: Function Overloads | https://www.typescriptlang.org/docs/handbook/2/functions.html#function-overloads

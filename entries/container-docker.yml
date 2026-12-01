@@ -9,8 +9,8 @@ code_example: |-
   docker run --rm alpine:3.22 echo "Hello from a container"
 notes: |-
   容器运行 Alpine 中的 echo，退出后由 --rm 自动删除。镜像可以继续用于创建其他容器。
+  Reference: [1]
 
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

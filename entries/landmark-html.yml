@@ -10,8 +10,7 @@ code_example: |-
   <main id="details"><h1>Reservation details</h1></main>
 notes: |-
   例如 main 通常标识主要内容区域，nav 通常标识导航区域。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

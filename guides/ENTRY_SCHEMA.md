@@ -60,6 +60,8 @@ tags
 
 ## Notes references
 
+Place `Source:` provenance lines after the learning prose, immediately before `--- References ---` or at the end of Notes if there is no reference block. Keep associated details such as `Source form:`, `Related form:`, `Source example:`, and revision information with their source. If a `Source:` line also contains a citation for a specific claim, put that citation on its own line beside the claim before moving the provenance. Flag source lines with unclear boundaries for review.
+
 Use numbered citations for web sources in Notes. Put `[1]`, `[2]`, and subsequent numbers beside the text they support. Start a final block with the exact line `--- References ---` after a blank line. Write one record per line and number the records in the order their citations first appear.
 
 ```yaml
@@ -73,6 +75,7 @@ notes: |-
 - Give each record a short title and an absolute HTTP(S) URL. Use ` | ` to separate the title, URL, and optional details. Keep this delimiter out of the title and details.
 - In Notes with a References block, put a backslash before a literal bracketed number. In a YAML literal block, `\[3]int` displays as `[3]int`. Use unescaped numbers such as `[1]` for citations.
 - Reuse the number when citing the same URL again. Keep different query strings and fragments as distinct targets. Preserve the details that tie each source to a claim, such as accent, access date, game text key, version, or license.
+- After moving text, check the order in which citations first appear. Renumber affected citations and their reference records together, preserving each citation's original target.
 - Keep local file references and URLs that are part of an example in the prose. Reserve the exact block marker for source lists. Notes without the marker render as plain text.
 - The exported Notes field shows a numbered References list with linked titles and hostnames. Invalid marked blocks fail validation.
 

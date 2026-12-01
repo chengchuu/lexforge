@@ -13,10 +13,10 @@ code_example: |-
 notes: |-
   可枚举、属于自身、字符串键是不同维度。不可枚举不等于不可访问。
 
-  Source: reports/react-candidates-pending.md. Source form: enumerable.
-
   Reference: [1]
   Pronunciation source: [2]
+
+  Source: reports/react-candidates-pending.md. Source form: enumerable.
 
   --- References ---
   [1] MDN: Enumerability and ownership of properties | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Enumerability_and_ownership_of_properties

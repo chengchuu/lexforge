@@ -15,8 +15,8 @@ code_example: |-
       command: ["echo", "worker service"]
 notes: |-
   保存为 compose.yaml。运行 docker compose config --services 列出服务，或执行 docker compose run --rm web 单独运行 web 服务。
+  Reference: [1]
 
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

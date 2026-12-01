@@ -7,9 +7,9 @@ meaning: "候选项"
 context: "仍需评估是否值得进一步处理的问题或方案。"
 example: "Exclude candidates already covered by an open pull request."
 notes: |-
-  Source: reports/typescript-wedoct28.md.
-
   来源：[1]
+
+  Source: reports/typescript-wedoct28.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: candidate | https://www.merriam-webster.com/dictionary/candidate

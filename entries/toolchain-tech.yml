@@ -11,9 +11,9 @@ code_example: |-
   go tool compile -V
   go tool link -V
 notes: |-
-  Source: go101/go101-321.md.
-
   来源：[1]
+
+  Source: go101/go101-321.md.
 
   --- References ---
   [1] The rustup book: Toolchains | https://rust-lang.github.io/rustup/concepts/toolchains.html

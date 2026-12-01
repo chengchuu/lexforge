@@ -8,8 +8,9 @@ example: "Reset the counter before the next test."
 notes: |-
   render counter 指渲染计数器，用来记录渲染次数。
 
-  Source: react/react-38262-compiler.md. Source form: counter.
   Pronunciation source: [1]
+
+  Source: react/react-38262-compiler.md. Source form: counter.
 
   --- References ---
   [1] Collins Dictionary — counter; counter in American English 1 | https://www.collinsdictionary.com/dictionary/english/counter | (accent: US; accessed 2026-11-18).

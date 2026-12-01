@@ -7,10 +7,10 @@ meaning: "格式错误的"
 context: "输入不符合所要求的结构或编码格式。"
 example: "Reject malformed marker text without silently rewriting it."
 notes: |-
-  Source: reports/react-b-plan.md.
-
   来源：[1]
   来源：[2]
+
+  Source: reports/react-b-plan.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: malformed | https://www.merriam-webster.com/dictionary/malformed

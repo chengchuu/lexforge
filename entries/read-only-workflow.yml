@@ -7,8 +7,9 @@ meaning: "只读的"
 context: "允许查看信息，但不修改被检查的内容或状态。"
 example: "Keep the investigation read-only."
 notes: |-
-  Source: reports/react-candidates.md.
   Memory-aid source: [1]
+
+  Source: reports/react-candidates.md.
 
   --- References ---
   [1] Merriam-Webster.com Dictionary — read-only | https://www.merriam-webster.com/dictionary/read-only

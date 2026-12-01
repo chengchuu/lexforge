@@ -9,8 +9,7 @@ code_example: |-
   <p>Orders close <em>today</em>.</p>
 notes: |-
   例如 <p> 是开始标签，</p> 是结束标签。DOM 中表示这一段落的是 p 元素。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

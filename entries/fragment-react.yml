@@ -16,13 +16,13 @@ code_example: |-
     return <Fragment><dt>ETA</dt><dd>Estimated time of arrival</dd></Fragment>;
   }
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] React docs — React Reference Overview | https://react.dev/reference/react
-  [2] Cambridge Dictionary — fragment (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/fragment
+  [1] Cambridge Dictionary — fragment (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/fragment
+  [2] React docs — React Reference Overview | https://react.dev/reference/react
 learning_priority: 1
 prerequisites:
   - jsx-react

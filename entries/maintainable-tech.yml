@@ -7,9 +7,9 @@ meaning: "易维护的"
 context: "便于后续理解、修改和验证。"
 example: "Prefer a small, maintainable fix."
 notes: |-
-  Source: schedulers/daily-1am-issue-investigation.md.
-
   来源：[1]
+
+  Source: schedulers/daily-1am-issue-investigation.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: maintainable | https://www.merriam-webster.com/dictionary/maintainable

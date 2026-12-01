@@ -7,10 +7,10 @@ meaning: "未暂存的"
 context: "工作树中的更改尚未加入 Git 索引。"
 example: "Inspect the remaining unstaged changes."
 notes: |-
-  Source: schedulers/daily-1am-issue-investigation.md.
-
   来源：[1]
   来源：[2]
+
+  Source: schedulers/daily-1am-issue-investigation.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: un- | https://www.merriam-webster.com/dictionary/un-

@@ -7,8 +7,9 @@ meaning: "覆盖"
 context: "用新值或新内容替换原有内容。"
 example: "Do not overwrite a report from an earlier run."
 notes: |-
-  Source: schedulers/daily-1am-issue-investigation.md.
   Memory-aid source: [1]
+
+  Source: schedulers/daily-1am-issue-investigation.md.
 
   --- References ---
   [1] Merriam-Webster.com Dictionary — overwrite | https://www.merriam-webster.com/dictionary/overwrite

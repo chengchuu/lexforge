@@ -19,13 +19,13 @@ code_example: |-
       fmt.Println(n) // 9
   }
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] Go specification — Types | https://go.dev/ref/spec#Types
-  [2] Cambridge Dictionary — pointer (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/pointer
+  [1] Cambridge Dictionary — pointer (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/pointer
+  [2] Go specification — Types | https://go.dev/ref/spec#Types
 learning_priority: 1
 prerequisites:
   - type-tech

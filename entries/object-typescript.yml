@@ -13,8 +13,7 @@ code_example: |-
   // label(1) would fail because a number is a primitive.
 notes: |-
   小写 object 表示任意非原始值。{ name: string } 则描述具有特定属性的对象形状。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

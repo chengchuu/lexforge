@@ -12,9 +12,9 @@ code_example: |-
 notes: |-
   区分数据描述符和访问器描述符，不把 value 与 get/set 混成同一种属性配置。
 
-  Source: reports/react-candidates-pending.md. Source form: descriptors.
-
   Reference: [1]
+
+  Source: reports/react-candidates-pending.md. Source form: descriptors.
 
   --- References ---
   [1] MDN: Object.getOwnPropertyDescriptor() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyDescriptor

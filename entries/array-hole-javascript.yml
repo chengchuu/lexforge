@@ -11,9 +11,9 @@ code_example: |-
 notes: |-
   原文 holes 出现在数组语境中，因此规范为 array hole。空槽不是值为 undefined 的元素。
 
-  Source: react/react-38094-compiler.md. Source form: holes.
-
   Reference: [1]
+
+  Source: react/react-38094-compiler.md. Source form: holes.
 
   --- References ---
   [1] MDN: Indexed collections | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections

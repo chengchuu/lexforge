@@ -12,9 +12,9 @@ code_example: |-
   }
 notes: |-
   /root/asset.txt 对应实验目录中的 html/root/asset.txt。
+  Reference: [1]
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

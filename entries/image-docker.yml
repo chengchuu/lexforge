@@ -10,8 +10,8 @@ code_example: |-
   docker image inspect --format '{{.Os}}/{{.Architecture}}' alpine:3.22
 notes: |-
   拉取 Alpine 镜像后，查看该镜像的操作系统和架构。
+  Reference: [1]
 
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

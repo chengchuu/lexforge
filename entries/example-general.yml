@@ -8,9 +8,10 @@ context: "在词汇学习中可指展示自然用法的例句；也适用于其�
 example: "Write an example that uses the word naturally."
 notes: |-
   Common usage: for example; give an example。与 fixture 区分：example 强调举例说明，fixture 在测试语境中通常指准备好的测试数据或环境。
-  Source: user-supplied LexForge field-label vocabulary.
   Reference: [1]
   Pronunciation source: [2]
+
+  Source: user-supplied LexForge field-label vocabulary.
 
   --- References ---
   [1] Merriam-Webster: example | https://www.merriam-webster.com/dictionary/example

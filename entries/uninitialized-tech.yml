@@ -7,9 +7,9 @@ meaning: "未初始化的"
 context: "变量或状态尚未获得可供使用的初始值。"
 example: "The test distinguishes uninitialized reads from assignments."
 notes: |-
-  Source: typescript/typescript-64965.md.
-
   来源：[1]
+
+  Source: typescript/typescript-64965.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: un- | https://www.merriam-webster.com/dictionary/un-

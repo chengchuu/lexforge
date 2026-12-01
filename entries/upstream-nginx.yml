@@ -12,9 +12,9 @@ code_example: |-
   }
 notes: |-
   把 upstream 放在 http 内。实验中的 /balanced/ 通过 proxy_pass 引用此组。
+  Reference: [1]
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

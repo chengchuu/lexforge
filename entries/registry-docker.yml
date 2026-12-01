@@ -9,8 +9,8 @@ code_example: |-
   docker pull docker.io/library/alpine:3.22
 notes: |-
   docker.io 是 Docker Hub 的镜像注册中心地址。该命令从 Docker Hub 拉取公开镜像。
+  Reference: [1]
 
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

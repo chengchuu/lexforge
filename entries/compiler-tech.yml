@@ -15,9 +15,10 @@ code_example: |-
 notes: |-
   编译器可以输出机器码、字节码或另一种源码；不限定为机器码生成器。
 
-  Source: react/react-38094-compiler.md. Source form: compiler.
   Memory-aid source: [1]
   Pronunciation source: [2]
+
+  Source: react/react-38094-compiler.md. Source form: compiler.
 
   --- References ---
   [1] Online Etymology Dictionary — compiler | https://www.etymonline.com/word/compiler

@@ -7,10 +7,11 @@ meaning: "买方报价；行情中买方愿意支付的买入报价。"
 example: "The bid price is lower than the ask price in this example."
 notes: |-
   报价表常显示最高买价。与卖方报价 ask 区分，不把 bid 自动当作最近成交价。
-  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S5；原标签: Bid。
   Reference: [1]
 
   Pronunciation source: [2]
+
+  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S5；原标签: Bid。
 
   --- References ---
   [1] Investor.gov — Bid Price/Ask Price | https://www.investor.gov/introduction-investing/investing-basics/glossary/ask-price

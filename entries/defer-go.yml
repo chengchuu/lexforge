@@ -20,8 +20,7 @@ code_example: |-
   }
 notes: |-
   安排 defer 调用时会求值函数值及实参，实际调用在外围函数退出前执行。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

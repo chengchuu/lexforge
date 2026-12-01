@@ -7,12 +7,12 @@ meaning: "属性访问器"
 context: "控制属性读取或写入的成员。"
 example: "The transform must preserve static accessors."
 notes: |-
-  Source: typescript/typescript-a-62854.md.
-
   来源：[1]
   来源：[2]
 
   Pronunciation source: [3]
+
+  Source: typescript/typescript-a-62854.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: -or | https://www.merriam-webster.com/dictionary/-or

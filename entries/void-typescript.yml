@@ -15,8 +15,7 @@ code_example: |-
   logStatus();
 notes: |-
   回调类型 () => void 表示调用方忽略返回值，因此可以赋值给它一个返回具体值的函数。函数定义本身若显式标注 : void，则不能返回 true 等具体结果。undefined 是一个具体值，never 表示没有可能的值。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

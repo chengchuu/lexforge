@@ -7,9 +7,10 @@ meaning: "字节偏移"
 context: "从起点开始按字节计数的位置。"
 example: "A UTF-16 column is not a UTF-8 byte offset."
 notes: |-
-  Source: react/react-37898.md.
   Memory-aid source: [1]
   Memory-aid source: [2]
+
+  Source: react/react-37898.md.
 
   --- References ---
   [1] MDN Web Docs — String: UTF-16 characters, Unicode code points, and grapheme clusters | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String#utf-16_characters_unicode_code_points_and_grapheme_clusters

@@ -8,8 +8,9 @@ example: "Preserve unrelated source code."
 notes: |-
   source file 指源文件，source changes 指对源代码的改动。
 
-  Source: reports/typescript-20261030.md. Source form: source code. Historical source: server Git revision 47d01e69.
   Pronunciation source: [1]
+
+  Source: reports/typescript-20261030.md. Source form: source code. Historical source: server Git revision 47d01e69.
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — source code; source code — British English pronunciation | https://www.oxfordlearnersdictionaries.com/definition/english/source-code | (accent: UK; accessed 2026-11-18).

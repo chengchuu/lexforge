@@ -7,9 +7,9 @@ meaning: "交接"
 context: "将当前结果、状态和未完成事项交给下一步处理者。"
 example: "Include the test results in the handoff so the next person can reproduce the failure."
 notes: |-
-  Source: schedulers/daily-1am-issue-investigation.md.
-
   来源：[1]
+
+  Source: schedulers/daily-1am-issue-investigation.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: handoff | https://www.merriam-webster.com/dictionary/handoff

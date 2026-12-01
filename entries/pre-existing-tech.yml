@@ -7,9 +7,9 @@ meaning: "原先就存在的"
 context: "在当前修改或任务开始之前已经存在。"
 example: "Separate pre-existing failures from new regressions."
 notes: |-
-  Source: schedulers/daily-1am-issue-investigation.md.
-
   来源：[1]
+
+  Source: schedulers/daily-1am-issue-investigation.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: preexisting | https://www.merriam-webster.com/dictionary/preexisting

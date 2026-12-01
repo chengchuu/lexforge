@@ -7,9 +7,9 @@ meaning: "字段是否存在"
 context: "检查对象是否具有某个字段，而非仅检查该字段的值是否为真。"
 example: "Field presence checks handle a null dispatcher correctly."
 notes: |-
-  Source: react/react-d-compiler.md.
-
   来源：[1]
+
+  Source: react/react-d-compiler.md.
 
   --- References ---
   [1] MDN: Object.hasOwn() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwn

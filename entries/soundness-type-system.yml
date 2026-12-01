@@ -14,11 +14,11 @@ code_example: |-
 notes: |-
   这是类型系统术语，不是声音质量。TypeScript 为实用性允许部分不可靠行为；不声称整个语言完全可靠。
 
-  Source: reports/typescript-20261029.md. Source form: soundness.
-
   Reference: [1]
 
   Pronunciation source: [2]
+
+  Source: reports/typescript-20261029.md. Source form: soundness.
 
   --- References ---
   [1] TypeScript Handbook: Type Compatibility / A Note on Soundness | https://www.typescriptlang.org/docs/handbook/type-compatibility.html#a-note-on-soundness

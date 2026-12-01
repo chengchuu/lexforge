@@ -12,8 +12,9 @@ code_example: |-
 notes: |-
   指原始值或原始类型；变量重新赋值与原始值自身可变不是一回事。
 
-  Source: reports/react-candidates-pending.md. Source form: primitive.
   Pronunciation source: [1]
+
+  Source: reports/react-candidates-pending.md. Source form: primitive.
 
   --- References ---
   [1] Collins Dictionary — primitive; primitive in American English | https://www.collinsdictionary.com/dictionary/english/primitive | (accent: US; accessed 2026-11-18).

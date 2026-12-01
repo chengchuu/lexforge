@@ -8,13 +8,13 @@ example: "The href attribute specifies the link destination."
 code_example: |-
   <p lang="fr">Bonjour</p>
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
-  [2] Cambridge Dictionary — attribute (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/attribute
+  [1] Cambridge Dictionary — attribute (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/attribute
+  [2] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
 learning_priority: 1
 prerequisites:
   - element-html

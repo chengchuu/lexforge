@@ -19,13 +19,13 @@ code_example: |-
   import { toCentimeters } from "./meter";
   console.log(toCentimeters(2)); // 200
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] TypeScript Handbook — Modules | https://www.typescriptlang.org/docs/handbook/2/modules.html
-  [2] Cambridge Dictionary — module (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/module
+  [1] Cambridge Dictionary — module (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/module
+  [2] TypeScript Handbook — Modules | https://www.typescriptlang.org/docs/handbook/2/modules.html
 learning_priority: 2
 audio: module-typescript.mp3
 tags:

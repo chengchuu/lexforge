@@ -8,8 +8,9 @@ example: "Dereference the pointer only when it refers to a valid value."
 notes: |-
   原文 nil dereference 指通过空指针访问值的错误；这里采用指针或引用访问的语境。
 
-  Source: reports/typescript-20261030.md. Source form: dereference. Historical source: server Git revision 47d01e69.
   Pronunciation source: [1]
+
+  Source: reports/typescript-20261030.md. Source form: dereference. Historical source: server Git revision 47d01e69.
 
   --- References ---
   [1] Oxford Advanced American Dictionary — dereference; dereference — NAmE | https://www.oxfordlearnersdictionaries.com/definition/american_english/dereference | (accent: US; accessed 2026-11-18).

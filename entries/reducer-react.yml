@@ -18,8 +18,7 @@ code_example: |-
   }
 notes: |-
   useReducer 使用 reducer 计算下一状态。reducer 应保持纯性。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

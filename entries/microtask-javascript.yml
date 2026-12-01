@@ -11,10 +11,11 @@ code_example: |-
   // Output: sync → first microtask → promise callback.
 notes: |-
   Promise 的反应回调和 queueMicrotask 使用微任务。浏览器通常在当前任务结束、栈清空后的检查点清空微任务队列，包括执行中新加入的微任务。持续添加微任务可能推迟其他任务与渲染。
-
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: JavaScript execution model: [1]
+  Verified reference: MDN: JavaScript execution model: [1]
 
   来源：[2]
+
+  Source: Interviews/AprilSkill.md.
 
   --- References ---
   [1] Verified reference: MDN: JavaScript execution model | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model

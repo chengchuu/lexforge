@@ -21,9 +21,9 @@ code_example: |-
     </>;
   }
 notes: |-
-  Source: go101/go101-321.md.
-
   来源：[1]
+
+  Source: go101/go101-321.md.
 
   --- References ---
   [1] MDN: Callback function | https://developer.mozilla.org/en-US/docs/Glossary/Callback_function

@@ -21,13 +21,13 @@ code_example: |-
       fmt.Println(reading.Celsius()) // 21.5
   }
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] Go specification — Method sets | https://go.dev/ref/spec#Method_sets
-  [2] Cambridge Dictionary — receiver (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/receiver
+  [1] Cambridge Dictionary — receiver (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/receiver
+  [2] Go specification — Method sets | https://go.dev/ref/spec#Method_sets
 learning_priority: 2
 prerequisites:
   - method-tech

@@ -15,9 +15,9 @@ code_example: |-
 notes: |-
   扩充类型声明不会自动创建相应运行时行为。
 
-  Source: reports/typescript-20261028.md. Source form: global augmentations.
-
   Reference: [1]
+
+  Source: reports/typescript-20261028.md. Source form: global augmentations.
 
   --- References ---
   [1] TypeScript Handbook: Declaration Merging | https://www.typescriptlang.org/docs/handbook/declaration-merging.html

@@ -11,13 +11,13 @@ code_example: |-
   }
   console.log(show(null), show()); // missing default
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
-  [2] Cambridge Dictionary — null (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/null
+  [1] Cambridge Dictionary — null (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/null
+  [2] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
 learning_priority: 1
 audio: null-typescript.mp3
 tags:

@@ -7,10 +7,10 @@ meaning: "未跟踪的"
 context: "文件尚未被 Git 纳入版本跟踪。"
 example: "Read untracked files directly during review."
 notes: |-
-  Source: AGENTS.md.
-
   来源：[1]
   来源：[2]
+
+  Source: AGENTS.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: un- | https://www.merriam-webster.com/dictionary/un-

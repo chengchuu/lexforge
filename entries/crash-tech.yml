@@ -8,8 +8,9 @@ example: "Invalid input should not crash the compiler."
 notes: |-
   错误诊断不等于崩溃；源码报告中的具体崩溃属于历史记录。
 
-  Source: typescript/typescript-64952-compiler.md. Source form: crash.
   Pronunciation source: [1]
+
+  Source: typescript/typescript-64952-compiler.md. Source form: crash.
 
   --- References ---
   [1] Collins Dictionary — crash; crash in American English 1 | https://www.collinsdictionary.com/dictionary/english/crash | (accent: US; accessed 2026-11-18).

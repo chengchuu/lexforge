@@ -7,8 +7,9 @@ meaning: "回归问题；行为退化"
 context: "修改之后出现的错误或原有正确行为的丢失。"
 example: "The new fixture catches the regression."
 notes: |-
-  Source: react/react-37871.md.
   Memory-aid source: [1]
+
+  Source: react/react-37871.md.
 
   --- References ---
   [1] Online Etymology Dictionary — regression | https://www.etymonline.com/word/regression

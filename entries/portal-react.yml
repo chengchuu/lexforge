@@ -17,13 +17,13 @@ code_example: |-
     </section>;
   }
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] React docs — createPortal | https://react.dev/reference/react-dom/createPortal
-  [2] Cambridge Dictionary — portal (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/portal
+  [1] Cambridge Dictionary — portal (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/portal
+  [2] React docs — createPortal | https://react.dev/reference/react-dom/createPortal
 learning_priority: 2
 prerequisites:
   - component-react

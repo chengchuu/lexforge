@@ -15,11 +15,11 @@ code_example: |-
 notes: |-
   这里采用 TypeScript namespace 的用法；不暗示所有模块都是 namespace 声明。
 
-  Source: reports/typescript-20261030.md. Source form: namespace. Historical source: server Git revision 47d01e69.
-
   Reference: [1]
 
   Pronunciation source: [2]
+
+  Source: reports/typescript-20261030.md. Source form: namespace. Historical source: server Git revision 47d01e69.
 
   --- References ---
   [1] TypeScript Handbook: Declaration Merging | https://www.typescriptlang.org/docs/handbook/declaration-merging.html

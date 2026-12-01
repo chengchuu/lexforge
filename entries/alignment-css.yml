@@ -11,13 +11,13 @@ code_example: |-
   </style>
   <div class="sample"><div>One</div><div>Two</div></div>
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] MDN — CSS layout | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
-  [2] Cambridge Dictionary — alignment (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/alignment
+  [1] Cambridge Dictionary — alignment (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/alignment
+  [2] MDN — CSS layout | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
 learning_priority: 2
 prerequisites:
   - layout-browser-rendering

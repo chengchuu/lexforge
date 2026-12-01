@@ -14,11 +14,11 @@ code_example: |-
 notes: |-
   Symbol('x') 创建的不同符号不因描述相同而相等；不要等同于普通标识符文本。
 
-  Source: reports/react-candidates.md. Source form: Symbols.
-
   Reference: [1]
 
   Pronunciation source: [2]
+
+  Source: reports/react-candidates.md. Source form: Symbols.
 
   --- References ---
   [1] MDN: Symbol | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol

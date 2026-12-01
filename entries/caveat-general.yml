@@ -7,8 +7,9 @@ meaning: "限定说明；注意事项"
 context: "影响结论成立条件或适用范围的说明。"
 example: "Retain material caveats in the pull request description."
 notes: |-
-  Source: schedulers/daily-1am-issue-investigation.md.
   Memory-aid source: [1]
+
+  Source: schedulers/daily-1am-issue-investigation.md.
 
   --- References ---
   [1] Online Etymology Dictionary — caveat | https://www.etymonline.com/word/caveat

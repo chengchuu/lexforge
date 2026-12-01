@@ -12,9 +12,9 @@ code_example: |-
   }
 notes: |-
   请求 /health 会收到 HTTP 200 和 healthy。
+  Reference: [1]
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

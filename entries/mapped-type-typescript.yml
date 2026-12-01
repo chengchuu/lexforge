@@ -12,9 +12,9 @@ code_example: |-
 notes: |-
   [K in keyof T] 表示遍历 T 的键，-? 用于移除可选标记；不与运行时数组 map 混淆。
 
-  Source: reports/typescript-20261029.md. Source form: mapped type.
-
   Reference: [1]
+
+  Source: reports/typescript-20261029.md. Source form: mapped type.
 
   --- References ---
   [1] TypeScript Handbook: Mapped Types | https://www.typescriptlang.org/docs/handbook/2/mapped-types.html

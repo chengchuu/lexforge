@@ -9,8 +9,7 @@ code_example: |-
   <a href="https://example.com/">Visit the example site</a>
 notes: |-
   常用写法是带 href 的 <a>。可跳转到另一文档，也可链接到当前文档的片段。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

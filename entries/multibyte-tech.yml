@@ -7,9 +7,9 @@ meaning: "多字节的"
 context: "使用多个字节表示字符或数据单位。"
 example: "The round-trip tests include multibyte text."
 notes: |-
-  Source: reports/react-b-plan.md.
-
   来源：[1]
+
+  Source: reports/react-b-plan.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: multi- | https://www.merriam-webster.com/dictionary/multi-

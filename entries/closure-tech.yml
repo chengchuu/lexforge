@@ -7,11 +7,11 @@ meaning: "闭包"
 context: "函数及其可访问的外部词法环境。"
 example: "A guard in the shared plugin closure can affect later files."
 notes: |-
-  Source: react/react-37836.md.
-
   闭包保留对词法环境中绑定的访问，而不只是创建时值的副本。外层调用结束后，返回的函数仍可访问相关绑定。共享闭包可能共享可变状态；不再需要的引用应及时解除。
+  Verified reference: MDN: Closures: [1]
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: Closures: [1]
+  Source: react/react-37836.md.
+  Source: Interviews/AprilSkill.md.
 
   --- References ---
   [1] Verified reference: MDN: Closures | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures

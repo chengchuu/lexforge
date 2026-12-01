@@ -7,11 +7,12 @@ meaning: "净资产；资产扣除负债后的净值。"
 example: "Check the account’s net assets."
 notes: |-
   不等于现金余额、持仓市值或可提现金额。平台币种换算与具体估值口径需看字段说明。
-  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6、S7；原标签: Net Assets。
   Reference: [1]
   Reference: [2]
 
   Pronunciation source: [3]
+
+  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6、S7；原标签: Net Assets。
 
   --- References ---
   [1] SEC — Beginners’ Guide to Financial Statements | https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements

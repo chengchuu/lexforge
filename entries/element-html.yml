@@ -12,8 +12,7 @@ code_example: |-
   </article>
 notes: |-
   元素是文档树中的结构单元。开始标签与结束标签属于源码语法。元素还可以由浏览器在解析时补出，或在运行时创建。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

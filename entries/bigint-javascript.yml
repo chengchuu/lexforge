@@ -11,9 +11,9 @@ code_example: |-
 notes: |-
   任意精度仍受可用内存等资源约束；不要暗示可以直接混用 Number 与 BigInt 的算术运算。
 
-  Source: reports/react-candidates.md. Source form: BigInts.
-
   Reference: [1]
+
+  Source: reports/react-candidates.md. Source form: BigInts.
 
   --- References ---
   [1] MDN: BigInt | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt

@@ -12,9 +12,9 @@ code_example: |-
   }
 notes: |-
   示例中的 access_log 和 return 是以分号结尾的简单指令。location 是块指令。
+  Reference: [1]
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
   Pronunciation source: [2]
 
   --- References ---

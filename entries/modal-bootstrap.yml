@@ -20,8 +20,7 @@ code_example: |-
   </div>
 notes: |-
   Bootstrap 的 modal 是模态对话框组件，与 HTML 的 dialog 元素是不同概念。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

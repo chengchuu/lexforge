@@ -7,9 +7,10 @@ meaning: "基准输出"
 context: "保存的预期结果，用于比较新的编译或测试输出。"
 example: "Review each changed baseline before accepting the update."
 notes: |-
-  Source: typescript/typescript-64965.md.
   Memory-aid source: [1]
   Memory-aid source: [2]
+
+  Source: typescript/typescript-64965.md.
 
   --- References ---
   [1] Merriam-Webster.com Dictionary — baseline | https://www.merriam-webster.com/dictionary/baseline

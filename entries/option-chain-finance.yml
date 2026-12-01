@@ -6,9 +6,10 @@ meaning: "期权链；按到期日、行权价等条件组织的期权合约报�
 example: "The option chain lists calls and puts."
 notes: |-
   截图位于 Options > Chain；完整术语不是原型链，也不是区块链。到期日来自表上方的日期标签，不推导具体合约编码规则。
-  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S5；原标签: Chain。
   Reference: [1]
   Reference: [2]
+
+  Source: 用户提供的 Moomoo 界面截图，2026-11-06，S5；原标签: Chain。
 
   --- References ---
   [1] Investor.gov — An Introduction to Options | https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63

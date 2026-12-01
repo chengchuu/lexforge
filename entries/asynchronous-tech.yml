@@ -7,11 +7,11 @@ meaning: "异步的"
 context: "操作的完成不要求按发起时的同步顺序发生。"
 example: "Ignore stale asynchronous compilation results."
 notes: |-
-  Source: reports/react-candidates.md.
-
   来源：[1]
   来源：[2]
   来源：[3]
+
+  Source: reports/react-candidates.md.
 
   --- References ---
   [1] Merriam-Webster Dictionary: a- | https://www.merriam-webster.com/dictionary/a-

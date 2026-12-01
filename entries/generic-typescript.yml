@@ -12,8 +12,7 @@ code_example: |-
   console.log(first([1, 2]), first(["go", "js"])); // 1 go
 notes: |-
   泛型在类型位置保留输入信息，例如同一个泛型可分别用于 bigint 和 symbol。类型名 bigint 和 symbol 使用小写。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 

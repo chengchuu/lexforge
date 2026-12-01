@@ -8,8 +8,9 @@ example: "Use a base case to stop the recursion."
 notes: |-
   recursive 是相关形容词，recursive comparisons 表示递归比较。原报告中的挂起情况不代表所有递归都有错误。
 
-  Source: reports/typescript-20261030.md. Source form: recursion. Historical source: server Git revision 47d01e69.
   Pronunciation source: [1]
+
+  Source: reports/typescript-20261030.md. Source form: recursion. Historical source: server Git revision 47d01e69.
 
   --- References ---
   [1] Collins Dictionary — recursion; recursion in American English | https://www.collinsdictionary.com/dictionary/english/recursion | (accent: US; accessed 2026-11-18).

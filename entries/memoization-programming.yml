@@ -22,9 +22,11 @@ code_example: |-
   }
 notes: |-
   缓存键或依赖比较决定复用条件，缓存还消耗内存并需失效策略。React useMemo 用 Object.is 比较依赖，不是深比较。useMemo 属于性能优化，不能依赖缓存永久存在来保证业务正确性。
+  Verified reference: React: useMemo: [1]
 
-  Source: Interviews/AprilSkill.md. Verified reference: React: useMemo: [1]
   Pronunciation source: [2]
+
+  Source: Interviews/AprilSkill.md.
 
   --- References ---
   [1] Verified reference: React: useMemo | https://react.dev/reference/react/useMemo

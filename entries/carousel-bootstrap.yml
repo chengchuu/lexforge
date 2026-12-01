@@ -15,13 +15,13 @@ code_example: |-
             data-bs-slide="next">Next slide</button>
   </div>
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] Bootstrap 5.3 documentation — carousel | https://getbootstrap.com/docs/5.3/components/carousel/
-  [2] Cambridge Dictionary — carousel (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/carousel
+  [1] Cambridge Dictionary — carousel (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/carousel
+  [2] Bootstrap 5.3 documentation — carousel | https://getbootstrap.com/docs/5.3/components/carousel/
 learning_priority: 2
 prerequisites:
   - bootstrap-framework

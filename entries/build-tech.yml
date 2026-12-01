@@ -8,8 +8,9 @@ example: "Run the build after changing the source code."
 notes: |-
   编译可能是构建的一步；不要把 build 一律译成编译。
 
-  Source: react/react-37859-fixtures-closed.md. Source form: builds.
   Pronunciation source: [1]
+
+  Source: react/react-37859-fixtures-closed.md. Source form: builds.
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/build | Collins Dictionary — build; build in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).

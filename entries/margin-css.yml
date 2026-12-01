@@ -12,13 +12,13 @@ code_example: |-
   </style>
   <div class="sample"><p>Space outside this paragraph</p></div>
 notes: |-
-  Source: [1]
+  Pronunciation source: [1]
 
-  Pronunciation source: [2]
+  Source: [2]
 
   --- References ---
-  [1] W3C — CSS Box Model Module Level 4 | https://www.w3.org/TR/css-box-4/
-  [2] Cambridge Dictionary — margin (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/margin
+  [1] Cambridge Dictionary — margin (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/margin
+  [2] W3C — CSS Box Model Module Level 4 | https://www.w3.org/TR/css-box-4/
 learning_priority: 1
 prerequisites:
   - box-model-css

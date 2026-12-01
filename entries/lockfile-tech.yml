@@ -7,9 +7,9 @@ meaning: "依赖锁定文件"
 context: "记录解析后的依赖版本等信息，以便重复安装。"
 example: "Update the stale lockfile entries."
 notes: |-
-  Source: react/react-37859.md.
-
   来源：[1]
+
+  Source: react/react-37859.md.
 
   --- References ---
   [1] npm Docs: package-lock.json | https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json/

@@ -7,8 +7,9 @@ meaning: "匿名的"
 context: "代码实体没有显式声明的名称。"
 example: "The transform also handles anonymous classes."
 notes: |-
-  Source: typescript/typescript-a-62854.md.
   Memory-aid source: [1]
+
+  Source: typescript/typescript-a-62854.md.
 
   --- References ---
   [1] Online Etymology Dictionary — anonymous | https://www.etymonline.com/word/anonymous

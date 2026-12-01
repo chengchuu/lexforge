@@ -8,8 +8,9 @@ example: "Deduplicate repeated diagnostics."
 notes: |-
   deduplication 是名词形式。去重规则决定哪些项算作重复；不能合并所有看似相同的诊断。
 
-  Source: react/react-38302-compiler.md. Source form: deduplication.
   Pronunciation source: [1]
+
+  Source: react/react-38302-compiler.md. Source form: deduplication.
 
   --- References ---
   [1] Collins Dictionary — deduplicate; deduplicate in British English | https://www.collinsdictionary.com/dictionary/english/deduplicate | (accent: UK; accessed 2026-11-18).

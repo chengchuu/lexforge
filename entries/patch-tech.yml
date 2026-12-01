@@ -8,8 +8,9 @@ example: "The patch preserves the existing behavior."
 notes: |-
   不限定为某一种补丁文件格式。
 
-  Source: schedulers/daily-1am-issue-investigation.md. Source form: patch.
   Pronunciation source: [1]
+
+  Source: schedulers/daily-1am-issue-investigation.md. Source form: patch.
 
   --- References ---
   [1] Collins Dictionary — patch; patch in American English 1 | https://www.collinsdictionary.com/dictionary/english/patch | (accent: US; accessed 2026-11-18).

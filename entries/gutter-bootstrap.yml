@@ -14,8 +14,7 @@ code_example: |-
   </div>
 notes: |-
   横向 gutter 通过列内边距和行的负外边距配合实现。纵向 gutter 使用相应的纵向间距规则。
-
-  Source: [1]
+  Reference: [1]
 
   Pronunciation source: [2]
 
