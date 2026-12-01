@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "七宝匕首；《王国之泪》中的装备名称。"
 example: "Talk to Isha in Gerudo Town about making the Scimitar of the Seven."
 notes: |-
+  完成格鲁德小镇主线和救援 Isha 的任务后，用 4 颗钻石、10 颗打火石、Gerudo Scimitar 和 Gerudo Shield 请她制作 Scimitar of the Seven 与 Daybreaker。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Scimitar of the Seven.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  完成格鲁德小镇主线和救援 Isha 的任务后，用 4 颗钻石、10 颗打火石、Gerudo Scimitar 和 Gerudo Shield 请她制作 Scimitar of the Seven 与 Daybreaker。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0027.json | key: Weapon_Sword_052_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_052
-  [3] Pride of the Gerudo（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Pride_of_the_Gerudo
+  [1] Pride of the Gerudo（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Pride_of_the_Gerudo
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0027.json | key: Weapon_Sword_052_Name; version: 1.2.1.
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_052
 learning_priority: 2
 prerequisites:
   - "scimitar-weapon"

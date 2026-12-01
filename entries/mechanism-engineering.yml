@@ -6,15 +6,15 @@ part_of_speech: "noun"
 meaning: "机械装置；通过部件配合实现动作的机关"
 example: "The mechanism opens the gate."
 notes: |-
-  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
-  Pronunciation source: [1]
-
   在纳裘亚哈神庙，观察指针与门的联动时机。门打开后可对指针使用倒转乾坤，趁门仍开着通过。
-  玩法来源：[2]
+  玩法来源：[1]
+
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Collins English Dictionary — mechanism (American English) | https://www.collinsdictionary.com/dictionary/english/mechanism | accent: US; accessed 2026-11-29.
-  [2] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] Collins English Dictionary — mechanism (American English) | https://www.collinsdictionary.com/dictionary/english/mechanism | accent: US; accessed 2026-11-29.
 learning_priority: 1
 audio: mechanism-engineering.mp3
 tags:

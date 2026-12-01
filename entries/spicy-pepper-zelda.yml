@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "暖暖草果；《王国之泪》中的材料名称。"
 example: "Cook a Spicy Pepper for a meal that offers cold resistance."
 notes: |-
+  烹饪：用暖暖草果（Spicy Pepper）可做 Spicy Sautéed Peppers。进入寒冷地区前吃下，可暂时获得耐寒（Cold Resistance）效果并回复红心。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Spicy Pepper.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  烹饪：用暖暖草果（Spicy Pepper）可做 Spicy Sautéed Peppers。进入寒冷地区前吃下，可暂时获得耐寒（Cold Resistance）效果并回复红心。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Fruit_I_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_Fruit_I
-  [3] 任天堂《王国之泪》入门指南 · Cooking tips | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 · Cooking tips | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Fruit_I_Name; version: 1.2.1.
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_Fruit_I
 learning_priority: 2
 prerequisites:
   - "spicy-general"

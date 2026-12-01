@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "利特族；《王国之泪》中的族群或组织。"
 example: "Tulin is one of the Rito."
 notes: |-
+  想把 Rito 和专有装备联系起来，可以在利特村完成主线后留意大鹫弓的制作任务。弓的来源会把它和当地族群联系起来。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Rito.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  想把 Rito 和专有装备联系起来，可以在利特村完成主线后留意大鹫弓的制作任务。弓的来源会把它和当地族群联系起来。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/CharaDirectory_00/0000.json | key: Race_Rito; version: 1.2.1.
-  [2] p-nintendo.com《王国之泪》游戏画面 | https://www.p-nintendo.com/tests/tests-complets/test-de-the-legend-of-zelda-tears-of-the-kingdom-une-suite-audacieuse-originale-et-haletante-260268
-  [3] Great Eagle Bow（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Great_Eagle_Bow
+  [1] Great Eagle Bow（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Great_Eagle_Bow
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/CharaDirectory_00/0000.json | key: Race_Rito; version: 1.2.1.
+  [3] p-nintendo.com《王国之泪》游戏画面 | https://www.p-nintendo.com/tests/tests-complets/test-de-the-legend-of-zelda-tears-of-the-kingdom-une-suite-audacieuse-originale-et-haletante-260268
 learning_priority: 2
 audio: rito-zelda.mp3
 image: rito-zelda.jpg

@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "出口"
 example: "The exit is at the top of the staircase."
 notes: |-
+  用通天术探出头后，先看看出口附近是否安全。需要退回时按 B，确认出去时按 A。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: exit.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  用通天术探出头后，先看看出口附近是否安全。需要退回时按 B，确认出去时按 A。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/exit | Collins Dictionary — exit; exit in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] gamertweak.com《王国之泪》游戏截图，展示从洞内通往外部的开口 | https://gamertweak.com/climbing-gear-zelda-totk/
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/exit | Collins Dictionary — exit; exit in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] gamertweak.com《王国之泪》游戏截图，展示从洞内通往外部的开口 | https://gamertweak.com/climbing-gear-zelda-totk/
 learning_priority: 1
 audio: exit-architecture.mp3
 image: exit-architecture.jpg

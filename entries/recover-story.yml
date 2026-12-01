@@ -6,21 +6,21 @@ part_of_speech: "verb"
 meaning: "找回、恢复"
 example: "Recover the sword from the ruins."
 notes: |-
+  想找回大师之剑时，先准备足够的精力，再跟随任务线索寻找白龙。这里 recover 指找回失去的物品。
+  玩法来源：[1]
+
   来源组合或标题: Recovering the Hero's Sword。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: recover.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  想找回大师之剑时，先准备足够的精力，再跟随任务线索寻找白龙。这里 recover 指找回失去的物品。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/recover | Collins Dictionary — recover; recover in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] nintendo.com《王国之泪》游戏画面，以取得一件物品后找回所需资源为例 | https://www.nintendo.com/jp/topics/article/2693a943-0109-4055-8dd7-1ddc2ba09b47
-  [3] Recovering the Hero’s Sword（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Recovering_the_Hero%27s_Sword
+  [1] Recovering the Hero’s Sword（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Recovering_the_Hero%27s_Sword
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/recover | Collins Dictionary — recover; recover in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] nintendo.com《王国之泪》游戏画面，以取得一件物品后找回所需资源为例 | https://www.nintendo.com/jp/topics/article/2693a943-0109-4055-8dd7-1ddc2ba09b47
 learning_priority: 2
 related_entries:
   - "restore-tech"

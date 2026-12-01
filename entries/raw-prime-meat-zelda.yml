@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "高级兽肉；《王国之泪》中的材料名称。"
 example: "A Prime Spiced Meat Skewer uses Raw Prime Meat and Goron Spice."
 notes: |-
+  烹饪：Raw Prime Meat 加 Goron Spice 可做 Prime Spiced Meat Skewer。材料名和菜名都保留了 prime，表示这一级的肉。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Raw Prime Meat.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  烹饪：Raw Prime Meat 加 Goron Spice 可做 Prime Spiced Meat Skewer。材料名和菜名都保留了 prime，表示这一级的肉。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Meat_02_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_Meat_02
-  [3] Prime Spiced Meat Skewer 配方 | https://www.zeldadungeon.net/wiki/Prime_Spiced_Meat_Skewer
+  [1] Prime Spiced Meat Skewer 配方 | https://www.zeldadungeon.net/wiki/Prime_Spiced_Meat_Skewer
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Meat_02_Name; version: 1.2.1.
+  [3] Kiranico《王国之泪》物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_Meat_02
 learning_priority: 2
 prerequisites:
   - "raw-food"

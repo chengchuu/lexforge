@@ -6,19 +6,19 @@ part_of_speech: verb
 meaning: 分发；发放
 example: The machine dispenses one capsule at a time.
 notes: |-
+  使用左纳乌装置制造机时，投入材料后，机器会发放装置胶囊。这里的 dispense 指机器按操作发放物品。
+  玩法来源：[1]
+
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  使用左纳乌装置制造机时，投入材料后，机器会发放装置胶囊。这里的 dispense 指机器按操作发放物品。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] Cambridge Dictionary — dispense | https://dictionary.cambridge.org/us/dictionary/english/dispense | (US, accessed 2026-11-20).
-  [2] sportskeeda.com《王国之泪》游戏截图，展示制造机放出多颗装置胶囊 | https://www.sportskeeda.com/esports/how-build-b-52-bomber-the-legend-zelda-tears-kingdom
-  [3] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [1] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Cambridge Dictionary — dispense | https://dictionary.cambridge.org/us/dictionary/english/dispense | (US, accessed 2026-11-20).
+  [3] sportskeeda.com《王国之泪》游戏截图，展示制造机放出多颗装置胶囊 | https://www.sportskeeda.com/esports/how-build-b-52-bomber-the-legend-zelda-tears-kingdom
 word_formation: "装置执行 dispense（发放）的动作，执行这个动作的装置可以叫 dispenser。dispense → dispenser 的拼写是在末尾加 r。"
 related_entries:
   - dispenser-engineering

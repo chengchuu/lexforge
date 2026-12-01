@@ -7,22 +7,22 @@ meaning: "辛辣的；带香辛料味道的。"
 context: "普通英语表示辛辣的；本作 Spicy 料理前缀对应辛辣，提供耐寒效果。"
 example: "Is the sauce too spicy for you?"
 notes: |-
+  看到 Spicy Sautéed Peppers 时，可以从 Spicy 认出辣味。这道菜另有耐寒效果，适合在寒冷地带使用。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Spicy.
 
-  Game text reference: [1]
-  Pronunciation source: [2]
+  Game text reference: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  看到 Spicy Sautéed Peppers 时，可以从 Spicy 认出辣味。这道菜另有耐寒效果，适合在寒冷地带使用。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: ResistCold_Name; version: 1.2.1.
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/spicy | Collins Dictionary — spicy; spicy in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] distractify.com《王国之泪》游戏画面，以游戏中标为 Spicy 的料理为例 | https://www.distractify.com/p/how-to-complete-gutanbac-shrine-tears-of-the-kingdom
-  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: ResistCold_Name; version: 1.2.1.
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/spicy | Collins Dictionary — spicy; spicy in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] distractify.com《王国之泪》游戏画面，以游戏中标为 Spicy 的料理为例 | https://www.distractify.com/p/how-to-complete-gutanbac-shrine-tears-of-the-kingdom
 learning_priority: 2
 audio: spicy-general.mp3
 image: spicy-general.jpg

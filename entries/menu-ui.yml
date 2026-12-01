@@ -6,21 +6,21 @@ part_of_speech: "noun"
 meaning: "菜单；可供选择的项目列表。"
 example: "Open the menu to check your inventory."
 notes: |-
+  想存档时，从随身袋切到 System，选 Save。这里的 menu 指一组可选择的操作。
+  玩法来源：[1]
+
   来源组合或标题: System Menu。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: System Menu.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  想存档时，从随身袋切到 System，选 Save。这里的 menu 指一组可选择的操作。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/menu | Collins Dictionary — menu; menu in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] sportskeeda.com《王国之泪》游戏画面，展示从环形菜单中选择能力的游戏例子 | https://www.sportskeeda.com/esports/how-unlock-use-autobuild-the-legend-zelda-tears-kingdom
-  [3] How to Save（GameWith） | https://gamewith.net/zelda-totk/article/show/38883
+  [1] How to Save（GameWith） | https://gamewith.net/zelda-totk/article/show/38883
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/menu | Collins Dictionary — menu; menu in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] sportskeeda.com《王国之泪》游戏画面，展示从环形菜单中选择能力的游戏例子 | https://www.sportskeeda.com/esports/how-unlock-use-autobuild-the-legend-zelda-tears-kingdom
 learning_priority: 1
 audio: menu-ui.mp3
 image: menu-ui.jpg

@@ -6,19 +6,19 @@ part_of_speech: verb
 meaning: 存档；保存游戏进度
 example: Save before leaving the camp.
 notes: |-
+  把 save 记成主动保留当前进度。要回到先前的进度时，在同一个 System 菜单找 Load。
+  玩法来源：[1]
+
   Source: component proposed for the user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  把 save 记成主动保留当前进度。要回到先前的进度时，在同一个 System 菜单找 Load。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] Cambridge Dictionary — save | https://dictionary.cambridge.org/us/dictionary/english/save | (US, accessed 2026-11-20).
-  [2] millenium.org《王国之泪》游戏画面，展示手动保存的确认框，界面为法语 | https://www.millenium.org/guide/402947.html
-  [3] How to Save（GameWith） | https://gamewith.net/zelda-totk/article/show/38883
+  [1] How to Save（GameWith） | https://gamewith.net/zelda-totk/article/show/38883
+  [2] Cambridge Dictionary — save | https://dictionary.cambridge.org/us/dictionary/english/save | (US, accessed 2026-11-20).
+  [3] millenium.org《王国之泪》游戏画面，展示手动保存的确认框，界面为法语 | https://www.millenium.org/guide/402947.html
 learning_priority: 1
 audio: save-game.mp3
 image: save-game.jpg

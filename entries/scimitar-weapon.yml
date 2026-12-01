@@ -6,18 +6,18 @@ part_of_speech: "noun"
 meaning: "弯刀"
 example: "The blade of the scimitar is curved."
 notes: |-
+  看到本作的 Gerudo Scimitar 时，可以留意刀身的弯曲轮廓。想利用附加材料增强它时，可先看武器说明里的 Fuse 特性。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: scimitar.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  看到本作的 Gerudo Scimitar 时，可以留意刀身的弯曲轮廓。想利用附加材料增强它时，可先看武器说明里的 Fuse 特性。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/scimitar | Collins Dictionary — scimitar; scimitar in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kiranico《王国之泪》装备示例，图为 Gerudo Scimitar | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_129
+  [1] Kiranico《王国之泪》装备示例，图为 Gerudo Scimitar | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_129
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/scimitar | Collins Dictionary — scimitar; scimitar in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 learning_priority: 1
 audio: scimitar-weapon.mp3
 image: scimitar-weapon.png

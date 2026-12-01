@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "依盖队基地；《王国之泪》中的地点或设施。"
 example: "Wear the full Yiga set to enter the Yiga Clan Hideout in disguise."
 notes: |-
+  搜集齐 Yiga Mask、Yiga Armor 和 Yiga Tights 后，穿上整套依盖队服装，可以用伪装进入基地。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Yiga Clan Hideout.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  搜集齐 Yiga Mask、Yiga Armor 和 Yiga Tights 后，穿上整套依盖队服装，可以用伪装进入基地。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: Assassin; version: 1.2.1.
-  [2] 3djuegos.com《王国之泪》游戏截图 | https://www.3djuegos.com/juegos/the-legend-of-zelda-tears-of-the-kingdom/guias-y-trucos/como-conseguir-armadura-yiga-acceder-a-su-escondite-canon-gerudo-zelda-tears-of-the-kingdom
-  [3] Infiltrating the Yiga Clan（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Infiltrating_the_Yiga_Clan
+  [1] Infiltrating the Yiga Clan（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Infiltrating_the_Yiga_Clan
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: Assassin; version: 1.2.1.
+  [3] 3djuegos.com《王国之泪》游戏截图 | https://www.3djuegos.com/juegos/the-legend-of-zelda-tears-of-the-kingdom/guias-y-trucos/como-conseguir-armadura-yiga-acceder-a-su-escondite-canon-gerudo-zelda-tears-of-the-kingdom
 learning_priority: 2
 prerequisites:
   - "yiga-clan-zelda"

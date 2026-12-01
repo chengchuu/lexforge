@@ -7,22 +7,22 @@ meaning: "偷偷摸摸的；行动隐蔽的。"
 context: "本作料理前缀 Sneaky 对应潜行，表示提高行动隐蔽程度。"
 example: "That was a sneaky way to get into the castle."
 notes: |-
+  想避开敌人的视线，可以用 Puffshroom 制造孢子云，再绕到侧面或背后。这个场景可以和 sneaky 的隐蔽行动联系起来。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Sneaky.
 
-  Game text reference: [1]
-  Pronunciation source: [2]
+  Game text reference: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  想避开敌人的视线，可以用 Puffshroom 制造孢子云，再绕到侧面或背后。这个场景可以和 sneaky 的隐蔽行动联系起来。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: QuietnessUp_Name; version: 1.2.1.
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sneaky | Collins Dictionary — sneaky; sneaky in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] gamewith.jp《王国之泪》游戏画面，展示潜行接近目标的情境 | https://gamewith.jp/zelda-totk/article/show/399206
-  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: QuietnessUp_Name; version: 1.2.1.
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sneaky | Collins Dictionary — sneaky; sneaky in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] gamewith.jp《王国之泪》游戏画面，展示潜行接近目标的情境 | https://gamewith.jp/zelda-totk/article/show/399206
 learning_priority: 2
 audio: sneaky-general.mp3
 image: sneaky-general.jpg

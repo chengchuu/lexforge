@@ -6,18 +6,18 @@ part_of_speech: "noun"
 meaning: "棍棒"
 example: "The guard carried a wooden club."
 notes: |-
+  看到 Gloom Club 时留意它的附带效果。物品说明提醒这件棍棒会以瘴气侵蚀持有者。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: club.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  看到 Gloom Club 时留意它的附带效果。物品说明提醒这件棍棒会以瘴气侵蚀持有者。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/club | Collins Dictionary — club; club in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kiranico《王国之泪》游戏图鉴，以 Gloom Club 为例 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Lsword_166
+  [1] Kiranico《王国之泪》游戏图鉴，以 Gloom Club 为例 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Lsword_166
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/club | Collins Dictionary — club; club in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 learning_priority: 1
 audio: club-weapon.mp3
 image: club-weapon.png

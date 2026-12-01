@@ -6,19 +6,19 @@ part_of_speech: "verb"
 meaning: "召唤"
 example: "Summon an ally for the battle."
 notes: |-
+  遇到 Fire Wizzrobe 时，除了它丢出的火球，也要留意它召来的火属性怪物。这里 summon 指召来其他怪物。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: summon.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  遇到 Fire Wizzrobe 时，除了它丢出的火球，也要留意它召来的火属性怪物。这里 summon 指召来其他怪物。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/summon | Collins Dictionary — summon; summon in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] millenium.org《王国之泪》游戏画面，展示从菜单里召唤伙伴能力的场景 | https://www.millenium.org/guide/403259.html
-  [3] Fire Wizzrobe（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/enemies/Enemy_Wizzrobe_Fire
+  [1] Fire Wizzrobe（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/enemies/Enemy_Wizzrobe_Fire
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/summon | Collins Dictionary — summon; summon in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] millenium.org《王国之泪》游戏画面，展示从菜单里召唤伙伴能力的场景 | https://www.millenium.org/guide/403259.html
 learning_priority: 1
 audio: summon-general.mp3
 image: summon-general.jpg

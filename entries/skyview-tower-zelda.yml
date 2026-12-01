@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "鸟望台；用于调查区域地图的塔状设施。"
 example: "Look for a Skyview Tower when you want to fill in more of the map."
 notes: |-
+  从监视堡垒出发往西走向利特村时，可以留意路上的鸟望台，把塔作为探索路线的参照。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Skyview Tower.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  从监视堡垒出发往西走向利特村时，可以留意路上的鸟望台，把塔作为探索路线的参照。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: P_Cannon; version: 1.2.1.
-  [2] Thonky《王国之泪》鸟望台截图，图为 Thyphlo Ruins Skyview Tower | https://www.thonky.com/zelda-tears-of-the-kingdom/thyphlo-ruins-skyview-tower
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: P_Cannon; version: 1.2.1.
+  [3] Thonky《王国之泪》鸟望台截图，图为 Thyphlo Ruins Skyview Tower | https://www.thonky.com/zelda-tears-of-the-kingdom/thyphlo-ruins-skyview-tower
 word_formation: "名称中可识别 sky (天空)、view (视野) 和 tower (塔)；游戏简体中文名为鸟望台。此处不推断命名史。"
 learning_priority: 1
 prerequisites:

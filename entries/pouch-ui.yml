@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "小袋；随身袋。"
 example: "Keep the key in a small pouch."
 notes: |-
+  在游戏界面中按加号键可打开 Pouch。想查做过的菜时，从这里进 Food 栏。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Pouch.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  在游戏界面中按加号键可打开 Pouch。想查做过的菜时，从这里进 Food 栏。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/pouch | Collins Dictionary — pouch; pouch in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] gamewith.net《王国之泪》游戏画面，以伯库林扩展武器袋的对话为例 | https://gamewith.net/zelda-totk/article/show/39528
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/pouch | Collins Dictionary — pouch; pouch in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] gamewith.net《王国之泪》游戏画面，以伯库林扩展武器袋的对话为例 | https://gamewith.net/zelda-totk/article/show/39528
 learning_priority: 1
 audio: pouch-ui.mp3
 image: pouch-ui.jpg

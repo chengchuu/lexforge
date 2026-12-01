@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "兜帽"
 example: "I pulled up my hood when the wind picked up."
 notes: |-
+  切换防具时，Hylian Hood 属于头部装备。可以用这个部位记住 hood 指覆盖头部的兜帽。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: hood.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  切换防具时，Hylian Hood 属于头部装备。可以用这个部位记住 hood 指覆盖头部的兜帽。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hood | Collins Dictionary — hood; hood in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kiranico《王国之泪》游戏图鉴，以 Hood of the Depths 为例 | https://zelda.kiranico.com/totk/data/armors/Armor_1141_Head
-  [3] Hylian Hood（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/armors/Armor_001_Head
+  [1] Hylian Hood（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/armors/Armor_001_Head
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hood | Collins Dictionary — hood; hood in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》游戏图鉴，以 Hood of the Depths 为例 | https://zelda.kiranico.com/totk/data/armors/Armor_1141_Head
 learning_priority: 2
 audio: hood-clothing.mp3
 image: hood-clothing.png

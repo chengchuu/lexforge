@@ -7,21 +7,21 @@ meaning: "持久；忍受；持续存在。"
 context: "Enduring 是本作料理前缀，可提供超出通常精力槽的额外精力。"
 example: "The travelers endured a chilly night in the mountains."
 notes: |-
+  准备应对一段较难坚持下来的行程时，可以带 Endura Carrot 料理。把 endure 的「坚持、撑住」和多出来的精力联想起来。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Enduring.
 
-  Game text reference: [1]
-  Pronunciation source: [2]
+  Game text reference: [2]
+  Pronunciation source: [3]
 
   配图：AI 生成的原创助记图，以在持续降雨中仍然撑住的帐篷联想忍受困难。
 
-  准备应对一段较难坚持下来的行程时，可以带 Endura Carrot 料理。把 endure 的「坚持、撑住」和多出来的精力联想起来。
-  玩法来源：[3]
-
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: ExStaminaMaxUp_Name; version: 1.2.1.
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/endure | Collins Dictionary — endure; endure in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] Endura Carrot（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_Q
+  [1] Endura Carrot（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_Q
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: ExStaminaMaxUp_Name; version: 1.2.1.
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/endure | Collins Dictionary — endure; endure in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 related_entries:
   - "energize-general"
 learning_priority: 2

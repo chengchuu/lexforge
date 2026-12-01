@@ -5,19 +5,19 @@ part_of_speech: "noun"
 meaning: "首领波克布林；《王国之泪》中的怪物或首领名称。"
 example: "The Boss Bokoblin whistled to signal the group."
 notes: |-
+  应对：听到首领波克布林吹口哨时，记得观察它身后的小怪。口哨是它指挥队伍的信号。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Boss Bokoblin.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  应对：听到首领波克布林吹口哨时，记得观察它身后的小怪。口哨是它指挥队伍的信号。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Bokoblin_Boss_Junior_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Bokoblin_Boss_Junior | Boss Bokoblin 游戏图鉴（Kiranico）
+  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Bokoblin_Boss_Junior | Boss Bokoblin 游戏图鉴（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Bokoblin_Boss_Junior_Name; version: 1.2.1.
 learning_priority: 3
 prerequisites:
   - "bokoblin-zelda"

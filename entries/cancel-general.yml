@@ -6,19 +6,19 @@ part_of_speech: "verb"
 meaning: "取消"
 example: "Cancel the action and try again."
 notes: |-
+  用通天术探出头后，如果上面不适合立刻出去，可以按 B 退回。这个操作可用来记 cancel 的中止含义。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: cancel.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  用通天术探出头后，如果上面不适合立刻出去，可以按 B 退回。这个操作可用来记 cancel 的中止含义。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cancel | Collins Dictionary — cancel; cancel in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] eurogamer.pl《王国之泪》游戏画面，展示取消当前操作的选项 | https://www.eurogamer.pl/zelda-tears-of-the-kingdom-zapis-i-wczytywanie-gry
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cancel | Collins Dictionary — cancel; cancel in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] eurogamer.pl《王国之泪》游戏画面，展示取消当前操作的选项 | https://www.eurogamer.pl/zelda-tears-of-the-kingdom-zapis-i-wczytywanie-gry
 learning_priority: 1
 audio: cancel-general.mp3
 image: cancel-general.png

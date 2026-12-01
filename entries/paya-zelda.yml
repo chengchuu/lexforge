@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "帕雅；卡卡利科村的领导者。"
 example: "Show Paya the photo of the stone slab in Kakariko Village."
 notes: |-
+  在 Secret of the Ring Ruins 中，帕雅与陶洛会查看遗迹里石板的照片。拍好后回去找他们推进任务。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Paya.
 
-  Game text reference: [1]
-  日文名称参考：[2]
+  Game text reference: [2]
+  日文名称参考：[3]
 
-  配图来源：[3]
-
-  在 Secret of the Ring Ruins 中，帕雅与陶洛会查看遗迹里石板的照片。拍好后回去找他们推进任务。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_Kakariko002_Name; version: 1.2.1.
-  [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Paya 与「パーヤ」的名称对应; 查阅日期: 2026-11-18。
-  [3] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Paya
-  [4] Secret of the Ring Ruins（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Secret_of_the_Ring_Ruins
+  [1] Secret of the Ring Ruins（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Secret_of_the_Ring_Ruins
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_Kakariko002_Name; version: 1.2.1.
+  [3] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Paya 与「パーヤ」的名称对应; 查阅日期: 2026-11-18。
+  [4] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Paya
 mnemonic: "日文名称联想：Paya 对应「パーヤ」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: paya-zelda.mp3

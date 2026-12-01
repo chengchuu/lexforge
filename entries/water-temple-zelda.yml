@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "水之神殿；《王国之泪》中的地点或设施。"
 example: "Use Sidon's water to wash away sludge in the Water Temple."
 notes: |-
+  在水之神殿找水龙头时，可以用地图标记逐个排查。遇到阻路的污泥，可借希多的水之力把它冲开。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Water Temple.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  在水之神殿找水龙头时，可以用地图标记逐个排查。遇到阻路的污泥，可借希多的水之力把它冲开。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: LargeDungeonWater; version: 1.2.1.
-  [2] Gameranx《王国之泪》水之神殿截图 | https://gameranx.com/features/id/466850/article/legend-of-zelda-tears-of-the-kingdom-water-temple-walkthrough-dungeon-guide/
-  [3] Water Temple Walkthrough（Zelda Dungeon Wiki） | https://zeldadungeon.net/wiki/Walkthrough%3AWater_Temple_%28Tears_of_the_Kingdom%29
+  [1] Water Temple Walkthrough（Zelda Dungeon Wiki） | https://zeldadungeon.net/wiki/Walkthrough%3AWater_Temple_%28Tears_of_the_Kingdom%29
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: LargeDungeonWater; version: 1.2.1.
+  [3] Gameranx《王国之泪》水之神殿截图 | https://gameranx.com/features/id/466850/article/legend-of-zelda-tears-of-the-kingdom-water-temple-walkthrough-dungeon-guide/
 learning_priority: 2
 prerequisites:
   - "water-general"

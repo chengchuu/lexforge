@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "吉波得女王；《王国之泪》中的怪物或首领名称。"
 example: "Use Riju's lightning to weaken Queen Gibdo."
 notes: |-
+  用露珠的雷击让吉波得女王变白，再趁它虚弱时攻击。出现虫巢后，等紫色核心亮起，再用露珠的雷击破坏虫巢。
+  玩法来源：[1]
+  玩法来源：[2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Queen Gibdo.
 
-  Game text reference: [1]
+  Game text reference: [3]
 
-  配图来源：[2]
-
-  用露珠的雷击让吉波得女王变白，再趁它虚弱时攻击。出现虫巢后，等紫色核心亮起，再用露珠的雷击破坏虫巢。
-  玩法来源：[3]
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_DungeonBoss_Gerudo_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_DungeonBoss_Gerudo
-  [3] TotK Temple Bosses（QuestFern） | https://questfern.com/totk/bosses/temple-bosses/
-  [4] Lightning Temple · Gerudo regional phenomenon（Quest Compendium） | https://questcompendium.com/guides/the-legend-of-zelda-tears-of-the-kingdom/lightning-temple-gerudo-regional-phenomenon/
+  [1] TotK Temple Bosses（QuestFern） | https://questfern.com/totk/bosses/temple-bosses/
+  [2] Lightning Temple · Gerudo regional phenomenon（Quest Compendium） | https://questcompendium.com/guides/the-legend-of-zelda-tears-of-the-kingdom/lightning-temple-gerudo-regional-phenomenon/
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_DungeonBoss_Gerudo_Name; version: 1.2.1.
+  [4] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_DungeonBoss_Gerudo
 learning_priority: 3
 audio: queen-gibdo-zelda.mp3
 image: queen-gibdo-zelda.png

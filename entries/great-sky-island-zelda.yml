@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "初始空岛；《王国之泪》中的地点或设施。"
 example: "Look for shrines as you explore Great Sky Island."
 notes: |-
+  在初始空岛，从高处用望远镜找远处的神庙。认出目标后可以直接标记，再从地图上确认方向。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Great Sky Island.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  在初始空岛，从高处用望远镜找远处的神庙。认出目标后可以直接标记，再从地图上确认方向。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: BeginningIsland; version: 1.2.1.
-  [2] Thonky《王国之泪》初始空岛截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/great-sky-island
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: BeginningIsland; version: 1.2.1.
+  [3] Thonky《王国之泪》初始空岛截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/great-sky-island
 learning_priority: 2
 prerequisites:
   - "sky-island-zelda"

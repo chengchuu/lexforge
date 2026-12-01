@@ -6,22 +6,22 @@ part_of_speech: "verb"
 meaning: "解锁"
 example: "Unlock the gate with the key."
 notes: |-
+  想解锁普尔亚平板的额外功能，可以继续做洛贝利的哈特诺村研究所任务。解锁后，感应器能提示附近的神庙。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: unlock.
 
-  Memory-aid source: [1]
-  Pronunciation source: [2]
+  Memory-aid source: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  想解锁普尔亚平板的额外功能，可以继续做洛贝利的哈特诺村研究所任务。解锁后，感应器能提示附近的神庙。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] Merriam-Webster.com Dictionary — un- | https://www.merriam-webster.com/dictionary/un-
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/unlock | Collins Dictionary — unlock; unlock in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] cool3c.com《王国之泪》游戏画面，以原本关闭的游戏入口恢复可用为例 | https://www.cool3c.com/article/193342
-  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] Merriam-Webster.com Dictionary — un- | https://www.merriam-webster.com/dictionary/un-
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/unlock | Collins Dictionary — unlock; unlock in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] cool3c.com《王国之泪》游戏画面，以原本关闭的游戏入口恢复可用为例 | https://www.cool3c.com/article/193342
 word_formation: "un- (解除或逆转) + lock (锁住)，表示解锁或解除限制。"
 learning_priority: 1
 audio: unlock-general.mp3

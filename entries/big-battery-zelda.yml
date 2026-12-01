@@ -5,19 +5,19 @@ part_of_speech: "noun"
 meaning: "大容量电池；《王国之泪》中的左纳乌装置。"
 example: "Attach a Big Battery to keep the device running longer."
 notes: |-
+  装置：打算让组装好的装置运行得更久时，可以接上 Big Battery。它比普通电池储电更多，电量用完后就消耗掉了。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Big Battery.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  装置：打算让组装好的装置运行得更久时，可以接上 Big Battery。它比普通电池储电更多，电量用完后就消耗掉了。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_EnergyBank_Capsule_A_02_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_EnergyBank_A_02 | Big Battery 装置说明（Kiranico）
+  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_EnergyBank_A_02 | Big Battery 装置说明（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_EnergyBank_Capsule_A_02_Name; version: 1.2.1.
 learning_priority: 2
 prerequisites:
   - "battery-engineering"

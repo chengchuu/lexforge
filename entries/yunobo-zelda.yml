@@ -5,24 +5,24 @@ part_of_speech: "noun"
 meaning: "阿沅；鼓隆族人，火之贤者。"
 example: "Ask Yunobo to clear the rocks blocking the path."
 notes: |-
+  遇到可以打碎的岩障时，可以先调整阿沅冲撞的方向，再让他滚过去。把它记成在要清路时可用的能力。
+  玩法来源：[1]
+
   来源组合或标题: Yunobo of Goron City。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Yunobo.
 
-  Game text reference: [1]
-  日文名称参考：[2]
+  Game text reference: [2]
+  日文名称参考：[3]
 
-  配图来源：[3]
-
-  遇到可以打碎的岩障时，可以先调整阿沅冲撞的方向，再让他滚过去。把它记成在要清路时可用的能力。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_Goron020_Name; version: 1.2.1.
-  [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Yunobo 与「ユン坊（ゆんぼう）」的名称对应; 查阅日期: 2026-11-18。
-  [3] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Yunobo
-  [4] Yunobo's Power of Fire（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Yunobo%27s_Power_of_Fire
+  [1] Yunobo's Power of Fire（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Yunobo%27s_Power_of_Fire
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_Goron020_Name; version: 1.2.1.
+  [3] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Yunobo 与「ユン坊（ゆんぼう）」的名称对应; 查阅日期: 2026-11-18。
+  [4] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Yunobo
 mnemonic: "日文名称联想：Yunobo 对应「ユン坊（ゆんぼう）」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: yunobo-zelda.mp3

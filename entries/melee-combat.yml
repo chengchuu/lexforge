@@ -6,22 +6,22 @@ part_of_speech: "noun"
 meaning: "近战"
 example: "Keep the enemy within melee range."
 notes: |-
+  吉波得被火或雷打得外壳发白时，再上前做 melee attacks。melee 指贴近敌人的近战。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: melee.
 
-  Memory-aid source: [1]
-  Pronunciation source: [2]
+  Memory-aid source: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  吉波得被火或雷打得外壳发白时，再上前做 melee attacks。melee 指贴近敌人的近战。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] Online Etymology Dictionary — melee | https://www.etymonline.com/word/melee
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/melee | Collins Dictionary — melee; melee in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] gamesradar.com《王国之泪》游戏截图，展示在对手近身范围内交战的情境 | https://www.gamesradar.com/legend-of-zelda-tears-of-the-kingdom-review/
-  [4] Gibdo（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zombie_Junior
+  [1] Gibdo（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zombie_Junior
+  [2] Online Etymology Dictionary — melee | https://www.etymonline.com/word/melee
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/melee | Collins Dictionary — melee; melee in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] gamesradar.com《王国之泪》游戏截图，展示在对手近身范围内交战的情境 | https://www.gamesradar.com/legend-of-zelda-tears-of-the-kingdom-review/
 etymology: "借自法语 mêlée，与表示混合的动词 mêler 有关；原本描写多人混在一起的混战，有助于理解近身交战这一用法。"
 learning_priority: 1
 audio: melee-combat.mp3

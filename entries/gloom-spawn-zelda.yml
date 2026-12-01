@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "瘴气魔；《王国之泪》中的怪物或首领名称。"
 example: "Back away when you see a Gloom Spawn rise from the ground."
 notes: |-
+  看到地上的瘴气变成一群手时，先拉开距离。被手抓住会受到瘴气伤害，部分心之容器会暂时无法使用。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gloom Spawn.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  看到地上的瘴气变成一群手时，先拉开距离。被手抓住会受到瘴气伤害，部分心之容器会暂时无法使用。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0002.json | key: Enemy_MiasmaSwarm_Name; version: 1.2.1.
-  [2] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Gloom_Spawn
-  [3] Gloom Spawn（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Gloom_Spawn
+  [1] Gloom Spawn（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Gloom_Spawn
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0002.json | key: Enemy_MiasmaSwarm_Name; version: 1.2.1.
+  [3] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Gloom_Spawn
 learning_priority: 3
 audio: gloom-spawn-zelda.mp3
 image: gloom-spawn-zelda.png

@@ -5,19 +5,19 @@ part_of_speech: "phrase"
 meaning: "耐热；承受酷暑环境影响的能力。"
 example: "This gear offers heat resistance for trips across the desert."
 notes: |-
+  白天要经过炎热地区时，可以用 Chilly Elixir 获得 Heat Resistance。看效果名就能判断它对应高温环境。
+  玩法来源：[1]
+
   耐热针对酷暑，与火山高温或火焰环境所需的耐火防护不是同一机制。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Heat Resistance.
 
-  配图来源：[1]
-
-  白天要经过炎热地区时，可以用 Chilly Elixir 获得 Heat Resistance。看效果名就能判断它对应高温环境。
-  玩法来源：[2]
+  配图来源：[2]
 
   --- References ---
-  [1] The Nerd Stash《王国之泪》物品栏截图，以 Chilly Elixir 的 Heat Resistance 效果为例 | https://thenerdstash.com/the-best-items-to-use-for-elixirs-in-tears-of-the-kingdom/
-  [2] Chilly Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Chilly_Elixir
+  [1] Chilly Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Chilly_Elixir
+  [2] The Nerd Stash《王国之泪》物品栏截图，以 Chilly Elixir 的 Heat Resistance 效果为例 | https://thenerdstash.com/the-best-items-to-use-for-elixirs-in-tears-of-the-kingdom/
 learning_priority: 1
 prerequisites:
   - "resistance-general"

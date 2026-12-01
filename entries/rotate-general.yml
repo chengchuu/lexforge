@@ -6,19 +6,19 @@ part_of_speech: "verb"
 meaning: "旋转"
 example: "Rotate the mirror toward the light."
 notes: |-
+  用究极手拿起零件后，按住 R，再用方向键转动它。角度调对之后再粘到主体上。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: rotate.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  用究极手拿起零件后，按住 R，再用方向键转动它。角度调对之后再粘到主体上。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/rotate | Collins Dictionary — rotate; rotate in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] eurogamer.de《王国之泪》游戏截图，展示究极手旋转物体时的转轴提示 | https://www.eurogamer.de/zelda-tears-of-the-kingdom-was-man-als-einsteiger-wissen-sollte?page=43
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/rotate | Collins Dictionary — rotate; rotate in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] eurogamer.de《王国之泪》游戏截图，展示究极手旋转物体时的转轴提示 | https://www.eurogamer.de/zelda-tears-of-the-kingdom-was-man-als-einsteiger-wissen-sollte?page=43
 learning_priority: 1
 audio: rotate-general.mp3
 image: rotate-general.jpg

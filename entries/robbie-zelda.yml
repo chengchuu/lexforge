@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "洛贝利；研究古代技术的研究人员。"
 example: "Meet Robbie in the Depths to unlock the camera on your Purah Pad."
 notes: |-
+  想开始相机相关任务时，可以在监视堡垒找洛贝利与乔舒亚，留意 Camera Work in the Depths。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Robbie.
 
-  Game text reference: [1]
-  日文名称参考：[2]
+  Game text reference: [2]
+  日文名称参考：[3]
 
-  配图来源：[3]
-
-  想开始相机相关任务时，可以在监视堡垒找洛贝利与乔舒亚，留意 Camera Work in the Depths。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_AncientDoctor_Hateno_Name; version: 1.2.1.
-  [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Robbie 与「ロベリー」的名称对应; 查阅日期: 2026-11-18。
-  [3] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Robbie
-  [4] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [1] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_AncientDoctor_Hateno_Name; version: 1.2.1.
+  [3] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Robbie 与「ロベリー」的名称对应; 查阅日期: 2026-11-18。
+  [4] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Robbie
 mnemonic: "日文名称联想：Robbie 对应「ロベリー」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: robbie-zelda.mp3

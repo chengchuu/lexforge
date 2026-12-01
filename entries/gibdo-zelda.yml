@@ -5,19 +5,19 @@ part_of_speech: "noun"
 meaning: "吉波得；《王国之泪》中的怪物或首领名称。"
 example: "The Gibdo turned white when the lightning hit it."
 notes: |-
+  应对：遇到普通吉波得（Gibdo），先用火或雷攻击。看到外壳变白、变脆，再用武器追击。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gibdo.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  应对：遇到普通吉波得（Gibdo），先用火或雷攻击。看到外壳变白、变脆，再用武器追击。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Zombie_Junior_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zombie_Junior | Gibdo 游戏图鉴说明（Kiranico）
+  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zombie_Junior | Gibdo 游戏图鉴说明（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Zombie_Junior_Name; version: 1.2.1.
 learning_priority: 3
 audio: gibdo-zelda.mp3
 image: gibdo-zelda.png

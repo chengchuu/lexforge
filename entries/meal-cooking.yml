@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "一餐、料理"
 example: "We cooked a simple meal with rice and vegetables."
 notes: |-
+  开始长途探索前，可以在 Food 栏检查准备好的 meals。优先挑能应对接下来要去的环境的成品。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: meal.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  开始长途探索前，可以在 Food 栏检查准备好的 meals。优先挑能应对接下来要去的环境的成品。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/meal | Collins Dictionary — meal; meal in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kiranico《王国之泪》图鉴，以一份肉饭（Meat and Rice Bowl）为例 | https://zelda.kiranico.com/totk/data/food/Item_Cook_G_05
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/meal | Collins Dictionary — meal; meal in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》图鉴，以一份肉饭（Meat and Rice Bowl）为例 | https://zelda.kiranico.com/totk/data/food/Item_Cook_G_05
 learning_priority: 2
 audio: meal-cooking.mp3
 image: meal-cooking.png

@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "简介；概况。"
 example: "Read her profile to learn more about her research."
 notes: |-
+  在 Character Profiles 中选一个人，可以阅读人物简介。profile 在这个界面里指对人物身份和背景的简要介绍。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Character Profiles.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  在 Character Profiles 中选一个人，可以阅读人物简介。profile 在这个界面里指对人物身份和背景的简要介绍。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/profile | Collins Dictionary — profile; profile in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] zeldadungeon.net《王国之泪》游戏画面，展示冒险笔记中的人物档案页面 | https://www.zeldadungeon.net/wiki/File%3ATotk_Zelda_Character_Profile.jpg
-  [3] Character Profiles（Thonky） | https://www.thonky.com/zelda-tears-of-the-kingdom/character-profiles
+  [1] Character Profiles（Thonky） | https://www.thonky.com/zelda-tears-of-the-kingdom/character-profiles
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/profile | Collins Dictionary — profile; profile in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] zeldadungeon.net《王国之泪》游戏画面，展示冒险笔记中的人物档案页面 | https://www.zeldadungeon.net/wiki/File%3ATotk_Zelda_Character_Profile.jpg
 learning_priority: 1
 audio: profile-ui.mp3
 image: profile-ui.jpg

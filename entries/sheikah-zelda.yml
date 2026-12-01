@@ -5,15 +5,15 @@ part_of_speech: "noun"
 meaning: "希卡族；《王国之泪》中的族群或组织。"
 example: "Impa is a member of the Sheikah."
 notes: |-
+  做地上画调查时，可以在新玛丽塔驿站附近找到英帕。人物名录中的 Hylian (Sheikah) 包含族名 Sheikah，可借英帕的场景记住它。
+  玩法来源：[1] [2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Sheikah.
 
   Game text reference: [1]
 
   配图来源：[2]
-
-  做地上画调查时，可以在新玛丽塔驿站附近找到英帕。人物名录中的 Hylian (Sheikah) 包含族名 Sheikah，可借英帕的场景记住它。
-  玩法来源：[1] [2]
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/CharaDirectory_00/0000.json | key: Race_Sheikah; version: 1.2.1.

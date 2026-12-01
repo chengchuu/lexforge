@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "鼓隆城；《王国之泪》中的地点或设施。"
 example: "Check the armor shop in Goron City for Flamebreaker Armor."
 notes: |-
+  去鼓隆城推进主线时，可顺便看看防具店的 Flamebreaker 防具。打算进入有岩浆的洞穴时，先准备防火装备。
+  玩法来源：[1]
+
   来源组合或标题: Yunobo of Goron City。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Goron City.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  去鼓隆城推进主线时，可顺便看看防具店的 Flamebreaker 防具。打算进入有岩浆的洞穴时，先准备防火装备。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: Goron; version: 1.2.1.
-  [2] Nintendo Life《王国之泪》鼓隆城街景截图 | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-how-to-get-to-goron-city-death-mountain
-  [3] Goron City Walkthrough（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Walkthrough%3AGoron_City_%28Tears_of_the_Kingdom%29
+  [1] Goron City Walkthrough（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Walkthrough%3AGoron_City_%28Tears_of_the_Kingdom%29
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: Goron; version: 1.2.1.
+  [3] Nintendo Life《王国之泪》鼓隆城街景截图 | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-how-to-get-to-goron-city-death-mountain
 learning_priority: 2
 prerequisites:
   - "goron-zelda"

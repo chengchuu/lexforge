@@ -5,23 +5,23 @@ part_of_speech: "noun"
 meaning: "究极手；可抓取、移动和粘接许多物体的能力。"
 example: "Use Ultrahand to attach the fan to the cart."
 notes: |-
+  用究极手建造时，先调整零件的角度，再把它贴到主体上。需要返工时，粘好的部件也可以拆开重装。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Ultrahand.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  Memory-aid source: [2]
+  Memory-aid source: [3]
 
-  配图来源：[3]
-
-  用究极手建造时，先调整零件的角度，再把它贴到主体上。需要返工时，粘好的部件也可以拆开重装。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0022.json | key: Obj_UltraHand_Name; version: 1.2.1.
-  [2] Merriam-Webster.com Dictionary — ultra- | https://www.merriam-webster.com/dictionary/ultra-
-  [3] famitsu.com《王国之泪》游戏画面 | https://www.famitsu.com/news/202305/12302381.html
-  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0022.json | key: Obj_UltraHand_Name; version: 1.2.1.
+  [3] Merriam-Webster.com Dictionary — ultra- | https://www.merriam-webster.com/dictionary/ultra-
+  [4] famitsu.com《王国之泪》游戏画面 | https://www.famitsu.com/news/202305/12302381.html
 word_formation: "ultra- (超出通常范围) + hand (手)。用来理解名称的表面构成，不推断官方命名来源。"
 learning_priority: 1
 audio: ultrahand-zelda.mp3

@@ -6,6 +6,9 @@ part_of_speech: "noun"
 meaning: "王国；由国王或女王统治的国家。"
 example: "The queen returned to her kingdom."
 notes: |-
+  刚到地表看见 To the Kingdom of Hyrule 时，可以从任务标题记住 kingdom 是王国。追踪任务后，从地图看接下来该往哪里走。
+  玩法来源：[1]
+
   来源组合或标题: Tears of the Kingdom。
 
   来源组合或标题: To the Kingdom of Hyrule。
@@ -13,19 +16,16 @@ notes: |-
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge-background.md. Source form: Tears of the Kingdom.
 
-  Memory-aid source: [1]
-  Pronunciation source: [2]
+  Memory-aid source: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  刚到地表看见 To the Kingdom of Hyrule 时，可以从任务标题记住 kingdom 是王国。追踪任务后，从地图看接下来该往哪里走。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] Merriam-Webster.com Dictionary — -dom | https://www.merriam-webster.com/dictionary/-dom
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/kingdom | Collins Dictionary — kingdom; kingdom in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] gamerpillar.com《王国之泪》游戏画面，以海拉鲁王国的地图为例 | https://gamerpillar.com/abandoned-hebra-mine-location-legend-of-zelda-tears-of-the-kingdom/
-  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] Merriam-Webster.com Dictionary — -dom | https://www.merriam-webster.com/dictionary/-dom
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/kingdom | Collins Dictionary — kingdom; kingdom in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] gamerpillar.com《王国之泪》游戏画面，以海拉鲁王国的地图为例 | https://gamerpillar.com/abandoned-hebra-mine-location-legend-of-zelda-tears-of-the-kingdom/
 word_formation: "king (国王) + -dom (统治领域)，表示王国；现实中也可由女王统治。"
 learning_priority: 1
 audio: kingdom-general.mp3

@@ -5,10 +5,10 @@ part_of_speech: "phrase"
 meaning: "超出范围；距离远到某种动作或设备无法触及"
 example: "Stay out of range of the enemy's attacks."
 notes: |-
-  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
-
   用 ZL 锁定前，先靠近到可以选中目标的位置。目标过远时，可缩短距离后再尝试。
   玩法来源：[1]
+
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
 
   --- References ---
   [1] TotK Controls（QuestFern） | https://questfern.com/totk/guides/controls/

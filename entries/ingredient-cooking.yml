@@ -6,22 +6,22 @@ part_of_speech: "noun"
 meaning: "食材、原料"
 example: "Choose an ingredient from the pouch."
 notes: |-
+  看 Energizing Steamed Mushrooms 的配方时，Stamella Shroom 和 Stambulb 是 ingredients，做好的蒸蘑菇是成品。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: ingredient.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  Memory-aid source: [2]
+  Memory-aid source: [3]
 
-  配图来源：[3]
-
-  看 Energizing Steamed Mushrooms 的配方时，Stamella Shroom 和 Stambulb 是 ingredients，做好的蒸蘑菇是成品。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/ingredient | Collins Dictionary — ingredient; ingredient in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Online Etymology Dictionary — ingredient | https://www.etymonline.com/word/ingredient
-  [3] shacknews.com《王国之泪》截图，展示从材料栏选取待烹饪的食材 | https://www.shacknews.com/article/135469/how-to-cook-food-zelda-totk
-  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/ingredient | Collins Dictionary — ingredient; ingredient in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Online Etymology Dictionary — ingredient | https://www.etymonline.com/word/ingredient
+  [4] shacknews.com《王国之泪》截图，展示从材料栏选取待烹饪的食材 | https://www.shacknews.com/article/135469/how-to-cook-food-zelda-totk
 etymology: "ingredient 可追溯到拉丁语 ingredientem（进入某物的东西），关联 ingredi（进入）。放进混合物里的成分就是原料，料理语境中就是加入菜里的食材。"
 related_entries:
   - "recipe-cooking"

@@ -6,18 +6,18 @@ part_of_speech: "noun"
 meaning: "霜；冰霜。"
 example: "There was frost on the bridge this morning."
 notes: |-
+  想用冷气让敌人减慢时，可以试用 Frost Emitter。把 frost 和装置喷出的寒气联系起来。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Frost Emitter.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   配图：AI 生成的原创助记图，展示叶缘凝结的细小白色冰晶。
 
-  想用冷气让敌人减慢时，可以试用 Frost Emitter。把 frost 和装置喷出的寒气联系起来。
-  玩法来源：[2]
-
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/frost | Collins Dictionary — frost; frost in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Frost Emitter（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SnowMachine_A_01
+  [1] Frost Emitter（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SnowMachine_A_01
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/frost | Collins Dictionary — frost; frost in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 learning_priority: 1
 audio: frost-general.mp3
 image: frost-general.png

@@ -5,21 +5,21 @@ part_of_speech: "noun"
 meaning: "向阳草；《王国之泪》中的材料名称。"
 example: "Cook a Sundelion to make a meal with Gloom Recovery."
 notes: |-
+  烹饪：把向阳草（Sundelion）单独放进点燃的锅里，可做 Sunny Fried Wild Greens。在地底被瘴气（Gloom）损坏心之容器时，吃这道菜可修复受损的心之容器。
+  玩法来源：[1]
+  配方来源：[2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Sundelion.
 
-  Game text reference: [1]
+  Game text reference: [3]
 
-  配图来源：[2]
-
-  烹饪：把向阳草（Sundelion）单独放进点燃的锅里，可做 Sunny Fried Wild Greens。在地底被瘴气（Gloom）损坏心之容器时，吃这道菜可修复受损的心之容器。
-  玩法来源：[2]
-  配方来源：[3]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json | key: Item_PlantGet_R_Name; version: 1.2.1.
-  [2] Kiranico 的游戏物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_R | Sundelion 游戏物品说明（Kiranico）
-  [3] Sunny Fried Wild Greens（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Sunny_Fried_Wild_Greens
+  [1] Kiranico 的游戏物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_R | Sundelion 游戏物品说明（Kiranico）
+  [2] Sunny Fried Wild Greens（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Sunny_Fried_Wild_Greens
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json | key: Item_PlantGet_R_Name; version: 1.2.1.
 learning_priority: 2
 audio: sundelion-zelda.mp3
 image: sundelion-zelda.png

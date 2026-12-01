@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "索尼娅；古代海拉鲁的王后。"
 example: "Sonia was the first queen of Hyrule."
 notes: |-
+  在建国时代的回忆中，用 Sonia 辨认接待塞尔达的王后。她与劳鲁出现在同一段早期历史里。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Sonia.
 
-  Game text reference: [1]
-  日文名称参考：[2]
+  Game text reference: [2]
+  日文名称参考：[3]
 
-  配图来源：[3]
-
-  在建国时代的回忆中，用 Sonia 辨认接待塞尔达的王后。她与劳鲁出现在同一段早期历史里。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: Sonia; version: 1.2.1.
-  [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Sonia 与「ソニア」的名称对应; 查阅日期: 2026-11-18。
-  [3] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Sonia
-  [4] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [1] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: Sonia; version: 1.2.1.
+  [3] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Sonia 与「ソニア」的名称对应; 查阅日期: 2026-11-18。
+  [4] Zelda Wiki《王国之泪》人物模型图 | https://zeldawiki.wiki/wiki/Sonia
 mnemonic: "日文名称联想：Sonia 对应「ソニア」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: sonia-zelda.mp3

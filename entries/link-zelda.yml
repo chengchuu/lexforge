@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "林克；《王国之泪》的主角。"
 example: "Link wakes up on Great Sky Island."
 notes: |-
+  主线中，玩家控制 Link。在初始空岛醒来时，林克受伤的右臂已由劳鲁的手臂替代。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Link.
 
-  Game text reference: [1]
-  日文名称参考：[2]
+  Game text reference: [2]
+  日文名称参考：[3]
 
-  配图来源：[3]
-
-  主线中，玩家控制 Link。在初始空岛醒来时，林克受伤的右臂已由劳鲁的手臂替代。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: PlayerName; version: 1.2.1.
-  [2] 任天堂 — ゼルダの伝説 ティアーズ オブ ザ キングダム: CHARACTER | https://www.nintendo.com/jp/zelda/totk/character/index.html | 核对内容: Link 与「リンク」的名称对应; 查阅日期: 2026-11-18。
-  [3] 任天堂《王国之泪》角色页插画 | https://www.nintendo.com/sg/switch/axn7/character/index.html
-  [4] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [1] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: PlayerName; version: 1.2.1.
+  [3] 任天堂 — ゼルダの伝説 ティアーズ オブ ザ キングダム: CHARACTER | https://www.nintendo.com/jp/zelda/totk/character/index.html | 核对内容: Link 与「リンク」的名称对应; 查阅日期: 2026-11-18。
+  [4] 任天堂《王国之泪》角色页插画 | https://www.nintendo.com/sg/switch/axn7/character/index.html
 mnemonic: "日文名称联想：Link 对应「リンク」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: link-zelda.mp3

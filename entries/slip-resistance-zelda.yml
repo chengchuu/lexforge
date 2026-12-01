@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "滑落减轻；减少攀爬湿滑表面时滑落的效果。"
 example: "Drink an elixir with Slip Resistance before climbing in the rain."
 notes: |-
+  雨天需要尝试攀爬时，可先喝 Sticky Elixir 减少滑落。记住 Slip Resistance 对应在湿滑表面上的攀爬效果。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Froggy Sleeve.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  雨天需要尝试攀爬时，可先喝 Sticky Elixir 减少滑落。记住 Slip Resistance 对应在湿滑表面上的攀爬效果。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Buff/0000.json | key: NotSlippy; version: 1.2.1.
-  [2] The Nerd Stash《王国之泪》物品栏截图，展示 Sticky Elixir 的 Slip Resistance 效果 | https://thenerdstash.com/the-best-items-to-use-for-elixirs-in-tears-of-the-kingdom/
-  [3] Sticky Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Sticky_Elixir
+  [1] Sticky Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Sticky_Elixir
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Buff/0000.json | key: NotSlippy; version: 1.2.1.
+  [3] The Nerd Stash《王国之泪》物品栏截图，展示 Sticky Elixir 的 Slip Resistance 效果 | https://thenerdstash.com/the-best-items-to-use-for-elixirs-in-tears-of-the-kingdom/
 learning_priority: 2
 prerequisites:
   - "slip-general"

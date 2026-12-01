@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "重要物品；《王国之泪》中的界面类别或功能名称。"
 example: "Look under Key Items for your Light of Blessing."
 notes: |-
+  在 Key Items 类别看到 Light of Blessing 时，可以先留着攒数量。它可在女神像处换取上限提升。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Key Items.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  在 Key Items 类别看到 Light of Blessing 时，可以先留着攒数量。它可在女神像处换取上限提升。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/ShopMenu_00/0000.json | key: Pa_ShopPouchSlideList_00-Pa_Category_07-T_Text_00; version: 1.2.1.
-  [2] gamepressure.com《王国之泪》游戏画面 | https://www.gamepressure.com/the-legend-of-zelda-tears-of-the-kingdom/interactive-map/zf10b9c
-  [3] Light of Blessing（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Light_of_Blessing
+  [1] Light of Blessing（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Light_of_Blessing
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/ShopMenu_00/0000.json | key: Pa_ShopPouchSlideList_00-Pa_Category_07-T_Text_00; version: 1.2.1.
+  [3] gamepressure.com《王国之泪》游戏画面 | https://www.gamepressure.com/the-legend-of-zelda-tears-of-the-kingdom/interactive-map/zf10b9c
 learning_priority: 1
 audio: key-items-zelda.mp3
 image: key-items-zelda.jpg

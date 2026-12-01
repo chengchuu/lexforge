@@ -6,18 +6,18 @@ part_of_speech: "noun"
 meaning: "恐惧；害怕或担忧的情绪。"
 example: "Fear can affect an investor’s decisions."
 notes: |-
+  如果在 Lindor’s Brow 遇到伯库林，会发现他害怕附近的怪树。击败怪树后，再和他谈用克洛格种子扩充装备栏。fear 在这个场景里是面对危险时的恐惧。
+  玩法来源：[1]
+
   此处学习普通情绪名词，截图中 Fear 是指标的情绪标签，不推断某个人的心理状态。
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S2；原标签: Fear；Fear & Greed Index。
-  Reference: [1]
-  Pronunciation source: [2]
-
-  如果在 Lindor’s Brow 遇到伯库林，会发现他害怕附近的怪树。击败怪树后，再和他谈用克洛格种子扩充装备栏。fear 在这个场景里是面对危险时的恐惧。
-  玩法来源：[3]
+  Reference: [2]
+  Pronunciation source: [3]
 
   --- References ---
-  [1] Moomoo Open API — Crypto fear-and-greed history and overview | https://open.moomoo.com/api/quote/crypto-market/crypto-fear-greed-history
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/fear | Collins Dictionary — fear; fear in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accessed 2026-11-06).
-  [3] Hestu’s Concerns（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Hestu%27s_Concerns
+  [1] Hestu’s Concerns（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Hestu%27s_Concerns
+  [2] Moomoo Open API — Crypto fear-and-greed history and overview | https://open.moomoo.com/api/quote/crypto-market/crypto-fear-greed-history
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/fear | Collins Dictionary — fear; fear in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accessed 2026-11-06).
 related_entries:
   - fearless-general
 learning_priority: 1

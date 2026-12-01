@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "相册；收集照片或图片的册子。"
 example: "Open the album to find the photo you took in the cave."
 notes: |-
+  用 Switch 的截图键记下需要回看的线索，可以在主机 HOME 菜单的 Album 找回那张截图。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Album.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  用 Switch 的截图键记下需要回看的线索，可以在主机 HOME 菜单的 Album 找回那张截图。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/album | Collins Dictionary — album; album in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] zeldawiki.wiki《王国之泪》截图，展示普尔亚平板的 Album 相册及照片缩略图 | https://zeldawiki.wiki/wiki/File:TotK_Album.png
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/album | Collins Dictionary — album; album in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] zeldawiki.wiki《王国之泪》截图，展示普尔亚平板的 Album 相册及照片缩略图 | https://zeldawiki.wiki/wiki/File:TotK_Album.png
 learning_priority: 1
 audio: album-ui.mp3
 image: album-ui.jpg

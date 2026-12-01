@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "瘴气防护；《王国之泪》中的能力效果名称。"
 example: "Eat a meal with Gloom Resistance before crossing the gloom."
 notes: |-
+  下地底前可以用 Dark Clump、Tabantha Wheat 和 Rock Salt 做 Warding Wheat Bread。这道菜提供瘴气防护，可在接触瘴气前吃。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gloom Resistance.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  下地底前可以用 Dark Clump、Tabantha Wheat 和 Rock Salt 做 Warding Wheat Bread。这道菜提供瘴气防护，可在接触瘴气前吃。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Buff/0000.json | key: MiasmaGuard; version: 1.2.1.
-  [2] Zelda Central《王国之泪》状态效果图标，图为 Gloom Resistance | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
-  [3] Tears of the Kingdom Warding Meals（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Warding_Meals
+  [1] Tears of the Kingdom Warding Meals（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Warding_Meals
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Buff/0000.json | key: MiasmaGuard; version: 1.2.1.
+  [3] Zelda Central《王国之泪》状态效果图标，图为 Gloom Resistance | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
 learning_priority: 2
 prerequisites:
   - "gloom-zelda"

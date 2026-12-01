@@ -6,19 +6,19 @@ part_of_speech: "adjective"
 meaning: "熟练的、有技巧的"
 example: "The skilled archer aimed carefully."
 notes: |-
+  在 Makurukis Shrine 练习连续命中头部。这里可以用 skilled 描述已经能稳定瞄准和放箭的弓箭手。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: skilled.
 
-  Memory-aid source: [1]
-  Pronunciation source: [2]
-
-  在 Makurukis Shrine 练习连续命中头部。这里可以用 skilled 描述已经能稳定瞄准和放箭的弓箭手。
-  玩法来源：[3]
+  Memory-aid source: [2]
+  Pronunciation source: [3]
 
   --- References ---
-  [1] Merriam-Webster.com Dictionary — -ed | https://www.merriam-webster.com/dictionary/-ed
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/skilled | Collins Dictionary — skilled; skilled in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] Makurukis Shrine（QuestFern） | https://questfern.com/totk/shrines/makurukis-shrine/
+  [1] Makurukis Shrine（QuestFern） | https://questfern.com/totk/shrines/makurukis-shrine/
+  [2] Merriam-Webster.com Dictionary — -ed | https://www.merriam-webster.com/dictionary/-ed
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/skilled | Collins Dictionary — skilled; skilled in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 word_formation: "skill (技能) + -ed (具有……的)，表示有技能的、熟练的。"
 learning_priority: 2
 audio: skilled-general.mp3

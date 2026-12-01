@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "神庙挑战；《王国之泪》中的界面类别或功能名称。"
 example: "Check Shrine Quests in the Adventure Log."
 notes: |-
+  在冒险笔记里看到 Shrine Quests 时，可先读挑战文字，找它指的神庙或解锁条件。完成对应挑战后，再查看神庙本身的奖励。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Shrine Quests.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  在冒险笔记里看到 Shrine Quests 时，可先读挑战文字，找它指的神庙或解锁条件。完成对应挑战后，再查看神庙本身的奖励。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/ChallengeLog_00/0000.json | key: 0002; version: 1.2.1.
-  [2] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Shrine_Quest
-  [3] Shrine Quests（Zelda Central） | https://zeldacentral.com/games/tears-of-the-kingdom/shrine-quests/
+  [1] Shrine Quests（Zelda Central） | https://zeldacentral.com/games/tears-of-the-kingdom/shrine-quests/
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/ChallengeLog_00/0000.json | key: 0002; version: 1.2.1.
+  [3] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Shrine_Quest
 learning_priority: 1
 prerequisites:
   - "shrine-architecture"

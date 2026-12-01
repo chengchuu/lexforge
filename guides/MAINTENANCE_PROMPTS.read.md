@@ -4,6 +4,8 @@ Start your coding agent in the repository root and copy the prompt for the task 
 
 When a prompt includes a web source for Notes, follow the [numbered reference format](ENTRY_SCHEMA.md#notes-references). Include the proposed citation, source record, and any evidence details in the review plan. Keep ordinary prose above the reference block and reuse the number for an existing URL.
 
+For Tears of the Kingdom gameplay batches, put the gameplay paragraphs and their `玩法来源` lines first in Notes, including on entries shared with other topics. Keep each source line with its paragraph and preserve the order of existing gameplay paragraphs. Keep other prose in its original relative order and the `--- References ---` block last. If the order of first citations changes, renumber all affected citations and their reference records together. Preserve each citation's title, URL, and details, and leave literal bracketed numbers intact. Flag unclear paragraph boundaries for review.
+
 **Contents**
 
 - [Add vocabulary](#add-vocabulary)

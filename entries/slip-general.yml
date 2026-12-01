@@ -6,18 +6,18 @@ part_of_speech: "verb"
 meaning: "滑动；滑倒；失去抓地力。"
 example: "You may slip on the wet cliff."
 notes: |-
+  雨天攀爬时滑下，可以尝试带 Slip Resistance 效果的 Sticky Elixir。把 slip 记成在湿滑表面上滑落。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Froggy Sleeve.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   配图：AI 生成的原创助记图，展示鞋底失去抓地力后沿湿岩面滑动。
 
-  雨天攀爬时滑下，可以尝试带 Slip Resistance 效果的 Sticky Elixir。把 slip 记成在湿滑表面上滑落。
-  玩法来源：[2]
-
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/slip | Collins Dictionary — slip; slip in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Sticky Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Sticky_Elixir
+  [1] Sticky Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Sticky_Elixir
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/slip | Collins Dictionary — slip; slip in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 learning_priority: 1
 audio: slip-general.mp3
 image: slip-general.png

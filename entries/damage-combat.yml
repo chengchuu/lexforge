@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "伤害"
 example: "The armor reduced the damage from the hit."
 notes: |-
+  想为武器增加伤害时，可以试着附上怪物的角。附加后的攻击力和能用多久要分别考虑。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: damage.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  想为武器增加伤害时，可以试着附上怪物的角。附加后的攻击力和能用多久要分别考虑。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/damage | Collins Dictionary — damage; damage in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] howtogame.net《王国之泪》游戏截图，以瘴气造成的受损心心为例 | https://www.howtogame.net/guides/how-to-get-broken-hearts-back-tears-of-the-kingdom/
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/damage | Collins Dictionary — damage; damage in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] howtogame.net《王国之泪》游戏截图，以瘴气造成的受损心心为例 | https://www.howtogame.net/guides/how-to-get-broken-hearts-back-tears-of-the-kingdom/
 learning_priority: 1
 audio: damage-combat.mp3
 image: damage-combat.jpg

@@ -5,21 +5,21 @@ part_of_speech: "noun"
 meaning: "中央大废矿；《王国之泪》中的地点或设施。"
 example: "Look for a Construct at the Great Abandoned Central Mine."
 notes: |-
+  第一次去中央大废矿时，可以留意与蓝图解锁有关的魔像和交互点。学会蓝图后，就能复现刚做过的结构。
+  玩法来源：[1] [2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Great Abandoned Central Mine.
 
-  Game text reference: [1]
+  Game text reference: [3]
 
-  配图来源：[2]
-
-  第一次去中央大废矿时，可以留意与蓝图解锁有关的魔像和交互点。学会蓝图后，就能复现刚做过的结构。
-  玩法来源：[3] [4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0009.json | key: MinusField_BluePrintShrine; version: 1.2.1.
-  [2] destructoid.com《王国之泪》游戏画面 | https://www.destructoid.com/great-abandoned-central-mine-location-directions-tears-of-the-kingdom-totk/
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
-  [4] Master Kohga of the Yiga Clan（Nintendo Life） | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-master-kohga-of-the-yiga-clan-walkthrough-all-boss-battle-locations-and-strategies
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] Master Kohga of the Yiga Clan（Nintendo Life） | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-master-kohga-of-the-yiga-clan-walkthrough-all-boss-battle-locations-and-strategies
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0009.json | key: MinusField_BluePrintShrine; version: 1.2.1.
+  [4] destructoid.com《王国之泪》游戏画面 | https://www.destructoid.com/great-abandoned-central-mine-location-directions-tears-of-the-kingdom-totk/
 learning_priority: 2
 prerequisites:
   - "abandoned-workflow"

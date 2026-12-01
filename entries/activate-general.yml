@@ -6,19 +6,19 @@ part_of_speech: "verb"
 meaning: "激活、启动"
 example: "Activate the device to start the mechanism."
 notes: |-
+  使用装置前注意是否处于启动状态。组好的载具接上 Steering Stick 后，操作它可以一起启动连接的装置。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: activate.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  使用装置前注意是否处于启动状态。组好的载具接上 Steering Stick 后，操作它可以一起启动连接的装置。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/activate | Collins Dictionary — activate; activate in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] thenerdstash.com《王国之泪》游戏截图，展示把装置接上电源或能量以启动的情境 | https://thenerdstash.com/how-to-complete-mogawak-shrine-in-zelda-tears-of-the-kingdom/
-  [3] Steering Stick（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_ControlStick_A_01
+  [1] Steering Stick（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_ControlStick_A_01
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/activate | Collins Dictionary — activate; activate in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] thenerdstash.com《王国之泪》游戏截图，展示把装置接上电源或能量以启动的情境 | https://thenerdstash.com/how-to-complete-mogawak-shrine-in-zelda-tears-of-the-kingdom/
 learning_priority: 1
 audio: activate-general.mp3
 image: activate-general.jpg

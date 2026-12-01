@@ -5,21 +5,21 @@ part_of_speech: "noun"
 meaning: "特殊动作；《王国之泪》中的界面类别或功能名称。"
 example: "Check Special Controls in the System menu if you forget a move."
 notes: |-
+  遇到记不清的操作时，可以先从随身袋切到 System，再查看 Special Controls。回到游戏后找安全位置试一下。
+  玩法来源：[1] [2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Special Controls.
 
-  Game text reference: [1]
+  Game text reference: [3]
 
-  配图来源：[2]
-
-  遇到记不清的操作时，可以先从随身袋切到 System，再查看 Special Controls。回到游戏后找安全位置试一下。
-  玩法来源：[3] [4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/SystemActionGuide_00/0000.json | key: T_Title_00; version: 1.2.1.
-  [2] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Special_Controls
-  [3] 任天堂 · 12 条无剧透入门技巧 | https://www.nintendo.com/en-gb/News/2023/May/12-spoiler-free-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventure-2385024.html
-  [4] TotK Controls（QuestFern） | https://questfern.com/totk/guides/controls/
+  [1] 任天堂 · 12 条无剧透入门技巧 | https://www.nintendo.com/en-gb/News/2023/May/12-spoiler-free-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventure-2385024.html
+  [2] TotK Controls（QuestFern） | https://questfern.com/totk/guides/controls/
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/SystemActionGuide_00/0000.json | key: T_Title_00; version: 1.2.1.
+  [4] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Special_Controls
 learning_priority: 1
 audio: special-controls-zelda.mp3
 image: special-controls-zelda.png

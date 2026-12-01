@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "光亮蘑菇；《王国之泪》中的材料名称。"
 example: "Cook a Brightcap with rice to make a meal that helps you glow."
 notes: |-
+  烹饪：用 Brightcap 和 Hylian Rice 可做 Bright Mushroom Rice Balls。吃下后，林克会发光，照亮身边一小片区域。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Brightcap.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  烹饪：用 Brightcap 和 Hylian Rice 可做 Bright Mushroom Rice Balls。吃下后，林克会发光，照亮身边一小片区域。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_MushroomGet_K_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_MushroomGet_K
-  [3] 明亮料理配方 | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Bright_Meals
+  [1] 明亮料理配方 | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Bright_Meals
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_MushroomGet_K_Name; version: 1.2.1.
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_MushroomGet_K
 learning_priority: 2
 prerequisites:
   - "mushroom-food"

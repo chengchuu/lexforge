@@ -5,19 +5,19 @@ part_of_speech: "noun"
 meaning: "长袍魔法师；《王国之泪》中的怪物或首领名称。"
 example: "The Fire Wizzrobe threw a fireball at Link."
 notes: |-
+  以 Fire Wizzrobe 为例，火球和召来的火属性怪物都要留意。击败它后，周围被它抬高的气温会恢复。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Wizzrobe.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  以 Fire Wizzrobe 为例，火球和召来的火属性怪物都要留意。击败它后，周围被它抬高的气温会恢复。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Wizzrobe_Ice_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》海拉鲁图鉴，图为 Fire Wizzrobe | https://zelda.kiranico.com/totk/data/enemies/Enemy_Wizzrobe_Fire
+  [1] Kiranico《王国之泪》海拉鲁图鉴，图为 Fire Wizzrobe | https://zelda.kiranico.com/totk/data/enemies/Enemy_Wizzrobe_Fire
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Wizzrobe_Ice_Name; version: 1.2.1.
 learning_priority: 3
 audio: wizzrobe-zelda.mp3
 image: wizzrobe-zelda.png

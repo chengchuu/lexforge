@@ -5,21 +5,21 @@ part_of_speech: "noun"
 meaning: "旅人之剑；《王国之泪》中的装备名称。"
 example: "Fuse a material to the Traveler's Sword to give it a new effect."
 notes: |-
+  手边只有 Traveler's Sword 这类基础武器时，也可以用 Fuse 给它接上材料，根据眼前的用途增加伤害或获得其他效果。
+  玩法来源：[1]
+  玩法来源：[2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Traveler's Sword.
 
-  Game text reference: [1]
+  Game text reference: [3]
 
-  配图来源：[2]
-
-  手边只有 Traveler's Sword 这类基础武器时，也可以用 Fuse 给它接上材料，根据眼前的用途增加伤害或获得其他效果。
-  玩法来源：[2]
-  玩法来源：[3]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json | key: Weapon_Sword_106_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》武器图标，对应词条所引的游戏文本编号 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_106
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] Kiranico《王国之泪》武器图标，对应词条所引的游戏文本编号 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_106
+  [2] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json | key: Weapon_Sword_106_Name; version: 1.2.1.
 learning_priority: 2
 prerequisites:
   - "traveler-general"

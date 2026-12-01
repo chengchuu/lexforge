@@ -6,20 +6,20 @@ part_of_speech: "noun"
 meaning: "斜坡"
 example: "The path follows a gentle slope down to the river."
 notes: |-
+  给车选轮胎时，先看看路上有没有坡道。小轮胎适合平坦地面，越过起伏时可以考虑用大轮胎。
+  玩法来源：[1] [2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: slope.
-  Pronunciation source: [1]
+  Pronunciation source: [3]
 
-  配图来源：[2]
-
-  给车选轮胎时，先看看路上有没有坡道。小轮胎适合平坦地面，越过起伏时可以考虑用大轮胎。
-  玩法来源：[3] [4]
+  配图来源：[4]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/slope | Collins Dictionary — slope; slope in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] earlygame.com《王国之泪》截图，用盾牌滑行的雪坡展示连续倾斜的地面 | https://earlygame.com/es/gaming/zelda-tears-of-the-kingdom-surfear-escudo
-  [3] Small Wheel（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FastWheel_A_01
-  [4] Big Wheel（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SwitchWheel_B_01
+  [1] Small Wheel（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FastWheel_A_01
+  [2] Big Wheel（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SwitchWheel_B_01
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/slope | Collins Dictionary — slope; slope in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] earlygame.com《王国之泪》截图，用盾牌滑行的雪坡展示连续倾斜的地面 | https://earlygame.com/es/gaming/zelda-tears-of-the-kingdom-surfear-escudo
 learning_priority: 1
 audio: slope-terrain.mp3
 image: slope-terrain.jpg

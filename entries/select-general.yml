@@ -6,19 +6,19 @@ part_of_speech: "verb"
 meaning: "选择"
 example: "Select the quest you want to track."
 notes: |-
+  地图没显示当前目标时，先回 Adventure Log 选中想追踪的任务。回到地图再看圆形目标标记。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: select.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  地图没显示当前目标时，先回 Adventure Log 选中想追踪的任务。回到地图再看圆形目标标记。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/select | Collins Dictionary — select; select in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] nintendo.com《王国之泪》游戏截图，展示从项目列表里选中一项 | https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Tears-of-the-Kingdom-1576884.html
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/select | Collins Dictionary — select; select in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] nintendo.com《王国之泪》游戏截图，展示从项目列表里选中一项 | https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Tears-of-the-Kingdom-1576884.html
 learning_priority: 1
 audio: select-general.mp3
 image: select-general.jpg

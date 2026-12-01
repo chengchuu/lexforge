@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "锤子"
 example: "Tap the stake into the ground with a hammer."
 notes: |-
+  探索时可以随身带一把岩石锤，路过露在外面的矿床就能敲开取矿。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: hammer.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  探索时可以随身带一把岩石锤，路过露在外面的矿床就能敲开取矿。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hammer | Collins Dictionary — hammer; hammer in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] sportskeeda.com《王国之泪》截图，以组合成的巨石锤为例 | https://www.sportskeeda.com/esports/how-destroy-fused-materials-the-legend-zelda-tears-kingdom
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hammer | Collins Dictionary — hammer; hammer in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] sportskeeda.com《王国之泪》截图，以组合成的巨石锤为例 | https://www.sportskeeda.com/esports/how-destroy-fused-materials-the-legend-zelda-tears-kingdom
 learning_priority: 1
 audio: hammer-weapon.mp3
 image: hammer-weapon.jpg

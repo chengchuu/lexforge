@@ -5,19 +5,19 @@ part_of_speech: "noun"
 meaning: "巨霸柏古；《王国之泪》中的怪物或首领名称。"
 example: "The Evermean looked like an ordinary tree."
 notes: |-
+  应对：遇到伪装成树的巨霸柏古（Evermean），可以用能砍树的武器把它砍倒。把 chop down 记成「砍倒」。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Evermean.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  应对：遇到伪装成树的巨霸柏古（Evermean），可以用能砍树的武器把它砍倒。把 chop down 记成「砍倒」。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Treant_Broadleaf_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Treant_Broadleaf | Evermean 游戏图鉴说明（Kiranico）
+  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Treant_Broadleaf | Evermean 游戏图鉴说明（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Treant_Broadleaf_Name; version: 1.2.1.
 learning_priority: 3
 audio: evermean-zelda.mp3
 image: evermean-zelda.png

@@ -6,15 +6,15 @@ part_of_speech: "verb"
 meaning: "消耗；使用掉资源。也可指吃下或喝下"
 example: "The device consumes energy while it runs."
 notes: |-
-  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
-  Pronunciation source: [1]
-
   驾驶带有左纳乌装置的载具时，留意能源槽的变化。装置运转会消耗能源，可用 consume energy 描述。
-  玩法来源：[2]
+  玩法来源：[1]
+
+  Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.10.
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Collins English Dictionary — consume (American English) | https://www.collinsdictionary.com/dictionary/english/consume | accent: US; accessed 2026-11-29.
-  [2] TotK Battery Upgrades: Energy Wells, Costs and Max（QuestFern） | https://questfern.com/totk/guides/battery-upgrades/
+  [1] TotK Battery Upgrades: Energy Wells, Costs and Max（QuestFern） | https://questfern.com/totk/guides/battery-upgrades/
+  [2] Collins English Dictionary — consume (American English) | https://www.collinsdictionary.com/dictionary/english/consume | accent: US; accessed 2026-11-29.
 learning_priority: 1
 audio: consume-general.mp3
 tags:

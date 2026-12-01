@@ -6,21 +6,21 @@ part_of_speech: "noun"
 meaning: "轮子。"
 example: "One wheel on the cart is loose."
 notes: |-
+  选轮胎前先看路况。平坦路面可以选转得较快的小轮胎，起伏地面或浅水可考虑大轮胎。
+  玩法来源：[1]
+  玩法来源：[2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Big Wheel.
-  Pronunciation source: [1]
+  Pronunciation source: [3]
 
-  配图来源：[2]
-
-  选轮胎前先看路况。平坦路面可以选转得较快的小轮胎，起伏地面或浅水可考虑大轮胎。
-  玩法来源：[3]
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/wheel | Collins Dictionary — wheel; wheel in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] game.srv.world《王国之泪》截图，展示木制车轮及车轮与车身的连接处 | https://game.srv.world/note?f=9&os=Zelda_Tears&p=episodechallenge
-  [3] Small Wheel（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FastWheel_A_01
-  [4] Big Wheel（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SwitchWheel_B_01
+  [1] Small Wheel（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FastWheel_A_01
+  [2] Big Wheel（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SwitchWheel_B_01
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/wheel | Collins Dictionary — wheel; wheel in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] game.srv.world《王国之泪》截图，展示木制车轮及车轮与车身的连接处 | https://game.srv.world/note?f=9&os=Zelda_Tears&p=episodechallenge
 learning_priority: 1
 audio: wheel-engineering.mp3
 image: wheel-engineering.jpg

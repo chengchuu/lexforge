@@ -6,19 +6,19 @@ part_of_speech: "verb"
 meaning: "升级、强化"
 example: "Upgrade the armor before the next battle."
 notes: |-
+  遇到大精灵后，可以看看常用防具有没有强化选项。把 upgrade 用在这类已有装备变强的场景里。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: upgrade.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  遇到大精灵后，可以看看常用防具有没有强化选项。把 upgrade 用在这类已有装备变强的场景里。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/upgrade | Collins Dictionary — upgrade; upgrade in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] gamesradar.com《王国之泪》游戏画面，展示游戏防具升级的情境 | https://www.gamesradar.com/zelda-tears-of-the-kingdom-upgrade-armor-great-fairies/
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/upgrade | Collins Dictionary — upgrade; upgrade in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] gamesradar.com《王国之泪》游戏画面，展示游戏防具升级的情境 | https://www.gamesradar.com/zelda-tears-of-the-kingdom-upgrade-armor-great-fairies/
 learning_priority: 1
 audio: upgrade-general.mp3
 image: upgrade-general.jpg

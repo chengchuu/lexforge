@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "魔像制造房；《王国之泪》中的地点或设施。"
 example: "Bring the parts back to the Construct Factory."
 notes: |-
+  到魔像制造房后，先分清四个部件存放点分别对应哪条手臂或腿。拿到一个箱子后，把它带回制造房再去下一个点。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Construct Factory.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  到魔像制造房后，先分清四个部件存放点分别对应哪条手臂或腿。拿到一个箱子后，把它带回制造房再去下一个点。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0013.json | key: ZonauCentralShrine; version: 1.2.1.
-  [2] Thonky《王国之泪》魔像制造房截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/construct-factory
-  [3] Guidance From Ages Past（Nintendo Life） | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-guidance-from-ages-past-quest-construct-factory-spirit-temple-walkthrough
+  [1] Guidance From Ages Past（Nintendo Life） | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-guidance-from-ages-past-quest-construct-factory-spirit-temple-walkthrough
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0013.json | key: ZonauCentralShrine; version: 1.2.1.
+  [3] Thonky《王国之泪》魔像制造房截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/construct-factory
 learning_priority: 2
 prerequisites:
   - "construct-being-zelda"

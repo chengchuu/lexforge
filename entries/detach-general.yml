@@ -6,19 +6,19 @@ part_of_speech: "verb"
 meaning: "分离、拆卸"
 example: "Detach the device before moving the cart."
 notes: |-
+  如果某个零件装错了位置，可以先用究极手把它从主体上拆下来，再调整后重新安装。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: detach.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  如果某个零件装错了位置，可以先用究极手把它从主体上拆下来，再调整后重新安装。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/detach | Collins Dictionary — detach; detach in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] gamewith.net《王国之泪》游戏截图，展示从连接处拆下一件部件 | https://gamewith.net/zelda-totk/article/show/39408
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/detach | Collins Dictionary — detach; detach in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] gamewith.net《王国之泪》游戏截图，展示从连接处拆下一件部件 | https://gamewith.net/zelda-totk/article/show/39408
 word_formation: "三步记动作：attach 是装上，detach 是把已连接的部件拆开，reattach 是再装回去。"
 related_entries:
   - attach-general

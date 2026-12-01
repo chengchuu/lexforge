@@ -6,22 +6,22 @@ part_of_speech: "adjective"
 meaning: "水生的"
 example: "Aquatic creatures live in water."
 notes: |-
+  水八爪怪平时待在水里，察觉林克后会浮出水面。想用箭打它时，可以等目标浮出再瞄准。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: aquatic.
 
-  Memory-aid source: [1]
-  Pronunciation source: [2]
+  Memory-aid source: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  水八爪怪平时待在水里，察觉林克后会浮出水面。想用箭打它时，可以等目标浮出再瞄准。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] Online Etymology Dictionary — aquatic | https://www.etymonline.com/word/aquatic
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/aquatic | Collins Dictionary — aquatic; aquatic in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] Kiranico《王国之泪》图鉴，以水中生活的大剑鲤为例（Mighty Carp） | https://zelda.kiranico.com/totk/data/materials/Item_FishGet_E
-  [4] Water Octorok（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/enemies/Enemy_Octarock
+  [1] Water Octorok（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/enemies/Enemy_Octarock
+  [2] Online Etymology Dictionary — aquatic | https://www.etymonline.com/word/aquatic
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/aquatic | Collins Dictionary — aquatic; aquatic in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] Kiranico《王国之泪》图鉴，以水中生活的大剑鲤为例（Mighty Carp） | https://zelda.kiranico.com/totk/data/materials/Item_FishGet_E
 etymology: "经法语 aquatique 来自拉丁语 aquaticus，源头是 aqua (水)；因此与水有关或生活在水中的意思相连。"
 learning_priority: 2
 audio: aquatic-combat.mp3

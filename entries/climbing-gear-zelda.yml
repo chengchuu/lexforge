@@ -5,19 +5,19 @@ part_of_speech: "noun"
 meaning: "攀登护手；《王国之泪》中的防具名称。"
 example: "Put on your Climbing Gear before climbing the cliff."
 notes: |-
+  装备：长距离攀爬前可以换上 Climbing Gear，让攀爬更灵活。看到陡壁时，可以联想到 climbing gear 是「攀登装备」。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Climbing Gear.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  装备：长距离攀爬前可以换上 Climbing Gear，让攀爬更灵活。看到陡壁时，可以联想到 climbing gear 是「攀登装备」。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0003.json | key: Armor_083_Upper_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/armors/Armor_014_Upper | Climbing Gear 装备说明（Kiranico）
+  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/armors/Armor_014_Upper | Climbing Gear 装备说明（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0003.json | key: Armor_083_Upper_Name; version: 1.2.1.
 learning_priority: 2
 prerequisites:
   - "climb-general"

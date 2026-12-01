@@ -5,19 +5,19 @@ part_of_speech: "noun"
 meaning: "卡库达；《王国之泪》中的怪物或首领名称。"
 example: "Look up when you hear an Aerocuda nearby."
 notes: |-
+  应对：听到卡库达的叫声就往上找。它在空中飞行，可以用弓箭把它射下来。记住 shoot down 是「击落」。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Aerocuda.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  应对：听到卡库达的叫声就往上找。它在空中飞行，可以用弓箭把它射下来。记住 shoot down 是「击落」。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Toby_Junior_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Toby_Junior | Aerocuda 游戏图鉴（Kiranico）
+  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Toby_Junior | Aerocuda 游戏图鉴（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Toby_Junior_Name; version: 1.2.1.
 learning_priority: 3
 audio: aerocuda-zelda.mp3
 image: aerocuda-zelda.png

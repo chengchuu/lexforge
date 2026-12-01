@@ -6,21 +6,21 @@ part_of_speech: "noun"
 meaning: "计时炸弹；《王国之泪》中的左纳乌装置。"
 example: "The Time Bomb explodes a short time after you activate it."
 notes: |-
+  装置：Time Bomb 启动后会延时爆炸，爆炸也能启动附近的左纳乌装置。安排好装置的位置和撤离路线再启动。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Time Bomb.
 
-  Game text reference: [1]
-  Pronunciation source: [2]
+  Game text reference: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  装置：Time Bomb 启动后会延时爆炸，爆炸也能启动附近的左纳乌装置。安排好装置的位置和撤离路线再启动。
-  玩法来源：[3]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_TimerBomb_Capsule_A_01_Name; version: 1.2.1.
-  [2] Cambridge Dictionary — time bomb | https://dictionary.cambridge.org/dictionary/english/time-bomb | (accent: US; accessed 2026-11-22).
-  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_TimerBomb_A_01 | Time Bomb 装置说明（Kiranico）
+  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_TimerBomb_A_01 | Time Bomb 装置说明（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_TimerBomb_Capsule_A_01_Name; version: 1.2.1.
+  [3] Cambridge Dictionary — time bomb | https://dictionary.cambridge.org/dictionary/english/time-bomb | (accent: US; accessed 2026-11-22).
 learning_priority: 2
 prerequisites:
   - "bomb-weapon"

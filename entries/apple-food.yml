@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "苹果。"
 example: "She cut an apple into slices for the meal."
 notes: |-
+  有苹果和 Goat Butter 时，可以一起下锅做 Hot Buttered Apple。buttered 在菜名里表示加了黄油。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Apple.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  有苹果和 Goat Butter 时，可以一起下锅做 Hot Buttered Apple。buttered 在菜名里表示加了黄油。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/apple | Collins Dictionary — apple; apple in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kiranico《王国之泪》游戏图鉴，以 Apple 为例 | https://zelda.kiranico.com/totk/data/materials/Item_Fruit_A
-  [3] Hot Buttered Apple（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Hot_Buttered_Apple
+  [1] Hot Buttered Apple（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Hot_Buttered_Apple
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/apple | Collins Dictionary — apple; apple in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》游戏图鉴，以 Apple 为例 | https://zelda.kiranico.com/totk/data/materials/Item_Fruit_A
 learning_priority: 1
 audio: apple-food.mp3
 image: apple-food.png

@@ -6,19 +6,19 @@ part_of_speech: "verb"
 meaning: "悬停；在空中保持相近位置。"
 example: "The balloon hovered just above the lake."
 notes: |-
+  想记 hover 时，可以用 Hover Stone 做一次悬停观察。装置停在半空时，hover 指保持悬浮。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hover Stone.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  想记 hover 时，可以用 Hover Stone 做一次悬停观察。装置停在半空时，hover 指保持悬浮。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hover | Collins Dictionary — hover; hover in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] apptrigger.com《王国之泪》游戏截图，展示悬在空中的平台 | https://apptrigger.com/2023/05/15/zelda-tears-kingdom-desert-voe-armor/
-  [3] Hover Stone（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FloatingStone_A_01
+  [1] Hover Stone（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FloatingStone_A_01
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hover | Collins Dictionary — hover; hover in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] apptrigger.com《王国之泪》游戏截图，展示悬在空中的平台 | https://apptrigger.com/2023/05/15/zelda-tears-kingdom-desert-voe-armor/
 mnemonic: "记忆画面：给空中的角色画三个箭头。hover 原地悬停，glide 朝远处滑翔，dive 明显向下俯冲或潜入。"
 related_entries:
   - glide-general

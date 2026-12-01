@@ -6,21 +6,21 @@ part_of_speech: noun
 meaning: 自动存档；系统自动保存的进度
 example: The auto-save loaded from just before the battle.
 notes: |-
+  读档前可以看存档列表，把系统自动生成的 auto-save 和自己选 Save 写入的档案区分开。
+  玩法来源：[1]
+
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
   通用游戏术语。也写作 autosave。
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  读档前可以看存档列表，把系统自动生成的 auto-save 和自己选 Save 写入的档案区分开。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] Wiktionary — autosave (English, alternative form auto-save) | https://en.wiktionary.org/w/index.php?title=autosave&oldid=93143670 | (accent: US; accessed 2026-11-22).
-  [2] inverse.com《王国之泪》游戏截图，展示读档列表里自动保存的记录 | https://www.inverse.com/gaming/zelda-tears-of-the-kingdom-master-sword-glitch-unlimited-indestructible
-  [3] How to Save（GameWith） | https://gamewith.net/zelda-totk/article/show/38883
+  [1] How to Save（GameWith） | https://gamewith.net/zelda-totk/article/show/38883
+  [2] Wiktionary — autosave (English, alternative form auto-save) | https://en.wiktionary.org/w/index.php?title=autosave&oldid=93143670 | (accent: US; accessed 2026-11-22).
+  [3] inverse.com《王国之泪》游戏截图，展示读档列表里自动保存的记录 | https://www.inverse.com/gaming/zelda-tears-of-the-kingdom-master-sword-glitch-unlimited-indestructible
 learning_priority: 2
 prerequisites:
   - save-game

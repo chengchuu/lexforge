@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "黑龙；加侬多夫龙化后的形态。"
 example: "The Demon Dragon is the final form Link faces."
 notes: |-
+  最终战后段，加侬多夫吞下秘石后会变成 Demon Dragon。此时战斗目标与上一个人形阶段不同。
+  玩法来源：[1]
+
   属于最终阶段剧情内容。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Demon Dragon.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  最终战后段，加侬多夫吞下秘石后会变成 Demon Dragon。此时战斗目标与上一个人形阶段不同。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Dragon_Darkness_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Dragon_Darkness
-  [3] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [1] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Dragon_Darkness_Name; version: 1.2.1.
+  [3] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Dragon_Darkness
 learning_priority: 2
 prerequisites:
   - "demon-story"

@@ -5,21 +5,21 @@ part_of_speech: "noun"
 meaning: "卓拉领地；《王国之泪》中的地点或设施。"
 example: "Look for Yona in Zora's Domain if you want to restore the Zora Armor."
 notes: |-
+  到卓拉领地时，可以查看修复卓拉铠甲的任务。拿到铠甲后，向上游瀑布就会成为一条可走的路线。
+  玩法来源：[1] [2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Zora's Domain.
 
-  Game text reference: [1]
+  Game text reference: [3]
 
-  配图来源：[2]
-
-  到卓拉领地时，可以查看修复卓拉铠甲的任务。拿到铠甲后，向上游瀑布就会成为一条可走的路线。
-  玩法来源：[3] [4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0013.json | key: WhiteZora; version: 1.2.1.
-  [2] Sportskeeda《王国之泪》卓拉领地截图 | https://www.sportskeeda.com/esports/all-goddess-statue-locations-the-legend-zelda-tears-kingdom
-  [3] Restoring the Zora Armor（GameWith） | https://gamewith.net/zelda-totk/article/show/39424
-  [4] Zora Armor（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/armors/Armor_006_Upper
+  [1] Restoring the Zora Armor（GameWith） | https://gamewith.net/zelda-totk/article/show/39424
+  [2] Zora Armor（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/armors/Armor_006_Upper
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0013.json | key: WhiteZora; version: 1.2.1.
+  [4] Sportskeeda《王国之泪》卓拉领地截图 | https://www.sportskeeda.com/esports/all-goddess-statue-locations-the-legend-zelda-tears-kingdom
 learning_priority: 2
 prerequisites:
   - "zora-zelda"

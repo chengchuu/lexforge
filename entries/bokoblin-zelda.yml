@@ -5,21 +5,21 @@ part_of_speech: "noun"
 meaning: "波克布林；《王国之泪》中的怪物或首领名称。"
 example: "A Bokoblin stood guard at the camp."
 notes: |-
+  应对：看见结队行进的波克布林，先看清有几只再接近。贴身时留意头上的角。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Bokoblin.
 
-  Game text reference: [1]
-  日文名称参考：[2]
+  Game text reference: [2]
+  日文名称参考：[3]
 
-  配图来源：[3]
-
-  应对：看见结队行进的波克布林，先看清有几只再接近。贴身时留意头上的角。
-  玩法来源：[3]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Bokoblin_Junior_Name; version: 1.2.1.
-  [2] Wikipedia — Universe of The Legend of Zelda (Notes) | https://en.wikipedia.org/wiki/Universe_of_The_Legend_of_Zelda#Notes | 核对内容: Bokoblin 与「ボコブリン」的名称对应; 查阅日期: 2026-11-18。
-  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Bokoblin_Junior | Bokoblin 游戏图鉴（Kiranico）
+  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Bokoblin_Junior | Bokoblin 游戏图鉴（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Bokoblin_Junior_Name; version: 1.2.1.
+  [3] Wikipedia — Universe of The Legend of Zelda (Notes) | https://en.wikipedia.org/wiki/Universe_of_The_Legend_of_Zelda#Notes | 核对内容: Bokoblin 与「ボコブリン」的名称对应; 查阅日期: 2026-11-18。
 mnemonic: "日文名称联想：Bokoblin 对应「ボコブリン」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: bokoblin-zelda.mp3

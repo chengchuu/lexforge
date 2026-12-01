@@ -7,22 +7,22 @@ meaning: "寒冷的；凉飕飕的。"
 context: "普通英语表示寒冷的；本作 Chilly 料理前缀对应冰冷，提供耐热效果。"
 example: "It gets chilly by the river after sunset."
 notes: |-
+  Chilly Elixir 这个名字说的是药剂带来的清凉效果。用 Cold Darner 配怪物素材可做这瓶药，适合去炎热地区前准备。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Chilly.
 
-  Game text reference: [1]
-  Pronunciation source: [2]
+  Game text reference: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  Chilly Elixir 这个名字说的是药剂带来的清凉效果。用 Cold Darner 配怪物素材可做这瓶药，适合去炎热地区前准备。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: ResistHot_Name; version: 1.2.1.
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/chilly | Collins Dictionary — chilly; chilly in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] vandal.elespanol.com《王国之泪》游戏画面，以雪地里感到寒冷的情境为例 | https://vandal.elespanol.com/guias/guia-the-legend-of-zelda-tears-of-the-kingdom-trucos-consejos-y-secretos/resistir-el-frio
-  [4] Chilly Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Chilly_Elixir
+  [1] Chilly Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Chilly_Elixir
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/CookEffect/0000.json | key: ResistHot_Name; version: 1.2.1.
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/chilly | Collins Dictionary — chilly; chilly in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] vandal.elespanol.com《王国之泪》游戏画面，以雪地里感到寒冷的情境为例 | https://vandal.elespanol.com/guias/guia-the-legend-of-zelda-tears-of-the-kingdom-trucos-consejos-y-secretos/resistir-el-frio
 learning_priority: 2
 audio: chilly-general.mp3
 image: chilly-general.png

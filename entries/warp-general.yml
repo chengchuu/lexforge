@@ -6,22 +6,22 @@ part_of_speech: "verb"
 meaning: "传送；游戏中快速移动到另一地点。"
 example: "Warp to a nearby travel point."
 notes: |-
+  想回到已经解锁的传送点时，可在地图选中对应图标再传送。这里的 warp 可以和英文界面中的 fast travel 一起记。
+  玩法来源：[1]
+
   这里是游戏语境的动词用法，不表示物体弯曲变形。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: warp.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  想回到已经解锁的传送点时，可在地图选中对应图标再传送。这里的 warp 可以和英文界面中的 fast travel 一起记。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] Collins Dictionary — warp; American English | https://www.collinsdictionary.com/dictionary/english/warp | (accent: US; accessed 2026-11-22).
-  [2] vandal.elespanol.com《王国之泪》游戏截图，以地图上的传送确认框为例，界面为西班牙语 | https://vandal.elespanol.com/guias/guia-the-legend-of-zelda-tears-of-the-kingdom-trucos-consejos-y-secretos/habilidades
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] Collins Dictionary — warp; American English | https://www.collinsdictionary.com/dictionary/english/warp | (accent: US; accessed 2026-11-22).
+  [3] vandal.elespanol.com《王国之泪》游戏截图，以地图上的传送确认框为例，界面为西班牙语 | https://vandal.elespanol.com/guias/guia-the-legend-of-zelda-tears-of-the-kingdom-trucos-consejos-y-secretos/habilidades
 learning_priority: 1
 audio: warp-general.mp3
 image: warp-general.jpg

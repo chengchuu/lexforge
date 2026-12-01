@@ -366,6 +366,12 @@ Styling:
   margin-left: 0.4em;
 }
 
+.note-references > ol {
+  margin: 0.35em 0 0;
+  padding-left: 1.4em;
+  list-style-position: outside;
+}
+
 .code-example {
   margin-bottom: 0;
   padding: 12px 14px;

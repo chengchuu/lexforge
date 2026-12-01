@@ -6,22 +6,22 @@ part_of_speech: "adjective"
 meaning: "自动导引的；能自动追踪目标的。"
 example: "The homing device follows a moving target."
 notes: |-
+  想让装置主动往怪物那边走，可以用 Homing Cart 当载体。homing 在这里指自动朝目标移动。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Homing Cart.
 
-  Memory-aid source: [1]
-  Pronunciation source: [2]
+  Memory-aid source: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  想让装置主动往怪物那边走，可以用 Homing Cart 当载体。homing 在这里指自动朝目标移动。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] Merriam-Webster.com Dictionary — home (verb; homed, homing) | https://www.merriam-webster.com/dictionary/homing
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/homing | Collins Dictionary — homing; homing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] nintendo.com《王国之泪》游戏截图，以能追踪目标的箭为例 | https://www.nintendo.com/sg/news/article/2s5YEZZolOMiN31Guh461K
-  [4] Homing Cart（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Chaser_A_01
+  [1] Homing Cart（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Chaser_A_01
+  [2] Merriam-Webster.com Dictionary — home (verb; homed, homing) | https://www.merriam-webster.com/dictionary/homing
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/homing | Collins Dictionary — homing; homing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] nintendo.com《王国之泪》游戏截图，以能追踪目标的箭为例 | https://www.nintendo.com/sg/news/article/2s5YEZZolOMiN31Guh461K
 word_formation: "home 用作动词可表示朝目标归向；homing 是其 -ing 形式，此处表示自动朝目标导引，不是返回住宅。"
 learning_priority: 2
 audio: homing-engineering.mp3

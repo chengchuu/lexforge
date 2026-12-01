@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "左纳尼乌姆；用于左纳乌技术相关制作和交换的矿石材料。"
 example: "Trade Zonaite for Crystallized Charges."
 notes: |-
+  在地底找到有交易选项的 Forge Construct 时，可以用 Zonaite 换 Crystallized Charges。两种材料对应交易的两端。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Zonaite.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  在地底找到有交易选项的 Forge Construct 时，可以用 Zonaite 换 Crystallized Charges。两种材料对应交易的两端。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json | key: Item_Ore_L_Name; version: 1.2.1.
-  [2] Zelda Wiki 的普通矿石模型图 | https://zeldawiki.wiki/wiki/Zonaite
-  [3] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [1] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json | key: Item_Ore_L_Name; version: 1.2.1.
+  [3] Zelda Wiki 的普通矿石模型图 | https://zeldawiki.wiki/wiki/Zonaite
 learning_priority: 2
 audio: zonaite-zelda.mp3
 image: zonaite-zelda.png

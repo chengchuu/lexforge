@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "发射器、发出装置"
 example: "The emitter sends out a beam of light."
 notes: |-
+  组装攻击装置时，可以先看 emitter 的发射方向。例如 Flame Emitter 的喷口朝向决定火焰往哪边喷。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: emitter.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  组装攻击装置时，可以先看 emitter 的发射方向。例如 Flame Emitter 的喷口朝向决定火焰往哪边喷。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/emitter | Collins Dictionary — emitter; emitter in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] zeldawiki.wiki《王国之泪》模型，以左纳乌装置 Frost Emitter 的模型为例 | https://zeldawiki.wiki/wiki/File:TotK_Frost_Emitter_Model.png
-  [3] Flame Emitter（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FlameThrower_A_01
+  [1] Flame Emitter（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FlameThrower_A_01
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/emitter | Collins Dictionary — emitter; emitter in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] zeldawiki.wiki《王国之泪》模型，以左纳乌装置 Frost Emitter 的模型为例 | https://zeldawiki.wiki/wiki/File:TotK_Frost_Emitter_Model.png
 related_entries:
   - "emit-tech"
 word_formation: "emit（发出）+ -er（执行者或装置）；这里指发射装置。"

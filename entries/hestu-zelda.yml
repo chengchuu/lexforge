@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "伯库林；帮助扩充背包容量的克洛格。"
 example: "Give Hestu a Korok Seed to expand your inventory."
 notes: |-
+  第一次想找伯库林时，可去监视堡垒西北的 Lindor's Brow Skyview Tower 一带看看。如果没找到，可以再留意监视堡垒。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hestu.
 
-  Game text reference: [1]
-  日文名称参考：[2]
+  Game text reference: [2]
+  日文名称参考：[3]
 
-  配图来源：[3]
-
-  第一次想找伯库林时，可去监视堡垒西北的 Lindor's Brow Skyview Tower 一带看看。如果没找到，可以再留意监视堡垒。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_OldKorok_Name; version: 1.2.1.
-  [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Hestu 与「ボックリン」的名称对应; 查阅日期: 2026-11-18。
-  [3] Nintendo Life《王国之泪》人物截图 | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-where-to-find-hestu
-  [4] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_OldKorok_Name; version: 1.2.1.
+  [3] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Hestu 与「ボックリン」的名称对应; 查阅日期: 2026-11-18。
+  [4] Nintendo Life《王国之泪》人物截图 | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-where-to-find-hestu
 mnemonic: "日文名称联想：Hestu 对应「ボックリン」。仅用于识别和联想，不代表英文发音或词源。"
 learning_priority: 2
 audio: hestu-zelda.mp3

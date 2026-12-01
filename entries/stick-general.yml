@@ -6,20 +6,20 @@ part_of_speech: "noun"
 meaning: "棍；条状或杆状物。"
 example: "He used a stick to stir the water."
 notes: |-
+  在开局只有简易武器时，可以试试把岩石附在木棍上。这样做出的武器可以敲碎挡路的岩壁。
+  玩法来源：[1] [2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Steering Stick.
-  Pronunciation source: [1]
+  Pronunciation source: [3]
 
-  配图来源：[2]
-
-  在开局只有简易武器时，可以试试把岩石附在木棍上。这样做出的武器可以敲碎挡路的岩壁。
-  玩法来源：[3] [4]
+  配图来源：[4]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stick | Collins Dictionary — stick; stick in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kiranico《王国之泪》图鉴，展示一根较粗的木棍 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Lsword_103
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
-  [4] 任天堂 · Get to know Link’s four new abilities | https://www.nintendo.com/us/whatsnew/get-to-know-links-four-new-abilities-in-the-legend-of-zelda-tears-of-the-kingdom/
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] 任天堂 · Get to know Link’s four new abilities | https://www.nintendo.com/us/whatsnew/get-to-know-links-four-new-abilities-in-the-legend-of-zelda-tears-of-the-kingdom/
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stick | Collins Dictionary — stick; stick in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] Kiranico《王国之泪》图鉴，展示一根较粗的木棍 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Lsword_103
 learning_priority: 1
 audio: stick-general.mp3
 image: stick-general.png

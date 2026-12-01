@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "格鲁德小镇；《王国之泪》中的地点或设施。"
 example: "Check the map for Gerudo Town before you cross the desert."
 notes: |-
+  在格鲁德小镇做露珠的相关任务时，先弄清当前指示是前往集市，还是回来防守小镇。两处目标在任务记录里分别更新。
+  玩法来源：[1]
+
   来源组合或标题: Riju of Gerudo Town。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Gerudo Town.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  在格鲁德小镇做露珠的相关任务时，先弄清当前指示是前往集市，还是回来防守小镇。两处目标在任务记录里分别更新。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: Gerudo; version: 1.2.1.
-  [2] GIGA《王国之泪》格鲁德小镇截图 | https://www.giga.de/tipp/zelda-tears-of-the-kingdom-wuesten-set-finden/
-  [3] Riju of Gerudo Town（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Riju_of_Gerudo_Town
+  [1] Riju of Gerudo Town（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Riju_of_Gerudo_Town
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: Gerudo; version: 1.2.1.
+  [3] GIGA《王国之泪》格鲁德小镇截图 | https://www.giga.de/tipp/zelda-tears-of-the-kingdom-wuesten-set-finden/
 learning_priority: 2
 prerequisites:
   - "gerudo-zelda"

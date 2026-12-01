@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "戟"
 example: "A soldier with a halberd stood at the gate."
 notes: |-
+  Royal Halberd 是一把戟。在游戏里看到 halberd，可以先从长柄和有刃的头部认出武器类别，再看它的装备说明。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: halberd.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  Royal Halberd 是一把戟。在游戏里看到 halberd，可以先从长柄和有刃的头部认出武器类别，再看它的装备说明。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/halberd | Collins Dictionary — halberd; halberd in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kiranico《王国之泪》装备示例，图为 Knight's Halberd | https://zelda.kiranico.com/totk/data/weapons/Weapon_Spear_113
-  [3] Royal Halberd（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/weapons/Weapon_Spear_124
+  [1] Royal Halberd（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/weapons/Weapon_Spear_124
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/halberd | Collins Dictionary — halberd; halberd in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》装备示例，图为 Knight's Halberd | https://zelda.kiranico.com/totk/data/weapons/Weapon_Spear_113
 learning_priority: 3
 audio: halberd-weapon.mp3
 image: halberd-weapon.png

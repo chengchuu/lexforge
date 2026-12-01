@@ -6,22 +6,22 @@ part_of_speech: "noun"
 meaning: "耐力；持续活动的体力；游戏中对应精力。"
 example: "I ran out of stamina before I reached the summit."
 notes: |-
+  用滑翔帆时会消耗 stamina。起飞前先估计能不能在精力耗完前到达安全落点。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Stamina.
 
-  Memory-aid source: [1]
-  Pronunciation source: [2]
+  Memory-aid source: [2]
+  Pronunciation source: [3]
 
-  配图来源：[3]
-
-  用滑翔帆时会消耗 stamina。起飞前先估计能不能在精力耗完前到达安全落点。
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] Online Etymology Dictionary — stamina | https://www.etymonline.com/word/stamina
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stamina | Collins Dictionary — stamina; stamina in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] eurogamer.de《王国之泪》游戏截图，展示攀爬时显示的绿色精力圆环 | https://www.eurogamer.de/zelda-tears-of-the-kingdom-alle-schreine-und-wie-man-sie-abschliet?page=141
-  [4] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [1] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Online Etymology Dictionary — stamina | https://www.etymonline.com/word/stamina
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stamina | Collins Dictionary — stamina; stamina in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] eurogamer.de《王国之泪》游戏截图，展示攀爬时显示的绿色精力圆环 | https://www.eurogamer.de/zelda-tears-of-the-kingdom-alle-schreine-und-wie-man-sie-abschliet?page=141
 etymology: "来自拉丁语 stamina，是 stamen (线、经线) 的复数；英语后来发展出支撑持续活动的耐力这一含义。更具体的比喻演变存在解释空间，不把线的图像当作唯一确定路径。"
 mnemonic: "用法助记: 想象角色跑步时逐渐消耗的体力，把 stamina 记在人身上；装备承受使用的耐久度则是 durability。"
 learning_priority: 1

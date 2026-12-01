@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "移动力提升；《王国之泪》中的能力效果名称。"
 example: "Drink an elixir with Speed Up before a long run."
 notes: |-
+  准备跑一大段路时，可以先喝 Hasty Elixir 获得 Speed Up。喝之前先确定路线，把持续时间留给赶路。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Speed Up.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  准备跑一大段路时，可以先喝 Hasty Elixir 获得 Speed Up。喝之前先确定路线，把持续时间留给赶路。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Buff/0000.json | key: AllSpeed; version: 1.2.1.
-  [2] Zelda Central《王国之泪》状态效果图标，图为 Speed Up | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
-  [3] Hasty Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Hasty_Elixir
+  [1] Hasty Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Hasty_Elixir
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Buff/0000.json | key: AllSpeed; version: 1.2.1.
+  [3] Zelda Central《王国之泪》状态效果图标，图为 Speed Up | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
 learning_priority: 2
 audio: speed-up-zelda.mp3
 image: speed-up-zelda.png

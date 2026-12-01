@@ -6,19 +6,19 @@ part_of_speech: verb
 meaning: 发出；释放光、热、声音等
 example: The device emits a beam of light.
 notes: |-
+  测试 Beam Emitter 时，记得先对准方向再启动。名字里的 emit 是发出光束的动作。
+  玩法来源：[1]
+
   Source: component proposed for the user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  测试 Beam Emitter 时，记得先对准方向再启动。名字里的 emit 是发出光束的动作。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] Cambridge Dictionary — emit | https://dictionary.cambridge.org/us/dictionary/english/emit | (US, accessed 2026-11-20).
-  [2] gamerguides.com《王国之泪》游戏截图，展示装置向外发出火焰 | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/guide/shrines/hebra-mountains-sky/how-to-complete-ijo-o-shrine
-  [3] Beam Emitter（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Beamos_A_01
+  [1] Beam Emitter（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Beamos_A_01
+  [2] Cambridge Dictionary — emit | https://dictionary.cambridge.org/us/dictionary/english/emit | (US, accessed 2026-11-20).
+  [3] gamerguides.com《王国之泪》游戏截图，展示装置向外发出火焰 | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/guide/shrines/hebra-mountains-sky/how-to-complete-ijo-o-shrine
 learning_priority: 1
 audio: emit-physical.mp3
 image: emit-physical.jpg

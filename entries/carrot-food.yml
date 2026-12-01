@@ -6,19 +6,19 @@ part_of_speech: "noun"
 meaning: "胡萝卜。"
 example: "Slice the carrot and add it to the stew."
 notes: |-
+  看到 Swift Carrot 和 Endura Carrot 时，先按全名区分两种胡萝卜。想做能暂时增加额外精力的菜，选 Endura Carrot。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Endura Carrot.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图来源：[2]
-
-  看到 Swift Carrot 和 Endura Carrot 时，先按全名区分两种胡萝卜。想做能暂时增加额外精力的菜，选 Endura Carrot。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/carrot | Collins Dictionary — carrot; carrot in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kiranico《王国之泪》游戏图鉴，以 Swift Carrot 为例 | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_M
-  [3] Endura Carrot（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_Q
+  [1] Endura Carrot（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_Q
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/carrot | Collins Dictionary — carrot; carrot in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》游戏图鉴，以 Swift Carrot 为例 | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_M
 learning_priority: 1
 audio: carrot-food.mp3
 image: carrot-food.png

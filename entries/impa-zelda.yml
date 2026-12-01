@@ -5,22 +5,22 @@ part_of_speech: "noun"
 meaning: "英帕；希卡族长者。"
 example: "Talk to Impa near New Serenne Stable about the geoglyph."
 notes: |-
+  想找到地上画任务的起点时，可以到新玛丽塔驿站附近找英帕。同行时试着从高处观察地上画轮廓。
+  玩法来源：[1]
+
   来源组合或标题: Impa and the Geoglyphs。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Impa.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  想找到地上画任务的起点时，可以到新玛丽塔驿站附近找英帕。同行时试着从高处观察地上画轮廓。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_Wanderer_Name; version: 1.2.1.
-  [2] Jeuxvideo.com《王国之泪》人物截图 | https://www.jeuxvideo.com/wikis-soluce-astuces/1745565/impa-et-les-geoglyphes.htm
-  [3] Impa and the Geoglyphs（Zelda Central） | https://zeldacentral.com/games/tears-of-the-kingdom/main-quests/impa-and-the-geoglyphs/
+  [1] Impa and the Geoglyphs（Zelda Central） | https://zeldacentral.com/games/tears-of-the-kingdom/main-quests/impa-and-the-geoglyphs/
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_Wanderer_Name; version: 1.2.1.
+  [3] Jeuxvideo.com《王国之泪》人物截图 | https://www.jeuxvideo.com/wikis-soluce-astuces/1745565/impa-et-les-geoglyphes.htm
 learning_priority: 2
 audio: impa-zelda.mp3
 image: impa-zelda.jpg

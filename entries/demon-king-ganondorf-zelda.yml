@@ -5,20 +5,20 @@ part_of_speech: "noun"
 meaning: "魔王加侬多夫；《王国之泪》中的怪物或首领名称。"
 example: "Demon King Ganondorf faces Link beneath Hyrule Castle."
 notes: |-
+  到最终对峙时，可把 Demon King Ganondorf 读成称号加人名。先区分这段人形战斗和之后的龙形阶段。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Demon King Ganondorf.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  到最终对峙时，可把 Demon King Ganondorf 读成称号加人名。先区分这段人形战斗和之后的龙形阶段。
-  玩法来源：[3]
+  配图来源：[3]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Enemy_Ganondorf_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Ganondorf
-  [3] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [1] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Enemy_Ganondorf_Name; version: 1.2.1.
+  [3] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Ganondorf
 learning_priority: 3
 prerequisites:
   - "demon-king-zelda"

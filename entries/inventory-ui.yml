@@ -6,21 +6,21 @@ part_of_speech: "noun"
 meaning: "物品清单；库存；游戏中的物品栏。"
 example: "Check your inventory before you buy more equipment."
 notes: |-
+  要给武器、盾或弓多留一个栏位时，可以带着 Korok Seeds 找伯库林。这里的 inventory 指玩家带着的物品集合。
+  玩法来源：[1]
+  玩法来源：[2]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Inventory.
-  Pronunciation source: [1]
+  Pronunciation source: [3]
 
-  配图来源：[2]
-
-  要给武器、盾或弓多留一个栏位时，可以带着 Korok Seeds 找伯库林。这里的 inventory 指玩家带着的物品集合。
-  玩法来源：[3]
-  玩法来源：[4]
+  配图来源：[4]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/inventory | Collins Dictionary — inventory; inventory in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] videogamer.com《王国之泪》用例，图为游戏的物品栏 | https://www.videogamer.com/guides/tears-of-the-kingdom-wild-greens-how-to-get/
-  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
-  [4] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/inventory | Collins Dictionary — inventory; inventory in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] videogamer.com《王国之泪》用例，图为游戏的物品栏 | https://www.videogamer.com/guides/tears-of-the-kingdom-wild-greens-how-to-get/
 mnemonic: "图像助记 (非词源): inventory 先想物品清单，pouch 先想装东西的袋子；游戏界面可能借袋子的名称表示物品栏。"
 related_entries:
   - "pouch-ui"

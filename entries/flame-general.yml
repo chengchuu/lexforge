@@ -6,18 +6,18 @@ part_of_speech: "noun"
 meaning: "火焰。"
 example: "Keep the sleeve away from the flame."
 notes: |-
+  普通吉波得对火有弱点。用带火焰的攻击让它的外壳变白，再考虑进一步追击。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Flame Emitter.
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   配图：AI 生成的原创助记图，突出烛芯上方的一簇火焰。
 
-  普通吉波得对火有弱点。用带火焰的攻击让它的外壳变白，再考虑进一步追击。
-  玩法来源：[2]
-
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/flame | Collins Dictionary — flame; flame in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Gibdo（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zombie_Junior
+  [1] Gibdo（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zombie_Junior
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/flame | Collins Dictionary — flame; flame in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 learning_priority: 1
 audio: flame-general.mp3
 image: flame-general.png

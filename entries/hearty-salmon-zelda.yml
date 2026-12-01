@@ -5,19 +5,19 @@ part_of_speech: "noun"
 meaning: "生命鲑鱼；《王国之泪》中的材料名称。"
 example: "Cook the Hearty Salmon to give yourself extra hearts for a while."
 notes: |-
+  烹饪：用 Hearty Salmon 做鱼料理，可以回满红心并暂时增加最大红心数。适合留到战斗中受伤较重时吃。
+  玩法来源：[1]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
   Source: Prompt/20261104-lexforge.md. Source form: Hearty Salmon.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
-
-  烹饪：用 Hearty Salmon 做鱼料理，可以回满红心并暂时增加最大红心数。适合留到战斗中受伤较重时吃。
-  玩法来源：[2]
+  配图来源：[1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0017.json | key: Item_FishGet_I_Name; version: 1.2.1.
-  [2] Kiranico《王国之泪》材料图标 | https://zelda.kiranico.com/totk/data/materials/Item_FishGet_I | Hearty Salmon 物品说明（Kiranico）
+  [1] Kiranico《王国之泪》材料图标 | https://zelda.kiranico.com/totk/data/materials/Item_FishGet_I | Hearty Salmon 物品说明（Kiranico）
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0017.json | key: Item_FishGet_I_Name; version: 1.2.1.
 learning_priority: 2
 prerequisites:
   - "hearty-general"
