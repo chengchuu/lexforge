@@ -8,9 +8,9 @@ example: "I came across Ijo-o Shrine."
 notes: |-
   Ijo-o 的首字母是大写 I。
 
-  Source: Prompt/20261203-lexforge-collect.md. Source form: Ijo-o Shrine.
-
   Game text reference: [1]
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Ijo-o Shrine.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0038; version: 1.2.1.

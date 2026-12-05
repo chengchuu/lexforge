@@ -6,7 +6,7 @@
 
 本批从决定优先走利特村主线之后开始，到获得神兽兵装、练习 pronounce 并明确旧清单只供参考为止。新词汇检查点为 `zelda-totk-20261203-hebra-divine-helm-english-practice`。较早的对话来自摘要。已完成风之神殿并获得头盔；下一站为 Pikida Stonegrove Skyview Tower，Genli 的支线待办。Gatakis Shrine 的完成状态和头盔面板上的单件防御值仍无定论。
 
-基线 1,969 条，新增 341 条，导出共 2,310 条。7 个原有 ID 增补 Notes，其中 occupied-workflow 同时获得游戏主题标签。新增 58 条先修声明。
+基线 1,969 条，新增 341 条，导出共 2,310 条。8 个原有 ID 增补 Notes，其中 occupied-workflow 同时获得游戏主题标签。新增 58 条先修声明。
 
 | 审阅范围 | 项数 |
 | --- | ---: |
@@ -20,10 +20,10 @@
 
 | 去向 | 来源行数 |
 | --- | ---: |
-| 复用 | 70 |
+| 复用 | 69 |
 | 新增 | 341 |
 | 搭配或场景索引 | 44 |
-| 复用并补充 Notes | 8 |
+| 复用并补充 Notes | 9 |
 | 保留在来源 | 21 |
 | 纠错语境 | 11 |
 | 概念归入对应词义 | 25 |
@@ -31,7 +31,7 @@
 
 ## 核对依据
 
-- 对照全库英文词目、义项和稳定 ID。gear 的装备义与齿轮义、scope 的作用域与观察镜、hover 的空中悬停与指针悬停分别处理。rotate、unfuse 等原有卡承接普通屈折形式。
+- 对照全库英文词目、义项和稳定 ID。gear 的装备义与齿轮义、scope 的作用域与观察镜、hover 的空中悬停与指针悬停分别处理。rotate 承接 rotating；unfuse 的 Notes 区分解除融合的动作和 unfused 描述的装备状态。
 - 183 个新增词条附可对应到词形和词性的美式 IPA；具体词典页面、口音与查询日期见各卡。其余读音留待核实。例句用于英语练习。
 - 37 个新增游戏名称或标签逐项核对 TotKText 1.2.1 的英文及简体中文字符串。各卡记录固定修订、文件和文本键，可复核翻译。该文本核对仅支持名称；对话中的解谜和战斗经历来自本批来源。
 - 全表采用来源的小节编号。§6.1 和 §6.2 是重复词族和义项辨析索引。已遇到新用法的 altitude、survivability、on the way to 和 take a detour 沿用原 ID。飞行时失去高度、地图标记与目标、主动词汇与被动词汇等概念放回对应词条。
@@ -132,7 +132,7 @@
 | volatile | 新增 | [volatile-equipment](../entries/volatile-equipment.yml) |
 | single-use | 新增 | [single-use-equipment](../entries/single-use-equipment.yml) |
 | disposable | 新增 | [disposable-equipment](../entries/disposable-equipment.yml) |
-| unfused | 复用 | [unfuse-general](../entries/unfuse-general.yml) |
+| unfused | 复用并补充 Notes | [unfuse-general](../entries/unfuse-general.yml) |
 
 ### §3.3
 
@@ -639,9 +639,13 @@
 | [constructor-general](../entries/constructor-general.yml) · constructor · 构造器；创建对象时负责初始化的程序结构 | [construct-being-zelda](../entries/construct-being-zelda.yml) · Construct · 魔像；本作中由左纳乌技术造出的人工生命体或机械实体。 | 软件构造器与游戏中的魔像。 |
 | [quest-marker-navigation](../entries/quest-marker-navigation.yml) · quest marker · 任务标记；地图上与当前任务有关的位置提示 | [objective-ui](../entries/objective-ui.yml) · objective · 当前目标 | 图示位置可能指发布者，任务目标则说明要做的事。 |
 
-## 验证
+## 首次导入验证
 
 - 已运行 `go test ./...`、`go vet ./...`、`go run scripts/validate/main.go` 和 `git diff --check`。10 个新增词目的同形警告已逐项按词义、词性或指代对象核对。
 - 已连续运行两次 `go run scripts/build/main.go`，两份 2,310 行数据的 TSV 字节一致。逐 ID 对照新增卡的 Word、Meaning、Context、Example、词性、音标和标签。1,969 个旧 ID 全部保留；旧卡导出差异限于派生排序、7 条 Notes 和 1 条标签。
 - 全库每个直接先修的导出排名均早于依赖项。对 1,039 个带 `zelda-totk` 的条目逐条检查，其先修也在主题内，包含间接先修。逐项核对了清单的 521 行、相对链接和新增文件的末尾换行及行尾空白。
 - 验证范围为仓库与导出。实际 Anki 导入、显示和播放留待设备验证。词条约定见[词条规范](ENTRY_SCHEMA.md)与[学习顺序](LEARNING_ORDER.md)。
+
+## 审阅修订验证
+
+已核对 220 张新卡的来源顺序，逐卡比较了导出中的 References 区块，编号和链接均与修订前一致。另在 unfuse 的原卡补充了装备状态辨析和本批来源。全库仍为 2,310 条，224 行导出内容有变化，涉及 Notes、stress 的 Meaning 和 resonance 的 Context。两次重建字节一致。

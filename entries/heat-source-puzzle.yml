@@ -5,7 +5,7 @@ part_of_speech: "noun phrase"
 meaning: "热源"
 example: "We needed a steady heat source to melt the ice."
 notes: |-
-  持续的热源可以逐渐融冰；观察冰块是否在缩小。
+  在洞口用营火持续加热，观察冰块是否逐渐缩小。营火是独立的热源，可以把喷火盾的耐久留给后面的探索。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: heat source.
 added_on: "2026-12-03"

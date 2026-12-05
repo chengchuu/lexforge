@@ -6,9 +6,9 @@ meaning: "和风之贤者丘栗的盟约；可在重要物品中查看的盟约"
 context: "解锁灵体和阵风能力"
 example: "Look for the Vow of Tulin, Sage of Wind in Key Items."
 notes: |-
-  Source: Prompt/20261203-lexforge-collect.md. Source form: Vow of Tulin, Sage of Wind.
-
   Game text reference: [1]
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Vow of Tulin, Sage of Wind.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SageSoul_Rito_Name; version: 1.2.1.

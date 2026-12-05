@@ -6,9 +6,9 @@ meaning: "电流果"
 context: "电属性融合素材"
 example: "I fused a Shock Fruit to an arrow."
 notes: |-
-  Source: Prompt/20261203-lexforge-collect.md. Source form: Shock Fruit.
-
   Game text reference: [1]
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Shock Fruit.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: ElectricalFruit_Name; version: 1.2.1.

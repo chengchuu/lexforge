@@ -6,9 +6,9 @@ meaning: "左纳乌能源"
 context: "装置兑换素材"
 example: "Put a Zonai Charge into the dispenser."
 notes: |-
-  Source: Prompt/20261203-lexforge-collect.md. Source form: Zonai Charge.
-
   Game text reference: [1]
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Zonai Charge.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_130_Name; version: 1.2.1.

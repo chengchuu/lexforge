@@ -8,9 +8,9 @@ example: "Fuse a Keese Eyeball to an arrow."
 notes: |-
   这里用眼珠帮助箭追踪目标，翅膀则用于增加射程。
 
-  Source: Prompt/20261203-lexforge-collect.md. Source form: Keese Eyeball.
-
   Game text reference: [1]
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Keese Eyeball.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0004.json | key: Item_Enemy_19_Name; version: 1.2.1.

@@ -7,9 +7,9 @@ meaning: "转录；转写"
 context: "核对语音输入得到的文字。"
 example: "The transcription contains an error."
 notes: |-
-  Source: Prompt/20261203-lexforge-collect.md. Source form: transcription.
-
   Pronunciation source: [1]
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: transcription.
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — transcription | https://www.oxfordlearnersdictionaries.com/definition/english/transcription | accent: US; accessed 2026-12-05.

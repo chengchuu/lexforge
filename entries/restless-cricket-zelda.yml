@@ -6,9 +6,9 @@ meaning: "精力蚱蜢"
 context: "在制作精力药时辨认所需的虫类。"
 example: "Use a Restless Cricket in an elixir."
 notes: |-
-  Source: Prompt/20261203-lexforge-collect.md. Source form: Restless Cricket.
-
   Game text reference: [1]
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Restless Cricket.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0000.json | key: Animal_Insect_H_Name; version: 1.2.1.
