@@ -1,0 +1,21 @@
+id: disarm-combat
+language: en
+word: "disarm"
+pronunciation: "/dɪsˈɑːrm/"
+part_of_speech: "verb"
+meaning: "解除武装；使掉落武器"
+example: "The attack disarmed Link."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: disarm.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — disarm | https://www.oxfordlearnersdictionaries.com/definition/english/disarm | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

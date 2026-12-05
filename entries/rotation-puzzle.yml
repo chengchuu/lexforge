@@ -1,0 +1,23 @@
+id: rotation-puzzle
+language: en
+word: "rotation"
+pronunciation: "/rəʊˈteɪʃn/"
+part_of_speech: "noun"
+meaning: "旋转"
+example: "Control the rotation of the mechanism."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: rotation.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — rotation | https://www.oxfordlearnersdictionaries.com/definition/english/rotation | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+prerequisites:
+  - rotate-general
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

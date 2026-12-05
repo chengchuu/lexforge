@@ -1,0 +1,23 @@
+id: pikida-stonegrove-skyview-tower-zelda
+language: en
+word: "Pikida Stonegrove Skyview Tower"
+part_of_speech: "proper noun"
+meaning: "茨茨齐齐雪原 鸟望台"
+context: "对话结束时，玩家把这座鸟望台定为下一站。"
+example: "Pikida Stonegrove Skyview Tower is my next destination."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Pikida Stonegrove Skyview Tower.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Tower03; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - skyview-tower-zelda
+tags:
+  - game
+  - zelda-totk
+  - location
+  - proper-noun

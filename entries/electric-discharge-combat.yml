@@ -1,0 +1,15 @@
+id: electric-discharge-combat
+language: en
+word: "electric discharge"
+part_of_speech: "noun phrase"
+meaning: "放电；电荷释放或转移的过程"
+example: "The device produces an electric discharge."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: electric discharge.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

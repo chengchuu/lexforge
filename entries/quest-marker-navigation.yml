@@ -1,0 +1,19 @@
+id: quest-marker-navigation
+language: en
+word: "quest marker"
+part_of_speech: "noun phrase"
+meaning: "任务标记；地图上与当前任务有关的位置提示"
+example: "The quest marker points to the village."
+notes: |-
+  寻宝时，任务标记有时指向发布者；寻找实际目的地还需要读线索。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: quest marker.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - quest-game
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

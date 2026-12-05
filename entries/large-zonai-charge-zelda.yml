@@ -1,0 +1,23 @@
+id: large-zonai-charge-zelda
+language: en
+word: "Large Zonai Charge"
+part_of_speech: "noun"
+meaning: "大的左纳乌能源"
+context: "祝福神庙宝箱及兑换讨论"
+example: "Keep the Large Zonai Charge for later."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Large Zonai Charge.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_131_Name; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - zonai-charge-zelda
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

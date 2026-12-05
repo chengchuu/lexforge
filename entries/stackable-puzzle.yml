@@ -1,0 +1,15 @@
+id: stackable-puzzle
+language: en
+word: "stackable"
+part_of_speech: "adjective"
+meaning: "可堆叠的"
+example: "These blocks are stackable."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stackable.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

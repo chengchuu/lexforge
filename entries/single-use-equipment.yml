@@ -1,0 +1,23 @@
+id: single-use-equipment
+language: en
+word: "single-use"
+pronunciation: "/ˌsɪŋɡl ˈjuːs/"
+part_of_speech: "adjective"
+meaning: "一次性的"
+example: "The device is single-use."
+notes: |-
+  火箭盾牌上的火箭发动一次就会消耗。single-use 描述这里的火箭。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: single-use.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — single-use | https://www.oxfordlearnersdictionaries.com/definition/english/single-use | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - adjective

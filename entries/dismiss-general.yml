@@ -1,0 +1,21 @@
+id: dismiss-general
+language: en
+word: "dismiss"
+pronunciation: "/dɪsˈmɪs/"
+part_of_speech: "verb"
+meaning: "让同伴离开；在游戏里解除召唤"
+example: "Dismiss the avatar if necessary."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: dismiss.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — dismiss | https://www.oxfordlearnersdictionaries.com/definition/english/dismiss | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

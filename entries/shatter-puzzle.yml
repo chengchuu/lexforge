@@ -1,0 +1,21 @@
+id: shatter-puzzle
+language: en
+word: "shatter"
+pronunciation: "/ˈʃætər/"
+part_of_speech: "verb"
+meaning: "使破碎；粉碎"
+example: "The cracked ice shattered on impact."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: shatter.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — shatter | https://www.oxfordlearnersdictionaries.com/definition/english/shatter | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

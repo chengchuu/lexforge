@@ -1,0 +1,17 @@
+id: show-up-navigation
+language: en
+word: "show up"
+part_of_speech: "phrase"
+meaning: "出现；到场"
+example: "Several people showed up afterward."
+notes: |-
+  人出现可以用 show up；事件发生可以用 happen。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: show up.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

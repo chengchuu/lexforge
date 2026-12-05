@@ -1,0 +1,17 @@
+id: cliff-face-navigation
+language: en
+word: "cliff face"
+part_of_speech: "noun phrase"
+meaning: "悬崖壁"
+example: "The cave opens onto a cliff face."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: cliff face.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - cliff-terrain
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

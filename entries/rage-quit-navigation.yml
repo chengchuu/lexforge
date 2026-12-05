@@ -1,0 +1,14 @@
+id: rage-quit-navigation
+language: en
+word: "rage-quit"
+part_of_speech: "verb"
+meaning: "因愤怒退出（口语）"
+example: "I nearly rage-quit after falling again."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: rage-quit.
+added_on: "2026-12-03"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - verb

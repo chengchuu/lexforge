@@ -1,0 +1,19 @@
+id: pagoda-general
+language: en
+word: "pagoda"
+pronunciation: "/pəˈɡəʊdə/"
+part_of_speech: "noun"
+meaning: "佛塔；宝塔"
+example: "A pagoda rises above the temple."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: pagoda.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — pagoda | https://www.oxfordlearnersdictionaries.com/definition/english/pagoda | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - general
+  - noun

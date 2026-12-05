@@ -1,0 +1,16 @@
+id: strafe-combat
+language: en
+word: "strafe"
+part_of_speech: "verb"
+meaning: "横向移动；侧移"
+context: "游戏中描述保持面向目标并向侧方移动。"
+example: "Strafe to the left while aiming."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: strafe.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

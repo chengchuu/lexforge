@@ -1,0 +1,15 @@
+id: walkthrough-navigation
+language: en
+word: "walkthrough"
+part_of_speech: "noun"
+meaning: "逐步攻略；操作演示"
+example: "I followed a walkthrough."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: walkthrough.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

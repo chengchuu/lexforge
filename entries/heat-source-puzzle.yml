@@ -1,0 +1,17 @@
+id: heat-source-puzzle
+language: en
+word: "heat source"
+part_of_speech: "noun phrase"
+meaning: "热源"
+example: "We needed a steady heat source to melt the ice."
+notes: |-
+  持续的热源可以逐渐融冰；观察冰块是否在缩小。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: heat source.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - phrase

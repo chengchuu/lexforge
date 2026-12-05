@@ -1,0 +1,21 @@
+id: hebra-south-summit-cave-zelda
+language: en
+word: "Hebra South Summit Cave"
+part_of_speech: "proper noun"
+meaning: "海布拉山南岳的洞窟"
+context: "前往 Tulin 的路线"
+example: "I passed through Hebra South Summit Cave on the way up."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Hebra South Summit Cave.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_Hebra_0030; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - location
+  - proper-noun

@@ -1,0 +1,24 @@
+id: keese-wing-zelda
+language: en
+word: "Keese Wing"
+part_of_speech: "noun"
+meaning: "蝙蝠的翅膀"
+context: "用作箭矢的融合材料。"
+example: "A Keese Wing is useful for long shots."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Keese Wing.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0016.json | key: Item_Enemy_18_Name; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - keese-zelda
+  - wing-engineering
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

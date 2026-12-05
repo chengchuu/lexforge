@@ -1,0 +1,21 @@
+id: lone-navigation
+language: en
+word: "lone"
+pronunciation: "/ləʊn/"
+part_of_speech: "adjective"
+meaning: "孤零零的；单独的"
+example: "I spotted a lone tree."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: lone.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — lone | https://www.oxfordlearnersdictionaries.com/definition/english/lone | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - adjective

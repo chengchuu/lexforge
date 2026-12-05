@@ -1,0 +1,21 @@
+id: unlit-puzzle
+language: en
+word: "unlit"
+pronunciation: "/ˌʌnˈlɪt/"
+part_of_speech: "adjective"
+meaning: "未点燃的"
+example: "The cooking pot is unlit."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: unlit.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — unlit | https://www.oxfordlearnersdictionaries.com/definition/english/unlit | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

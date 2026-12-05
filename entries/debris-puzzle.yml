@@ -1,0 +1,21 @@
+id: debris-puzzle
+language: en
+word: "debris"
+pronunciation: "/dəˈbriː/"
+part_of_speech: "noun"
+meaning: "碎片；残骸"
+example: "Debris blocked the passage."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: debris.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — debris | https://www.oxfordlearnersdictionaries.com/definition/english/debris | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

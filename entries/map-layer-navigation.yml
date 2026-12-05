@@ -1,0 +1,15 @@
+id: map-layer-navigation
+language: en
+word: "map layer"
+part_of_speech: "noun phrase"
+meaning: "地图图层"
+example: "Switch to the surface map layer."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: map layer.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

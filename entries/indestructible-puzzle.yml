@@ -1,0 +1,21 @@
+id: indestructible-puzzle
+language: en
+word: "indestructible"
+pronunciation: "/ˌɪndɪˈstrʌktəbl/"
+part_of_speech: "adjective"
+meaning: "无法破坏的"
+example: "Some blocks are indestructible."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: indestructible.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — indestructible | https://www.oxfordlearnersdictionaries.com/definition/english/indestructible | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

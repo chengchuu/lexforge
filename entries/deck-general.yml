@@ -1,0 +1,15 @@
+id: deck-general
+language: en
+word: "deck"
+part_of_speech: "noun"
+meaning: "甲板"
+example: "Return to the main deck."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: deck.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

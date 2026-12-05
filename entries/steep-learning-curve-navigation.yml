@@ -1,0 +1,15 @@
+id: steep-learning-curve-navigation
+language: en
+word: "steep learning curve"
+part_of_speech: "phrase"
+meaning: "学习曲线陡峭；上手困难"
+example: "The game has a steep learning curve."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: steep learning curve.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

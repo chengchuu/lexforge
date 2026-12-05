@@ -1,0 +1,21 @@
+id: archway-navigation
+language: en
+word: "archway"
+pronunciation: "/ˈɑːrtʃweɪ/"
+part_of_speech: "noun"
+meaning: "拱门；拱形通道"
+example: "Walk through the archway."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: archway.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — archway | https://www.oxfordlearnersdictionaries.com/definition/english/archway | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

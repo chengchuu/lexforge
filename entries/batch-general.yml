@@ -1,0 +1,23 @@
+id: batch-general
+language: en
+word: "batch"
+pronunciation: "/bætʃ/"
+part_of_speech: "noun"
+meaning: "一批；一起处理的一组事物"
+example: "Process one batch at a time."
+notes: |-
+  一次处理一批物品可以用 batch 表达。不同装置和烹饪操作的产出规则要分别判断。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: batch.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — batch | https://www.oxfordlearnersdictionaries.com/definition/english/batch_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

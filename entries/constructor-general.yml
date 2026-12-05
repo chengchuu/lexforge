@@ -1,0 +1,16 @@
+id: constructor-general
+language: en
+word: "constructor"
+part_of_speech: "noun"
+meaning: "构造器；创建对象时负责初始化的程序结构"
+context: "软件开发中用来初始化对象。"
+example: "The constructor initializes the new object."
+notes: |-
+  游戏中魔像叫 Construct；软件中的 constructor 指构造器。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: constructor.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - programming
+  - noun

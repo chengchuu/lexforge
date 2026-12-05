@@ -1,0 +1,21 @@
+id: electrocute-combat
+language: en
+word: "electrocute"
+pronunciation: "/ɪˈlektrəkjuːt/"
+part_of_speech: "verb"
+meaning: "使触电受重伤或死亡"
+example: "Avoid getting electrocuted near water."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: electrocute.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — electrocute | https://www.oxfordlearnersdictionaries.com/definition/english/electrocute | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

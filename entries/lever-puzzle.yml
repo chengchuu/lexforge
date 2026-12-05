@@ -1,0 +1,21 @@
+id: lever-puzzle
+language: en
+word: "lever"
+pronunciation: "/ˈlevər/"
+part_of_speech: "noun"
+meaning: "杠杆；操纵杆"
+example: "Pull the lever to open the hatch."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: lever.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — lever | https://www.oxfordlearnersdictionaries.com/definition/english/lever_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

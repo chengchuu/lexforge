@@ -1,0 +1,21 @@
+id: remaining-general
+language: en
+word: "remaining"
+pronunciation: "/rɪˈmeɪnɪŋ/"
+part_of_speech: "adjective"
+meaning: "剩余的"
+example: "Finish the remaining objectives."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: remaining.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — remaining | https://www.oxfordlearnersdictionaries.com/definition/english/remaining | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - adjective

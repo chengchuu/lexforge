@@ -1,0 +1,24 @@
+id: infrared-puzzle
+language: en
+word: "infrared"
+pronunciation: "/ˌɪnfrəˈred/"
+part_of_speech: "adjective"
+meaning: "红外的；指波长比可见红光长、比微波短的辐射"
+context: "可见的红色光束与红外辐射容易混淆。"
+example: "An infrared camera can detect heat that our eyes cannot see."
+notes: |-
+  能看见一束红光，并不能据此判断它是红外线。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: infrared.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — infrared | https://www.oxfordlearnersdictionaries.com/definition/english/infrared | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

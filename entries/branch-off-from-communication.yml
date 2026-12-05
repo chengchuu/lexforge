@@ -1,0 +1,13 @@
+id: branch-off-from-communication
+language: en
+word: "branch off from"
+part_of_speech: "phrase"
+meaning: "从……分支出来"
+example: "I branched off from an existing conversation."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: branch off from.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - communication
+  - phrase

@@ -1,0 +1,17 @@
+id: counterintuitive-navigation
+language: en
+word: "counterintuitive"
+part_of_speech: "adjective"
+meaning: "违反直觉的"
+example: "Climbing down first felt counterintuitive."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: counterintuitive.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - intuitive-navigation
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - adjective

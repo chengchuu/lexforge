@@ -1,0 +1,21 @@
+id: explosive-equipment
+language: en
+word: "explosive"
+pronunciation: "/ɪkˈspləʊsɪv/"
+part_of_speech: "noun"
+meaning: "爆炸物"
+example: "Keep the explosives away from the campfire."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: explosive.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — explosive | https://www.oxfordlearnersdictionaries.com/definition/english/explosive_2 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

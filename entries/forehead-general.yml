@@ -1,0 +1,19 @@
+id: forehead-general
+language: en
+word: "forehead"
+pronunciation: "/ˈfɔːrhed/"
+part_of_speech: "noun"
+meaning: "额头"
+example: "He touched his forehead."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: forehead.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — forehead | https://www.oxfordlearnersdictionaries.com/definition/english/forehead | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - general
+  - noun

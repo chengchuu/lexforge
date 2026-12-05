@@ -1,0 +1,13 @@
+id: pick-up-where-one-left-off-navigation
+language: en
+word: "pick up where one left off"
+part_of_speech: "phrase"
+meaning: "从上次中断处继续"
+example: "I'll pick up where I left off tomorrow."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: pick up where one left off.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - phrase

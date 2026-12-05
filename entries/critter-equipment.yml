@@ -1,0 +1,21 @@
+id: critter-equipment
+language: en
+word: "critter"
+pronunciation: "/ˈkrɪtər/"
+part_of_speech: "noun"
+meaning: "小动物（口语）"
+example: "Catch a critter for an elixir."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: critter.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — critter | https://www.oxfordlearnersdictionaries.com/definition/english/critter | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

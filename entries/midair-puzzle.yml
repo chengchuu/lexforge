@@ -1,0 +1,16 @@
+id: midair-puzzle
+language: en
+word: "midair"
+part_of_speech: "noun"
+meaning: "半空中"
+context: "描述物体已经离地、还未落地的位置。"
+example: "I opened the paraglider in midair."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: midair.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

@@ -1,0 +1,21 @@
+id: crumble-navigation
+language: en
+word: "crumble"
+pronunciation: "/ˈkrʌmbl/"
+part_of_speech: "verb"
+meaning: "碎裂；崩塌"
+example: "The old bridge began to crumble."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: crumble.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — crumble | https://www.oxfordlearnersdictionaries.com/definition/english/crumble_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - verb

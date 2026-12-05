@@ -1,0 +1,15 @@
+id: emergency-landing-survival
+language: en
+word: "emergency landing"
+part_of_speech: "noun phrase"
+meaning: "紧急降落"
+example: "Prepare for an emergency landing."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: emergency landing.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - phrase

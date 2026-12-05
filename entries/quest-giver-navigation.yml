@@ -1,0 +1,17 @@
+id: quest-giver-navigation
+language: en
+word: "quest giver"
+part_of_speech: "noun phrase"
+meaning: "任务发布者"
+example: "Speak to the quest giver."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: quest giver.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - quest-game
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

@@ -1,0 +1,21 @@
+id: stab-combat
+language: en
+word: "stab"
+pronunciation: "/stæb/"
+part_of_speech: "verb"
+meaning: "刺；戳"
+example: "The enemy tried to stab me."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stab.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — stab | https://www.oxfordlearnersdictionaries.com/definition/english/stab_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

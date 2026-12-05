@@ -1,0 +1,21 @@
+id: flank-combat
+language: en
+word: "flank"
+pronunciation: "/flæŋk/"
+part_of_speech: "verb"
+meaning: "从侧翼攻击；绕到侧面"
+example: "Flank the enemy rather than charging head-on."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: flank.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — flank | https://www.oxfordlearnersdictionaries.com/definition/english/flank_2 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

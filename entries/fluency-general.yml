@@ -1,0 +1,19 @@
+id: fluency-general
+language: en
+word: "fluency"
+pronunciation: "/ˈfluːənsi/"
+part_of_speech: "noun"
+meaning: "流利度"
+example: "Regular practice improves fluency."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: fluency.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — fluency | https://www.oxfordlearnersdictionaries.com/definition/english/fluency | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - language-learning
+  - noun

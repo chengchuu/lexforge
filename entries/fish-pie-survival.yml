@@ -1,0 +1,15 @@
+id: fish-pie-survival
+language: en
+word: "fish pie"
+part_of_speech: "noun phrase"
+meaning: "鱼肉派"
+example: "She wants to make a fish pie."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: fish pie.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - phrase

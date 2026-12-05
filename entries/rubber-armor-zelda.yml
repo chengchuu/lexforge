@@ -1,0 +1,23 @@
+id: rubber-armor-zelda
+language: en
+word: "Rubber Armor"
+part_of_speech: "noun"
+meaning: "橡胶紧身服"
+context: "抗电装备的讨论"
+example: "Rubber Armor provides shock resistance."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Rubber Armor.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0001.json | key: Armor_046_Upper_Name; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - armor-equipment
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

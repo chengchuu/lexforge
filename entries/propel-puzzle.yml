@@ -1,0 +1,21 @@
+id: propel-puzzle
+language: en
+word: "propel"
+pronunciation: "/prəˈpel/"
+part_of_speech: "verb"
+meaning: "推进；推动"
+example: "The device propels Link upward."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: propel.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — propel | https://www.oxfordlearnersdictionaries.com/definition/english/propel | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

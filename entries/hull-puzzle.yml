@@ -1,0 +1,21 @@
+id: hull-puzzle
+language: en
+word: "hull"
+pronunciation: "/hʌl/"
+part_of_speech: "noun"
+meaning: "船体"
+example: "Look underneath the hull."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: hull.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — hull | https://www.oxfordlearnersdictionaries.com/definition/english/hull_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

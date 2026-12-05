@@ -1,0 +1,21 @@
+id: prolonged-puzzle
+language: en
+word: "prolonged"
+pronunciation: "/prəˈlɔːŋd/"
+part_of_speech: "adjective"
+meaning: "长时间的；延长的"
+example: "Prolonged use can damage the shield."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: prolonged.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — prolonged | https://www.oxfordlearnersdictionaries.com/definition/english/prolonged | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

@@ -1,0 +1,22 @@
+id: gear-mechanism
+language: en
+word: "gear"
+pronunciation: "/ɡɪr/"
+part_of_speech: "noun"
+meaning: "齿轮；通过轮齿啮合传递运动的零件"
+context: "风之神殿的传动机关。"
+example: "Connect the two gears."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: gear.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — gear | https://www.oxfordlearnersdictionaries.com/definition/english/gear_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

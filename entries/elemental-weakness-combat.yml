@@ -1,0 +1,19 @@
+id: elemental-weakness-combat
+language: en
+word: "elemental weakness"
+part_of_speech: "noun phrase"
+meaning: "元素弱点"
+example: "Exploit the enemy's elemental weakness."
+notes: |-
+  对话中，玩家用火焰击败了冰雪长袍魔法师。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: elemental weakness.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - elemental-damage-combat
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

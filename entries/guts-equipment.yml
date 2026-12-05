@@ -1,0 +1,16 @@
+id: guts-equipment
+language: en
+word: "guts"
+part_of_speech: "noun"
+meaning: "内脏"
+context: "游戏里的怪物素材。"
+example: "Save the monster guts for later."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: guts.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

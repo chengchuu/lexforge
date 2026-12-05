@@ -1,0 +1,15 @@
+id: completionist-navigation
+language: en
+word: "completionist"
+part_of_speech: "noun"
+meaning: "力求完成游戏所有目标或收集所有物品的玩家"
+example: "I'm not a completionist."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: completionist.
+added_on: "2026-12-03"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

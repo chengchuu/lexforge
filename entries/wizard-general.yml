@@ -1,0 +1,21 @@
+id: wizard-general
+language: en
+word: "wizard"
+pronunciation: "/ˈwɪzərd/"
+part_of_speech: "noun"
+meaning: "巫师；魔法师"
+example: "The wizard cast a spell."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: wizard.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — wizard | https://www.oxfordlearnersdictionaries.com/definition/english/wizard | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

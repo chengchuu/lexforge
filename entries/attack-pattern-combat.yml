@@ -1,0 +1,15 @@
+id: attack-pattern-combat
+language: en
+word: "attack pattern"
+part_of_speech: "noun phrase"
+meaning: "攻击模式；敌人重复使用的招式或动作顺序"
+example: "Watch the boss's attack pattern."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: attack pattern.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

@@ -1,0 +1,21 @@
+id: deplete-survival
+language: en
+word: "deplete"
+pronunciation: "/dɪˈpliːt/"
+part_of_speech: "verb"
+meaning: "耗尽；大量减少"
+example: "Long flights deplete stamina."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: deplete.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — deplete | https://www.oxfordlearnersdictionaries.com/definition/english/deplete | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - verb

@@ -1,0 +1,21 @@
+id: repetitive-survival
+language: en
+word: "repetitive"
+pronunciation: "/rɪˈpetətɪv/"
+part_of_speech: "adjective"
+meaning: "重复的"
+example: "The cooking process feels repetitive."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: repetitive.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — repetitive | https://www.oxfordlearnersdictionaries.com/definition/english/repetitive | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - adjective

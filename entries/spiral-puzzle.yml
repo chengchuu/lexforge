@@ -1,0 +1,15 @@
+id: spiral-puzzle
+language: en
+word: "spiral"
+part_of_speech: "verb"
+meaning: "盘旋；沿螺旋形路线前进"
+example: "The path spirals upward."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: spiral.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

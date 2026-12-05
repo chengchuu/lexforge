@@ -1,0 +1,13 @@
+id: by-the-way-navigation
+language: en
+word: "by the way"
+part_of_speech: "adverbial phrase"
+meaning: "顺便提一句；引出新话题"
+example: "By the way, I found another shrine."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: by the way.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - phrase

@@ -1,0 +1,21 @@
+id: loot-equipment
+language: en
+word: "loot"
+pronunciation: "/luːt/"
+part_of_speech: "noun"
+meaning: "战利品；搜集到的物资"
+example: "Collect the loot after the fight."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: loot.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — loot | https://www.oxfordlearnersdictionaries.com/definition/english/loot_2 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

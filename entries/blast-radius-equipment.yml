@@ -1,0 +1,15 @@
+id: blast-radius-equipment
+language: en
+word: "blast radius"
+part_of_speech: "noun phrase"
+meaning: "爆炸影响半径"
+example: "In the game, Link stood outside the blast radius."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: blast radius.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - phrase

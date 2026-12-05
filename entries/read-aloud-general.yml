@@ -1,0 +1,13 @@
+id: read-aloud-general
+language: en
+word: "read aloud"
+part_of_speech: "verb phrase"
+meaning: "朗读；把书面文字读出声"
+example: "Could you read this sentence aloud?"
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: read aloud.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - language-learning
+  - phrase

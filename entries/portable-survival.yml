@@ -1,0 +1,21 @@
+id: portable-survival
+language: en
+word: "portable"
+pronunciation: "/ˈpɔːrtəbl/"
+part_of_speech: "adjective"
+meaning: "便携的"
+example: "Bring a portable cooking pot."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: portable.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — portable | https://www.oxfordlearnersdictionaries.com/definition/english/portable_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - adjective

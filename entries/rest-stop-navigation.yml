@@ -1,0 +1,15 @@
+id: rest-stop-navigation
+language: en
+word: "rest stop"
+part_of_speech: "noun phrase"
+meaning: "旅途中可停下来休息的地点"
+example: "We found a rest stop halfway up."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: rest stop.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

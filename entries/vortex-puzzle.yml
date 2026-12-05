@@ -1,0 +1,21 @@
+id: vortex-puzzle
+language: en
+word: "vortex"
+pronunciation: "/ˈvɔːrteks/"
+part_of_speech: "noun"
+meaning: "涡旋"
+example: "A vortex formed around the center."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: vortex.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — vortex | https://www.oxfordlearnersdictionaries.com/definition/english/vortex | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

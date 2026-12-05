@@ -1,0 +1,17 @@
+id: air-current-puzzle
+language: en
+word: "air current"
+part_of_speech: "noun phrase"
+meaning: "气流"
+example: "Ride the upward air current."
+notes: |-
+  乘上上升气流可以重新获得高度。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: air current.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - phrase

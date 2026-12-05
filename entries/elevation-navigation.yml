@@ -1,0 +1,17 @@
+id: elevation-navigation
+language: en
+word: "elevation"
+part_of_speech: "noun"
+meaning: "海拔；高度"
+example: "The cave is at a lower elevation."
+notes: |-
+  寻找洞口时，平面位置一致也可能隔着一层山体，还要比较高度。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: elevation.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

@@ -1,0 +1,23 @@
+id: sheathe-equipment
+language: en
+word: "sheathe"
+pronunciation: "/ʃiːð/"
+part_of_speech: "verb"
+meaning: "将武器收入鞘中；收起"
+example: "Sheathe the sword before raising your shield."
+notes: |-
+  玩家先收起双手剑，再举盾。sheathe 在这里是收起武器的动作。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: sheathe.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — sheathe | https://www.oxfordlearnersdictionaries.com/definition/english/sheathe | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - verb

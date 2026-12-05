@@ -1,0 +1,21 @@
+id: ammunition-equipment
+language: en
+word: "ammunition"
+pronunciation: "/ˌæmjəˈnɪʃn/"
+part_of_speech: "noun"
+meaning: "弹药"
+example: "We are running low on ammunition."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: ammunition.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — ammunition | https://www.oxfordlearnersdictionaries.com/definition/english/ammunition | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

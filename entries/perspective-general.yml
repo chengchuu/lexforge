@@ -1,0 +1,21 @@
+id: perspective-general
+language: en
+word: "perspective"
+pronunciation: "/pərˈspektɪv/"
+part_of_speech: "noun"
+meaning: "视角；观点"
+example: "Try a different perspective."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: perspective.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — perspective | https://www.oxfordlearnersdictionaries.com/definition/english/perspective | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

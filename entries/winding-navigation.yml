@@ -1,0 +1,21 @@
+id: winding-navigation
+language: en
+word: "winding"
+pronunciation: "/ˈwaɪndɪŋ/"
+part_of_speech: "adjective"
+meaning: "蜿蜒的；曲折的"
+example: "A winding path led us up the mountain."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: winding.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — winding | https://www.oxfordlearnersdictionaries.com/definition/english/winding | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - adjective

@@ -1,0 +1,23 @@
+id: kahatanaum-shrine-zelda
+language: en
+word: "Kahatanaum Shrine"
+part_of_speech: "proper noun"
+meaning: "卡哈塔纳乌每神庙"
+context: "在风暴附近的空岛上辨认神庙。"
+example: "I stopped at Kahatanaum Shrine before entering the storm."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Kahatanaum Shrine.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0105; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - shrine-architecture
+tags:
+  - game
+  - zelda-totk
+  - location
+  - proper-noun

@@ -1,0 +1,19 @@
+id: whereas-communication
+language: en
+word: "whereas"
+pronunciation: "/ˌwerˈæz/"
+part_of_speech: "conjunction"
+meaning: "而；相比之下"
+example: "A pin marks my next stop, whereas a stamp reminds me where to return."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: whereas.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — whereas | https://www.oxfordlearnersdictionaries.com/definition/english/whereas | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - conjunction

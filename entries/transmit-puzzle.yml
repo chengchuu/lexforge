@@ -1,0 +1,15 @@
+id: transmit-puzzle
+language: en
+word: "transmit"
+part_of_speech: "verb"
+meaning: "传递；把运动、信号或能量从一处传到另一处"
+example: "The shaft transmits rotation."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: transmit.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

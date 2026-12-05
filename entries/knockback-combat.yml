@@ -1,0 +1,15 @@
+id: knockback-combat
+language: en
+word: "knockback"
+part_of_speech: "noun"
+meaning: "击退效果"
+example: "The explosion caused knockback."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: knockback.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - noun

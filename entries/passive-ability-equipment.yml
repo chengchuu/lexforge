@@ -1,0 +1,15 @@
+id: passive-ability-equipment
+language: en
+word: "passive ability"
+part_of_speech: "noun phrase"
+meaning: "被动能力"
+example: "The weapon has a passive ability."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: passive ability.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - phrase

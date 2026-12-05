@@ -1,0 +1,15 @@
+id: start-all-over-again-combat
+language: en
+word: "start all over again"
+part_of_speech: "phrase"
+meaning: "从头再来"
+example: "I died and had to start all over again."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: start all over again.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

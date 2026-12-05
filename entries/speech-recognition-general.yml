@@ -1,0 +1,19 @@
+id: speech-recognition-general
+language: en
+word: "speech recognition"
+pronunciation: "/ˈspiːtʃ rekəɡnɪʃn/"
+part_of_speech: "noun phrase"
+meaning: "语音识别"
+example: "The speech recognition software got the name wrong."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: speech recognition.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — speech recognition | https://www.oxfordlearnersdictionaries.com/definition/english/speech-recognition | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - tech
+  - phrase

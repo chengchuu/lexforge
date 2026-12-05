@@ -1,0 +1,21 @@
+id: penetrate-puzzle
+language: en
+word: "penetrate"
+pronunciation: "/ˈpenətreɪt/"
+part_of_speech: "verb"
+meaning: "穿透；进入"
+example: "The arrow penetrated the surface."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: penetrate.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — penetrate | https://www.oxfordlearnersdictionaries.com/definition/english/penetrate | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

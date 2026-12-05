@@ -1,0 +1,21 @@
+id: encounter-general
+language: en
+word: "encounter"
+pronunciation: "/ɪnˈkaʊntər/"
+part_of_speech: "verb"
+meaning: "遇见；遭遇"
+example: "I encountered a powerful enemy."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: encounter.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — encounter | https://www.oxfordlearnersdictionaries.com/definition/english/encounter_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

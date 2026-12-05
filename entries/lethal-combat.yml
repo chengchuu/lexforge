@@ -1,0 +1,21 @@
+id: lethal-combat
+language: en
+word: "lethal"
+pronunciation: "/ˈliːθl/"
+part_of_speech: "adjective"
+meaning: "致命的"
+example: "A single hit can be lethal."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: lethal.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — lethal | https://www.oxfordlearnersdictionaries.com/definition/english/lethal | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - adjective

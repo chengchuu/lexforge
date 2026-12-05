@@ -1,0 +1,21 @@
+id: thaw-puzzle
+language: en
+word: "thaw"
+pronunciation: "/θɔː/"
+part_of_speech: "verb"
+meaning: "解冻；融化"
+example: "The frozen pond began to thaw."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: thaw.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — thaw | https://www.oxfordlearnersdictionaries.com/definition/english/thaw_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

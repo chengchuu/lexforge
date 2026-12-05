@@ -1,0 +1,21 @@
+id: stun-combat
+language: en
+word: "stun"
+pronunciation: "/stʌn/"
+part_of_speech: "verb"
+meaning: "使眩晕；使暂时失去行动能力"
+example: "The hit stunned the enemy."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stun.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — stun | https://www.oxfordlearnersdictionaries.com/definition/english/stun | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

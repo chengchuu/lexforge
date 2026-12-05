@@ -1,0 +1,15 @@
+id: eye-of-the-storm-puzzle
+language: en
+word: "eye of the storm"
+part_of_speech: "noun phrase"
+meaning: "风暴之眼；风暴中心"
+example: "Dive into the eye of the storm."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: eye of the storm.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - phrase

@@ -1,0 +1,19 @@
+id: monastery-general
+language: en
+word: "monastery"
+pronunciation: "/ˈmɑːnəsteri/"
+part_of_speech: "noun"
+meaning: "修道院；寺院"
+example: "The monastery stands on a hill."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: monastery.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — monastery | https://www.oxfordlearnersdictionaries.com/definition/english/monastery | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - general
+  - noun

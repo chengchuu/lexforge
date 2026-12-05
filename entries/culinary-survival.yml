@@ -1,0 +1,21 @@
+id: culinary-survival
+language: en
+word: "culinary"
+pronunciation: "/ˈkʌlɪneri/"
+part_of_speech: "adjective"
+meaning: "烹饪的"
+example: "She has excellent culinary skills."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: culinary.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — culinary | https://www.oxfordlearnersdictionaries.com/definition/english/culinary | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - adjective

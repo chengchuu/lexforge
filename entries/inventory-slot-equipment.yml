@@ -1,0 +1,17 @@
+id: inventory-slot-equipment
+language: en
+word: "inventory slot"
+part_of_speech: "noun phrase"
+meaning: "物品栏格位"
+example: "Unlock another inventory slot."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: inventory slot.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - inventory-ui
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - phrase

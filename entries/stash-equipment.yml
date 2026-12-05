@@ -1,0 +1,21 @@
+id: stash-equipment
+language: en
+word: "stash"
+pronunciation: "/stæʃ/"
+part_of_speech: "noun"
+meaning: "藏起来或留作备用的物品"
+example: "I keep a stash of arrows for the next fight."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stash.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — stash | https://www.oxfordlearnersdictionaries.com/definition/english/stash_2 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

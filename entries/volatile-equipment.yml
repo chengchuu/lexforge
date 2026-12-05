@@ -1,0 +1,22 @@
+id: volatile-equipment
+language: en
+word: "volatile"
+pronunciation: "/ˈvɑːlətl/"
+part_of_speech: "adjective"
+meaning: "不稳定的；可能突然发生危险变化的"
+context: "描述需要小心处理的材料。"
+example: "Handle volatile materials carefully."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: volatile.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — volatile | https://www.oxfordlearnersdictionaries.com/definition/english/volatile | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - adjective

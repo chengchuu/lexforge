@@ -1,0 +1,21 @@
+id: skeletal-equipment
+language: en
+word: "skeletal"
+pronunciation: "/ˈskelətl/"
+part_of_speech: "adjective"
+meaning: "骨骼的；骷髅状的"
+example: "A skeletal enemy appeared at night."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: skeletal.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — skeletal | https://www.oxfordlearnersdictionaries.com/definition/english/skeletal | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - adjective

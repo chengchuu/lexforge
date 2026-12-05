@@ -1,0 +1,15 @@
+id: parry-combat
+language: en
+word: "parry"
+part_of_speech: "verb"
+meaning: "格挡反击；招架"
+example: "Parry the attack instead of blocking it."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: parry.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

@@ -1,0 +1,21 @@
+id: synergy-equipment
+language: en
+word: "synergy"
+pronunciation: "/ˈsɪnərdʒi/"
+part_of_speech: "noun"
+meaning: "协同作用；协同增益"
+example: "The two components have good synergy."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: synergy.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — synergy | https://www.oxfordlearnersdictionaries.com/definition/english/synergy | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

@@ -1,0 +1,21 @@
+id: lantern-puzzle
+language: en
+word: "lantern"
+pronunciation: "/ˈlæntərn/"
+part_of_speech: "noun"
+meaning: "灯笼；提灯"
+example: "Two lanterns mark the entrance."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: lantern.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — lantern | https://www.oxfordlearnersdictionaries.com/definition/english/lantern | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

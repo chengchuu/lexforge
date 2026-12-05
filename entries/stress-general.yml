@@ -1,0 +1,19 @@
+id: stress-general
+language: en
+word: "stress"
+pronunciation: "/stres/"
+part_of_speech: "noun"
+meaning: "重音；单词中读得更突出的音节或其重读方式"
+example: "The stress falls on the second syllable."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stress.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — stress | https://www.oxfordlearnersdictionaries.com/definition/english/stress_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - language-learning
+  - noun

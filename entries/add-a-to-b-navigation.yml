@@ -1,0 +1,15 @@
+id: add-a-to-b-navigation
+language: en
+word: "add A to B"
+part_of_speech: "phrase"
+meaning: "将 A 加入 B"
+example: "Add the quest to my list."
+notes: |-
+  add the quest to my to-do list 表示把任务加到待办清单。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: add A to B.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - phrase

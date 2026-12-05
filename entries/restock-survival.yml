@@ -1,0 +1,21 @@
+id: restock-survival
+language: en
+word: "restock"
+pronunciation: "/ˌriːˈstɑːk/"
+part_of_speech: "verb"
+meaning: "补充库存"
+example: "Restock arrows before the next quest."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: restock.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — restock | https://www.oxfordlearnersdictionaries.com/definition/english/restock | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - verb

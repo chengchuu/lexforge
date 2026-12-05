@@ -1,0 +1,14 @@
+id: header-general
+language: en
+word: "header"
+part_of_speech: "noun"
+meaning: "标头；HTTP 请求或响应中传递附加信息的字段"
+context: "在 HTTP 语境中辨认 header。"
+example: "The Content-Type header identifies the format of the response."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: header.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - programming
+  - noun

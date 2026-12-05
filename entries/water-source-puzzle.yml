@@ -1,0 +1,15 @@
+id: water-source-puzzle
+language: en
+word: "water source"
+part_of_speech: "noun phrase"
+meaning: "水源"
+example: "Unblock the water source."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: water source.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - phrase

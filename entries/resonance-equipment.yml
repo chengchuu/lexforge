@@ -1,0 +1,22 @@
+id: resonance-equipment
+language: en
+word: "resonance"
+pronunciation: "/ˈrezənəns/"
+part_of_speech: "noun"
+meaning: "共鸣；共振"
+context: "这里借用共鸣来描述搭配效果。"
+example: "The bell filled the chamber with a deep resonance."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: resonance.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — resonance | https://www.oxfordlearnersdictionaries.com/definition/english/resonance | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

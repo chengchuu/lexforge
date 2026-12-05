@@ -1,0 +1,15 @@
+id: point-of-interest-navigation
+language: en
+word: "point of interest"
+part_of_speech: "noun phrase"
+meaning: "兴趣点；值得关注的地点"
+example: "Mark the point of interest for later."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: point of interest.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

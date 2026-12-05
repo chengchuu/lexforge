@@ -1,0 +1,13 @@
+id: call-it-a-day-navigation
+language: en
+word: "call it a day"
+part_of_speech: "phrase"
+meaning: "今天到此为止"
+example: "Let's call it a day."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: call it a day.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - phrase

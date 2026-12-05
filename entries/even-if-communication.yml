@@ -1,0 +1,13 @@
+id: even-if-communication
+language: en
+word: "even if"
+part_of_speech: "conjunction"
+meaning: "即使"
+example: "I'll try even if I make mistakes."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: even if.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - conjunction

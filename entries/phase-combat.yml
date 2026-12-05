@@ -1,0 +1,17 @@
+id: phase-combat
+language: en
+word: "phase"
+part_of_speech: "noun"
+meaning: "阶段"
+example: "The second phase is harder."
+notes: |-
+  这次挑战中，玩家在第二阶段倒下，再次挑战时要从头开始。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: phase.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - noun

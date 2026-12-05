@@ -1,0 +1,21 @@
+id: duration-equipment
+language: en
+word: "duration"
+pronunciation: "/duˈreɪʃn/"
+part_of_speech: "noun"
+meaning: "持续时间"
+example: "The effect has a limited duration."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: duration.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — duration | https://www.oxfordlearnersdictionaries.com/definition/english/duration | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

@@ -1,0 +1,13 @@
+id: from-now-on-communication
+language: en
+word: "from now on"
+part_of_speech: "adverbial phrase"
+meaning: "从现在开始"
+example: "From now on, I'll try to use more English."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: from now on.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - phrase

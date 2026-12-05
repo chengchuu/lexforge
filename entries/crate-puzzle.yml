@@ -1,0 +1,21 @@
+id: crate-puzzle
+language: en
+word: "crate"
+pronunciation: "/kreɪt/"
+part_of_speech: "noun"
+meaning: "板条箱；货箱"
+example: "Break the wooden crate."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: crate.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — crate | https://www.oxfordlearnersdictionaries.com/definition/english/crate_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

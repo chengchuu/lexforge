@@ -1,0 +1,21 @@
+id: overlook-general
+language: en
+word: "overlook"
+pronunciation: "/ˌəʊvərˈlʊk/"
+part_of_speech: "verb"
+meaning: "忽略；没有注意到"
+example: "I overlooked the opening."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: overlook.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — overlook | https://www.oxfordlearnersdictionaries.com/definition/english/overlook | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

@@ -1,0 +1,15 @@
+id: nonlinear-navigation
+language: en
+word: "nonlinear"
+part_of_speech: "adjective"
+meaning: "非线性的"
+example: "The route is nonlinear."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: nonlinear.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - adjective

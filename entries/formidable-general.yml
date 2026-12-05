@@ -1,0 +1,21 @@
+id: formidable-general
+language: en
+word: "formidable"
+pronunciation: "/ˈfɔːrmɪdəbl/"
+part_of_speech: "adjective"
+meaning: "强大的；令人敬畏的"
+example: "The Lynel is a formidable opponent."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: formidable.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — formidable | https://www.oxfordlearnersdictionaries.com/definition/english/formidable | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - adjective

@@ -1,0 +1,21 @@
+id: scavenge-survival
+language: en
+word: "scavenge"
+pronunciation: "/ˈskævɪndʒ/"
+part_of_speech: "verb"
+meaning: "搜寻可用物资"
+example: "We scavenged for supplies."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: scavenge.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — scavenge | https://www.oxfordlearnersdictionaries.com/definition/english/scavenge | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - verb

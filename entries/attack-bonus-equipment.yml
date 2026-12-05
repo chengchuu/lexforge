@@ -1,0 +1,15 @@
+id: attack-bonus-equipment
+language: en
+word: "attack bonus"
+part_of_speech: "noun phrase"
+meaning: "攻击力加成"
+example: "The material provides an attack bonus."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: attack bonus.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - phrase

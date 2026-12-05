@@ -1,0 +1,21 @@
+id: stamella-shroom-zelda
+language: en
+word: "Stamella Shroom"
+part_of_speech: "noun"
+meaning: "精力蘑菇"
+context: "精力恢复料理食材"
+example: "Cook a Stamella Shroom to restore stamina."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Stamella Shroom.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0005.json | key: Item_Mushroom_A_Name; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

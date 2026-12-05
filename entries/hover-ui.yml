@@ -1,0 +1,16 @@
+id: hover-ui
+language: en
+word: "hover"
+part_of_speech: "verb"
+meaning: "将指针悬停在界面元素上"
+context: "在地图上将光标移到图标上，查看详情。"
+example: "Hover over the icon to see what the dispenser offers."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: hover.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - ui
+  - verb

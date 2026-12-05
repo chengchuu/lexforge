@@ -1,0 +1,15 @@
+id: spatial-reasoning-navigation
+language: en
+word: "spatial reasoning"
+part_of_speech: "noun phrase"
+meaning: "空间推理"
+example: "Fitting the last block into place took spatial reasoning."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: spatial reasoning.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

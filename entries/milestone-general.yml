@@ -1,0 +1,21 @@
+id: milestone-general
+language: en
+word: "milestone"
+pronunciation: "/ˈmaɪlstəʊn/"
+part_of_speech: "noun"
+meaning: "里程碑"
+example: "Defeating the boss was a milestone."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: milestone.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — milestone | https://www.oxfordlearnersdictionaries.com/definition/english/milestone | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

@@ -1,0 +1,23 @@
+id: propeller-puzzle
+language: en
+word: "propeller"
+pronunciation: "/prəˈpelər/"
+part_of_speech: "noun"
+meaning: "螺旋桨"
+example: "The propeller pushes air backward."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: propeller.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — propeller | https://www.oxfordlearnersdictionaries.com/definition/english/propeller | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - propel-puzzle
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

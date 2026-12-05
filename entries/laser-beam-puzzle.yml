@@ -1,0 +1,15 @@
+id: laser-beam-puzzle
+language: en
+word: "laser beam"
+part_of_speech: "noun phrase"
+meaning: "激光束"
+example: "Avoid the red laser beams."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: laser beam.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - phrase

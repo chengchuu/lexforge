@@ -1,0 +1,23 @@
+id: side-quest-navigation
+language: en
+word: "side quest"
+pronunciation: "/ˈsaɪd kwest/"
+part_of_speech: "noun phrase"
+meaning: "支线任务"
+example: "I accepted a side quest."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: side quest.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — side quest | https://www.oxfordlearnersdictionaries.com/definition/english/side-quest | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+prerequisites:
+  - quest-game
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

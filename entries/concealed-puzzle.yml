@@ -1,0 +1,15 @@
+id: concealed-puzzle
+language: en
+word: "concealed"
+part_of_speech: "adjective"
+meaning: "隐藏的"
+example: "The entrance is concealed behind ice."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: concealed.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

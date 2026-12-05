@@ -1,0 +1,15 @@
+id: standalone-puzzle
+language: en
+word: "standalone"
+part_of_speech: "adjective"
+meaning: "独立的"
+example: "Use a standalone flame emitter."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: standalone.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

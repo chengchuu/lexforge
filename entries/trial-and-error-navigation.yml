@@ -1,0 +1,15 @@
+id: trial-and-error-navigation
+language: en
+word: "trial and error"
+part_of_speech: "phrase"
+meaning: "反复试错"
+example: "I solved it through trial and error."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: trial and error.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

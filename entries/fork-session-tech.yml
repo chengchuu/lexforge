@@ -13,6 +13,10 @@ notes: |-
   操作参考：[2]
   Pronunciation source: [3]
 
+  从早先的消息分出一条可以继续对话的新路径，可以说 fork the conversation。
+
+  Source: Prompt/20261203-lexforge-collect.md.
+
   --- References ---
   [1] OpenAI Codex — SlashCommand | https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/slash_command.rs
   [2] OpenAI — Developer commands (CLI) | https://learn.chatgpt.com/docs/developer-commands?surface=cli

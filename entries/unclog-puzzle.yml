@@ -1,0 +1,21 @@
+id: unclog-puzzle
+language: en
+word: "unclog"
+pronunciation: "/ˌʌnˈklɑːɡ/"
+part_of_speech: "verb"
+meaning: "疏通；清除堵塞物"
+example: "We unclogged the pipe and the water began to flow."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: unclog.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — unclog | https://www.oxfordlearnersdictionaries.com/definition/english/unclog | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

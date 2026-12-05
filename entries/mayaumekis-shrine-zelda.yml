@@ -1,0 +1,23 @@
+id: mayaumekis-shrine-zelda
+language: en
+word: "Mayaumekis Shrine"
+part_of_speech: "proper noun"
+meaning: "马亚乌每奇萨神庙"
+context: "在攀登空岛的路线上辨认神庙。"
+example: "I reached Mayaumekis Shrine on the climb."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Mayaumekis Shrine.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0043; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - shrine-architecture
+tags:
+  - game
+  - zelda-totk
+  - location
+  - proper-noun

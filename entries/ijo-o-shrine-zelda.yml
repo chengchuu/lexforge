@@ -1,0 +1,25 @@
+id: ijo-o-shrine-zelda
+language: en
+word: "Ijo-o Shrine"
+part_of_speech: "proper noun"
+meaning: "伊乔欧神庙"
+context: "More than Defense；盾牌用途"
+example: "I came across Ijo-o Shrine."
+notes: |-
+  Ijo-o 的首字母是大写 I。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: Ijo-o Shrine.
+
+  Game text reference: [1]
+
+  --- References ---
+  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0038; version: 1.2.1.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - shrine-architecture
+tags:
+  - game
+  - zelda-totk
+  - location
+  - proper-noun

@@ -1,0 +1,16 @@
+id: one-shot-combat
+language: en
+word: "one-shot"
+part_of_speech: "verb"
+meaning: "一击击倒；秒杀（游戏口语）"
+context: "游戏口语中描述一击击倒。"
+example: "The enemy nearly one-shot me."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: one-shot.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

@@ -1,0 +1,21 @@
+id: slow-motion-puzzle
+language: en
+word: "slow motion"
+pronunciation: "/ˌsləʊ ˈməʊʃn/"
+part_of_speech: "noun phrase"
+meaning: "慢动作"
+example: "The game enters slow motion."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: slow motion.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — slow motion | https://www.oxfordlearnersdictionaries.com/definition/english/slow-motion | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - phrase

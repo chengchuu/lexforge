@@ -1,0 +1,15 @@
+id: wear-out-combat
+language: en
+word: "wear out"
+part_of_speech: "phrase"
+meaning: "磨损；用坏"
+example: "The shield will wear out eventually."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: wear out.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

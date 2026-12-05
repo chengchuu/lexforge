@@ -1,0 +1,21 @@
+id: extinguish-puzzle
+language: en
+word: "extinguish"
+pronunciation: "/ɪkˈstɪŋɡwɪʃ/"
+part_of_speech: "verb"
+meaning: "熄灭"
+example: "The wind extinguished the flame."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: extinguish.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — extinguish | https://www.oxfordlearnersdictionaries.com/definition/english/extinguish | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

@@ -1,0 +1,15 @@
+id: take-cover-combat
+language: en
+word: "take cover"
+part_of_speech: "phrase"
+meaning: "寻找掩护"
+example: "Take cover behind the rock."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: take cover.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

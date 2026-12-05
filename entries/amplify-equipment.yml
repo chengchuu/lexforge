@@ -1,0 +1,21 @@
+id: amplify-equipment
+language: en
+word: "amplify"
+pronunciation: "/ˈæmplɪfaɪ/"
+part_of_speech: "verb"
+meaning: "增强；放大"
+example: "The combination amplifies the effect."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: amplify.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — amplify | https://www.oxfordlearnersdictionaries.com/definition/english/amplify | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - verb

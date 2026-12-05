@@ -1,0 +1,13 @@
+id: switch-to-communication
+language: en
+word: "switch to"
+part_of_speech: "phrase"
+meaning: "切换到"
+example: "I'll switch to Chinese if necessary."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: switch to.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - phrase

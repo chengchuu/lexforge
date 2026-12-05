@@ -1,0 +1,19 @@
+id: headline-general
+language: en
+word: "headline"
+pronunciation: "/ˈhedlaɪn/"
+part_of_speech: "noun"
+meaning: "新闻标题"
+example: "The headline summarizes the story."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: headline.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — headline | https://www.oxfordlearnersdictionaries.com/definition/english/headline_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - general
+  - noun

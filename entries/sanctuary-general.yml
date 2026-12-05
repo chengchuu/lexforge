@@ -1,0 +1,19 @@
+id: sanctuary-general
+language: en
+word: "sanctuary"
+pronunciation: "/ˈsæŋktʃueri/"
+part_of_speech: "noun"
+meaning: "圣所；庇护所"
+example: "The sanctuary offers a quiet place."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: sanctuary.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — sanctuary | https://www.oxfordlearnersdictionaries.com/definition/english/sanctuary | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - general
+  - noun

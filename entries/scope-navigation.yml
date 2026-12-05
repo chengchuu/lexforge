@@ -1,0 +1,22 @@
+id: scope-navigation
+language: en
+word: "scope"
+pronunciation: "/skəʊp/"
+part_of_speech: "noun"
+meaning: "观察远处目标用的望远镜"
+context: "从高处观察地形，标记远处的地点。"
+example: "Look through the scope to mark the tower."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: scope.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — scope | https://www.oxfordlearnersdictionaries.com/definition/english/scope_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

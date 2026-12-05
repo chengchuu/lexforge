@@ -1,0 +1,17 @@
+id: unintuitive-navigation
+language: en
+word: "unintuitive"
+part_of_speech: "adjective"
+meaning: "不直观的"
+example: "The navigation was unintuitive."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: unintuitive.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - intuitive-navigation
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - adjective

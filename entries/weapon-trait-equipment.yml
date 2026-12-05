@@ -1,0 +1,15 @@
+id: weapon-trait-equipment
+language: en
+word: "weapon trait"
+part_of_speech: "noun phrase"
+meaning: "武器特性"
+example: "Read the weapon trait before fusing it."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: weapon trait.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - phrase

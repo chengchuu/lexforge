@@ -1,0 +1,15 @@
+id: in-bulk-survival
+language: en
+word: "in bulk"
+part_of_speech: "adverbial phrase"
+meaning: "大量地；批量地"
+example: "I buy supplies in bulk."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: in bulk.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - phrase

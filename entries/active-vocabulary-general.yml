@@ -1,0 +1,17 @@
+id: active-vocabulary-general
+language: en
+word: "active vocabulary"
+part_of_speech: "noun phrase"
+meaning: "主动词汇；说话或写作时能自行调用的词"
+example: "Speaking builds active vocabulary."
+notes: |-
+  能认出一个词属于理解；主动表达还需要在说话或写作时想起并用出这个词。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: active vocabulary.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - vocabulary-general
+tags:
+  - language-learning
+  - phrase

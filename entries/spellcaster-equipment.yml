@@ -1,0 +1,17 @@
+id: spellcaster-equipment
+language: en
+word: "spellcaster"
+part_of_speech: "noun"
+meaning: "施法者"
+example: "The spellcaster attacks from a distance."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: spellcaster.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - spell-equipment
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

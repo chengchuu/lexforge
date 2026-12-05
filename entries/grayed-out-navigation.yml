@@ -1,0 +1,15 @@
+id: grayed-out-navigation
+language: en
+word: "grayed out"
+part_of_speech: "adjective"
+meaning: "显示为灰色、不可用"
+example: "The option is grayed out."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: grayed out.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - ui
+  - adjective

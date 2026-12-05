@@ -1,0 +1,16 @@
+id: synchronize-motion
+language: en
+word: "synchronize"
+part_of_speech: "verb"
+meaning: "使动作同步；使部件按协调的节奏运动"
+context: "让机关的不同部件协调运动。"
+example: "The gears synchronize the movement of the two platforms."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: synchronize.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

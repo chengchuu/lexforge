@@ -1,0 +1,17 @@
+id: pin-navigation
+language: en
+word: "pin"
+part_of_speech: "noun"
+meaning: "图钉；导航标记"
+example: "Place a pin near the cave entrance."
+notes: |-
+  用 pin 指引当前路线，用 stamp 标记以后想再去的地点。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: pin.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

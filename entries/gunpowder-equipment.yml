@@ -1,0 +1,21 @@
+id: gunpowder-equipment
+language: en
+word: "gunpowder"
+pronunciation: "/ˈɡʌnpaʊdər/"
+part_of_speech: "noun"
+meaning: "火药"
+example: "Gunpowder is an explosive material."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: gunpowder.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — gunpowder | https://www.oxfordlearnersdictionaries.com/definition/english/gunpowder | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

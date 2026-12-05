@@ -1,0 +1,21 @@
+id: rubble-puzzle
+language: en
+word: "rubble"
+pronunciation: "/ˈrʌbl/"
+part_of_speech: "noun"
+meaning: "碎石；瓦砾"
+example: "Clear the rubble from the opening."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: rubble.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — rubble | https://www.oxfordlearnersdictionaries.com/definition/english/rubble | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

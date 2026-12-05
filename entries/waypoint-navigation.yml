@@ -1,0 +1,21 @@
+id: waypoint-navigation
+language: en
+word: "waypoint"
+pronunciation: "/ˈweɪpɔɪnt/"
+part_of_speech: "noun"
+meaning: "路径点；导航点"
+example: "Set a waypoint on the map."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: waypoint.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — waypoint | https://www.oxfordlearnersdictionaries.com/definition/english/waypoint | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

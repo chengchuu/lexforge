@@ -1,0 +1,21 @@
+id: immersion-general
+language: en
+word: "immersion"
+pronunciation: "/ɪˈmɜːrʒn/"
+part_of_speech: "noun"
+meaning: "沉浸；浸入"
+example: "I learn through immersion."
+notes: |-
+  这里指在游戏交流中持续使用正在学习的语言。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: immersion.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — immersion | https://www.oxfordlearnersdictionaries.com/definition/english/immersion | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - language-learning
+  - noun

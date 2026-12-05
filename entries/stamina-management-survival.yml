@@ -1,0 +1,20 @@
+id: stamina-management-survival
+language: en
+word: "stamina management"
+part_of_speech: "noun phrase"
+meaning: "精力管理"
+example: "Stamina management matters when the next ledge is far below."
+notes: |-
+  滑翔前留意精力和下一个能落脚的平台，预留降落余量。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stamina management.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - stamina-general
+  - paraglider-zelda
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - phrase

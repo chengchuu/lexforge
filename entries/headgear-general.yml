@@ -1,0 +1,21 @@
+id: headgear-general
+language: en
+word: "headgear"
+pronunciation: "/ˈhedɡɪr/"
+part_of_speech: "noun"
+meaning: "头部装备；头饰统称"
+example: "Wear protective headgear."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: headgear.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — headgear | https://www.oxfordlearnersdictionaries.com/definition/english/headgear | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

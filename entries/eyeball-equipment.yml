@@ -1,0 +1,21 @@
+id: eyeball-equipment
+language: en
+word: "eyeball"
+pronunciation: "/ˈaɪbɔːl/"
+part_of_speech: "noun"
+meaning: "眼球"
+example: "The eyeball is a useful fusion material."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: eyeball.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — eyeball | https://www.oxfordlearnersdictionaries.com/definition/english/eyeball_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

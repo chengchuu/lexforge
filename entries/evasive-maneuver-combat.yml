@@ -1,0 +1,15 @@
+id: evasive-maneuver-combat
+language: en
+word: "evasive maneuver"
+part_of_speech: "noun phrase"
+meaning: "闪避动作"
+example: "The pilot made an evasive maneuver to avoid the storm."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: evasive maneuver.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

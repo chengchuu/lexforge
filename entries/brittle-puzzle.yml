@@ -1,0 +1,21 @@
+id: brittle-puzzle
+language: en
+word: "brittle"
+pronunciation: "/ˈbrɪtl/"
+part_of_speech: "adjective"
+meaning: "脆的；易碎的"
+example: "Ice can be brittle."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: brittle.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — brittle | https://www.oxfordlearnersdictionaries.com/definition/english/brittle_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

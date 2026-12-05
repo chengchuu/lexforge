@@ -1,0 +1,21 @@
+id: stationary-puzzle
+language: en
+word: "stationary"
+pronunciation: "/ˈsteɪʃəneri/"
+part_of_speech: "adjective"
+meaning: "静止的；固定的"
+example: "The second gear is stationary."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stationary.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — stationary | https://www.oxfordlearnersdictionaries.com/definition/english/stationary | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

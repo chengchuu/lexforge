@@ -1,0 +1,13 @@
+id: auto-play-general
+language: en
+word: "auto-play"
+part_of_speech: "noun"
+meaning: "自动播放"
+example: "Auto-play is not always available."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: auto-play.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - tech
+  - noun

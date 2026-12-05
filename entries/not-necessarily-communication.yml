@@ -1,0 +1,13 @@
+id: not-necessarily-communication
+language: en
+word: "not necessarily"
+part_of_speech: "adverbial phrase"
+meaning: "不一定"
+example: "A quest marker does not necessarily show the destination."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: not necessarily.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - communication
+  - phrase

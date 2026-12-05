@@ -1,0 +1,22 @@
+id: solid-puzzle
+language: en
+word: "solid"
+pronunciation: "/ˈsɑːlɪd/"
+part_of_speech: "adjective"
+meaning: "实心的；固体的"
+context: "描述方块的材质或内部结构。"
+example: "The block is solid stone."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: solid.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — solid | https://www.oxfordlearnersdictionaries.com/definition/english/solid_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

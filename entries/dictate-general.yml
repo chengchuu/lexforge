@@ -1,0 +1,19 @@
+id: dictate-general
+language: en
+word: "dictate"
+pronunciation: "/ˈdɪkteɪt/"
+part_of_speech: "verb"
+meaning: "口述；说出要记录的内容"
+example: "I dictate short messages."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: dictate.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — dictate | https://www.oxfordlearnersdictionaries.com/definition/english/dictate_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - language-learning
+  - verb

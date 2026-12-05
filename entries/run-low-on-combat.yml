@@ -1,0 +1,15 @@
+id: run-low-on-combat
+language: en
+word: "run low on"
+part_of_speech: "phrase"
+meaning: "快用完；所剩不多"
+example: "I'm running low on Bomb Flowers."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: run low on.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

@@ -1,0 +1,15 @@
+id: upward-puzzle
+language: en
+word: "upward"
+part_of_speech: "adverb"
+meaning: "向上的；向上"
+example: "The current pushes upward."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: upward.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adverb

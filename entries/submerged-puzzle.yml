@@ -1,0 +1,15 @@
+id: submerged-puzzle
+language: en
+word: "submerged"
+part_of_speech: "adjective"
+meaning: "浸没在水中的"
+example: "The chest is submerged."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: submerged.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - adjective

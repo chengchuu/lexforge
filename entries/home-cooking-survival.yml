@@ -1,0 +1,15 @@
+id: home-cooking-survival
+language: en
+word: "home cooking"
+part_of_speech: "noun phrase"
+meaning: "家常烹饪；家常菜"
+example: "I enjoy home cooking."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: home cooking.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - phrase

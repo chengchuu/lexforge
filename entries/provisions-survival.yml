@@ -1,0 +1,15 @@
+id: provisions-survival
+language: en
+word: "provisions"
+part_of_speech: "noun"
+meaning: "旅途所需的食物和物资"
+example: "Pack enough provisions for the trip."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: provisions.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival
+  - noun

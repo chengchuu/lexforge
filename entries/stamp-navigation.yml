@@ -1,0 +1,23 @@
+id: stamp-navigation
+language: en
+word: "stamp"
+pronunciation: "/stæmp/"
+part_of_speech: "noun"
+meaning: "图章；用图形标出的印记"
+example: "Use a skull stamp for dangerous enemies."
+notes: |-
+  地图上的图章叫 stamp。stamper 可以指盖章的人或工具。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stamp.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — stamp | https://www.oxfordlearnersdictionaries.com/definition/english/stamp_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

@@ -1,0 +1,21 @@
+id: skull-navigation
+language: en
+word: "skull"
+pronunciation: "/skʌl/"
+part_of_speech: "noun"
+meaning: "头骨；骷髅"
+example: "I marked the cave with a skull on my map."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: skull.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — skull | https://www.oxfordlearnersdictionaries.com/definition/english/skull | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

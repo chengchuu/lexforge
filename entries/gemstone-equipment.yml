@@ -1,0 +1,15 @@
+id: gemstone-equipment
+language: en
+word: "gemstone"
+part_of_speech: "noun"
+meaning: "宝石；可供切磨、镶嵌的矿物或其他珍贵材料"
+example: "Fuse a gemstone to a weapon."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: gemstone.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

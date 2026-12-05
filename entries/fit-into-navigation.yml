@@ -1,0 +1,15 @@
+id: fit-into-navigation
+language: en
+word: "fit into"
+part_of_speech: "phrase"
+meaning: "嵌入；适合"
+example: "Rotate the piece until it fits into the gap."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: fit into.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

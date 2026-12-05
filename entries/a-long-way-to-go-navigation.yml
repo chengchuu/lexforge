@@ -1,0 +1,15 @@
+id: a-long-way-to-go-navigation
+language: en
+word: "a long way to go"
+part_of_speech: "phrase"
+meaning: "还有很长的路"
+example: "We still have a long way to go."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: a long way to go.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

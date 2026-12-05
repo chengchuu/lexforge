@@ -1,0 +1,15 @@
+id: speech-to-text-general
+language: en
+word: "speech-to-text"
+part_of_speech: "noun"
+meaning: "语音转文字；将说出的内容转换成书面文字"
+example: "Speech-to-text converts speech into written text."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: speech-to-text.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - speech-recognition-general
+tags:
+  - tech
+  - noun

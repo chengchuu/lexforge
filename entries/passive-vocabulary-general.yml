@@ -1,0 +1,15 @@
+id: passive-vocabulary-general
+language: en
+word: "passive vocabulary"
+part_of_speech: "noun phrase"
+meaning: "被动词汇；能听懂或读懂，但还不熟于主动使用的词"
+example: "Reading expands passive vocabulary."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: passive vocabulary.
+added_on: "2026-12-03"
+learning_priority: 2
+prerequisites:
+  - vocabulary-general
+tags:
+  - language-learning
+  - phrase

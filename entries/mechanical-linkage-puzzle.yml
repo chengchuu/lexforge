@@ -1,0 +1,19 @@
+id: mechanical-linkage-puzzle
+language: en
+word: "mechanical linkage"
+part_of_speech: "noun phrase"
+meaning: "机械连杆；传动连接"
+example: "The mechanical linkage transfers motion from one gear to the next."
+notes: |-
+  齿轮或转轴可以传递转动，带动另一侧的机关。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: mechanical linkage.
+added_on: "2026-12-03"
+learning_priority: 3
+prerequisites:
+  - gear-mechanism
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - phrase

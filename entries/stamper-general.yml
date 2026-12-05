@@ -1,0 +1,15 @@
+id: stamper-general
+language: en
+word: "stamper"
+part_of_speech: "noun"
+meaning: "盖章的人或工具"
+example: "The clerk used a rubber stamper to mark the ticket."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: stamper.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

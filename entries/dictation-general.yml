@@ -1,0 +1,21 @@
+id: dictation-general
+language: en
+word: "dictation"
+pronunciation: "/dɪkˈteɪʃn/"
+part_of_speech: "noun"
+meaning: "口述输入；对着设备说话以录入文字"
+example: "I turned on dictation and spoke into the microphone."
+notes: |-
+  口述输入把声音转成文字，朗读则把文字转成声音。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: dictation.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — dictation | https://www.oxfordlearnersdictionaries.com/definition/english/dictation | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - language-learning
+  - noun

@@ -1,0 +1,21 @@
+id: axle-puzzle
+language: en
+word: "axle"
+pronunciation: "/ˈæksl/"
+part_of_speech: "noun"
+meaning: "轮轴"
+example: "The wheel turns around its axle."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: axle.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — axle | https://www.oxfordlearnersdictionaries.com/definition/english/axle | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

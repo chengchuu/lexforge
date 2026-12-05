@@ -1,0 +1,15 @@
+id: map-legend-navigation
+language: en
+word: "map legend"
+part_of_speech: "noun phrase"
+meaning: "地图图例"
+example: "Check the map legend."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: map legend.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

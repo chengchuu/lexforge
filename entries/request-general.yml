@@ -1,0 +1,19 @@
+id: request-general
+language: en
+word: "request"
+pronunciation: "/rɪˈkwest/"
+part_of_speech: "noun"
+meaning: "请求"
+example: "I sent a request for more information."
+notes: |-
+  Source: Prompt/20261203-lexforge-collect.md. Source form: request.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — request | https://www.oxfordlearnersdictionaries.com/definition/english/request_1 | accent: US; accessed 2026-12-05.
+added_on: "2026-12-03"
+learning_priority: 1
+tags:
+  - general
+  - noun

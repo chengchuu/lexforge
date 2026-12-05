@@ -1,0 +1,17 @@
+id: base-attack-equipment
+language: en
+word: "base attack"
+part_of_speech: "noun phrase"
+meaning: "基础攻击力"
+example: "The weapon has a low base attack."
+notes: |-
+  比较两把武器时要区分基础攻击力、融合素材和武器特性。
+
+  Source: Prompt/20261203-lexforge-collect.md. Source form: base attack.
+added_on: "2026-12-03"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - phrase
