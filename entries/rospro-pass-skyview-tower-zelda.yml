@@ -8,14 +8,18 @@ example: "I unlocked Rospro Pass Skyview Tower."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Rospro Pass Skyview Tower [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Rospro Pass Skyview Tower.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Tower15; version: 1.2.1.
+  [2] Rospro Pass Skyview Tower · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rospro_Pass_Skyview_Tower.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - skyview-tower-zelda
+audio: rospro-pass-skyview-tower-zelda.mp3
 tags:
   - game
   - zelda-totk

@@ -8,14 +8,18 @@ example: "Continue toward Hebra Peak."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Hebra Peak [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Hebra Peak.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: HeburaPeak; version: 1.2.1.
+  [2] Hebra Peak · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Hebra_Peak.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - peak-navigation
+audio: hebra-peak-zelda.mp3
 tags:
   - game
   - zelda-totk

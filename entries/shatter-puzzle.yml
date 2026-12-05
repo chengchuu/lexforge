@@ -8,12 +8,18 @@ example: "The cracked ice shattered on impact."
 notes: |-
   Pronunciation source: [1]
 
+  配图：Lorc 的 shattered glass 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: shatter.
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — shatter | https://www.oxfordlearnersdictionaries.com/definition/english/shatter | accent: US; accessed 2026-12-05.
+  [2] shattered glass · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/shattered-glass.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: shatter-puzzle.png
 added_on: "2026-12-03"
 learning_priority: 2
+audio: shatter-puzzle.mp3
 tags:
   - game
   - zelda-totk

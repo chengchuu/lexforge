@@ -8,16 +8,20 @@ example: "Look for the Vow of Tulin, Sage of Wind in Key Items."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Vow of Tulin, Sage of Wind [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Vow of Tulin, Sage of Wind.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SageSoul_Rito_Name; version: 1.2.1.
+  [2] Vow of Tulin, Sage of Wind · Ghirathem（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Vow_of_Tulin%2C_Sage_of_Wind_Model.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - vow-general
   - sage-general
   - tulin-zelda
+audio: vow-of-tulin-sage-of-wind-zelda.mp3
 tags:
   - game
   - zelda-totk

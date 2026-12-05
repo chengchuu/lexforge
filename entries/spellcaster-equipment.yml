@@ -10,6 +10,7 @@ added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - spell-equipment
+audio: spellcaster-equipment.mp3
 tags:
   - game
   - zelda-totk

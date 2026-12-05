@@ -8,14 +8,18 @@ example: "Keep the Large Zonai Charge for later."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Large Zonai Charge [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Large Zonai Charge.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_131_Name; version: 1.2.1.
+  [2] Large Zonai Charge · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Large_Zonai_Charge_Model.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - zonai-charge-zelda
+audio: large-zonai-charge-zelda.mp3
 tags:
   - game
   - zelda-totk

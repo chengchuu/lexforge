@@ -10,15 +10,19 @@ notes: |-
 
   Game text reference: [1]
 
+  游戏画面：Genli's Home Cooking [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Genli's Home Cooking.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Genkos_Kitchen/0000.json | key: Name; version: 1.2.1.
+  [2] Genli's Home Cooking · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Genli%27s_Home_Cooking.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - home-cooking-survival
   - genli-zelda
+audio: genli-s-home-cooking-zelda.mp3
 tags:
   - game
   - zelda-totk

@@ -8,12 +8,16 @@ example: "A Stalkoblin appeared after dark."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Stalkoblin [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Stalkoblin.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Bokoblin_Bone_Junior_Name; version: 1.2.1.
+  [2] Stalkoblin · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Stalkoblin_Model.png
 added_on: "2026-12-03"
 learning_priority: 3
+audio: stalkoblin-zelda.mp3
 tags:
   - game
   - zelda-totk

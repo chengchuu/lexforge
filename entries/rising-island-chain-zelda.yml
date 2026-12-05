@@ -8,14 +8,18 @@ example: "Climb the Rising Island Chain."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Rising Island Chain [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Rising Island Chain.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: Rito_SkyHighIsland; version: 1.2.1.
+  [2] Rising Island Chain · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rising_Island_Chain.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - island-chain-navigation
+audio: rising-island-chain-zelda.mp3
 tags:
   - game
   - zelda-totk

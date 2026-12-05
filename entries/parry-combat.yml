@@ -5,9 +5,15 @@ part_of_speech: "verb"
 meaning: "格挡反击；招架"
 example: "Parry the attack instead of blocking it."
 notes: |-
+  游戏画面：parry [1]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: parry.
+
+  --- References ---
+  [1] parry · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Perfect_Guard.png
 added_on: "2026-12-03"
 learning_priority: 2
+audio: parry-combat.mp3
 tags:
   - game
   - zelda-totk

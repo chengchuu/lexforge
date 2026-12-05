@@ -10,6 +10,7 @@ added_on: "2026-12-03"
 learning_priority: 2
 prerequisites:
   - speech-recognition-general
+audio: speech-to-text-general.mp3
 tags:
   - tech
   - noun

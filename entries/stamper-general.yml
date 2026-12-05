@@ -5,9 +5,17 @@ part_of_speech: "noun"
 meaning: "盖章的人或工具"
 example: "The clerk used a rubber stamper to mark the ticket."
 notes: |-
+  配图：Delapouite 的 stamper 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: stamper.
+
+  --- References ---
+  [1] stamper · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/stamper.svg
+  [2] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: stamper-general.png
 added_on: "2026-12-03"
 learning_priority: 2
+audio: stamper-general.mp3
 tags:
   - game
   - zelda-totk

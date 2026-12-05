@@ -8,14 +8,18 @@ example: "I fused a Shock Fruit to an arrow."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Shock Fruit [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Shock Fruit.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: ElectricalFruit_Name; version: 1.2.1.
+  [2] Shock Fruit · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Shock_Fruit_Model.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - shock-combat
+audio: shock-fruit-zelda.mp3
 tags:
   - game
   - zelda-totk

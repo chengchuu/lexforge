@@ -8,14 +8,18 @@ example: "I stopped at Kahatanaum Shrine before entering the storm."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Kahatanaum Shrine [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Kahatanaum Shrine.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0105; version: 1.2.1.
+  [2] Kahatanaum Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Kahatanaum_Shrine.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - shrine-architecture
+audio: kahatanaum-shrine-zelda.mp3
 tags:
   - game
   - zelda-totk

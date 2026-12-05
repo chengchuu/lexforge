@@ -8,14 +8,18 @@ example: "The Bokoblin Arm breaks quickly."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Bokoblin Arm [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Bokoblin Arm.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0009.json | key: Weapon_Sword_019_Name; version: 1.2.1.
+  [2] Bokoblin Arm · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Bokoblin_Arm_Model.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - bokoblin-zelda
+audio: bokoblin-arm-zelda.mp3
 tags:
   - game
   - zelda-totk

@@ -5,12 +5,20 @@ part_of_speech: "adjective"
 meaning: "火箭推进的"
 example: "The rocket-propelled device rose rapidly."
 notes: |-
+  配图：Delapouite 的 rocket thruster 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: rocket-propelled.
+
+  --- References ---
+  [1] rocket thruster · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/rocket-thruster.svg
+  [2] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: rocket-propelled-general.png
 added_on: "2026-12-03"
 learning_priority: 2
 prerequisites:
   - rocket-engineering
   - propel-puzzle
+audio: rocket-propelled-general.mp3
 tags:
   - game
   - zelda-totk

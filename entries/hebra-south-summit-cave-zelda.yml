@@ -8,12 +8,16 @@ example: "I passed through Hebra South Summit Cave on the way up."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Hebra South Summit Cave [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Hebra South Summit Cave.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_Hebra_0030; version: 1.2.1.
+  [2] Hebra South Summit Cave · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Hebra_South_Summit_Cave.png
 added_on: "2026-12-03"
 learning_priority: 3
+audio: hebra-south-summit-cave-zelda.mp3
 tags:
   - game
   - zelda-totk

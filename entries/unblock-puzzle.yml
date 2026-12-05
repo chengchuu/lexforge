@@ -16,6 +16,7 @@ added_on: "2026-12-03"
 learning_priority: 1
 prerequisites:
   - prefix-un-reversal
+audio: unblock-puzzle.mp3
 tags:
   - game
   - zelda-totk

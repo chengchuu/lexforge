@@ -8,12 +8,18 @@ example: "Two lanterns mark the entrance."
 notes: |-
   Pronunciation source: [1]
 
+  配图：Delapouite 的 old lantern 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: lantern.
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — lantern | https://www.oxfordlearnersdictionaries.com/definition/english/lantern | accent: US; accessed 2026-12-05.
+  [2] old lantern · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/old-lantern.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: lantern-puzzle.png
 added_on: "2026-12-03"
 learning_priority: 2
+audio: lantern-puzzle.mp3
 tags:
   - game
   - zelda-totk

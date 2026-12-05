@@ -8,14 +8,18 @@ example: "Explore the West Hebra Sky Archipelago."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：West Hebra Sky Archipelago [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: West Hebra Sky Archipelago.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: SkyIslands_Hebra04; version: 1.2.1.
+  [2] West Hebra Sky Archipelago · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_West_Hebra_Sky_Archipelago.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - archipelago-terrain
+audio: west-hebra-sky-archipelago-zelda.mp3
 tags:
   - game
   - zelda-totk

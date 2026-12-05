@@ -5,9 +5,17 @@ part_of_speech: "noun"
 meaning: "宝石；可供切磨、镶嵌的矿物或其他珍贵材料"
 example: "Fuse a gemstone to a weapon."
 notes: |-
+  配图：Lorc 的 cut diamond 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: gemstone.
+
+  --- References ---
+  [1] cut diamond · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/cut-diamond.svg
+  [2] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: gemstone-equipment.png
 added_on: "2026-12-03"
 learning_priority: 2
+audio: gemstone-equipment.mp3
 tags:
   - game
   - zelda-totk

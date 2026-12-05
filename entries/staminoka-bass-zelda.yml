@@ -8,14 +8,18 @@ example: "I need one Staminoka Bass for Genli."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Staminoka Bass [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Staminoka Bass.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0005.json | key: Item_FishGet_L_Name; version: 1.2.1.
+  [2] Staminoka Bass · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Staminoka_Bass_Model.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - bass-food
+audio: staminoka-bass-zelda.mp3
 tags:
   - game
   - zelda-totk

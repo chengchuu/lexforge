@@ -8,15 +8,19 @@ example: "My Zonaite Spear glows."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Zonaite Spear [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Zonaite Spear.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0009.json | key: Weapon_Spear_101_Name; version: 1.2.1.
+  [2] Zonaite Spear · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Zonaite_Spear_Model.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - spear-weapon
   - zonaite-zelda
+audio: zonaite-spear-zelda.mp3
 tags:
   - game
   - zelda-totk

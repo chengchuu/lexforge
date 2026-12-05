@@ -18,6 +18,7 @@ added_on: "2026-12-03"
 learning_priority: 1
 prerequisites:
   - water-general
+audio: water-level-puzzle.mp3
 tags:
   - game
   - zelda-totk

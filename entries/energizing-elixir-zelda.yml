@@ -8,14 +8,18 @@ example: "Carry an Energizing Elixir."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Energizing Elixir [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Energizing Elixir.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0002.json | key: GutsRecoverMedicine; version: 1.2.1.
+  [2] Energizing Elixir · GoldenChaos（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Energizing_Elixir_Icon.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - elixir-cooking
+audio: energizing-elixir-zelda.mp3
 tags:
   - game
   - zelda-totk

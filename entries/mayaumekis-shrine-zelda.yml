@@ -8,14 +8,18 @@ example: "I reached Mayaumekis Shrine on the climb."
 notes: |-
   Game text reference: [1]
 
+  游戏画面：Mayaumekis Shrine [2]。
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: Mayaumekis Shrine.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0043; version: 1.2.1.
+  [2] Mayaumekis Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Mayaumekis_Shrine.png
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:
   - shrine-architecture
+audio: mayaumekis-shrine-zelda.mp3
 tags:
   - game
   - zelda-totk
