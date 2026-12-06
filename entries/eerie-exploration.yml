@@ -1,0 +1,21 @@
+id: eerie-exploration
+language: en
+word: "eerie"
+pronunciation: "/ˈɪr.i/"
+part_of_speech: "adjective"
+meaning: "诡异的；令人毛骨悚然的。"
+context: "避难所中的神秘声音。"
+example: "An eerie voice came from the passage."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: eerie.
+
+  --- References ---
+  [1] Cambridge Dictionary — eerie | https://dictionary.cambridge.org/dictionary/english/eerie | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

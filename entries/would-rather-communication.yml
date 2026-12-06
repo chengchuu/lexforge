@@ -1,0 +1,14 @@
+id: would-rather-communication
+language: en
+word: "would rather"
+part_of_speech: "phrase"
+meaning: "宁愿；表示更愿意做某事。"
+example: "I'd rather skip the chest."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: would rather do A.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

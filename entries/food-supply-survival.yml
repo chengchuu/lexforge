@@ -1,0 +1,15 @@
+id: food-supply-survival
+language: en
+word: "food supply"
+part_of_speech: "noun"
+meaning: "食物储备；食物补给。"
+context: "Sonapan Shrine 的苹果资源。"
+example: "The orchard provides a useful food supply."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: food supply.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

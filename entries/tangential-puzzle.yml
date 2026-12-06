@@ -1,0 +1,21 @@
+id: tangential-puzzle
+language: en
+word: "tangential"
+pronunciation: "/tænˈdʒen.ʃəl/"
+part_of_speech: "adjective"
+meaning: "切向的。"
+context: "驱动旋转装置的力的方向。"
+example: "Apply a tangential force to rotate the mechanism."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: tangential.
+
+  --- References ---
+  [1] Cambridge Dictionary — tangential | https://dictionary.cambridge.org/dictionary/english/tangential | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

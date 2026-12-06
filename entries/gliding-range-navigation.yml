@@ -1,0 +1,17 @@
+id: gliding-range-navigation
+language: en
+word: "gliding range"
+part_of_speech: "noun"
+meaning: "滑翔范围；滑翔距离。"
+context: "精力不足限制空中移动。"
+example: "My gliding range is still limited."
+notes: |-
+  I can't glide that far.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: gliding range.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation

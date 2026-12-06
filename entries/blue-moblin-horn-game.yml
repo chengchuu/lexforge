@@ -1,0 +1,23 @@
+id: blue-moblin-horn-game
+language: en
+word: "Blue Moblin Horn"
+part_of_speech: "proper noun"
+meaning: "蓝色莫力布林的犄角。"
+context: "可用于武器融合的怪兽素材。"
+example: "A Blue Moblin Horn can strengthen a fused weapon."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Blue Moblin Horn [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Blue Moblin Horn.
+
+  --- References ---
+  [1] TotKText — Blue Moblin Horn | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0005.json | key: Item_Enemy_90_Name; version: 1.2.1
+  [2] Blue Moblin Horn · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/c/cc/TotK_Blue_Moblin_Horn_Icon.png
+  [3] Blue Moblin Horn（Zelda Wiki） | https://zeldawiki.wiki/wiki/Blue_Moblin_Horn
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk

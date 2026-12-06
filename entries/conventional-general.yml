@@ -1,0 +1,23 @@
+id: conventional-general
+language: en
+word: "conventional"
+pronunciation: "/kənˈven.ʃən.əl/"
+part_of_speech: "adjective"
+meaning: "常规的；传统的。"
+context: "与非预设神庙解法形成对比。"
+example: "The conventional solution takes longer."
+notes: |-
+  The conventional solution requires assembling a device.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: conventional.
+
+  --- References ---
+  [1] Cambridge Dictionary — conventional | https://dictionary.cambridge.org/dictionary/english/conventional | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

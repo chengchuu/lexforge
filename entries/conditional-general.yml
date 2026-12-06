@@ -1,0 +1,17 @@
+id: conditional-general
+language: en
+word: "conditional"
+part_of_speech: "adjective"
+meaning: "有条件的。"
+example: "Access is conditional on completing the earlier task."
+notes: |-
+  Autobuild is not a required condition for this route.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: conditional.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - tech

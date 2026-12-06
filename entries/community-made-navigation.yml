@@ -1,0 +1,15 @@
+id: community-made-navigation
+language: en
+word: "community-made"
+part_of_speech: "adjective"
+meaning: "由社区制作的。"
+context: "第三方玩家攻略地图。"
+example: "This is a community-made map."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: community-made.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

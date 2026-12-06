@@ -1,0 +1,23 @@
+id: cylindrical-puzzle
+language: en
+word: "cylindrical"
+pronunciation: "/sɪˈlɪn.drɪ.kəl/"
+part_of_speech: "adjective"
+meaning: "圆柱形的。"
+context: "描述神庙中的白色长杆。"
+example: "The cylindrical pole acts as a bat."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: cylindrical.
+
+  --- References ---
+  [1] Cambridge Dictionary — cylindrical | https://dictionary.cambridge.org/dictionary/english/cylindrical | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - cylinder-puzzle
+tags:
+  - game
+  - zelda-totk
+  - puzzle

@@ -1,0 +1,15 @@
+id: outskirts-navigation
+language: en
+word: "outskirts"
+part_of_speech: "noun"
+meaning: "外围；郊区。"
+context: "描述区域边缘和神庙位置。"
+example: "The shrine lies on the outskirts of the region."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: outskirts.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

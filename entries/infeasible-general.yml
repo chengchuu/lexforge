@@ -1,0 +1,23 @@
+id: infeasible-general
+language: en
+word: "infeasible"
+pronunciation: "/ɪnˈfiː.zə.bəl/"
+part_of_speech: "adjective"
+meaning: "不可行的。"
+example: "The route is infeasible under these constraints."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: infeasible.
+
+  --- References ---
+  [1] Cambridge Dictionary — infeasible | https://dictionary.cambridge.org/dictionary/english/infeasible | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - feasible-general
+tags:
+  - game
+  - zelda-totk
+  - general
+  - planning

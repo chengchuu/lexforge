@@ -1,0 +1,23 @@
+id: constraint-general
+language: en
+word: "constraint"
+pronunciation: "/kənˈstreɪnt/"
+part_of_speech: "noun"
+meaning: "约束条件。"
+context: "路线规划需要考虑有限资源。"
+example: "The main constraint is available stamina."
+notes: |-
+  工程语境：Memory constraints affect the architecture.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: constraint.
+
+  --- References ---
+  [1] Cambridge Dictionary — constraint | https://dictionary.cambridge.org/dictionary/english/constraint | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

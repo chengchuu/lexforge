@@ -1,0 +1,26 @@
+id: mayausiy-shrine-zelda
+language: en
+word: "Mayausiy Shrine"
+part_of_speech: "proper noun"
+meaning: "马亚乌希尤神庙；挑战为 Building Blocks（排列组合）。"
+example: "Look for Mayausiy Shrine on the map."
+notes: |-
+  Game text reference: [1]
+
+  Game text reference: [2]
+
+  游戏画面：Mayausiy Shrine [3]。出处：[4]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Mayausiy Shrine — Building Blocks.
+
+  --- References ---
+  [1] TotKText — Mayausiy Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0028; version: 1.2.1
+  [2] TotKText — Building Blocks | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2028; version: 1.2.1
+  [3] Mayausiy Shrine · 图片 | https://img.gamewith.jp/img/9800b27bd7285bd1d4f80669717fc60b.png
+  [4] Mayausiy Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39268
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - shrine

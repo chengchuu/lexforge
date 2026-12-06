@@ -1,0 +1,17 @@
+id: impracticality-general
+language: en
+word: "impracticality"
+part_of_speech: "noun"
+meaning: "不切实际之处；缺乏可行性。"
+example: "The impracticality of the route became clear."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: impracticality.
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - impractical-general
+tags:
+  - game
+  - zelda-totk
+  - general
+  - planning

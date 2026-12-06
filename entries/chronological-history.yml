@@ -1,0 +1,21 @@
+id: chronological-history
+language: en
+word: "chronological"
+pronunciation: "/ˌkrɑː.nəˈlɑː.dʒɪ.kəl/"
+part_of_speech: "adjective"
+meaning: "按时间顺序排列的。"
+context: "按剧情发生时间理解回忆。"
+example: "The journal lists the events in chronological order."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: chronological.
+
+  --- References ---
+  [1] Cambridge Dictionary — chronological | https://dictionary.cambridge.org/dictionary/english/chronological | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

@@ -1,0 +1,17 @@
+id: deposit-terrain
+language: en
+word: "deposit"
+part_of_speech: "noun"
+meaning: "矿床；自然聚集在地下的矿物。"
+context: "ore deposit 中的名词含义。"
+example: "We discovered a mineral deposit."
+notes: |-
+  Break the ore deposit to collect minerals.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: deposit.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - terrain

@@ -1,0 +1,21 @@
+id: pathway-zelda
+language: en
+word: "pathway"
+pronunciation: "/ˈpæθ.weɪ/"
+part_of_speech: "noun"
+meaning: "路径；通路。"
+context: "Missing Pathways。"
+example: "Find an alternative pathway."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: pathway.
+
+  --- References ---
+  [1] Cambridge Dictionary — pathway | https://dictionary.cambridge.org/dictionary/english/pathway | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

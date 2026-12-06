@@ -1,0 +1,27 @@
+id: rocket-shield-survival
+language: en
+word: "Rocket Shield"
+part_of_speech: "noun"
+meaning: "火箭盾；装上火箭、可将持盾者带向高处的盾。"
+context: "从此前移动工具扩展为神庙核心解谜工具。"
+example: "I used a rocket shield to reach the ledge."
+notes: |-
+  在 Oromuwak Shrine 可以把火箭装到备用盾上。需要升高时举盾，让火箭带动林克上升。
+  玩法来源：[1]
+
+  游戏画面：Rocket Shield [2]。出处：[1]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Rocket Shield.
+
+  --- References ---
+  [1] Rocket Shield — How to Make & Uses（GameWith） | https://gamewith.net/zelda-totk/article/show/39457
+  [2] Rocket Shield · 图片 | https://img.gamewith.jp/img/ffd214e60b12dff05e731fab9fbff935.png
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - rocket-engineering
+  - shield-weapon
+tags:
+  - game
+  - zelda-totk
+  - survival

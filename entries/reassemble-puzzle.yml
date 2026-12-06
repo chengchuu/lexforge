@@ -1,0 +1,23 @@
+id: reassemble-puzzle
+language: en
+word: "reassemble"
+pronunciation: "/ˌriː.əˈsem.bəl/"
+part_of_speech: "verb"
+meaning: "重新组装。"
+context: "调整失败的机械结构。"
+example: "I need to reassemble the device."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: reassemble.
+
+  --- References ---
+  [1] Cambridge Dictionary — reassemble | https://dictionary.cambridge.org/dictionary/english/reassemble | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - assemble-general
+tags:
+  - game
+  - zelda-totk
+  - puzzle

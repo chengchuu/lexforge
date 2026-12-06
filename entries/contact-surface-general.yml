@@ -1,0 +1,15 @@
+id: contact-surface-general
+language: en
+word: "contact surface"
+part_of_speech: "noun"
+meaning: "接触面。"
+example: "Increase friction at the contact surface."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: contact surface.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - physics
+  - engineering

@@ -1,0 +1,21 @@
+id: intended-general
+language: en
+word: "intended"
+part_of_speech: "adjective"
+meaning: "预期的；原本设计的。"
+context: "游戏设计者预设的解谜方式。"
+example: "This may not be the intended solution."
+notes: |-
+  intended solution 指设计时预想的解法。另一种能达到目标的解法也可能有效。
+
+  You don't always have to use the intended solution.
+
+  You don't have to follow the intended solution.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: intended.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

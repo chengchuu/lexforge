@@ -1,0 +1,21 @@
+id: redeem-equipment
+language: en
+word: "redeem"
+pronunciation: "/rɪˈdiːm/"
+part_of_speech: "verb"
+meaning: "兑换；兑现。"
+context: "使用祝福之光获取属性强化。"
+example: "I redeemed my Lights of Blessing for stamina upgrades."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: redeem.
+
+  --- References ---
+  [1] Cambridge Dictionary — redeem | https://dictionary.cambridge.org/dictionary/english/redeem | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment

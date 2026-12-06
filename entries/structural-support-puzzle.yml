@@ -1,0 +1,17 @@
+id: structural-support-puzzle
+language: en
+word: "structural support"
+part_of_speech: "noun"
+meaning: "结构支撑。"
+context: "判断悬挂平台是否需要底部支撑。"
+example: "The rail provides structural support."
+notes: |-
+  悬挂件承托平台的重量，驱动轮负责使平台前进。检查装置时，可分别问“什么托住它”和“什么推动它”。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: structural support.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

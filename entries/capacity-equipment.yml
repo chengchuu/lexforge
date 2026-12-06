@@ -1,0 +1,19 @@
+id: capacity-equipment
+language: en
+word: "capacity"
+part_of_speech: "noun"
+meaning: "容量；能容纳的数量或上限。"
+context: "装备格子和精力容量。"
+example: "My inventory capacity is limited."
+notes: |-
+  The two upgrades increased stamina capacity by 40%.
+
+  Increasing stamina capacity makes exploration easier.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: capacity.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment

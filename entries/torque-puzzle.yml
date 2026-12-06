@@ -1,0 +1,27 @@
+id: torque-puzzle
+language: en
+word: "torque"
+pronunciation: "/tɔːrk/"
+part_of_speech: "noun"
+meaning: "力矩；力使物体绕轴转动的作用。"
+context: "火箭推力使机构旋转。"
+example: "The force generates torque around the axis."
+notes: |-
+  同样大小的力，作用线离转轴越远，对该轴的转动作用越大。作用线穿过转轴时，对该轴的力矩为零。
+
+  The thrust generates torque around the pivot.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: torque.
+
+  --- References ---
+  [1] Cambridge Dictionary — torque | https://dictionary.cambridge.org/dictionary/english/torque | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - rotation-puzzle
+tags:
+  - game
+  - zelda-totk
+  - puzzle

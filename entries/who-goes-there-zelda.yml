@@ -1,0 +1,23 @@
+id: who-goes-there-zelda
+language: en
+word: "Who Goes There?"
+part_of_speech: "proper noun"
+meaning: "寻找声音的主人；《王国之泪》中的任务名称。"
+example: "I accepted Who Goes There? after speaking to Jerrin."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Who Goes There? [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Who Goes There?.
+
+  --- References ---
+  [1] TotKText — Who Goes There? | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_LookingForTheVoiceLord/0000.json | key: Name; version: 1.2.1
+  [2] Who Goes There? · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/c4/TotK_Who_Goes_There%3F.png/320px-TotK_Who_Goes_There%3F.png
+  [3] Who Goes There?（Zelda Wiki） | https://zeldawiki.wiki/wiki/Who_Goes_There%3F
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - quest

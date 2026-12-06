@@ -1,0 +1,21 @@
+id: schematic-exploration
+language: en
+word: "schematic"
+pronunciation: "/skiːˈmæt̬.ɪk/"
+part_of_speech: "noun"
+meaning: "设计图；示意图。"
+context: "Autobuild 相关设计和建造机制。"
+example: "A schematic describes how the device is assembled."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: schematic.
+
+  --- References ---
+  [1] Cambridge Dictionary — schematic | https://dictionary.cambridge.org/dictionary/english/schematic | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

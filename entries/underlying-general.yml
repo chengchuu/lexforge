@@ -1,0 +1,23 @@
+id: underlying-general
+language: en
+word: "underlying"
+pronunciation: "/ˌʌn.dɚˈlaɪ.ɪŋ/"
+part_of_speech: "adjective"
+meaning: "潜在的；根本的。"
+example: "Identify the underlying problem first."
+notes: |-
+  I couldn't find the underlying cause.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: underlying.
+
+  --- References ---
+  [1] Cambridge Dictionary — underlying | https://dictionary.cambridge.org/dictionary/english/underlying | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - problem-solving

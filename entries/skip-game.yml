@@ -1,0 +1,24 @@
+id: skip-game
+language: en
+word: "skip"
+pronunciation: "/skɪp/"
+part_of_speech: "verb"
+meaning: "跳过；略过。"
+context: "不再刻意完成额外宝箱谜题。"
+example: "I'll skip the treasure chest."
+notes: |-
+  I prefer to skip optional rewards.
+
+  I'll skip it for now.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: skip.
+
+  --- References ---
+  [1] Cambridge Dictionary — skip | https://dictionary.cambridge.org/dictionary/english/skip | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk

@@ -1,0 +1,21 @@
+id: archaeology-history
+language: en
+word: "archaeology"
+pronunciation: "/ˌɑːr.kiˈɑː.lə.dʒi/"
+part_of_speech: "noun"
+meaning: "考古学。"
+context: "调查古代遗迹和石碑。"
+example: "The quest involves archaeology."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: archaeology.
+
+  --- References ---
+  [1] Cambridge Dictionary — archaeology | https://dictionary.cambridge.org/dictionary/english/archaeology | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - history

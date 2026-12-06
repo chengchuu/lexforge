@@ -1,0 +1,18 @@
+id: in-parallel-communication
+language: en
+word: "in parallel"
+part_of_speech: "phrase"
+meaning: "并行地；同时进行。"
+example: "These quests can progress in parallel."
+notes: |-
+  工程语境：Run the independent tasks in parallel.
+
+  路过驿站时查线索、途中遇到石碑时拍照，两项长期任务便可与主线并行推进。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: in parallel.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

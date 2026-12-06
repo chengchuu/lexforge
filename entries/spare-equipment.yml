@@ -1,0 +1,23 @@
+id: spare-equipment
+language: en
+word: "spare"
+pronunciation: "/sper/"
+part_of_speech: "adjective"
+meaning: "备用的；多余的。"
+context: "保留盾牌制作火箭盾牌。"
+example: "Keep a spare shield for emergencies."
+notes: |-
+  Keep a spare shield for exploration.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: spare.
+
+  --- References ---
+  [1] Cambridge Dictionary — spare | https://dictionary.cambridge.org/dictionary/english/spare | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment

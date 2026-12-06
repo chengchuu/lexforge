@@ -1,0 +1,17 @@
+id: linear-motion-puzzle
+language: en
+word: "linear motion"
+part_of_speech: "noun"
+meaning: "直线运动。"
+context: "石块沿轨道移动。"
+example: "The rocket produces linear motion."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: linear motion.
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - linear-puzzle
+tags:
+  - game
+  - zelda-totk
+  - puzzle

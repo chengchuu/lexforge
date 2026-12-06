@@ -1,0 +1,23 @@
+id: inscription-history
+language: en
+word: "inscription"
+pronunciation: "/ɪnˈskrɪp.ʃən/"
+part_of_speech: "noun"
+meaning: "铭文；刻文。"
+context: "石碑上的文字。"
+example: "The inscription records an ancient event."
+notes: |-
+  The scholar attempts to decipher the inscription.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: inscription.
+
+  --- References ---
+  [1] Cambridge Dictionary — inscription | https://dictionary.cambridge.org/dictionary/english/inscription | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

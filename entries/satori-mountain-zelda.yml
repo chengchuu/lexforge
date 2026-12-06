@@ -1,0 +1,23 @@
+id: satori-mountain-zelda
+language: en
+word: "Satori Mountain"
+part_of_speech: "proper noun"
+meaning: "萨托利山。"
+example: "Satori Mountain has a useful apple orchard."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Satori Mountain [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Satori Mountain.
+
+  --- References ---
+  [1] TotKText — Satori Mountain | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: PoponMt; version: 1.2.1
+  [2] Satori Mountain · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/75/TotK_Satori_Mountain.png/320px-TotK_Satori_Mountain.png
+  [3] Satori Mountain（Zelda Wiki） | https://zeldawiki.wiki/wiki/Satori_Mountain
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - proper-name

@@ -1,0 +1,30 @@
+id: sonapan-shrine-zelda
+language: en
+word: "Sonapan Shrine"
+part_of_speech: "proper noun"
+meaning: "索纳帕诺神庙；挑战为 Missing Pathways（残缺通道）。"
+example: "I marked Sonapan Shrine as a supply point."
+notes: |-
+  索纳帕诺神庙旁是萨托利山的苹果园。可以把神庙标成采集苹果的补给点。
+  玩法来源：[1]
+
+  Game text reference: [2]
+
+  Game text reference: [3]
+
+  游戏画面：Sonapan Shrine [4]。出处：[5]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Sonapan Shrine — Missing Pathways.
+
+  --- References ---
+  [1] Sonapan Shrine（Gamer Guides） | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/database/shrines/surface-shrines/sonapan-shrine
+  [2] TotKText — Sonapan Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0059; version: 1.2.1
+  [3] TotKText — Missing Pathways | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2059; version: 1.2.1
+  [4] Sonapan Shrine · 图片 | https://img.gamewith.jp/img/fbf2ad48ccb53cf0e4cca6fbd3d81e6e.png
+  [5] Sonapan Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39252
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - shrine

@@ -1,0 +1,27 @@
+id: engrave-history
+language: en
+word: "engrave"
+pronunciation: "/ɪnˈɡreɪv/"
+part_of_speech: "verb"
+meaning: "雕刻；铭刻。"
+context: "描述石碑上的文字。"
+example: "The words are engraved on the stone."
+notes: |-
+  engraved on 后接被刻写的表面；engraved with 后接刻上去的内容。
+
+  The tablet is engraved with ancient text.
+
+  Ancient words are engraved on the tablet.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: engrave.
+
+  --- References ---
+  [1] Cambridge Dictionary — engrave | https://dictionary.cambridge.org/dictionary/english/engrave | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

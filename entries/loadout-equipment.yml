@@ -1,0 +1,15 @@
+id: loadout-equipment
+language: en
+word: "loadout"
+part_of_speech: "noun"
+meaning: "装备配置。"
+context: "战斗盾牌、火箭盾牌和备用盾牌的分配。"
+example: "I adjusted my loadout for exploration."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: loadout.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment

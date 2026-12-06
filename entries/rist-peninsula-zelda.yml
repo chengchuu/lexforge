@@ -1,0 +1,23 @@
+id: rist-peninsula-zelda
+language: en
+word: "Rist Peninsula"
+part_of_speech: "proper noun"
+meaning: "马秋兹半岛。"
+example: "Rist Peninsula is associated with the final tear."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Rist Peninsula [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Rist Peninsula.
+
+  --- References ---
+  [1] TotKText — Rist Peninsula | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: MacusePeninsula; version: 1.2.1
+  [2] Rist Peninsula · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/ef/TotK_Rist_Peninsula.png/320px-TotK_Rist_Peninsula.png
+  [3] Rist Peninsula（Zelda Wiki） | https://zeldawiki.wiki/wiki/Rist_Peninsula
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - proper-name

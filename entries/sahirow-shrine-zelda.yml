@@ -1,0 +1,26 @@
+id: sahirow-shrine-zelda
+language: en
+word: "Sahirow Shrine"
+part_of_speech: "proper noun"
+meaning: "萨喜罗瓦神庙；挑战为 Aid from Above（救赎在天）。"
+example: "I've completed Sahirow Shrine."
+notes: |-
+  Game text reference: [1]
+
+  Game text reference: [2]
+
+  游戏画面：Sahirow Shrine [3]。出处：[4]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Sahirow Shrine — Aid from Above.
+
+  --- References ---
+  [1] TotKText — Sahirow Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0007; version: 1.2.1
+  [2] TotKText — Aid from Above | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2007; version: 1.2.1
+  [3] Sahirow Shrine · 图片 | https://img.gamewith.jp/img/616be76767a22701b35b0cb1547165f8.png
+  [4] Sahirow Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39031
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - shrine

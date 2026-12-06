@@ -1,0 +1,23 @@
+id: feasibility-general
+language: en
+word: "feasibility"
+pronunciation: "/ˌfiː.zəˈbɪl.ə.t̬i/"
+part_of_speech: "noun"
+meaning: "可行性。"
+context: "评估路线、资源和限制。"
+example: "We need to evaluate the feasibility of the plan."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: feasibility.
+
+  --- References ---
+  [1] Cambridge Dictionary — feasibility | https://dictionary.cambridge.org/dictionary/english/feasibility | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - feasible-general
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,23 @@
+id: aerial-navigation
+language: en
+word: "aerial"
+pronunciation: "/ˈer.i.əl/"
+part_of_speech: "adjective"
+meaning: "空中的；航空的。"
+context: "瞭望塔起飞路线。"
+example: "The aerial route requires more stamina."
+notes: |-
+  I decided against the aerial route.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: aerial.
+
+  --- References ---
+  [1] Cambridge Dictionary — aerial | https://dictionary.cambridge.org/dictionary/english/aerial | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation

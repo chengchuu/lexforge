@@ -1,0 +1,15 @@
+id: essence-equipment
+language: en
+word: "essence"
+part_of_speech: "noun"
+meaning: "精华；游戏中指可用来交换心之容器或精力容器的能力精华。"
+context: "雕像相关属性交易的语境。"
+example: "The statue deals with the essence of life and stamina."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: essence.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment

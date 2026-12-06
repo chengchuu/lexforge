@@ -1,0 +1,21 @@
+id: proofread-general
+language: en
+word: "proofread"
+pronunciation: "/ˈpruːf.riːd/"
+part_of_speech: "verb"
+meaning: "校对。"
+example: "Proofread the transcription before saving it."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: proofread.
+
+  --- References ---
+  [1] Cambridge Dictionary — proofread | https://dictionary.cambridge.org/dictionary/english/proofread | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - english-learning
+  - general

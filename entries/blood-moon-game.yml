@@ -1,0 +1,20 @@
+id: blood-moon-game
+language: en
+word: "Blood Moon"
+part_of_speech: "proper noun"
+meaning: "血月。"
+context: "讨论普通怪兽重新出现的机制。"
+example: "Many defeated enemies return after a Blood Moon."
+notes: |-
+  游戏画面：Blood Moon [1]。出处：[2]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Blood Moon.
+
+  --- References ---
+  [1] Blood Moon · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/7b/TotK_Blood_Moon.png/320px-TotK_Blood_Moon.png
+  [2] Blood Moon（Zelda Wiki） | https://zeldawiki.wiki/wiki/Blood_Moon
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk

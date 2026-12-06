@@ -1,0 +1,14 @@
+id: proceed-with-communication
+language: en
+word: "proceed with"
+part_of_speech: "phrase"
+meaning: "继续推进某事。"
+example: "I'll proceed with the main quest."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: proceed with something.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

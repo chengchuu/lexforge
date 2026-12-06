@@ -1,0 +1,26 @@
+id: volcano-terrain
+language: en
+word: "volcano"
+pronunciation: "/vɑːlˈkeɪ.noʊ/"
+part_of_speech: "noun"
+meaning: "火山。"
+context: "volcanic 的基础名词。"
+example: "The volcano dominates the landscape."
+notes: |-
+  Pronunciation source: [1]
+
+  配图：Lorc 的 volcano 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: volcano.
+
+  --- References ---
+  [1] Cambridge Dictionary — volcano | https://dictionary.cambridge.org/dictionary/english/volcano | US; accessed 2026-12-05
+  [2] volcano — Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/volcano.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: volcano-terrain.png
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - terrain

@@ -1,0 +1,21 @@
+id: incomplete-exploration
+language: en
+word: "incomplete"
+pronunciation: "/ˌɪn.kəmˈpliːt/"
+part_of_speech: "adjective"
+meaning: "未完成的；不完整的。"
+context: "The Incomplete Stable。"
+example: "The roof is still incomplete."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: incomplete.
+
+  --- References ---
+  [1] Cambridge Dictionary — incomplete | https://dictionary.cambridge.org/dictionary/english/incomplete | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

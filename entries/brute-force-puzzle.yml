@@ -1,0 +1,23 @@
+id: brute-force-puzzle
+language: en
+word: "brute force"
+pronunciation: "/ˌbruːt ˈfɔːrs/"
+part_of_speech: "noun"
+meaning: "蛮力；暴力求解。"
+context: "对比正确机械原理和随机尝试。"
+example: "Timing is more useful than brute force here."
+notes: |-
+  Don't solve every puzzle by brute force.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: brute force.
+
+  --- References ---
+  [1] Cambridge Dictionary — brute force | https://dictionary.cambridge.org/dictionary/english/brute-force | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

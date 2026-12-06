@@ -1,0 +1,15 @@
+id: interactive-map-navigation
+language: en
+word: "interactive map"
+part_of_speech: "noun"
+meaning: "交互式地图。"
+context: "玩家社区制作的地图工具。"
+example: "I use an interactive map to locate shrines."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: interactive map.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

@@ -1,0 +1,15 @@
+id: traversal-navigation
+language: en
+word: "traversal"
+part_of_speech: "noun"
+meaning: "穿越；移动通过某个区域。"
+context: "神庙和复杂地形的移动方式。"
+example: "The rocket simplifies vertical traversal."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: traversal.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation

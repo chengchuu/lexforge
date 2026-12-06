@@ -1,0 +1,25 @@
+id: barricade-navigation
+language: en
+word: "barricade"
+pronunciation: "/ˈber.əˌkeɪd/"
+part_of_speech: "noun"
+meaning: "路障；障碍物。"
+context: "瞭望塔附近的木制尖刺。"
+example: "The barricades block the entrance."
+notes: |-
+  The tower is surrounded by wooden spikes.
+
+  A rocket shield can help bypass the spiked barricades.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: barricade.
+
+  --- References ---
+  [1] Cambridge Dictionary — barricade | https://dictionary.cambridge.org/dictionary/english/barricade | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

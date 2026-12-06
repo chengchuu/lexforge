@@ -1,0 +1,21 @@
+id: underneath-puzzle
+language: en
+word: "underneath"
+pronunciation: "/ˌʌn.dɚˈniːθ/"
+part_of_speech: "preposition"
+meaning: "在……下方。"
+context: "描述木板的安装位置。"
+example: "There is no support underneath it."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: underneath.
+
+  --- References ---
+  [1] Cambridge Dictionary — underneath | https://dictionary.cambridge.org/dictionary/english/underneath | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

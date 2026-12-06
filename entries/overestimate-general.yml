@@ -1,0 +1,21 @@
+id: overestimate-general
+language: en
+word: "overestimate"
+pronunciation: "/ˌoʊ.vɚˈes.tə.meɪt/"
+part_of_speech: "verb"
+meaning: "高估。"
+context: "高估角色的滑翔距离。"
+example: "I overestimated how far I could glide."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: overestimate.
+
+  --- References ---
+  [1] Cambridge Dictionary — overestimate | https://dictionary.cambridge.org/dictionary/english/overestimate | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

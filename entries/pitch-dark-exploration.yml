@@ -1,0 +1,15 @@
+id: pitch-dark-exploration
+language: en
+word: "pitch-dark"
+part_of_speech: "adjective"
+meaning: "漆黑的。"
+context: "尚未点亮的地下区域。"
+example: "The area is pitch-dark without a light source."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: pitch-dark.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

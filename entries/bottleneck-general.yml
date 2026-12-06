@@ -1,0 +1,25 @@
+id: bottleneck-general
+language: en
+word: "bottleneck"
+pronunciation: "/ˈbɑː.t̬əl.nek/"
+part_of_speech: "noun"
+meaning: "瓶颈；限制整体进展的因素。"
+context: "精力成为探索的主要瓶颈。"
+example: "Stamina is the biggest bottleneck in exploration."
+notes: |-
+  工程语境：Database contention is the main performance bottleneck.
+
+  分配升级资源时，先找出最限制当前目标的因素。例如，滑翔总是半途耗尽精力时，精力就是探索的瓶颈。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: bottleneck.
+
+  --- References ---
+  [1] Cambridge Dictionary — bottleneck | https://dictionary.cambridge.org/dictionary/english/bottleneck | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

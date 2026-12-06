@@ -1,0 +1,23 @@
+id: chronology-history
+language: en
+word: "chronology"
+pronunciation: "/krəˈnɑː.lə.dʒi/"
+part_of_speech: "noun"
+meaning: "年代顺序；事件时间顺序。"
+context: "梳理完整故事发展。"
+example: "The chronology helps explain the storyline."
+notes: |-
+  发现记忆的先后顺序与故事中事件发生的先后顺序可能不同。chronology 指事件本身的时间次序。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: chronology.
+
+  --- References ---
+  [1] Cambridge Dictionary — chronology | https://dictionary.cambridge.org/dictionary/english/chronology | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

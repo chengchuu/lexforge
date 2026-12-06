@@ -1,0 +1,23 @@
+id: uncover-history
+language: en
+word: "uncover"
+pronunciation: "/ʌnˈkʌv.ɚ/"
+part_of_speech: "verb"
+meaning: "揭开；发现。"
+context: "通过探索了解历史真相。"
+example: "I want to uncover the truth."
+notes: |-
+  Collect the memories to uncover the truth.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: uncover.
+
+  --- References ---
+  [1] Cambridge Dictionary — uncover | https://dictionary.cambridge.org/dictionary/english/uncover | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

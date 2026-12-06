@@ -1,0 +1,29 @@
+id: reallocate-general
+language: en
+word: "reallocate"
+pronunciation: "/ˌriːˈæl.ə.keɪt/"
+part_of_speech: "verb"
+meaning: "重新分配。"
+context: "通过雕像重新分配生命值和精力。"
+example: "I may reallocate my attributes later."
+notes: |-
+  工程语境：Reallocate resources to the critical workload.
+
+  allocate 是分配资源；reallocate 是调整已经做出的分配。
+
+  The statue allows me to reallocate attribute points.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: reallocate.
+
+  --- References ---
+  [1] Cambridge Dictionary — reallocate | https://dictionary.cambridge.org/dictionary/english/reallocate | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - allocate-general
+tags:
+  - game
+  - zelda-totk
+  - general

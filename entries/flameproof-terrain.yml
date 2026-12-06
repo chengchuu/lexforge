@@ -1,0 +1,21 @@
+id: flameproof-terrain
+language: en
+word: "flameproof"
+pronunciation: "/ˈfleɪm.pruːf/"
+part_of_speech: "adjective"
+meaning: "耐火的；防火的。"
+context: "防止角色受到高温引燃影响。"
+example: "Flameproof equipment is useful in dangerous environments."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: flameproof.
+
+  --- References ---
+  [1] Cambridge Dictionary — flameproof | https://dictionary.cambridge.org/dictionary/english/flameproof | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - terrain

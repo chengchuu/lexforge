@@ -1,0 +1,15 @@
+id: assembly-puzzle
+language: en
+word: "assembly"
+part_of_speech: "noun"
+meaning: "组装；装配体。"
+context: "多部件构成的机械装置。"
+example: "Check the assembly before testing it."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: assembly.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

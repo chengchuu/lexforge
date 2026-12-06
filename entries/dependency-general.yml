@@ -1,0 +1,15 @@
+id: dependency-general
+language: en
+word: "dependency"
+part_of_speech: "noun"
+meaning: "依赖关系；某件事需要另一项条件或工作才能进行。"
+example: "Access to the next stage depends on resolving this dependency."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: dependency.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - tech

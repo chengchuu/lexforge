@@ -1,0 +1,23 @@
+id: priority-general
+language: en
+word: "priority"
+pronunciation: "/praɪˈɔːr.ə.t̬i/"
+part_of_speech: "noun"
+meaning: "优先事项；优先级。"
+context: "调整不同任务的顺序。"
+example: "Exploration is not my highest priority right now."
+notes: |-
+  I changed the order of priorities.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: priority.
+
+  --- References ---
+  [1] Cambridge Dictionary — priority | https://dictionary.cambridge.org/dictionary/english/priority | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

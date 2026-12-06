@@ -1,0 +1,21 @@
+id: stealth-navigation
+language: en
+word: "stealth"
+pronunciation: "/stelθ/"
+part_of_speech: "noun"
+meaning: "潜行；隐蔽行动。"
+context: "避免触发战斗。"
+example: "Stealth helps conserve combat resources."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: stealth.
+
+  --- References ---
+  [1] Cambridge Dictionary — stealth | https://dictionary.cambridge.org/dictionary/english/stealth | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

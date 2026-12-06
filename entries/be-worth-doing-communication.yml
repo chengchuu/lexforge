@@ -1,0 +1,18 @@
+id: be-worth-doing-communication
+language: en
+word: "be worth doing"
+part_of_speech: "phrase"
+meaning: "值得做。"
+example: "Is this quest worth doing?"
+notes: |-
+  The chest isn't worth the effort.
+
+  Is the monster worth defeating?
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: be worth doing.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

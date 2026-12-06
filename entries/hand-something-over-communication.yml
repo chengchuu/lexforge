@@ -1,0 +1,14 @@
+id: hand-something-over-communication
+language: en
+word: "hand something over"
+part_of_speech: "phrase"
+meaning: "将某物交给他人。"
+example: "Hand the fish over to Genli."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: hand something over.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

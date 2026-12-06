@@ -1,0 +1,17 @@
+id: force-transmission-general
+language: en
+word: "force transmission"
+part_of_speech: "noun"
+meaning: "力的传递。"
+example: "Friction enables force transmission."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: force transmission.
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - friction-puzzle
+tags:
+  - game
+  - zelda-totk
+  - physics
+  - engineering

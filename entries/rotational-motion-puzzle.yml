@@ -1,0 +1,19 @@
+id: rotational-motion-puzzle
+language: en
+word: "rotational motion"
+part_of_speech: "noun"
+meaning: "旋转运动。"
+context: "利用火箭带动齿轮转动。"
+example: "The thrust produces rotational motion."
+notes: |-
+  石块沿直轨前移是直线运动；杆绕固定支点转动是转动。观察同一个部件相对轨道或转轴的运动。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: rotational motion.
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - rotation-puzzle
+tags:
+  - game
+  - zelda-totk
+  - puzzle

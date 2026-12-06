@@ -1,0 +1,23 @@
+id: silhouette-puzzle
+language: en
+word: "silhouette"
+pronunciation: "/ˌsɪl.əˈwet/"
+part_of_speech: "noun"
+meaning: "轮廓；剪影。"
+context: "判断物体是否能通过墙面缺口。"
+example: "Match the object's silhouette to the opening."
+notes: |-
+  Match the silhouette to the opening.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: silhouette.
+
+  --- References ---
+  [1] Cambridge Dictionary — silhouette | https://dictionary.cambridge.org/dictionary/english/silhouette | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

@@ -1,0 +1,25 @@
+id: replicate-puzzle
+language: en
+word: "replicate"
+pronunciation: "/ˈrep.lɪ.keɪt/"
+part_of_speech: "verb"
+meaning: "复制；复现。"
+context: "根据参考结构构建相同形状。"
+example: "Replicate the reference structure."
+notes: |-
+  工程语境：Replicate the production configuration in staging.
+
+  Observe the reference structure first.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: replicate.
+
+  --- References ---
+  [1] Cambridge Dictionary — replicate | https://dictionary.cambridge.org/dictionary/english/replicate | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

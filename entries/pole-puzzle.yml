@@ -1,0 +1,21 @@
+id: pole-puzzle
+language: en
+word: "pole"
+pronunciation: "/poʊl/"
+part_of_speech: "noun"
+meaning: "长杆；柱子。"
+context: "球棒组装所需的材料。"
+example: "Connect the two poles together."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: pole.
+
+  --- References ---
+  [1] Cambridge Dictionary — pole | https://dictionary.cambridge.org/dictionary/english/pole | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

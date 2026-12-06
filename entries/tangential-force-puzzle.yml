@@ -1,0 +1,19 @@
+id: tangential-force-puzzle
+language: en
+word: "tangential force"
+part_of_speech: "noun"
+meaning: "切向力。"
+context: "火箭带动齿轮旋转。"
+example: "A tangential force can generate torque."
+notes: |-
+  Apply a force in the correct direction.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: tangential force.
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - tangential-puzzle
+tags:
+  - game
+  - zelda-totk
+  - puzzle

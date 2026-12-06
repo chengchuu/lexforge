@@ -1,0 +1,23 @@
+id: practical-general
+language: en
+word: "practical"
+pronunciation: "/ˈpræk.tɪ.kəl/"
+part_of_speech: "adjective"
+meaning: "实际可行的；实用的。"
+context: "玩家认为长距离滑翔路线不切实际。"
+example: "That route isn't very practical."
+notes: |-
+  I don't think that's a very practical route.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: practical.
+
+  --- References ---
+  [1] Cambridge Dictionary — practical | https://dictionary.cambridge.org/dictionary/english/practical | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

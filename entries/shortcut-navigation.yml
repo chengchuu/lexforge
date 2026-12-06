@@ -1,0 +1,23 @@
+id: shortcut-navigation
+language: en
+word: "shortcut"
+pronunciation: "/ˈʃɔrtˌkʌt/"
+part_of_speech: "noun"
+meaning: "捷径。"
+context: "利用火箭减少绕路或解谜。"
+example: "I found a shortcut to the upper platform."
+notes: |-
+  I took a shortcut through the shrine.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: shortcut.
+
+  --- References ---
+  [1] Cambridge Dictionary — shortcut | https://dictionary.cambridge.org/dictionary/english/shortcut | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

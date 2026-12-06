@@ -1,0 +1,21 @@
+id: renewable-survival
+language: en
+word: "renewable"
+pronunciation: "/rɪˈnuː.ə.bəl/"
+part_of_speech: "adjective"
+meaning: "可再生的；可更新的。"
+context: "能够反复获取的资源。"
+example: "Apples are a renewable resource in the game."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: renewable.
+
+  --- References ---
+  [1] Cambridge Dictionary — renewable | https://dictionary.cambridge.org/dictionary/english/renewable | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

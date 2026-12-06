@@ -1,0 +1,17 @@
+id: resource-efficiency-survival
+language: en
+word: "resource efficiency"
+part_of_speech: "noun"
+meaning: "资源利用效率。"
+context: "减少无意义的消耗和绕路。"
+example: "The shortcut improves resource efficiency."
+notes: |-
+  Avoiding unnecessary combat helps conserve resources.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: resource efficiency.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

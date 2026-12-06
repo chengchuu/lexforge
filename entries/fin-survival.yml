@@ -1,0 +1,26 @@
+id: fin-survival
+language: en
+word: "fin"
+pronunciation: "/fɪn/"
+part_of_speech: "noun"
+meaning: "鱼鳍。"
+context: "识别 Staminoka Bass 的外观。"
+example: "The fish has distinctive fins."
+notes: |-
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 shark fin 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: fin.
+
+  --- References ---
+  [1] Cambridge Dictionary — fin | https://dictionary.cambridge.org/dictionary/english/fin | US; accessed 2026-12-05
+  [2] shark fin — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/shark-fin.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: fin-survival.png
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival

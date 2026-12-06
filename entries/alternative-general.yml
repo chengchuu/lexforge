@@ -1,0 +1,27 @@
+id: alternative-general
+language: en
+word: "alternative"
+pronunciation: "/ɑːlˈtɝː.nə.t̬ɪv/"
+part_of_speech: "noun"
+meaning: "可供选择的另一种方案。"
+context: "使用火箭替代传统解谜方法。"
+example: "Is there an alternative to taking the aerial route?"
+notes: |-
+  工程语境：An alternative solution would avoid the extra dependency.
+
+  I used an alternative solution.
+
+  I found an alternative solution to the puzzle.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: alternative.
+
+  --- References ---
+  [1] Cambridge Dictionary — alternative | https://dictionary.cambridge.org/dictionary/english/alternative | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

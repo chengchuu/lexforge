@@ -1,0 +1,23 @@
+id: battle-talus-game
+language: en
+word: "Battle Talus"
+part_of_speech: "proper noun"
+meaning: "岩家巨人；背上建有怪物据点的岩石巨人。"
+context: "被讨论但未确认为实际遭遇。"
+example: "A Battle Talus carries a platform on its back."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Battle Talus [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Battle Talus.
+
+  --- References ---
+  [1] TotKText — Battle Talus | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Boss/0000.json | key: Enemy_Golem_Fort_A_Name; version: 1.2.1
+  [2] Battle Talus · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/f/ff/TotK_Battle_Talus_Model.png/320px-TotK_Battle_Talus_Model.png
+  [3] Battle Talus（Zelda Wiki） | https://zeldawiki.wiki/wiki/Battle_Talus
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk

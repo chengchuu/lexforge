@@ -1,0 +1,18 @@
+id: put-something-on-hold-communication
+language: en
+word: "put something on hold"
+part_of_speech: "phrase"
+meaning: "暂时搁置某事。"
+example: "I've put the quest on hold."
+notes: |-
+  工程语境：We've put the feature on hold until the requirements are clearer.
+
+  暂缓一个任务时，其他没有依赖它的目标仍可继续。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: put something on hold.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

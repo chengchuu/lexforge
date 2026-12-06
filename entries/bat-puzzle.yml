@@ -1,0 +1,28 @@
+id: bat-puzzle
+language: en
+word: "bat"
+pronunciation: "/bæt/"
+part_of_speech: "noun"
+meaning: "球棒。"
+context: "使用组装机构击打石球。"
+example: "The bat strikes the rolling ball."
+notes: |-
+  Activate the switch to swing the bat.
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 baseball bat 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: bat.
+
+  --- References ---
+  [1] Cambridge Dictionary — bat | https://dictionary.cambridge.org/dictionary/english/bat | US; accessed 2026-12-05
+  [2] baseball bat — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/baseball-bat.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: bat-puzzle.png
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

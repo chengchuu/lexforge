@@ -1,0 +1,14 @@
+id: replenishable-general
+language: en
+word: "replenishable"
+part_of_speech: "adjective"
+meaning: "可补充的。"
+example: "The resource is replenishable."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: replenishable.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - resource-management

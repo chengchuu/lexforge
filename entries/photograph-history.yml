@@ -1,0 +1,23 @@
+id: photograph-history
+language: en
+word: "photograph"
+pronunciation: "/ˈfoʊ.t̬oʊ.ɡræf/"
+part_of_speech: "verb"
+meaning: "拍摄；给……照相。"
+context: "Camera Work in the Depths。"
+example: "I photographed the mysterious statue."
+notes: |-
+  Photograph the tablet before leaving.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: photograph.
+
+  --- References ---
+  [1] Cambridge Dictionary — photograph | https://dictionary.cambridge.org/dictionary/english/photograph | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

@@ -1,0 +1,25 @@
+id: opportunity-cost-general
+language: en
+word: "opportunity cost"
+pronunciation: "/ˌɑː.pɚˈtuː.nə.t̬i ˌkɑːst/"
+part_of_speech: "noun"
+meaning: "机会成本；选择某个方案时放弃的最佳替代方案的价值。"
+context: "比较宝箱奖励与时间和资源消耗。"
+example: "Consider the opportunity cost of collecting every chest."
+notes: |-
+  绕路开宝箱会占用本可用于推进主线的时间。放弃的最佳替代用途就是机会成本。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: opportunity cost.
+
+  --- References ---
+  [1] Cambridge Dictionary — opportunity cost | https://dictionary.cambridge.org/dictionary/english/opportunity-cost | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - trade-off-general
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,23 @@
+id: hyrule-field-skyview-tower-zelda
+language: en
+word: "Hyrule Field Skyview Tower"
+part_of_speech: "proper noun"
+meaning: "海拉鲁平原 鸟望台。"
+example: "I bypassed the barricades near Hyrule Field Skyview Tower."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Hyrule Field Skyview Tower [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Hyrule Field Skyview Tower.
+
+  --- References ---
+  [1] TotKText — Hyrule Field Skyview Tower | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Tower08; version: 1.2.1
+  [2] Hyrule Field Skyview Tower · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/2/2f/TotK_Hyrule_Field_Skyview_Tower.png/320px-TotK_Hyrule_Field_Skyview_Tower.png
+  [3] Hyrule Field Skyview Tower（Zelda Wiki） | https://zeldawiki.wiki/wiki/Hyrule_Field_Skyview_Tower
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - proper-name

@@ -1,0 +1,17 @@
+id: state-transition-exploration
+language: en
+word: "state transition"
+part_of_speech: "noun"
+meaning: "状态转换。"
+context: "地图标记和任务状态发生变化。"
+example: "Completing an objective can cause a state transition."
+notes: |-
+  工程语境：Every state transition should be deterministic.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: state transition.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

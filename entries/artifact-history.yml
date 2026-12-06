@@ -1,0 +1,15 @@
+id: artifact-history
+language: en
+word: "artifact"
+part_of_speech: "noun"
+meaning: "文物；具有历史或文化意义的人工制品。"
+context: "古代石碑及遗留物件。"
+example: "The tablet is an ancient artifact."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: artifact.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

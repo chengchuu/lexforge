@@ -6,6 +6,8 @@ meaning: "庚珂亲手做的料理；利特村的支线任务"
 context: "玩家打算回利特村时顺路完成。"
 example: "I'll complete Genli's Home Cooking later."
 notes: |-
+  对话进度例句：I caught a Staminoka Bass and completed Genli’s Home Cooking.
+
   Genli 是角色名，quest 指任务。对话中玩家计划返回利特村时再交鱼。
 
   Game text reference: [1]
@@ -13,6 +15,7 @@ notes: |-
   游戏画面：Genli's Home Cooking [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Genli's Home Cooking.
+  Source: Prompt/20261205-lexforge-collect.md.
 
   --- References ---
   [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Genkos_Kitchen/0000.json | key: Name; version: 1.2.1.

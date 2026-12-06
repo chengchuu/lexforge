@@ -1,0 +1,21 @@
+id: quest-state-exploration
+language: en
+word: "quest state"
+part_of_speech: "noun"
+meaning: "任务状态。"
+context: "区分已领取、进行中、未解锁和完成。"
+example: "The quest state hasn't changed."
+notes: |-
+  任务是否已接取与地图上是否已有传送点是两种状态。检查冒险日志可以确认任务进度。
+
+  The map marker hasn't turned blue.
+
+  The quest has been updated.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: quest state.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - exploration

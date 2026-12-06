@@ -1,0 +1,14 @@
+id: end-to-end-communication
+language: en
+word: "end to end"
+part_of_speech: "phrase"
+meaning: "首尾连接。"
+example: "Connect the poles end to end."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: connect end to end.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

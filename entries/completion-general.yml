@@ -1,0 +1,23 @@
+id: completion-general
+language: en
+word: "completion"
+pronunciation: "/kəmˈpliː.ʃən/"
+part_of_speech: "noun"
+meaning: "完成；完成状态。"
+context: "区分神庙通关和完整收集。"
+example: "Chest collection is not required for shrine completion."
+notes: |-
+  I don't aim for full completion.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: completion.
+
+  --- References ---
+  [1] Cambridge Dictionary — completion | https://dictionary.cambridge.org/dictionary/english/completion | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

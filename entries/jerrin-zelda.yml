@@ -1,0 +1,23 @@
+id: jerrin-zelda
+language: en
+word: "Jerrin"
+part_of_speech: "proper noun"
+meaning: "洁琳；避难所相关 NPC。"
+example: "Look for Jerrin before you continue."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Jerrin [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Jerrin.
+
+  --- References ---
+  [1] TotKText — Jerrin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0000.json | key: Npc_AncientAssistant004_Name; version: 1.2.1
+  [2] Jerrin · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d0/TotK_Jerrin_Model.png/164px-TotK_Jerrin_Model.png
+  [3] Jerrin（Zelda Wiki） | https://zeldawiki.wiki/wiki/Jerrin
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - proper-name

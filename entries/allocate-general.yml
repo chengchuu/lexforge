@@ -1,0 +1,25 @@
+id: allocate-general
+language: en
+word: "allocate"
+pronunciation: "/ˈæl.ə.keɪt/"
+part_of_speech: "verb"
+meaning: "分配；划拨。"
+context: "将祝福之光分配给不同属性。"
+example: "I allocated both upgrades to stamina."
+notes: |-
+  工程语境：Allocate memory only when necessary.
+
+  I allocated my resources to stamina upgrades.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: allocate.
+
+  --- References ---
+  [1] Cambridge Dictionary — allocate | https://dictionary.cambridge.org/dictionary/english/allocate | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

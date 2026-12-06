@@ -1,0 +1,21 @@
+id: scholar-history
+language: en
+word: "scholar"
+pronunciation: "/ˈskɑː.lɚ/"
+part_of_speech: "noun"
+meaning: "学者。"
+context: "研究古代石碑的 NPC。"
+example: "The scholar examines the photographs."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: scholar.
+
+  --- References ---
+  [1] Cambridge Dictionary — scholar | https://dictionary.cambridge.org/dictionary/english/scholar | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

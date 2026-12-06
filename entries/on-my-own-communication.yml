@@ -1,0 +1,14 @@
+id: on-my-own-communication
+language: en
+word: "on my own"
+part_of_speech: "phrase"
+meaning: "独自；靠我自己。"
+example: "I figured out the puzzle on my own."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: figure it out on my own.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

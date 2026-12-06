@@ -1,0 +1,26 @@
+id: encampment-navigation
+language: en
+word: "encampment"
+pronunciation: "/ɪnˈkæmp.mənt/"
+part_of_speech: "noun"
+meaning: "营地；扎营地。"
+context: "Hyrule Field Skyview Tower 附近怪兽营地。"
+example: "The tower is surrounded by an enemy encampment."
+notes: |-
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 forest camp 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: encampment.
+
+  --- References ---
+  [1] Cambridge Dictionary — encampment | https://dictionary.cambridge.org/dictionary/english/encampment | US; accessed 2026-12-05
+  [2] forest camp — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/forest-camp.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: encampment-navigation.png
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation

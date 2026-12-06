@@ -1,0 +1,23 @@
+id: the-incomplete-stable-zelda
+language: en
+word: "The Incomplete Stable"
+part_of_speech: "proper noun"
+meaning: "未建成的马厩；《王国之泪》中的任务名称。"
+example: "The Incomplete Stable is still in my Adventure Log."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：The Incomplete Stable [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: The Incomplete Stable.
+
+  --- References ---
+  [1] TotKText — The Incomplete Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_BuildingMaterialsTutorial/0000.json | key: Name; version: 1.2.1
+  [2] The Incomplete Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/ce/TotK_The_Incomplete_Stable.png/320px-TotK_The_Incomplete_Stable.png
+  [3] The Incomplete Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/The_Incomplete_Stable
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - quest

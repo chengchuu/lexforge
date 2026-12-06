@@ -1,0 +1,21 @@
+id: blueprint-exploration
+language: en
+word: "blueprint"
+pronunciation: "/ˈbluː.prɪnt/"
+part_of_speech: "noun"
+meaning: "蓝图；设计方案。"
+context: "用于自动重建设备的概念。"
+example: "The blueprint describes the vehicle's structure."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: blueprint.
+
+  --- References ---
+  [1] Cambridge Dictionary — blueprint | https://dictionary.cambridge.org/dictionary/english/blueprint | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

@@ -1,0 +1,14 @@
+id: great-fairy-zelda
+language: en
+word: "Great Fairy"
+part_of_speech: "proper noun"
+meaning: "大妖精；能帮助林克强化防具的角色。"
+example: "A Great Fairy can enhance armor."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Great Fairy.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - proper-name

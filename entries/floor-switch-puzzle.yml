@@ -1,0 +1,15 @@
+id: floor-switch-puzzle
+language: en
+word: "floor switch"
+part_of_speech: "noun"
+meaning: "地面开关。"
+context: "踩踏后露出靶盘。"
+example: "Step on the floor switch first."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: floor switch.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

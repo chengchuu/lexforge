@@ -1,0 +1,23 @@
+id: allocation-general
+language: en
+word: "allocation"
+pronunciation: "/ˌæl.əˈkeɪ.ʃən/"
+part_of_speech: "noun"
+meaning: "分配。"
+context: "分配有限的祝福之光。"
+example: "Resource allocation affects character progression."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: allocation.
+
+  --- References ---
+  [1] Cambridge Dictionary — allocation | https://dictionary.cambridge.org/dictionary/english/allocation | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - allocate-general
+tags:
+  - game
+  - zelda-totk
+  - general

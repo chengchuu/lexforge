@@ -1,0 +1,17 @@
+id: vertical-mobility-navigation
+language: en
+word: "vertical mobility"
+part_of_speech: "noun"
+meaning: "垂直移动能力。"
+context: "使用火箭快速升高。"
+example: "Rocket shields improve vertical mobility."
+notes: |-
+  Use a rocket shield to reach the elevated platform.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: vertical mobility.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - navigation

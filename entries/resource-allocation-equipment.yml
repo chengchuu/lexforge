@@ -1,0 +1,17 @@
+id: resource-allocation-equipment
+language: en
+word: "resource allocation"
+part_of_speech: "noun"
+meaning: "资源分配。"
+context: "选择生命值或精力升级。"
+example: "Good resource allocation improves exploration efficiency."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: resource allocation.
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - allocate-general
+tags:
+  - game
+  - zelda-totk
+  - equipment

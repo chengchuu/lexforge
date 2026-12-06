@@ -1,0 +1,17 @@
+id: supply-point-survival
+language: en
+word: "supply point"
+part_of_speech: "noun"
+meaning: "补给点。"
+context: "长期保留的重要资源位置。"
+example: "Mark the shrine as a supply point."
+notes: |-
+  Mark this shrine as a supply point.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: supply point.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

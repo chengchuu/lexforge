@@ -1,0 +1,15 @@
+id: conveyor-puzzle
+language: en
+word: "conveyor"
+part_of_speech: "noun"
+meaning: "输送装置；传送装置。"
+context: "Susuyai Shrine 的移动地面。"
+example: "The conveyor moves in the opposite direction."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: conveyor.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

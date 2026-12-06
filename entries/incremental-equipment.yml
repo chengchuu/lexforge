@@ -1,0 +1,21 @@
+id: incremental-equipment
+language: en
+word: "incremental"
+pronunciation: "/ˌɪŋ.krəˈmen.t̬əl/"
+part_of_speech: "adjective"
+meaning: "逐步增加的；增量的。"
+context: "装备栏升级成本逐次提高。"
+example: "Inventory upgrades have incremental costs."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: incremental.
+
+  --- References ---
+  [1] Cambridge Dictionary — incremental | https://dictionary.cambridge.org/dictionary/english/incremental | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment

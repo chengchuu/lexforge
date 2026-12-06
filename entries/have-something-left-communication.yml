@@ -1,0 +1,16 @@
+id: have-something-left-communication
+language: en
+word: "have something left"
+part_of_speech: "phrase"
+meaning: "还有……剩下；还剩某物。"
+example: "I only have one Korok Seed left."
+notes: |-
+  I still have some time left.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: have one left.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

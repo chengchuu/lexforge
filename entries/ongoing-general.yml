@@ -1,0 +1,21 @@
+id: ongoing-general
+language: en
+word: "ongoing"
+pronunciation: "/ˈɑːnˌɡoʊ.ɪŋ/"
+part_of_speech: "adjective"
+meaning: "持续进行中的。"
+context: "长期支线任务的状态。"
+example: "This is an ongoing investigation."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: ongoing.
+
+  --- References ---
+  [1] Cambridge Dictionary — ongoing | https://dictionary.cambridge.org/dictionary/english/ongoing | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

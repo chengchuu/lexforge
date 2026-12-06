@@ -1,0 +1,28 @@
+id: catch-survival
+language: en
+word: "catch"
+pronunciation: "/kætʃ/"
+part_of_speech: "verb"
+meaning: "捕捉；捕获。"
+context: "捕捉支线所需的鱼。"
+example: "I caught a Staminoka Bass."
+notes: |-
+  I caught a fish for the side quest.
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 fishing 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: catch.
+
+  --- References ---
+  [1] Cambridge Dictionary — catch | https://dictionary.cambridge.org/dictionary/english/catch | US; accessed 2026-12-05
+  [2] fishing — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/fishing.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: catch-survival.png
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

@@ -1,0 +1,15 @@
+id: resource-farming-survival
+language: en
+word: "resource farming"
+part_of_speech: "noun"
+meaning: "反复获取或刷取资源。"
+context: "利用可重复访问的资源地点。"
+example: "This shrine is convenient for resource farming."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: resource farming.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - survival

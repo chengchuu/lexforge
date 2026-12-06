@@ -1,0 +1,23 @@
+id: pivot-puzzle
+language: en
+word: "pivot"
+pronunciation: "/ˈpɪv.ət/"
+part_of_speech: "noun"
+meaning: "枢轴；支点。"
+context: "球棒和旋转机构的连接位置。"
+example: "The bat rotates around a fixed pivot."
+notes: |-
+  The force acts away from the pivot point.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: pivot.
+
+  --- References ---
+  [1] Cambridge Dictionary — pivot | https://dictionary.cambridge.org/dictionary/english/pivot | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

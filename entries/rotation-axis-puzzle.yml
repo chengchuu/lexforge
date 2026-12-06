@@ -1,0 +1,17 @@
+id: rotation-axis-puzzle
+language: en
+word: "rotation axis"
+part_of_speech: "noun"
+meaning: "旋转轴；物体转动所围绕的直线。"
+context: "Jiosin Shrine 的三维物体旋转。"
+example: "Adjust one rotation axis at a time."
+notes: |-
+  The object rotates around a fixed axis.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: rotation axis.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

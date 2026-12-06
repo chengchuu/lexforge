@@ -1,0 +1,25 @@
+id: disambiguate-general
+language: en
+word: "disambiguate"
+pronunciation: "/ˌdɪs.æmˈbɪɡ.ju.eɪt/"
+part_of_speech: "verb"
+meaning: "消除歧义。"
+example: "The puzzle description helps disambiguate the names."
+notes: |-
+  工程语境：Use explicit types to disambiguate the overloads.
+
+  核对语音转写中的神庙名时，可用挑战内容消除歧义：Mayachin 对应击球机关，Mayausiy 对应拼接方块。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: disambiguate.
+
+  --- References ---
+  [1] Cambridge Dictionary — disambiguate | https://dictionary.cambridge.org/dictionary/english/disambiguate | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - tech

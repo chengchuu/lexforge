@@ -1,0 +1,21 @@
+id: recurring-general
+language: en
+word: "recurring"
+pronunciation: "/rɪˈkɝː.ɪŋ/"
+part_of_speech: "adjective"
+meaning: "反复出现的；周期性的。"
+example: "This is a recurring resource requirement."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: recurring.
+
+  --- References ---
+  [1] Cambridge Dictionary — recurring | https://dictionary.cambridge.org/dictionary/english/recurring | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - resource-management

@@ -1,0 +1,31 @@
+id: present-perfect-communication
+language: en
+word: "present perfect"
+part_of_speech: "noun"
+meaning: "现在完成时；用于表达过去发生且与现在有关的动作或经历。"
+example: "I’ve reached the shrine, but I haven’t solved the puzzle yet."
+notes: |-
+  汇报进度可以说 I’ve reached Sonapan Shrine. 只表明抵达；I’ve completed the shrine. 才表明完成。
+
+  用 have 或 has 加过去分词汇报与现在有关的进度。并列两个已完成动作时可共用助动词：I’ve returned to the stable and spoken to the reporter.
+
+  The expected event still hasn't happened.
+
+  I've decided to complete The Dragon's Tears first.
+
+  I've returned to Lookout Landing and completed the quest.
+
+  I've received a quest called The Incomplete Stable.
+
+  I've received a new Side Adventure.
+
+  I've returned to Lookout Landing.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Present Perfect for Gameplay Progress.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - grammar

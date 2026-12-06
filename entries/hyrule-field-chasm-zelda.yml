@@ -1,0 +1,23 @@
+id: hyrule-field-chasm-zelda
+language: en
+word: "Hyrule Field Chasm"
+part_of_speech: "proper noun"
+meaning: "海拉鲁平原的深穴。"
+example: "Look for Hyrule Field Chasm on the map."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Hyrule Field Chasm [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Hyrule Field Chasm.
+
+  --- References ---
+  [1] TotKText — Hyrule Field Chasm | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0003.json | key: DeepHole_HyrulePlains; version: 1.2.1
+  [2] Hyrule Field Chasm · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/39/TotK_Hyrule_Field_Chasm.png/320px-TotK_Hyrule_Field_Chasm.png
+  [3] Hyrule Field Chasm（Zelda Wiki） | https://zeldawiki.wiki/wiki/Hyrule_Field_Chasm
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - proper-name

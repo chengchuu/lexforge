@@ -1,0 +1,24 @@
+id: on-foot-navigation
+language: en
+word: "on foot"
+part_of_speech: "phrase"
+meaning: "徒步；步行。"
+context: "不依赖长距离滑翔。"
+example: "I'll travel to the shrine on foot."
+notes: |-
+  The ground route is more practical.
+
+  配图：Skoll 的 footsteps 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: on foot.
+
+  --- References ---
+  [1] footsteps — Skoll（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/skoll/footsteps.svg
+  [2] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: on-foot-navigation.png
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

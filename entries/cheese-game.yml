@@ -1,0 +1,16 @@
+id: cheese-game
+language: en
+word: "cheese"
+part_of_speech: "verb"
+meaning: "（游戏口语）用取巧的办法轻松通过挑战。"
+context: "使用火箭盾牌跳过繁琐神庙机关。"
+example: "You can cheese some shrine puzzles with a rocket shield."
+notes: |-
+  Shrine cheese can save time and resources.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: cheese.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk

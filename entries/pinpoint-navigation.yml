@@ -1,0 +1,21 @@
+id: pinpoint-navigation
+language: en
+word: "pinpoint"
+pronunciation: "/ˈpɪn.pɔɪnt/"
+part_of_speech: "verb"
+meaning: "精确定位。"
+context: "利用玩家地图寻找神庙。"
+example: "Can you pinpoint the shrine on the map?"
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: pinpoint.
+
+  --- References ---
+  [1] Cambridge Dictionary — pinpoint | https://dictionary.cambridge.org/dictionary/english/pinpoint | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

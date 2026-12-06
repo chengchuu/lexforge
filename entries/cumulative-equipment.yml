@@ -1,0 +1,21 @@
+id: cumulative-equipment
+language: en
+word: "cumulative"
+pronunciation: "/ˈkjuː.mjə.lə.t̬ɪv/"
+part_of_speech: "adjective"
+meaning: "累积的。"
+context: "多次升级的总成本。"
+example: "The cumulative cost increases with repeated upgrades."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: cumulative.
+
+  --- References ---
+  [1] Cambridge Dictionary — cumulative | https://dictionary.cambridge.org/dictionary/english/cumulative | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - equipment

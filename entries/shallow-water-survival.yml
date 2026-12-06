@@ -1,0 +1,15 @@
+id: shallow-water-survival
+language: en
+word: "shallow water"
+part_of_speech: "noun"
+meaning: "浅水区。"
+context: "寻找池塘中的鱼。"
+example: "Look for fish in shallow water."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: shallow water.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

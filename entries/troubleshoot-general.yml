@@ -1,0 +1,25 @@
+id: troubleshoot-general
+language: en
+word: "troubleshoot"
+pronunciation: "/ˈtrʌb.əl.ʃuːt/"
+part_of_speech: "verb"
+meaning: "排查并解决问题。"
+context: "排查任务无法触发的问题。"
+example: "I tried to troubleshoot the quest progression issue."
+notes: |-
+  工程语境：We need to troubleshoot the deployment failure.
+
+  I've tried all of that, but it still doesn't work.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: troubleshoot.
+
+  --- References ---
+  [1] Cambridge Dictionary — troubleshoot | https://dictionary.cambridge.org/dictionary/english/troubleshoot | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

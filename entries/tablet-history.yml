@@ -1,0 +1,23 @@
+id: tablet-history
+language: en
+word: "tablet"
+pronunciation: "/ˈtæb.lət/"
+part_of_speech: "noun"
+meaning: "石板；碑板。"
+context: "刻有古代文字的任务对象。"
+example: "I found a tablet on a sky island."
+notes: |-
+  Photograph the ancient stone tablet.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: tablet.
+
+  --- References ---
+  [1] Cambridge Dictionary — tablet | https://dictionary.cambridge.org/dictionary/english/tablet | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

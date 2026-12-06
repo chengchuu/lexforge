@@ -1,0 +1,14 @@
+id: take-a-picture-of-communication
+language: en
+word: "take a picture of"
+part_of_speech: "phrase"
+meaning: "拍摄某物的照片。"
+example: "I've taken a picture of the statue."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: take a picture of something.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

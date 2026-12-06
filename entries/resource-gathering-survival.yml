@@ -1,0 +1,17 @@
+id: resource-gathering-survival
+language: en
+word: "resource gathering"
+part_of_speech: "noun"
+meaning: "资源采集。"
+context: "资源点规划。"
+example: "Mark this location for resource gathering."
+notes: |-
+  Use the shrine to gather resources.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: resource gathering.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

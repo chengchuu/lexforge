@@ -1,0 +1,15 @@
+id: forgotten-history
+language: en
+word: "forgotten"
+part_of_speech: "adjective"
+meaning: "被遗忘的。"
+context: "Forgotten Temple 名称。"
+example: "The ruins belong to a forgotten era."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: forgotten.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - history

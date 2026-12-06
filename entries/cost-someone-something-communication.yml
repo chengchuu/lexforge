@@ -1,0 +1,14 @@
+id: cost-someone-something-communication
+language: en
+word: "cost someone something"
+part_of_speech: "phrase"
+meaning: "花费某人某物。"
+example: "The upgrade cost me one Korok Seed."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: cost someone something.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

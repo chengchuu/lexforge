@@ -1,0 +1,26 @@
+id: oshozan-u-shrine-zelda
+language: en
+word: "Oshozan-u Shrine"
+part_of_speech: "proper noun"
+meaning: "欧修扎恩乌神庙；挑战为 Mallet Smash（木槌一击）。"
+example: "Look for Oshozan-u Shrine on the map."
+notes: |-
+  Game text reference: [1]
+
+  Game text reference: [2]
+
+  游戏画面：Oshozan-u Shrine [3]。出处：[4]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Oshozan-u Shrine — Mallet Smash.
+
+  --- References ---
+  [1] TotKText — Oshozan-u Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0036; version: 1.2.1
+  [2] TotKText — Mallet Smash | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2036; version: 1.2.1
+  [3] Oshozan-u Shrine · 图片 | https://img.gamewith.jp/img/2bd0a0a07981127ea825af1ff9afc59f.png
+  [4] Oshozan-u Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39040
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - shrine

@@ -1,0 +1,21 @@
+id: parallel-general
+language: en
+word: "parallel"
+pronunciation: "/ˈper.ə.lel/"
+part_of_speech: "adjective"
+meaning: "并行的；同时进行的。"
+context: "同时推进不同长期任务。"
+example: "The two investigations can run as parallel projects."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: parallel.
+
+  --- References ---
+  [1] Cambridge Dictionary — parallel | https://dictionary.cambridge.org/dictionary/english/parallel | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

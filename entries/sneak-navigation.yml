@@ -1,0 +1,23 @@
+id: sneak-navigation
+language: en
+word: "sneak"
+pronunciation: "/sniːk/"
+part_of_speech: "verb"
+meaning: "潜行；悄悄移动。"
+context: "避开营地中的怪兽。"
+example: "I sneaked into the camp."
+notes: |-
+  I'll sneak past the Blue Moblin.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: sneak.
+
+  --- References ---
+  [1] Cambridge Dictionary — sneak | https://dictionary.cambridge.org/dictionary/english/sneak | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

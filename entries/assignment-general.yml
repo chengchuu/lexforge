@@ -1,0 +1,23 @@
+id: assignment-general
+language: en
+word: "assignment"
+pronunciation: "/əˈsaɪn.mənt/"
+part_of_speech: "noun"
+meaning: "作业；分配的任务。"
+context: "玩家误用该词表达完成神庙。"
+example: "I've completed my assignment."
+notes: |-
+  汇报工作任务可以说 I’ve completed the assignment. 汇报神庙进度则说 I’ve completed the shrine.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: assignment.
+
+  --- References ---
+  [1] Cambridge Dictionary — assignment | https://dictionary.cambridge.org/dictionary/english/assignment | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

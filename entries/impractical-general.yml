@@ -1,0 +1,23 @@
+id: impractical-general
+language: en
+word: "impractical"
+pronunciation: "/ɪmˈpræk.tɪ.kəl/"
+part_of_speech: "adjective"
+meaning: "不切实际的；难以实行的。"
+context: "精力不足导致路线不可行。"
+example: "The aerial route is impractical with limited stamina."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: impractical.
+
+  --- References ---
+  [1] Cambridge Dictionary — impractical | https://dictionary.cambridge.org/dictionary/english/impractical | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - practical-general
+tags:
+  - game
+  - zelda-totk
+  - general

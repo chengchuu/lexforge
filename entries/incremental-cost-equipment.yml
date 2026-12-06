@@ -1,0 +1,23 @@
+id: incremental-cost-equipment
+language: en
+word: "incremental cost"
+part_of_speech: "noun"
+meaning: "增量成本；额外成本。"
+context: "扩充下一个装备格所需资源。"
+example: "What is the incremental cost of another slot?"
+notes: |-
+  工程语境：Consider the incremental cost of adding another service.
+
+  只看再开一格所需的成本，用 incremental cost；把历次扩容成本加起来，用 cumulative cost。不同装备栏应分别比较。
+
+  Subsequent upgrades cost more each time.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: incremental cost.
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - incremental-equipment
+tags:
+  - game
+  - zelda-totk
+  - equipment

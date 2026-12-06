@@ -1,0 +1,23 @@
+id: trade-off-general
+language: en
+word: "trade-off"
+pronunciation: "/ˈtreɪd.ɑːf/"
+part_of_speech: "noun"
+meaning: "权衡；取舍。"
+example: "Every upgrade involves a trade-off."
+notes: |-
+  工程语境：There's a trade-off between latency and consistency.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: trade-off.
+
+  --- References ---
+  [1] Cambridge Dictionary — trade-off | https://dictionary.cambridge.org/dictionary/english/trade-off | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - strategy

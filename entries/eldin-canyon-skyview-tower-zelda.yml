@@ -1,0 +1,23 @@
+id: eldin-canyon-skyview-tower-zelda
+language: en
+word: "Eldin Canyon Skyview Tower"
+part_of_speech: "proper noun"
+meaning: "奥尔汀峡谷 鸟望台。"
+example: "Activate Eldin Canyon Skyview Tower."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Eldin Canyon Skyview Tower [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Eldin Canyon Skyview Tower.
+
+  --- References ---
+  [1] TotKText — Eldin Canyon Skyview Tower | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Tower04; version: 1.2.1
+  [2] Eldin Canyon Skyview Tower · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/2/28/TotK_Eldin_Canyon_Skyview_Tower.png/320px-TotK_Eldin_Canyon_Skyview_Tower.png
+  [3] Eldin Canyon Skyview Tower（Zelda Wiki） | https://zeldawiki.wiki/wiki/Eldin_Canyon_Skyview_Tower
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - proper-name

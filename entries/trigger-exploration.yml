@@ -1,0 +1,19 @@
+id: trigger-exploration
+language: en
+word: "trigger"
+part_of_speech: "verb"
+meaning: "触发；使任务或事件开始。"
+context: "任务未因 NPC 对话而开始。"
+example: "Talking to the NPC didn't trigger the quest."
+notes: |-
+  The dialogue failed to trigger the quest.
+
+  Talking to Josha didn't trigger the quest.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: trigger.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

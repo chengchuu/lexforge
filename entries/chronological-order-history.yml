@@ -1,0 +1,19 @@
+id: chronological-order-history
+language: en
+word: "chronological order"
+part_of_speech: "noun"
+meaning: "时间先后顺序。"
+context: "龙之泪的故事观看顺序。"
+example: "I'd like to watch the memories in chronological order."
+notes: |-
+  Watch the memories in chronological order.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: chronological order.
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - chronological-history
+tags:
+  - game
+  - zelda-totk
+  - history

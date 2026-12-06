@@ -1,0 +1,14 @@
+id: report-back-to-communication
+language: en
+word: "report back to"
+part_of_speech: "phrase"
+meaning: "返回向某人汇报。"
+example: "I need to report back to Josha."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: report back to someone.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

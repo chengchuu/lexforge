@@ -1,0 +1,21 @@
+id: deal-exploration
+language: en
+word: "deal"
+pronunciation: "/diːl/"
+part_of_speech: "noun"
+meaning: "交易；协议。"
+context: "A Deal With the Statue。"
+example: "The statue offers an unusual deal."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: deal.
+
+  --- References ---
+  [1] Cambridge Dictionary — deal | https://dictionary.cambridge.org/dictionary/english/deal | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

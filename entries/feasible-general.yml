@@ -1,0 +1,27 @@
+id: feasible-general
+language: en
+word: "feasible"
+pronunciation: "/ˈfiː.zə.bəl/"
+part_of_speech: "adjective"
+meaning: "可行的；能够实现的。"
+context: "判断替代路线能否实现。"
+example: "Is this approach feasible?"
+notes: |-
+  工程语境：Is this implementation feasible within the current constraints?
+
+  路线是否可行取决于可用精力、落脚点和高度差。地图上距离短，实际也可能到不了。
+
+  This route isn't feasible with my current resources.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: feasible.
+
+  --- References ---
+  [1] Cambridge Dictionary — feasible | https://dictionary.cambridge.org/dictionary/english/feasible | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

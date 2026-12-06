@@ -1,0 +1,23 @@
+id: practicality-general
+language: en
+word: "practicality"
+pronunciation: "/ˌpræk.tɪˈkæl.ə.t̬i/"
+part_of_speech: "noun"
+meaning: "实用性；可行性。"
+example: "We evaluated the practicality of the proposal."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: practicality.
+
+  --- References ---
+  [1] Cambridge Dictionary — practicality | https://dictionary.cambridge.org/dictionary/english/practicality | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - practical-general
+tags:
+  - game
+  - zelda-totk
+  - general
+  - planning

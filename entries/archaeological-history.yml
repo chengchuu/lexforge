@@ -1,0 +1,23 @@
+id: archaeological-history
+language: en
+word: "archaeological"
+pronunciation: "/ˌɑːr.ki.əˈlɑː.dʒɪ.kəl/"
+part_of_speech: "adjective"
+meaning: "考古学的。"
+context: "描述古代遗迹及研究活动。"
+example: "They are conducting archaeological research."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: archaeological.
+
+  --- References ---
+  [1] Cambridge Dictionary — archaeological | https://dictionary.cambridge.org/dictionary/english/archaeological | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - archaeology-history
+tags:
+  - game
+  - zelda-totk
+  - history

@@ -1,0 +1,14 @@
+id: get-past-communication
+language: en
+word: "get past"
+part_of_speech: "phrase"
+meaning: "通过；绕过障碍。"
+example: "How can I get past the barricades?"
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: get past something.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

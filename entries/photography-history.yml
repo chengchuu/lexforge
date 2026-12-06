@@ -1,0 +1,26 @@
+id: photography-history
+language: en
+word: "photography"
+pronunciation: "/fəˈtɑː.ɡrə.fi/"
+part_of_speech: "noun"
+meaning: "摄影；拍照。"
+context: "相机任务和图鉴记录。"
+example: "Photography is useful for documenting discoveries."
+notes: |-
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 photo camera 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: photography.
+
+  --- References ---
+  [1] Cambridge Dictionary — photography | https://dictionary.cambridge.org/dictionary/english/photography | US; accessed 2026-12-05
+  [2] photo camera — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/photo-camera.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: photography-history.png
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

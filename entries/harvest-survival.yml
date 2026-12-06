@@ -1,0 +1,25 @@
+id: harvest-survival
+language: en
+word: "harvest"
+pronunciation: "/ˈhɑːr.vəst/"
+part_of_speech: "verb"
+meaning: "收获；采摘。"
+context: "从苹果树上获取食材。"
+example: "I harvested some apples."
+notes: |-
+  I'll harvest some apples before leaving.
+
+  Apple harvesting provides a reliable food supply.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: harvest.
+
+  --- References ---
+  [1] Cambridge Dictionary — harvest | https://dictionary.cambridge.org/dictionary/english/harvest | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

@@ -1,0 +1,23 @@
+id: great-fairy-tera-zelda
+language: en
+word: "Great Fairy Tera"
+part_of_speech: "proper noun"
+meaning: "大妖精蒂拉；能强化防具的大妖精之一。"
+example: "I want to meet Great Fairy Tera."
+notes: |-
+  Game text reference: [1]
+
+  游戏画面：Great Fairy Tera [2]。出处：[3]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Great Fairy Tera.
+
+  --- References ---
+  [1] TotKText — Great Fairy Tera | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_DressFairy_03_Name; version: 1.2.1
+  [2] Great Fairy Tera · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e6/TotK_Great_Fairy_Tera_Model.png/244px-TotK_Great_Fairy_Tera_Model.png
+  [3] Great Fairy Tera（Zelda Wiki） | https://zeldawiki.wiki/wiki/Tera
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - proper-name

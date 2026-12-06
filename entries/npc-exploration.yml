@@ -1,0 +1,21 @@
+id: npc-exploration
+language: en
+word: "NPC"
+part_of_speech: "noun"
+meaning: "非玩家角色；由游戏控制的角色（non-player character）。"
+context: "指引玩家寻找 Robbie 的角色。"
+example: "The NPC pointed me toward the next location."
+notes: |-
+  NPC 是 non-player character 的缩写。语音转写出现 AMPC 时，要结合对话对象核对。
+
+  The NPC pointed me in a direction.
+
+  A non-player character gives you a clue.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: NPC.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

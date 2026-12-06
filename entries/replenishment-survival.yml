@@ -1,0 +1,23 @@
+id: replenishment-survival
+language: en
+word: "replenishment"
+pronunciation: "/rɪˈplen.ɪʃ.mənt/"
+part_of_speech: "noun"
+meaning: "补充；补给。"
+context: "通过神庙恢复资源储备。"
+example: "Plan a stop for replenishment before the next climb."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: replenishment.
+
+  --- References ---
+  [1] Cambridge Dictionary — replenishment | https://dictionary.cambridge.org/dictionary/english/replenishment | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - replenish-equipment
+tags:
+  - game
+  - zelda-totk
+  - survival

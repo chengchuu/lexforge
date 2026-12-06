@@ -1,0 +1,15 @@
+id: rise-and-fall-zelda
+language: en
+word: "rise and fall"
+part_of_speech: "phrase"
+meaning: "升降；起伏。"
+context: "神庙挑战名称及一般描述。"
+example: "Observe the rise and fall of the platform."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: rise and fall.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

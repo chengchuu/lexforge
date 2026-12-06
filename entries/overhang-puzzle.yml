@@ -1,0 +1,23 @@
+id: overhang-puzzle
+language: en
+word: "overhang"
+pronunciation: "/ˈoʊ.vɚ.hæŋ/"
+part_of_speech: "noun"
+meaning: "悬伸部分；突出结构。"
+context: "Sonapan Shrine 的上方平台。"
+example: "Position the block beneath the overhang."
+notes: |-
+  Swim toward the overhanging ledge.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: overhang.
+
+  --- References ---
+  [1] Cambridge Dictionary — overhang | https://dictionary.cambridge.org/dictionary/english/overhang | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

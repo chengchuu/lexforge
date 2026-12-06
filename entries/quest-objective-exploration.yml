@@ -1,0 +1,15 @@
+id: quest-objective-exploration
+language: en
+word: "quest objective"
+part_of_speech: "noun"
+meaning: "任务目标。"
+context: "当前需要完成的具体事项。"
+example: "The quest objective has been updated."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: quest objective.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

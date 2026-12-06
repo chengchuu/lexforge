@@ -1,0 +1,23 @@
+id: building-block-zelda
+language: en
+word: "building block"
+pronunciation: "/ˈbɪl.dɪŋ ˌblɑːk/"
+part_of_speech: "noun"
+meaning: "构建模块；基础组成部分。"
+context: "Building Blocks 的物理与技术含义。"
+example: "Small components serve as building blocks for larger systems."
+notes: |-
+  工程语境：Reusable components are the building blocks of the application.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: building block.
+
+  --- References ---
+  [1] Cambridge Dictionary — building block | https://dictionary.cambridge.org/dictionary/english/building-block | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

@@ -1,0 +1,17 @@
+id: respec-equipment
+language: en
+word: "respec"
+part_of_speech: "verb"
+meaning: "重新分配角色的属性点或技能点（游戏用语）。"
+context: "游戏中的角色配置调整。"
+example: "I can respec my character if I want more stamina."
+notes: |-
+  The Horned Statue allows a stat respec.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: respec.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - equipment

@@ -1,0 +1,21 @@
+id: engraving-history
+language: en
+word: "engraving"
+pronunciation: "/ɪnˈɡreɪ.vɪŋ/"
+part_of_speech: "noun"
+meaning: "雕刻；雕刻图案。"
+context: "石板上的刻制内容。"
+example: "The engraving is difficult to read."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: engraving.
+
+  --- References ---
+  [1] Cambridge Dictionary — engraving | https://dictionary.cambridge.org/dictionary/english/engraving | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - history

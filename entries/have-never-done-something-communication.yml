@@ -1,0 +1,14 @@
+id: have-never-done-something-communication
+language: en
+word: "have never done something"
+part_of_speech: "phrase"
+meaning: "从未做过某事。"
+example: "I've never upgraded my stamina."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: have never done something.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

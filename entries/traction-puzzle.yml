@@ -1,0 +1,27 @@
+id: traction-puzzle
+language: en
+word: "traction"
+pronunciation: "/ˈtræk.ʃən/"
+part_of_speech: "noun"
+meaning: "抓地力；接触面之间可用来驱动或防止打滑的摩擦作用。"
+context: "Small Wheel 驱动悬挂平台。"
+example: "The wheel needs sufficient traction."
+notes: |-
+  轮子可以原地空转。轮面与轨道之间有足够的摩擦，驱动力才能通过接触面传递。
+
+  The wheel generates traction against the rail.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: traction.
+
+  --- References ---
+  [1] Cambridge Dictionary — traction | https://dictionary.cambridge.org/dictionary/english/traction | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - friction-puzzle
+tags:
+  - game
+  - zelda-totk
+  - puzzle

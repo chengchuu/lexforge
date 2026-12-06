@@ -6,9 +6,12 @@ part_of_speech: "noun"
 meaning: "藏起来或留作备用的物品"
 example: "I keep a stash of arrows for the next fight."
 notes: |-
+  和 Hestu 讨论扩容时，weapon stash、bow stash 和 shield stash 分别指武器袋、弓袋和盾牌袋。
+
   Pronunciation source: [1]
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: stash.
+  Source: Prompt/20261205-lexforge-collect.md.
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — stash | https://www.oxfordlearnersdictionaries.com/definition/english/stash_2 | accent: US; accessed 2026-12-05.

@@ -1,0 +1,29 @@
+id: prerequisite-general
+language: en
+word: "prerequisite"
+pronunciation: "/ˌpriːˈrek.wə.zɪt/"
+part_of_speech: "noun"
+meaning: "前置条件；先决条件。"
+context: "排查新任务无法触发的原因。"
+example: "Completing the earlier quest is a prerequisite."
+notes: |-
+  工程语境：Authentication is a prerequisite for accessing the API.
+
+  前置条件必须先满足。一次对话没有触发任务，只能说明这次没有触发，具体缺少哪个条件仍须核实。
+
+  The task has an unresolved prerequisite dependency.
+
+  Have I met every prerequisite?
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: prerequisite.
+
+  --- References ---
+  [1] Cambridge Dictionary — prerequisite | https://dictionary.cambridge.org/dictionary/english/prerequisite | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

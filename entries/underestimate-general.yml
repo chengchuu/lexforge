@@ -1,0 +1,21 @@
+id: underestimate-general
+language: en
+word: "underestimate"
+pronunciation: "/ˌʌn.dɚˈes.tə.meɪt/"
+part_of_speech: "verb"
+meaning: "低估。"
+context: "低估路线所需的精力。"
+example: "Don't underestimate the stamina required."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: underestimate.
+
+  --- References ---
+  [1] Cambridge Dictionary — underestimate | https://dictionary.cambridge.org/dictionary/english/underestimate | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

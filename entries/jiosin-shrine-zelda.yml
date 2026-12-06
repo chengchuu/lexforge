@@ -1,0 +1,26 @@
+id: jiosin-shrine-zelda
+language: en
+word: "Jiosin Shrine"
+part_of_speech: "proper noun"
+meaning: "吉欧希尼欧神庙；挑战为 Shape Rotation（巧穿迷墙）。"
+example: "Look for Jiosin Shrine on the map."
+notes: |-
+  Game text reference: [1]
+
+  Game text reference: [2]
+
+  游戏画面：Jiosin Shrine [3]。出处：[4]。
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: Jiosin Shrine — Shape Rotation.
+
+  --- References ---
+  [1] TotKText — Jiosin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0142; version: 1.2.1
+  [2] TotKText — Shape Rotation | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2142; version: 1.2.1
+  [3] Jiosin Shrine · 图片 | https://img.gamewith.jp/img/9a8baece41e7db9932463faf3eccae39.png
+  [4] Jiosin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39010
+added_on: "2026-12-05"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - shrine

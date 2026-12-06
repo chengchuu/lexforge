@@ -1,0 +1,23 @@
+id: conveyor-belt-puzzle
+language: en
+word: "conveyor belt"
+pronunciation: "/kənˈveɪ.ɚ ˌbelt/"
+part_of_speech: "noun"
+meaning: "传送带。"
+context: "小车穿过移动表面。"
+example: "The cart moves across the conveyor belt."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: conveyor belt.
+
+  --- References ---
+  [1] Cambridge Dictionary — conveyor belt | https://dictionary.cambridge.org/dictionary/english/conveyor-belt | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+prerequisites:
+  - conveyor-puzzle
+tags:
+  - game
+  - zelda-totk
+  - puzzle

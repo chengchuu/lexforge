@@ -1,0 +1,21 @@
+id: unnecessary-general
+language: en
+word: "unnecessary"
+pronunciation: "/ʌnˈnes.ə.ser.i/"
+part_of_speech: "adjective"
+meaning: "不必要的。"
+context: "避免额外战斗和低价值解谜。"
+example: "I want to avoid unnecessary detours."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: unnecessary.
+
+  --- References ---
+  [1] Cambridge Dictionary — unnecessary | https://dictionary.cambridge.org/dictionary/english/unnecessary | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

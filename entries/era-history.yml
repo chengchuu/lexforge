@@ -1,0 +1,21 @@
+id: era-history
+language: en
+word: "era"
+pronunciation: "/ˈer.ə/"
+part_of_speech: "noun"
+meaning: "时代；纪元。"
+context: "游戏中的古代历史时期。"
+example: "The inscription dates from an earlier era."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: era.
+
+  --- References ---
+  [1] Cambridge Dictionary — era | https://dictionary.cambridge.org/dictionary/english/era | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

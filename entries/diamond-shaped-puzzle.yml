@@ -1,0 +1,15 @@
+id: diamond-shaped-puzzle
+language: en
+word: "diamond-shaped"
+part_of_speech: "adjective"
+meaning: "菱形的。"
+context: "神庙墙壁上的菱形缺口。"
+example: "Rotate the block to fit the diamond-shaped opening."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: diamond-shaped.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

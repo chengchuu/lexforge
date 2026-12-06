@@ -1,0 +1,21 @@
+id: accessible-navigation
+language: en
+word: "accessible"
+pronunciation: "/əkˈses.ə.bəl/"
+part_of_speech: "adjective"
+meaning: "可到达的；可访问的。"
+context: "判断高台能否直接抵达。"
+example: "Is the platform accessible from below?"
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: accessible.
+
+  --- References ---
+  [1] Cambridge Dictionary — accessible | https://dictionary.cambridge.org/dictionary/english/accessible | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

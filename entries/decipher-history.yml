@@ -1,0 +1,21 @@
+id: decipher-history
+language: en
+word: "decipher"
+pronunciation: "/dɪˈsaɪ.fɚ/"
+part_of_speech: "verb"
+meaning: "破译；辨认；解读。"
+context: "解读古代文字和历史信息。"
+example: "The scholar is trying to decipher the inscription."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: decipher.
+
+  --- References ---
+  [1] Cambridge Dictionary — decipher | https://dictionary.cambridge.org/dictionary/english/decipher | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

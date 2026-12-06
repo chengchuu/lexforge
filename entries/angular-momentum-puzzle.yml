@@ -1,0 +1,15 @@
+id: angular-momentum-puzzle
+language: en
+word: "angular momentum"
+part_of_speech: "noun"
+meaning: "角动量；描述物体相对某一点转动状态的物理量。"
+context: "旋转撞击谜题的相关物理概念。"
+example: "A rotating object carries angular momentum."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: angular momentum.
+added_on: "2026-12-05"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

@@ -1,0 +1,14 @@
+id: rule-out-communication
+language: en
+word: "rule out"
+part_of_speech: "phrase"
+meaning: "排除一种可能性。"
+example: "We can rule out one possible cause."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: rule out a possibility.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

@@ -1,0 +1,14 @@
+id: low-value-game
+language: en
+word: "low-value"
+part_of_speech: "adjective"
+meaning: "价值较低的。"
+context: "普通武器和低价值宝箱。"
+example: "Low-value rewards aren't worth a long detour."
+notes: |-
+  Source: Prompt/20261205-lexforge-collect.md. Source form: low-value.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk

@@ -1,0 +1,17 @@
+id: documentation-history
+language: en
+word: "documentation"
+part_of_speech: "noun"
+meaning: "记录；用于保存或说明发现的资料。"
+context: "使用照片记录探索发现。"
+example: "Photographs provide useful documentation."
+notes: |-
+  Use the camera to document the discovery.
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: documentation.
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - history

@@ -1,0 +1,23 @@
+id: boundary-navigation
+language: en
+word: "boundary"
+pronunciation: "/ˈbaʊn.dər.i/"
+part_of_speech: "noun"
+meaning: "边界；界限。"
+context: "地图边缘及收集范围。"
+example: "The shrine is close to the map boundary."
+notes: |-
+  Stay within the map boundary.
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261205-lexforge-collect.md. Source form: boundary.
+
+  --- References ---
+  [1] Cambridge Dictionary — boundary | https://dictionary.cambridge.org/dictionary/english/boundary | US; accessed 2026-12-05
+added_on: "2026-12-05"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation
