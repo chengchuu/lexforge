@@ -1,0 +1,21 @@
+id: renraku
+language: ja
+word: "連絡"
+pronunciation: "れんらく"
+part_of_speech: noun
+meaning: "A message."
+context: "This is the online-contact scene. You send word to her."
+example: "連絡します。"
+notes: |-
+  This is the online-contact scene. Sense 2 is telling someone the information. Sense 1 is a connection between events. Sense 3 is a transport link. This card uses sense 2.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 連絡 | https://kotobank.jp/word/%E9%80%A3%E7%B5%A1-662336 | 読み れんらく; 语义 2; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: renraku.mp3
+tags:
+  - noun
+  - soap

@@ -1,0 +1,25 @@
+id: otabako-wa-goenryo-kudasai
+language: ja
+word: "おタバコはご遠慮ください"
+pronunciation: "おタバコはごえんりょください"
+part_of_speech: phrase
+meaning: "Please do not smoke."
+context: "In the waiting area. Answer はい and do not smoke."
+example: "おタバコはご遠慮ください。"
+notes: |-
+  You hear this. タバコ is the reading of 煙草, sense 2. 遠慮 is read えんりょ, sense 1, holding yourself back. The same sense is used for the existing photo line. Do not rewrite that card. The polite ending is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 煙草 | https://kotobank.jp/word/%E7%85%99%E8%8D%89-562163 | 読み タバコ; 语义 2; accessed 2026-12-02
+  [2] 小学館『デジタル大辞泉』— 遠慮 | https://kotobank.jp/word/%E9%81%A0%E6%85%AE-38418 | 読み えんりょ; 语义 1; accessed 2026-12-02
+word_formation: "おタバコ plus ご遠慮ください. Staff ask you not to smoke."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - tabako
+audio: otabako-wa-goenryo-kudasai.mp3
+tags:
+  - phrase
+  - soap

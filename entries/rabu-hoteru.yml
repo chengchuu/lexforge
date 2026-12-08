@@ -1,0 +1,23 @@
+id: rabu-hoteru
+language: ja
+word: "ラブホテル"
+pronunciation: "ラブホテル"
+part_of_speech: noun
+meaning: "A love hotel."
+context: "This is the roadside scene. This plan uses it as the next place."
+example: "ラブホテルに行きます。"
+notes: |-
+  This is the roadside scene. In this plan, the next place is this hotel. Couples use it too. This card does not record a price or a street name.
+
+  The dictionary calls it a Western-style 連れ込み宿. The reading there is ラブ‐ホテル. The card writes ラブホテル. No stable Kotobank page was opened on 2026-12-03.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — ラブホテル | https://www.weblio.jp/content/%E3%83%A9%E3%83%96%E3%83%9B%E3%83%86%E3%83%AB | 読み ラブ‐ホテル; 洋風の連れ込み宿; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: rabu-hoteru.mp3
+tags:
+  - noun
+  - soap

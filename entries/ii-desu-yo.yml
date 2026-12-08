@@ -1,0 +1,25 @@
+id: ii-desu-yo
+language: ja
+word: "いいですよ"
+pronunciation: "いいですよ"
+part_of_speech: phrase
+meaning: "Yes, you may."
+context: "In the room, when she allows a kiss, a touch, or another thing you asked. Her 大丈夫 means the same yes."
+example: "いいですよ。"
+notes: |-
+  You hear this after a boundary question. It means you may do it. はい means the same yes. Her 大丈夫 also means yes here. That is not the refusal you use for a drink or more time. Do not rewrite the existing 大丈夫 card. いい is the spoken form of 良い, sense 3, permission. 気持ちいいですか asks whether something feels good. It is not this answer. She may add 優しくして, asking for a soft touch. 優しい is read やさしい. Sense 4 is a mild stimulus. That line is not a card, and this plan gives it no extra reading. The ですよ ending is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 良い | https://kotobank.jp/word/%E8%89%AF%E3%81%84-442930 | 日常形 いい; 语义 3 は許可; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 優しい | https://kotobank.jp/word/%E5%84%AA%E3%81%97%E3%81%84-648190 | 読み やさしい; 语义 4; 不另建卡; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - daijoubu
+  - kimochi-ii-desu-ka
+audio: ii-desu-yo.mp3
+tags:
+  - phrase
+  - soap

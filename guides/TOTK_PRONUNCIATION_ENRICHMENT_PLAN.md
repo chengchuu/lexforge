@@ -40,8 +40,6 @@
 
 全部 259 项已获批准并实施。范围内已有音标增至 351 项，仍缺 202 项；全库英语已有音标增至 686 项，仍缺 391 项，其中包括范围外 189 项。259 是本轮证据支持的实际数量，不是配额；不把暂缓项写成已经完成。
 
-保留[第一批](EN_PRONUNCIATION_ENRICHMENT_BATCH_01_PLAN.md)、[第二批](EN_PRONUNCIATION_ENRICHMENT_BATCH_02_PLAN.md)、[第三批](EN_PRONUNCIATION_ENRICHMENT_BATCH_03_PLAN.md)、[第四批](EN_PRONUNCIATION_ENRICHMENT_BATCH_04_PLAN.md)和[第五批](EN_PRONUNCIATION_ENRICHMENT_BATCH_05_PLAN.md)的历史批准及验证记录。本轮编号独立为 ZP，不重写过去的批准文本或计数。
-
 ## 来源与转写规则
 
 遵循 [AGENTS.md](../AGENTS.md#pronunciation)和[字段指南](ENTRY_SCHEMA.md#pronunciation)的最新约定。美式音标写 `/…/`，不加 `US `；英式保留 `UK /…/`。Notes 仍明确记录 accent、来源分区和访问日期。口音标签只描述文字，不改变现有录音、language、TTSLanguage 或语音设置。
@@ -2343,7 +2341,7 @@ Pronunciation source: Collins Dictionary — wing; wing in American English; Web
 ## 听审与确认边界
 
 - 本轮没有听审词典、游戏官方配音或现有录音，没有进行 MP3 解码或 Anki 操作。特别是 desert、wind、entrance、construct 动词与名词、upgrade 等可能由 TTS 选错义项或重音的词，人工听审仍需单独完成；未发现或断言任何已确认录音错误。
-- 前批 tear、bass 和 bow 的听审待办保留，见[第四批](EN_PRONUNCIATION_ENRICHMENT_BATCH_04_PLAN.md#听审与暂缓边界)与[第五批](EN_PRONUNCIATION_ENRICHMENT_BATCH_05_PLAN.md#听审与暂缓边界)。新增音标不授权自动重录。
+- [tear](../entries/tear-general.yml)、[bass](../entries/bass-food.yml) 和 [bow](../entries/bow-weapon.yml) 的现有录音仍待人工听审。新增音标不授权自动重录。
 - 用户已明确批准 ZP001–ZP259 全部具体音标及对应 Notes 来源行；本轮严格按批准文案写入，不扩大其他项目的改写范围。
 - ZD001–ZD202 是独立待核实清单，没有可直接批准写入的音标。提供读音证据后，应先形成具体 IPA 与来源文案，再确认实施。
 - 本计划没有提出新关联或助记，不修改现有 RelatedWords 派生关系，不新增词条。音频、语言、词义、模板和实现改动均不在批准范围内。

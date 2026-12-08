@@ -1,0 +1,21 @@
+id: yen
+language: ja
+word: "円"
+pronunciation: "えん"
+part_of_speech: noun
+meaning: "Yen."
+context: "This is the roadside scene. Her answer ends with this word."
+example: "円です。"
+notes: |-
+  This is the roadside scene. You hear a number and then 円. The number is not on this card. Sense 3 is the Japanese currency. Sense 1 and sense 2 are round shapes. This card uses sense 3. It does not record a street name.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 円 | https://kotobank.jp/word/%E5%86%86-37934 | 読み えん; 语义 3; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: yen.mp3
+tags:
+  - noun
+  - soap

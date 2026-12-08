@@ -1,0 +1,23 @@
+id: senaka-o-nagashite
+language: ja
+word: "背中を流して"
+pronunciation: "せなかをながして"
+part_of_speech: phrase
+meaning: "Rinse the back."
+context: "During the wash, when she tells you to rinse a back. It can be yours or hers."
+example: "背中を流して。"
+notes: |-
+  You hear this during the wash. 背中 is read せなか. Sense 1 is a person's back. 流す is read ながす. Sense 1 washes something off with water, and one dictionary example is 背中を流す. 流して is the request form. 洗ってください is the wider wash. うつ伏せになってください is lying face down, not this rinse. The whole line is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 背中 | https://kotobank.jp/word/%E8%83%8C%E4%B8%AD-548599 | 読み せなか; 语义 1; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 流す | https://kotobank.jp/word/%E6%B5%81%E3%81%99-587809 | 読み ながす; 语义 1; 例句 背中を流す; accessed 2026-12-01
+word_formation: "背中 plus 流して. 流して asks you to rinse."
+added_on: "2026-12-02"
+learning_priority: 2
+audio: senaka-o-nagashite.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,22 @@
+id: kochira-ni-okake-kudasai
+language: ja
+word: "こちらにお掛けください"
+pronunciation: "こちらにおかけください"
+part_of_speech: phrase
+meaning: "Please sit here."
+context: "Staff tell you where to sit and wait."
+example: "こちらにお掛けください。"
+notes: |-
+  You hear this. Answer はい and sit. 掛ける is read かける. Sense 16 ㋐ is resting part of the body on something. The dictionary example is いすにお掛けください. The polite ending is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 掛ける | https://kotobank.jp/word/%E6%8E%9B%E3%81%91%E3%82%8B-461286 | 読み かける; 语义 16 ㋐; accessed 2026-12-02
+word_formation: "こちらに plus お掛けください. Staff ask you to sit."
+added_on: "2026-12-05"
+learning_priority: 2
+audio: kochira-ni-okake-kudasai.mp3
+tags:
+  - phrase
+  - soap

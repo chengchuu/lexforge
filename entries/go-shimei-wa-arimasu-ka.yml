@@ -1,0 +1,23 @@
+id: go-shimei-wa-arimasu-ka
+language: ja
+word: "ご指名はありますか"
+pronunciation: "ごしめいはありますか"
+part_of_speech: phrase
+meaning: "Do you have someone in mind?"
+context: "At the desk. If the LINE reservation already names her, answer はい. If it does not, say 指名でお願いします."
+example: "ご指名はありますか。"
+notes: |-
+  You hear this. Answer with 指名でお願いします. 指名 is read しめい. The question ending is not part of that headword, so the phrase reading is composed. Other wordings of the same question are not separate cards, and this plan gives them no extra reading.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 指名 | https://kotobank.jp/word/%E6%8C%87%E5%90%8D-523982 | 読み しめい; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - shimei
+audio: go-shimei-wa-arimasu-ka.mp3
+tags:
+  - phrase
+  - soap

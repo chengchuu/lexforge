@@ -1,0 +1,25 @@
+id: kyuukei
+language: ja
+word: "休憩"
+pronunciation: "きゅうけい"
+part_of_speech: noun
+meaning: "A short stay."
+context: "This is the roadside scene. At the love hotel, this is the short stay."
+example: "休憩でお願いします。"
+notes: |-
+  This is the roadside scene. At the love hotel, this is the short stay. The example is the answer there. It is not the line that starts the talk on the street. This card does not record a price.
+
+  休憩 is read きゅうけい. The dictionary sense is a pause from work or exercise. It does not list the hotel rate as its own sense.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 休憩 | https://kotobank.jp/word/%E4%BC%91%E6%86%A9-476761 | 読み きゅうけい; 仕事や運動などを一時やめて休むこと; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+related_entries:
+  - shukuhaku
+audio: kyuukei.mp3
+tags:
+  - noun
+  - soap

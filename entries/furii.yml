@@ -1,0 +1,25 @@
+id: furii
+language: ja
+word: "フリー"
+pronunciation: "フリー"
+part_of_speech: noun
+meaning: "No one chosen."
+context: "At the desk, when you do not name a woman. Say フリーでお願いします."
+example: "フリーでお願いします。"
+notes: |-
+  The dictionary reading is ふりー. The numbered senses are lack of constraint, not belonging to a group, no charge, and free of some substance. None of them is "no nomination." This card uses the shop sense.
+
+  指名でお願いします is the existing line for naming someone. Do not rewrite that card.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — フリー | https://www.weblio.jp/content/%E3%83%95%E3%83%AA%E3%83%BC | 読み方 ふりー; 不指名の番号語義なし; accessed 2026-12-02
+added_on: "2026-12-05"
+learning_priority: 1
+related_entries:
+  - shimei
+audio: furii.mp3
+tags:
+  - noun
+  - soap

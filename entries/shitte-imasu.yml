@@ -1,0 +1,25 @@
+id: shitte-imasu
+language: ja
+word: "知っています"
+pronunciation: "しっています"
+part_of_speech: phrase
+meaning: "I know."
+context: "At the desk, when staff ask you to check the rules or ask if you know them. Say はい、知っています."
+example: "はい、知っています。"
+notes: |-
+  The dictionary headword is 知る, read しる. The ています ending is not part of that headword, so the phrase reading is composed.
+
+  When staff ask if you know the rules, say はい、知っています. 大丈夫 means "it's fine." On an offer, it can sound like "no thanks." It does not mean "I know." はい can also answer the question. Do not change the existing はい or 大丈夫 cards.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 知る | https://kotobank.jp/word/%E7%9F%A5%E3%82%8B-535939 | 読み しる; 语义 4; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - daijoubu
+audio: shitte-imasu.mp3
+tags:
+  - phrase
+  - soap

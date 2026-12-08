@@ -1,0 +1,21 @@
+id: go-yoyaku-wa-gozaimasu-ka
+language: ja
+word: "ご予約はございますか"
+pronunciation: "ごよやくはございますか"
+part_of_speech: phrase
+meaning: "Do you have a reservation?"
+context: "At the desk, when you arrive. Answer はい."
+example: "ご予約はございますか。"
+notes: |-
+  You hear this. Answer はい. This visit has a reservation, so this plan does not add a line for arriving without one. 予約 is read よやく, sense 1. Lookups for ございます and ござる found no dictionary page, so the polite ending is composed and is not a checked headword. The whole line is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 予約 | https://kotobank.jp/word/%E4%BA%88%E7%B4%84-146506 | 読み よやく; 语义 1; ございますの独立頁なし; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: go-yoyaku-wa-gozaimasu-ka.mp3
+tags:
+  - phrase
+  - soap

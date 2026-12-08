@@ -1,0 +1,21 @@
+id: kisu
+language: ja
+word: "キス"
+pronunciation: "キス"
+part_of_speech: noun
+meaning: "A kiss."
+context: "In the room, before a kiss, when you use this word. The question has its own card."
+example: "キスしてもいいですか。"
+notes: |-
+  This is the word in キスしてもいいですか. That question stays its own card. Learn this word first. This lookup did not find a dictionary page for キス. The headword 接吻 is read せっぷん, and that page lists キス as the same act. This card keeps キス. Do not read it as せっぷん. Casual キスしていい？ is the same question. It is not a separate card, and this plan gives it no extra reading.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 接吻 | https://kotobank.jp/word/%E6%8E%A5%E5%90%BB-87418 | 読み せっぷん; 同頁に キス; キスの独立頁なし; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: kisu.mp3
+tags:
+  - noun
+  - soap

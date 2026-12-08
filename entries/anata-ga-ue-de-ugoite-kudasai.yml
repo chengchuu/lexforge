@@ -1,0 +1,24 @@
+id: anata-ga-ue-de-ugoite-kudasai
+language: ja
+word: "あなたが上で動いてください"
+pronunciation: "あなたがうえでうごいてください"
+part_of_speech: phrase
+meaning: "Please get on top and move."
+context: "In the room, before sex, when you want her on top of you and you want her to move."
+example: "あなたが上で動いてください。"
+notes: |-
+  She is on top of you, and she moves. You stay underneath. This is earlier than 本番に行きましょう. The dictionary headword 上, in the reading うえ, is the place above you. 動く, read うごく, here means her body changes position. The whole line is not its own dictionary headword, so the pronunciation is composed. The existing card あなた stays out of this topic. Do not retag it.
+
+  Reading source for 上: [1]
+  Reading source for 動く: [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 上 | https://kotobank.jp/word/%E4%B8%8A-33718 | 読み うえ; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 動く | https://kotobank.jp/word/%E5%8B%95%E3%81%8F-431712 | 読み うごく; 语义 1; accessed 2026-12-01
+word_formation: "あなたが plus 上で plus 動いてください. 上 is read うえ. 動く is read うごく."
+added_on: "2026-12-02"
+learning_priority: 2
+audio: anata-ga-ue-de-ugoite-kudasai.mp3
+tags:
+  - phrase
+  - soap

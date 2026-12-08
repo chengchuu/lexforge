@@ -1,0 +1,29 @@
+id: ikura-desu-ka
+language: ja
+word: "いくらですか"
+pronunciation: "いくらですか"
+part_of_speech: phrase
+meaning: "How much is it?"
+context: "This is the roadside scene. You ask this after the opening."
+example: "いくらですか。"
+notes: |-
+  This is the roadside scene. Say 遊びませんか first, then this. She answers with a number and 円. おいくらですか is the same question with お. Do not make another card for the polite form. This card does not record a yen amount, a street name, or whether the hotel charge is separate.
+
+  The reading is composed. いくら is sense 1 of 幾ら. Reading source: [1]
+
+  A report heard both 「いくらですか」 and 「お姉さん、おいくらですか」. [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 幾ら | https://kotobank.jp/word/%E5%B9%BE%E3%82%89-431526 | 読み いくら; 语义 1; accessed 2026-12-03
+  [2] MBSニュース — 路上の客待ち | https://newsdig.tbs.co.jp/articles/-/2708034 | いくらですか; おいくらですか; accessed 2026-12-03
+word_formation: "いくら plus ですか. You ask her charge."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - ikura
+related_entries:
+  - yen
+audio: ikura-desu-ka.mp3
+tags:
+  - phrase
+  - soap

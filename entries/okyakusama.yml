@@ -1,0 +1,26 @@
+id: okyakusama
+language: ja
+word: "お客様"
+pronunciation: "おきゃくさま"
+part_of_speech: noun
+meaning: "Customer."
+context: "Staff say this when they are not using your name. You do not say it about yourself."
+example: "お客様、準備ができました。"
+notes: |-
+  You hear this instead of your name. 客 is read きゃく, sense 2, a person who pays. 御客 is read おきゃく. It is the respectful or polite word for 客. 様 is the respectful suffix さま. The whole word is composed. The slang senses on the 御客 page are not this card.
+
+  The example uses 準備ができました. That line is a separate card. Do not rewrite it. Do not rewrite お一人様ですか. The 様 there counts people. It does not call your name.
+
+  Reading sources: [1] [2] [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 客 | https://kotobank.jp/word/%E5%AE%A2-459984 | 読み きゃく; 语义 2; accessed 2026-12-06
+  [2] 精選版 日本国語大辞典 — 御客 | https://kotobank.jp/word/%E5%BE%A1%E5%AE%A2-2015573 | 読み おきゃく; 语义 1，客的尊敬语或丁寧语; 隐语不收; accessed 2026-12-06
+  [3] 小学館『デジタル大辞泉』— 様 | https://kotobank.jp/word/%E6%A7%98-511903 | 接尾 さま; 沿用 ohitori-sama-desu-ka 的 2026-12-01 记录; 本页今天未重开
+word_formation: "お plus 客 plus 様. Staff say this instead of your name."
+added_on: "2026-12-06"
+learning_priority: 1
+audio: okyakusama.mp3
+tags:
+  - noun
+  - soap

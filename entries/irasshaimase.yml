@@ -1,0 +1,21 @@
+id: irasshaimase
+language: ja
+word: "いらっしゃいませ"
+pronunciation: "いらっしゃいませ"
+part_of_speech: phrase
+meaning: "Welcome."
+context: "Staff say this when you walk in. You do not say it back."
+example: "いらっしゃいませ。"
+notes: |-
+  This is a hello from the staff. It is not your answer.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 精選版 日本国語大辞典 — いらっしゃいませ | https://kotobank.jp/word/%E3%81%84%E3%82%89%E3%81%A3%E3%81%97%E3%82%83%E3%81%84%E3%81%BE%E3%81%9B-206933 | 语义 2，迎接时的问候; accessed 2026-12-01
+added_on: "2026-12-05"
+learning_priority: 1
+audio: irasshaimase.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,22 @@
+id: onamae-o-onegai-shimasu
+language: ja
+word: "お名前をお願いします"
+pronunciation: "おなまえをおねがいします"
+part_of_speech: phrase
+meaning: "Your name, please."
+context: "At the desk, when staff ask for the reservation name. Say that name, not hers."
+example: "お名前をお願いします。"
+notes: |-
+  You hear this. Say the name you used on LINE. 名前 is read なまえ, sense 1, a person's name. 願う is read ねがう, sense 6, asking someone to do something. The existing 名前 card stays out of this topic. Do not retag it. The polite お and します are composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 名前 | https://kotobank.jp/word/%E5%90%8D%E5%89%8D-22836 | 読み なまえ; 语义 1; 旧卡不拉入; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 願う | https://kotobank.jp/word/%E9%A1%98%E3%81%86-594658 | 読み ねがう; 语义 6; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: onamae-o-onegai-shimasu.mp3
+tags:
+  - phrase
+  - soap

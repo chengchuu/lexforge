@@ -1,0 +1,23 @@
+id: shukuhaku
+language: ja
+word: "宿泊"
+pronunciation: "しゅくはく"
+part_of_speech: noun
+meaning: "An overnight stay."
+context: "This is the roadside scene. At the love hotel, this is the overnight stay."
+example: "宿泊でお願いします。"
+notes: |-
+  This is the roadside scene. At the love hotel, this is the overnight stay. The example is the answer there. It is not the line that starts the talk on the street. This card does not record a price.
+
+  宿泊 is read しゅくはく. The dictionary sense is staying somewhere other than your own home. It does not list the hotel rate as its own sense.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 宿泊 | https://kotobank.jp/word/%E5%AE%BF%E6%B3%8A-528285 | 読み しゅくはく; 自宅以外の所に泊まること; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: shukuhaku.mp3
+tags:
+  - noun
+  - soap

@@ -1,0 +1,21 @@
+id: buusu
+language: ja
+word: "ブース"
+pronunciation: "ブース"
+part_of_speech: noun
+meaning: "A booth."
+context: "The partitioned seat where the service happens."
+example: "ブースに案内します。"
+notes: |-
+  The dictionary reading is ぶーす. Sense 1 is a partitioned space or a partitioned seat. The shop booth uses this sense.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — ブース | https://www.weblio.jp/content/%E3%83%96%E3%83%BC%E3%82%B9 | 読み方 ぶーす; 语义 1; accessed 2026-12-02
+added_on: "2026-12-05"
+learning_priority: 1
+audio: buusu.mp3
+tags:
+  - noun
+  - soap

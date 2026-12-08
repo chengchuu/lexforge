@@ -1,0 +1,21 @@
+id: towel
+language: en
+word: "towel"
+pronunciation: "/taʊəl/"
+part_of_speech: noun
+meaning: "A cloth for drying yourself."
+context: "When you ask for a towel."
+example: "Can I have a towel?"
+notes: |-
+  Cambridge sense 1 is a piece of cloth or paper used for drying something wet.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — towel | https://dictionary.cambridge.org/us/dictionary/english/towel | US /taʊəl/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: towel.mp3
+tags:
+  - noun
+  - soap

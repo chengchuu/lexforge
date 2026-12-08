@@ -1,0 +1,21 @@
+id: matto-purei
+language: ja
+word: "マットプレイ"
+pronunciation: "マットプレイ"
+part_of_speech: noun
+meaning: "Mat play."
+context: "During the wash on the mat. She leads. You do not need a sentence."
+example: "マットプレイをします。"
+notes: |-
+  The word is already in kana. This lookup did not find a dictionary headword. A usage page says lotion play on an air mat is also called マットプレイ. ローションプレイ is another name for that stage and does not get its own card. Shops also say 身体洗い, ボディ洗い, 洗体, or 泡踊り for the washing. Those names change by shop, so they are not cards. This plan does not give them readings.
+
+  Usage source: [1]
+
+  --- References ---
+  [1] Wikipedia — ローションプレイ | https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4 | エアマット上の形はマットプレイともいう; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: matto-purei.mp3
+tags:
+  - noun
+  - soap

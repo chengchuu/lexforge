@@ -1,0 +1,21 @@
+id: drink
+language: en
+word: "drink"
+pronunciation: "/drɪŋk/"
+part_of_speech: noun
+meaning: "Something you drink."
+context: "When she offers a drink."
+example: "Would you like a drink?"
+notes: |-
+  Cambridge's noun sense is liquid taken into the body through the mouth. The verb is another use. This card is the noun.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — drink | https://dictionary.cambridge.org/us/dictionary/english/drink | US /drɪŋk/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: drink.mp3
+tags:
+  - noun
+  - daily

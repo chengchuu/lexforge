@@ -1,0 +1,21 @@
+id: brush
+language: en
+word: "brush"
+pronunciation: "/brʌʃ/"
+part_of_speech: verb
+meaning: "To clean with a brush."
+context: "When she tells you to brush your teeth."
+example: "Brush your teeth."
+notes: |-
+  The verb sense is the act of cleaning with a brush. The same page's noun is the tool. This card is the verb.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — brush | https://dictionary.cambridge.org/us/dictionary/english/brush | US /brʌʃ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: brush.mp3
+tags:
+  - verb
+  - daily

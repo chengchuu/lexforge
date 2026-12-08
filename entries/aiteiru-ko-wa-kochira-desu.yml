@@ -1,0 +1,24 @@
+id: aiteiru-ko-wa-kochira-desu
+language: ja
+word: "空いている子はこちらです"
+pronunciation: "あいているこはこちらです"
+part_of_speech: phrase
+meaning: "These women are free."
+context: "Staff point to the adult women who are available now."
+example: "空いている子はこちらです。"
+notes: |-
+  You hear this. 子 here means an adult woman working in the shop. It does not mean a child.
+
+  空く is read あく. Sense 3 ㋑ is a seat or a place becoming free. The example on that page is 席が空く. Do not use the reading すく. こちら is the direction near the speaker. The whole line is composed. The existing cards for 自由 and 呼ぶ are not part of this line.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — 空く | https://www.weblio.jp/content/%E7%A9%BA%E3%81%8F | 読み あく; 语义 3 ㋑; コトバンクの安定したあく頁は 2026-12-02 に開かず; accessed 2026-12-02
+word_formation: "空いている plus 子. Staff show who is free."
+added_on: "2026-12-05"
+learning_priority: 2
+audio: aiteiru-ko-wa-kochira-desu.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,25 @@
+id: kisu-shite-mo-ii-desu-ka
+language: ja
+word: "キスしてもいいですか"
+pronunciation: "キスしてもいいですか"
+part_of_speech: phrase
+meaning: "May I kiss you?"
+context: "In the room, before a kiss. You can ask during the wash or before sex."
+example: "キスしてもいいですか。"
+notes: |-
+  Ask this before you kiss her. The word キス has its own card. Learn that card first. This question stays. This lookup did not find a dictionary page for キス. The headword 接吻 is read せっぷん, and that page lists キス as the same act. This card keeps キス, so that piece is read as written. Do not read the card as せっぷん. する and いい are the same permission pattern as どこまでしていいですか. Casual キスしていい？ is the same question. It is not a separate card, and this plan gives it no extra reading. The whole line is composed.
+
+  Reading sources: [1] [2] [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 接吻 | https://kotobank.jp/word/%E6%8E%A5%E5%90%BB-87418 | 読み せっぷん; 同頁に キス; キスの独立頁なし; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 為る | https://kotobank.jp/word/%E7%82%BA%E3%82%8B-544032 | 読み する; 语义 2; accessed 2026-12-01
+  [3] 小学館『デジタル大辞泉』— 良い | https://kotobank.jp/word/%E8%89%AF%E3%81%84-442930 | 日常形 いい; 语义 3 は許可; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - kisu
+audio: kisu-shite-mo-ii-desu-ka.mp3
+tags:
+  - phrase
+  - soap

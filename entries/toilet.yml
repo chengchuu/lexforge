@@ -1,0 +1,21 @@
+id: toilet
+language: en
+word: "toilet"
+pronunciation: "/ˈtɔɪ.lət/"
+part_of_speech: noun
+meaning: "The fixture you use, or the room it is in."
+context: "When you ask where it is."
+example: "Where is the toilet?"
+notes: |-
+  Cambridge sense 1 is the bowl-shaped device. Sense 2 is the room with one. The visit question can mean either.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — toilet | https://dictionary.cambridge.org/us/dictionary/english/toilet | US /ˈtɔɪ.lət/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: toilet.mp3
+tags:
+  - noun
+  - soap

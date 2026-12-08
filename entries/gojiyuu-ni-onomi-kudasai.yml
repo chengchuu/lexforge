@@ -1,0 +1,22 @@
+id: gojiyuu-ni-onomi-kudasai
+language: ja
+word: "ご自由にお飲みください"
+pronunciation: "ごじゆうにおのみください"
+part_of_speech: phrase
+meaning: "Please help yourself to a drink."
+context: "In the waiting area, when drinks are set out. To decline, say 大丈夫."
+example: "ご自由にお飲みください。"
+notes: |-
+  You hear this. 飲む is read のむ, sense 1 ㋐, swallowing a liquid. 自由 is read じゆう on the existing jiyuu card. That card is not a prerequisite and does not get the soap tag. The polite wrapping is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 飲む | https://kotobank.jp/word/%E9%A3%B2%E3%82%80-597428 | 読み のむ; 语义 1 ㋐; accessed 2026-12-02
+word_formation: "ご自由に plus お飲みください. You may take a drink."
+added_on: "2026-12-05"
+learning_priority: 2
+audio: gojiyuu-ni-onomi-kudasai.mp3
+tags:
+  - phrase
+  - soap

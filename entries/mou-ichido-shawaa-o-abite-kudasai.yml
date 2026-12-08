@@ -1,0 +1,27 @@
+id: mou-ichido-shawaa-o-abite-kudasai
+language: ja
+word: "もう一度シャワーを浴びてください"
+pronunciation: "もういちどシャワーをあびてください"
+part_of_speech: phrase
+meaning: "Please shower once more."
+context: "After sex, before you dress and leave. The shower before the service is a different line."
+example: "もう一度シャワーを浴びてください。"
+notes: |-
+  You hear this after sex. Shower once more, then you can leave. もう sense 3 means one more. 一度 is read いちど. Sense 1 is one time. The other reading ひとたび is not used here. シャワー is N06. 浴びる is read あびる. Sense 1 is water on the body. 先にシャワーを浴びてください is the shower before the service. 自分で流して is a short rinse during that shower, not this later one. The whole line is composed.
+
+  Reading sources: [1] [2] [3] [4]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— もう | https://kotobank.jp/word/%E3%82%82%E3%81%86-644796 | 语义 3; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 一度 | https://kotobank.jp/word/%E4%B8%80%E5%BA%A6-433481 | 読み いちど; 语义 1; accessed 2026-12-01
+  [3] 小学館『デジタル大辞泉』— シャワー | https://kotobank.jp/word/%E3%81%97%E3%82%83%E3%82%8F%E3%83%BC-3154331 | 片假名; 语义 1; accessed 2026-12-01
+  [4] 小学館『デジタル大辞泉』— 浴びる | https://kotobank.jp/word/%E6%B5%B4%E3%81%B3%E3%82%8B-426435 | 読み あびる; 语义 1; accessed 2026-12-01
+word_formation: "もう一度 plus シャワーを浴びてください. もう一度 means one more time."
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - shawaa
+audio: mou-ichido-shawaa-o-abite-kudasai.mp3
+tags:
+  - phrase
+  - soap

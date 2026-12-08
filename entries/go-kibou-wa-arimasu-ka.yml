@@ -1,0 +1,24 @@
+id: go-kibou-wa-arimasu-ka
+language: ja
+word: "ご希望はありますか"
+pronunciation: "ごきぼうはありますか"
+part_of_speech: phrase
+meaning: "Do you have a preference?"
+context: "At the desk. Name someone with 指名でお願いします, or say フリーでお願いします."
+example: "ご希望はありますか。"
+notes: |-
+  You hear this. 希望 is read きぼう, sense 1. The question ending is composed. あります is already kana.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 希望 | https://kotobank.jp/word/%E5%B8%8C%E6%9C%9B-51533 | 読み きぼう; 语义 1; accessed 2026-12-02
+word_formation: "ご希望 plus はありますか. Staff ask what you want."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - kibou
+audio: go-kibou-wa-arimasu-ka.mp3
+tags:
+  - phrase
+  - soap

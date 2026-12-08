@@ -1,0 +1,26 @@
+id: otsukaresama-deshita
+language: ja
+word: "お疲れ様でした"
+pronunciation: "おつかれさまでした"
+part_of_speech: phrase
+meaning: "Thank you for the work."
+context: "When the service ends, say this to her. You can also say it to staff as you leave."
+example: "お疲れ様でした。"
+notes: |-
+  The dictionary headword is お疲れ様, read おつかれさま. It thanks someone for their effort. でした is the past form you say at the end. Do not replace it with ご苦労様. The whole past line is not its own dictionary headword.
+
+  Both thanks fit when you leave. This one thanks her for the work. ありがとうございました thanks her as the person. One line leaves the other job undone.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 御疲れ様 | https://kotobank.jp/word/%E5%BE%A1%E7%96%B2%E3%82%8C%E6%A7%98-453042 | 読み おつかれさま; accessed 2026-12-01
+word_formation: "お疲れ様 plus でした. The service is already finished."
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - arigatou-gozaimashita
+audio: otsukaresama-deshita.mp3
+tags:
+  - phrase
+  - soap

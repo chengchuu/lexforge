@@ -1,0 +1,21 @@
+id: koosu
+language: ja
+word: "コース"
+pronunciation: "コース"
+part_of_speech: noun
+meaning: "A time package."
+context: "At the desk, only when the LINE reservation did not record the time package. Say このコースでお願いします."
+example: "このコースでお願いします。"
+notes: |-
+  The word is already in kana. The dictionary lists a route, a class, and a set meal. It does not list this shop sense. On this card it means the timed service.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— コース | https://kotobank.jp/word/%E3%81%93%E3%83%BC%E3%82%B9-3152391 | 語頭は片仮名; 店の時間制はこの頁の番号語義にない; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: koosu.mp3
+tags:
+  - noun
+  - soap

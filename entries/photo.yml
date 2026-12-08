@@ -1,0 +1,21 @@
+id: photo
+language: en
+word: "photo"
+pronunciation: "/ˈfoʊ.t̬oʊ/"
+part_of_speech: noun
+meaning: "A picture from a camera."
+context: "When the shop forbids photos. The visit line uses the plural."
+example: "Please do not take photos."
+notes: |-
+  Cambridge's short form of photograph is the sense. The light prefix is another use.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — photo | https://dictionary.cambridge.org/us/dictionary/english/photo | US /ˈfoʊ.t̬oʊ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: photo.mp3
+tags:
+  - noun
+  - daily

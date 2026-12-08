@@ -1,0 +1,22 @@
+id: kutsu-o-nuide-kudasai
+language: ja
+word: "靴を脱いでください"
+pronunciation: "くつをぬいでください"
+part_of_speech: phrase
+meaning: "Please take off your shoes."
+context: "At the entrance, before you go in. Answer はい and take off your shoes."
+example: "靴を脱いでください。"
+notes: |-
+  You hear this. Answer はい. 靴 is read くつ. 脱ぐ is read ぬぐ. Use sense 1, taking off something you are wearing. The dictionary example is 靴を脱ぐ. Sense 2 is undressing for a camera. Do not use it. The polite ending is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 靴 | https://kotobank.jp/word/%E9%9D%B4-55512 | 読み くつ; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 脱ぐ | https://kotobank.jp/word/%E8%84%B1%E3%81%90-594100 | 読み ぬぐ; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: kutsu-o-nuide-kudasai.mp3
+tags:
+  - phrase
+  - soap

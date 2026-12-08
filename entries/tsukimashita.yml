@@ -1,0 +1,24 @@
+id: tsukimashita
+language: ja
+word: "着きました"
+pronunciation: "つきました"
+part_of_speech: phrase
+meaning: "I have arrived."
+context: "This is the online-contact scene. She says this when she reaches the hotel."
+example: "着きました。"
+notes: |-
+  This is the online-contact scene. You hear this, then you meet her. 着く is read つく, sense 2 ㋐. The polite past is composed. This card does not record a room number.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — 着く | https://www.weblio.jp/content/%E7%9D%80%E3%81%8F | 読み つく; 语义 2 ㋐; accessed 2026-12-03
+word_formation: "着く plus ました. She has arrived."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - tsuku
+audio: tsukimashita.mp3
+tags:
+  - phrase
+  - soap

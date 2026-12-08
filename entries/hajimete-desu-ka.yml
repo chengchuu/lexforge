@@ -1,0 +1,21 @@
+id: hajimete-desu-ka
+language: ja
+word: "初めてですか"
+pronunciation: "はじめてですか"
+part_of_speech: phrase
+meaning: "Is this your first visit?"
+context: "At the desk, or in the room if she asks. はい means this shop is new to you."
+example: "初めてですか。"
+notes: |-
+  You hear this. はい means this is your first visit here. 初めて is read はじめて, sense 1, the first time. The question ending is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 初めて | https://kotobank.jp/word/%E5%88%9D%E3%82%81%E3%81%A6-601133 | 読み はじめて; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: hajimete-desu-ka.mp3
+tags:
+  - phrase
+  - soap

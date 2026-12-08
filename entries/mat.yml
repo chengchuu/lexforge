@@ -1,0 +1,21 @@
+id: mat
+language: en
+word: "mat"
+pronunciation: "/mæt/"
+part_of_speech: noun
+meaning: "A soft pad you lie on."
+context: "The mat in マットプレイ."
+example: "Mat play."
+notes: |-
+  Cambridge's sports sense is a piece of thick rubber or other soft material used for people to lie on or fall onto. A table mat is another sense.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — mat | https://dictionary.cambridge.org/us/dictionary/english/mat | US /mæt/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: mat.mp3
+tags:
+  - noun
+  - soap

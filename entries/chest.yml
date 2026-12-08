@@ -1,0 +1,21 @@
+id: chest
+language: en
+word: "chest"
+pronunciation: "/tʃest/"
+part_of_speech: noun
+meaning: "The upper front of the body."
+context: "The English word in the chest question. On that card it means her breasts."
+example: "May I touch your chest?"
+notes: |-
+  Cambridge sense 1 is the upper front of the body, between the stomach and the neck. A storage chest is another sense. The visit question uses this body sense for her breasts.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — chest | https://dictionary.cambridge.org/us/dictionary/english/chest | US /tʃest/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: chest.mp3
+tags:
+  - noun
+  - soap

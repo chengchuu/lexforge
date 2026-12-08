@@ -1,0 +1,24 @@
+id: aratte-kudasai
+language: ja
+word: "洗ってください"
+pronunciation: "あらってください"
+part_of_speech: phrase
+meaning: "Please wash."
+context: "During the wash, when she tells you to wash."
+example: "洗ってください。"
+notes: |-
+  You hear this during the wash. 洗う is read あらう. Sense 1 is washing dirt off with water. 洗って is the request form and is not its own headword. Shop names such as 身体洗い are not this card. Rinsing the back has its own card. The whole line is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 洗う | https://kotobank.jp/word/%E6%B4%97%E3%81%86-427798 | 読み あらう; 语义 1; accessed 2026-12-01
+word_formation: "洗って plus ください. 洗って asks you to wash."
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - senaka-o-nagashite
+audio: aratte-kudasai.mp3
+tags:
+  - phrase
+  - soap

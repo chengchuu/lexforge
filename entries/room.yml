@@ -1,0 +1,21 @@
+id: room
+language: en
+word: "room"
+pronunciation: "/ruːm/"
+part_of_speech: noun
+meaning: "A separate space in a building."
+context: "When she tells you to wait in the room, or takes you there."
+example: "Please wait in the room."
+notes: |-
+  Cambridge sense 1 is a part of the inside of a building separated by walls, floor, and ceiling. Space or opportunity is another sense.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — room | https://dictionary.cambridge.org/us/dictionary/english/room | US /ruːm/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: room.mp3
+tags:
+  - noun
+  - daily

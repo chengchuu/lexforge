@@ -1,0 +1,26 @@
+id: chokusetsu-renraku-shimasu
+language: ja
+word: "直接連絡します"
+pronunciation: "ちょくせつれんらくします"
+part_of_speech: phrase
+meaning: "I will contact her directly."
+context: "This is the online-contact scene. You contact her, not the shop."
+example: "直接連絡します。"
+notes: |-
+  This is the online-contact scene. You say this when you contact her yourself. The shop path uses デリヘル. The reading is composed. 直接 is ちょくせつ. 連絡 is れんらく, sense 2. This card does not record a website.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 直接 | https://kotobank.jp/word/%E7%9B%B4%E6%8E%A5-569297 | 読み ちょくせつ; accessed 2026-12-03
+  [2] 小学館『デジタル大辞泉』— 連絡 | https://kotobank.jp/word/%E9%80%A3%E7%B5%A1-662336 | 読み れんらく; 语义 2; accessed 2026-12-03
+word_formation: "直接 plus 連絡します. No shop is in between."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - chokusetsu
+  - renraku
+audio: chokusetsu-renraku-shimasu.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,21 @@
+id: mukau
+language: ja
+word: "向かう"
+pronunciation: "むかう"
+part_of_speech: verb
+meaning: "To head somewhere."
+context: "This is the online-contact scene. She is coming to the hotel."
+example: "今向かっています。"
+notes: |-
+  This is the online-contact scene. Sense 3 ㋐ is moving toward a destination. Sense 1 is turning to face something. This card uses sense 3 ㋐.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 向かう | https://kotobank.jp/word/%E5%90%91%E3%81%8B%E3%81%86-640893 | 読み むかう; 语义 3 ㋐; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: mukau.mp3
+tags:
+  - verb
+  - soap

@@ -1,0 +1,24 @@
+id: oheya-de-omachi-kudasai
+language: ja
+word: "お部屋でお待ちください"
+pronunciation: "おへやでおまちください"
+part_of_speech: phrase
+meaning: "Please wait in the room."
+context: "In the room, before she arrives. Staff tell you to wait there. Answer はい."
+example: "お部屋でお待ちください。"
+notes: |-
+  You hear this. Answer はい. Do not change the existing はい card.
+
+  部屋 is read へや. Sense 1 is a room inside a house. Sense 2 is a room you stay in, such as a hotel room. The shop room uses this reading, and sense 2 is the closest sense. Sense 3 is a sumo stable. Do not use it. 待つ is read まつ. Sense 1 is waiting for a person or a time. お待ちください is the polite request, composed from that verb. Sense 2 means "stop what you are doing." Do not use it. The whole line is not its own dictionary headword, so the pronunciation is composed. Casual 部屋で待ってて is the same request. It is not a separate card, and this plan gives it no extra reading.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 部屋 | https://kotobank.jp/word/%E9%83%A8%E5%B1%8B-130146 | 読み へや; 语义 1 和 2; 语义 3 不用; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 待つ | https://kotobank.jp/word/%E5%BE%85%E3%81%A4-634693 | 読み まつ; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: oheya-de-omachi-kudasai.mp3
+tags:
+  - phrase
+  - soap

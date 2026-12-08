@@ -1,0 +1,21 @@
+id: reservation
+language: en
+word: "reservation"
+pronunciation: "/ˌrez.ɚˈveɪ.ʃən/"
+part_of_speech: noun
+meaning: "A booking kept for you."
+context: "At the desk, for the LINE booking."
+example: "I have a reservation."
+notes: |-
+  Cambridge sense 1 is an arrangement that keeps a seat or a table for you. A doubt, and land set aside for a people, are other senses. This card is the booking. The page shows the schwa in -tion inside a separate mark. The transcription here keeps that schwa: /ˌrez.ɚˈveɪ.ʃən/.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — reservation | https://dictionary.cambridge.org/us/dictionary/english/reservation | US /ˌrez.ɚˈveɪ.ʃən/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: reservation.mp3
+tags:
+  - noun
+  - soap

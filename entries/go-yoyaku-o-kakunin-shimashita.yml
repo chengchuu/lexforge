@@ -1,0 +1,22 @@
+id: go-yoyaku-o-kakunin-shimashita
+language: ja
+word: "ご予約を確認しました"
+pronunciation: "ごよやくをかくにんしました"
+part_of_speech: phrase
+meaning: "Your reservation is confirmed."
+context: "At the desk, when the reservation matches. No reply is required."
+example: "ご予約を確認しました。"
+notes: |-
+  You hear this when the booking matches. 予約 is read よやく, sense 1. 確認 is read かくにん, sense 1, checking that something is so. しました uses する. The whole line is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 予約 | https://kotobank.jp/word/%E4%BA%88%E7%B4%84-146506 | 読み よやく; 语义 1; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 確認 | https://kotobank.jp/word/%E7%A2%BA%E8%AA%8D-460634 | 読み かくにん; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: go-yoyaku-o-kakunin-shimashita.mp3
+tags:
+  - phrase
+  - soap

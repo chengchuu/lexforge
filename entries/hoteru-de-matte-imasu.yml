@@ -1,0 +1,25 @@
+id: hoteru-de-matte-imasu
+language: ja
+word: "ホテルで待っています"
+pronunciation: "ホテルでまっています"
+part_of_speech: phrase
+meaning: "I am waiting at the hotel."
+context: "This is the online-contact scene. You say this from the room."
+example: "ホテルで待っています。"
+notes: |-
+  This is the online-contact scene. You say this after you contact the shop or her. 待つ is read まつ, sense 1, waiting for a person. The whole line is composed. This card does not record a room number.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — ホテル | https://www.weblio.jp/content/%E3%83%9B%E3%83%86%E3%83%AB | 読み方 ほてる; accessed 2026-12-03
+  [2] 小学館『デジタル大辞泉』— 待つ | https://kotobank.jp/word/%E5%BE%85%E3%81%A4-634693 | 読み まつ; 语义 1; accessed 2026-12-03
+word_formation: "ホテルで plus 待っています. You wait for her."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - hoteru
+audio: hoteru-de-matte-imasu.mp3
+tags:
+  - phrase
+  - soap

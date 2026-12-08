@@ -1,0 +1,26 @@
+id: oyobi-suru-made-omachi-kudasai
+language: ja
+word: "お呼びするまでお待ちください"
+pronunciation: "およびするまでおまちください"
+part_of_speech: phrase
+meaning: "Please wait until you are called."
+context: "In the waiting area, before staff call you."
+example: "お呼びするまでお待ちください。"
+notes: |-
+  You hear this. Answer はい. 呼ぶ is read よぶ. The existing yobu card is not a prerequisite and does not get the soap tag. 待つ is read まつ, sense 1, waiting for a person or a time. The whole line is composed.
+
+  少々お待ちください does not say that you are waiting for a call. Do not rewrite that card.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 待つ | https://kotobank.jp/word/%E5%BE%85%E3%81%A4-634693 | 読み まつ; 语义 1; この頁は既存カードの記録を用いる; accessed 2026-12-01
+word_formation: "お呼びするまで plus お待ちください. You wait for the call."
+added_on: "2026-12-05"
+learning_priority: 2
+related_entries:
+  - shoushou-omachi-kudasai
+audio: oyobi-suru-made-omachi-kudasai.mp3
+tags:
+  - phrase
+  - soap

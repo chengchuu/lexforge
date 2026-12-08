@@ -292,6 +292,9 @@ Inventory every entry and distinguish:
 - No audio field and no media/<id>.mp3: a generation candidate.
 - A declared audio reference whose file is missing or invalid.
 
+Do not generate audio for: ng-desu, line-de-yoyaku-shimashita,
+prefix-priority-nginx.
+
 Run vocabulary validation before generation. The current generator loads
 and validates the entire collection, even with --id. A missing declared
 recording therefore blocks generation; --overwrite does not bypass this.

@@ -1,0 +1,23 @@
+id: tooth
+language: en
+word: "tooth"
+pronunciation: "/tuːθ/"
+part_of_speech: noun
+meaning: "One of the hard pieces in the mouth."
+context: "The visit line uses the plural."
+example: "Brush your teeth."
+notes: |-
+  Cambridge sense 1 is one of the hard, white objects in the mouth used for biting and chewing. The visit line uses the plural teeth. That plural is US /tiːθ/.
+
+  Pronunciation source: [1]
+  Plural source: [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — tooth | https://dictionary.cambridge.org/us/dictionary/english/tooth | US /tuːθ/; accessed 2026-12-03
+  [2] Cambridge Dictionary — teeth | https://dictionary.cambridge.org/us/dictionary/english/teeth | US /tiːθ/; plural of tooth; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: tooth.mp3
+tags:
+  - noun
+  - daily

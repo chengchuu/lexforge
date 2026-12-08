@@ -1,0 +1,21 @@
+id: wash
+language: en
+word: "wash"
+pronunciation: "/wɑːʃ/"
+part_of_speech: verb
+meaning: "To clean with water."
+context: "When she tells you to wash."
+example: "Please wash."
+notes: |-
+  Cambridge sense 1 is to clean something using water.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — wash | https://dictionary.cambridge.org/us/dictionary/english/wash | US /wɑːʃ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: wash.mp3
+tags:
+  - verb
+  - daily

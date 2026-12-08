@@ -1,0 +1,21 @@
+id: clothes
+language: en
+word: "clothes"
+pronunciation: "/kloʊðz/"
+part_of_speech: noun
+meaning: "The things you wear."
+context: "When she tells you to undress."
+example: "Please take off your clothes."
+notes: |-
+  Cambridge defines clothes as the things you wear to cover your body. The visit line uses this plural.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — clothes | https://dictionary.cambridge.org/us/dictionary/english/clothes | US /kloʊðz/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: clothes.mp3
+tags:
+  - noun
+  - daily

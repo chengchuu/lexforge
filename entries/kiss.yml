@@ -1,0 +1,21 @@
+id: kiss
+language: en
+word: "kiss"
+pronunciation: "/kɪs/"
+part_of_speech: noun
+meaning: "A touch with the lips."
+context: "Before you kiss her."
+example: "May I kiss you?"
+notes: |-
+  The noun sense is an act of kissing someone. The same page's verb is to press your mouth onto another person's mouth. This card is the noun.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — kiss | https://dictionary.cambridge.org/us/dictionary/english/kiss | US /kɪs/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: kiss.mp3
+tags:
+  - noun
+  - soap

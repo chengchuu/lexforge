@@ -1,0 +1,21 @@
+id: breast
+language: en
+word: "breast"
+pronunciation: "/brest/"
+part_of_speech: noun
+meaning: "One of a woman's breasts."
+context: "The word behind the 胸 card. The question card says chest."
+example: "May I touch your breasts?"
+notes: |-
+  Cambridge sense 1 is either of the two soft, rounded parts of a woman's chest that produce milk. A bird's breast and breast meat are other senses.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — breast | https://dictionary.cambridge.org/us/dictionary/english/breast | US /brest/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: breast.mp3
+tags:
+  - noun
+  - soap

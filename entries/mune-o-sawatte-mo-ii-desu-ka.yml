@@ -1,0 +1,25 @@
+id: mune-o-sawatte-mo-ii-desu-ka
+language: ja
+word: "胸を触ってもいいですか"
+pronunciation: "むねをさわってもいいですか"
+part_of_speech: phrase
+meaning: "May I touch your chest?"
+context: "In the room, before you touch her chest. You can ask during the wash or before sex."
+example: "胸を触ってもいいですか。"
+notes: |-
+  Ask this before you touch her chest. The word 胸 has its own card. Learn that card first. This question stays. 胸 is read むね. Use sense 5, the breasts. Sense 1 is the chest between the neck and the belly. Sense 6 is the feelings inside. Do not use those senses here. 触る is read さわる, sense 1, putting a hand on something. The て form is composed. いい is the permission sense. 触る does not get its own card. Other body parts are not cards. Casual 胸触っていい？ is the same question. It is not a separate card, and this plan gives it no extra reading.
+
+  Reading sources: [1] [2] [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 胸 | https://kotobank.jp/word/%E8%83%B8-477617 | 読み むね; 语义 5; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 触る | https://kotobank.jp/word/%E8%A7%A6%E3%82%8B-512738 | 読み さわる; 语义 1; accessed 2026-12-01
+  [3] 小学館『デジタル大辞泉』— 良い | https://kotobank.jp/word/%E8%89%AF%E3%81%84-442930 | 日常形 いい; 语义 3 は許可; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - mune
+audio: mune-o-sawatte-mo-ii-desu-ka.mp3
+tags:
+  - phrase
+  - soap

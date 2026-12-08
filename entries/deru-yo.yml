@@ -1,0 +1,26 @@
+id: deru-yo
+language: ja
+word: "出るよ"
+pronunciation: "でるよ"
+part_of_speech: phrase
+meaning: "I'm coming."
+context: "During sex, or during a handjob, just before you come. Protection is already on."
+example: "出るよ。"
+notes: |-
+  The dictionary headword 出る is read でる. The senses checked are moving out and appearing. This lookup did not find a numbered sense for ejaculation. You still say 出るよ as the short warning. 出そう is the other short form and does not get its own card. Do not add words for inside or outside.
+
+  イクよ means the same thing at this same moment. It is a different word. If you know only this line, イクよ can sound new. Say 出るよ first.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 出る | https://kotobank.jp/word/%E5%87%BA%E3%82%8B-577180 | 読み でる; 射精の番号語義はこの頁にない; accessed 2026-12-01
+word_formation: "出る plus よ. よ tells her it is happening now."
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - iku-yo
+audio: deru-yo.mp3
+tags:
+  - phrase
+  - soap

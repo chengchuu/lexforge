@@ -1,0 +1,21 @@
+id: hurt
+language: en
+word: "hurt"
+pronunciation: "/hɝːt/"
+part_of_speech: verb
+meaning: "To feel pain."
+context: "When something hurts, or when she asks."
+example: "It hurts."
+notes: |-
+  Cambridge sense 1 is to feel pain in a part of your body, or to cause that pain. Emotional hurt is another sense.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — hurt | https://dictionary.cambridge.org/us/dictionary/english/hurt | US /hɝːt/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: hurt.mp3
+tags:
+  - verb
+  - soap

@@ -1,0 +1,21 @@
+id: shimei
+language: ja
+word: "指名"
+pronunciation: "しめい"
+part_of_speech: noun
+meaning: "Choosing her by name."
+context: "At the desk, only when the LINE reservation did not name her. Say 指名でお願いします."
+example: "指名でお願いします。"
+notes: |-
+  You name one person. This is the ordinary word for naming someone. This card does not add フリー or 写真指名.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 指名 | https://kotobank.jp/word/%E6%8C%87%E5%90%8D-523982 | 読み しめい; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: shimei.mp3
+tags:
+  - noun
+  - soap

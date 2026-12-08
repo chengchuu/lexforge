@@ -1,0 +1,23 @@
+id: dame-desu
+language: ja
+word: "ダメです"
+pronunciation: "だめです"
+part_of_speech: phrase
+meaning: "You may not."
+context: "In the room, when she does not allow what you asked. Stop."
+example: "ダメです。"
+notes: |-
+  You hear this as a refusal. Stop. The dictionary headword is 駄目, read だめ. Sense 4 means you must not do it. The page example is 吸っては駄目だ. This card spells it ダメ. Sense 5 is an empty point in go. Do not use it. NGです is the same refusal in another word. The です ending is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 駄目 | https://kotobank.jp/word/%E9%A7%84%E7%9B%AE-563038 | 読み だめ; 语义 4; 卡片写 ダメ; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - ng-desu
+audio: dame-desu.mp3
+tags:
+  - phrase
+  - soap

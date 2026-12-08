@@ -1,0 +1,21 @@
+id: lie-down
+language: en
+word: "lie"
+pronunciation: "/laɪ/"
+part_of_speech: verb
+meaning: "To put your body flat."
+context: "When she tells you to lie on your back or your front."
+example: "Please lie on your back."
+notes: |-
+  Cambridge sense 1 is to be in or move into a horizontal position on a surface. Saying something untrue is another sense.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — lie | https://dictionary.cambridge.org/us/dictionary/english/lie | US /laɪ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: lie-down.mp3
+tags:
+  - verb
+  - daily

@@ -1,0 +1,21 @@
+id: shower
+language: en
+word: "shower"
+pronunciation: "/ˈʃaʊ.ɚ/"
+part_of_speech: noun
+meaning: "Washing yourself under a shower."
+context: "When the visit tells you to shower."
+example: "Please shower first."
+notes: |-
+  Use the washing sense. A rain shower and the shower fixture are other senses. The visit means washing your body.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — shower | https://dictionary.cambridge.org/us/dictionary/english/shower | US /ˈʃaʊ.ɚ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: shower.mp3
+tags:
+  - noun
+  - soap

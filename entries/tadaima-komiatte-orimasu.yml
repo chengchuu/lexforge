@@ -1,0 +1,23 @@
+id: tadaima-komiatte-orimasu
+language: ja
+word: "ただいま混み合っております"
+pronunciation: "ただいまこみあっております"
+part_of_speech: phrase
+meaning: "We are busy right now."
+context: "Staff say the shop is crowded. You wait."
+example: "ただいま混み合っております。"
+notes: |-
+  You hear this. 混む is read こむ, sense 1, many people or things crowded into one place. 合う is read あう. Sense 6 ㋐ attaches to a verb and means doing it mutually. There is no separate dictionary page for 混み合う, so that part of the reading is composed. ただいま and おります are already kana.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — 混む | https://www.weblio.jp/content/%E6%B7%B7%E3%82%80 | 読み こむ; 语义 1; コトバンクの独立頁は 2026-12-02 に開かず; accessed 2026-12-02
+  [2] 小学館『デジタル大辞泉』— 合う | https://kotobank.jp/word/%E5%90%88%E3%81%86-422015 | 読み あう; 语义 6 ㋐; accessed 2026-12-02
+word_formation: "ただいま plus 混み合っております. The shop is full."
+added_on: "2026-12-05"
+learning_priority: 2
+audio: tadaima-komiatte-orimasu.mp3
+tags:
+  - phrase
+  - soap
