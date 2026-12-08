@@ -1,0 +1,21 @@
+id: tabako
+language: ja
+word: "タバコ"
+pronunciation: "タバコ"
+part_of_speech: noun
+meaning: "A cigarette."
+context: "You hear this when smoking is not allowed."
+example: "おタバコはご遠慮ください。"
+notes: |-
+  The dictionary headword is 煙草, read タバコ. Sense 2 is the prepared leaf you light and smoke. Sense 1 is the plant. Use sense 2. The card spells the word in katakana.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 煙草 | https://kotobank.jp/word/%E7%85%99%E8%8D%89-562163 | 読み タバコ; 语义 2; accessed 2026-12-02
+added_on: "2026-12-05"
+learning_priority: 1
+audio: tabako.mp3
+tags:
+  - noun
+  - soap

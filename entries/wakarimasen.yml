@@ -1,0 +1,23 @@
+id: wakarimasen
+language: ja
+word: "わかりません"
+pronunciation: "わかりません"
+part_of_speech: phrase
+meaning: "I do not understand."
+context: "Any time you did not understand, at the desk or in the room. Do not use it to answer 知っていますか."
+example: "わかりません。"
+notes: |-
+  Say this when the line was not clear. The word is already in kana. The dictionary verb is 分かる, read わかる, sense 1. わかりました means you understood an instruction. 知っています means you already know. Do not answer 知っていますか with わかりません.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 分る | https://kotobank.jp/word/%E5%88%86%E3%82%8B-664717 | 読み わかる; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - wakarimashita
+audio: wakarimasen.mp3
+tags:
+  - phrase
+  - soap

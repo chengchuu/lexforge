@@ -1,0 +1,21 @@
+id: tsuku
+language: ja
+word: "着く"
+pronunciation: "つく"
+part_of_speech: verb
+meaning: "To arrive."
+context: "This is the online-contact scene. She reaches the hotel."
+example: "着きました。"
+notes: |-
+  This is the online-contact scene. Sense 2 ㋐ is arriving. The same page also has 付く, which means something sticks. This card uses 着く only. No stable Kotobank page was opened on 2026-12-03.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — 着く | https://www.weblio.jp/content/%E7%9D%80%E3%81%8F | 読み つく; 语义 2 ㋐ 到着する; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: tsuku.mp3
+tags:
+  - verb
+  - soap

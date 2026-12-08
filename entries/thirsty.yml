@@ -1,0 +1,21 @@
+id: thirsty
+language: en
+word: "thirsty"
+pronunciation: "/ˈθɝː.sti/"
+part_of_speech: adjective
+meaning: "Needing a drink."
+context: "When she asks if you are thirsty."
+example: "Are you thirsty?"
+notes: |-
+  Cambridge sense 1 is needing to drink.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — thirsty | https://dictionary.cambridge.org/us/dictionary/english/thirsty | US /ˈθɝː.sti/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: thirsty.mp3
+tags:
+  - adjective
+  - soap

@@ -1,0 +1,24 @@
+id: kochira-no-buusu-e-douzo
+language: ja
+word: "こちらのブースへどうぞ"
+pronunciation: "こちらのブースへどうぞ"
+part_of_speech: phrase
+meaning: "This booth, please."
+context: "Staff send you to the booth. Answer はい and go."
+example: "こちらのブースへどうぞ。"
+notes: |-
+  You hear this. ブース is read ぶーす, sense 1. こちら and どうぞ are composed around it. こちらへどうぞ is the existing line without the booth. Do not rewrite it.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — ブース | https://www.weblio.jp/content/%E3%83%96%E3%83%BC%E3%82%B9 | 読み方 ぶーす; 语义 1; accessed 2026-12-02
+word_formation: "こちらのブース plus へどうぞ. Staff point to the booth."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - buusu
+audio: kochira-no-buusu-e-douzo.mp3
+tags:
+  - phrase
+  - soap

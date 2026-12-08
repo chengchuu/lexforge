@@ -1,0 +1,21 @@
+id: back-body
+language: en
+word: "back"
+pronunciation: "/bæk/"
+part_of_speech: noun
+meaning: "The rear of the body, from the shoulders to the bottom."
+context: "When you lie on your back, or rinse a back."
+example: "Please lie on your back."
+notes: |-
+  Cambridge's body sense is the part opposite the front, from the shoulders to the bottom. The adverb for returning to a place is another sense.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — back | https://dictionary.cambridge.org/us/dictionary/english/back | US /bæk/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: back-body.mp3
+tags:
+  - noun
+  - daily

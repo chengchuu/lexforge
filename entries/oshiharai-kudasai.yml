@@ -1,0 +1,25 @@
+id: oshiharai-kudasai
+language: ja
+word: "お支払いください"
+pronunciation: "おしはらいください"
+part_of_speech: phrase
+meaning: "Please pay."
+context: "At the desk, before you go to the room. Pay there. The LINE reservation does not replace this."
+example: "お支払いください。"
+notes: |-
+  You hear this at the counter. Pay then. This plan does not put prices on the card. 支払い is read しはらい, sense 1, paying for a service. The dictionary lists 先払い among the related words. 先払い is the noun for paying first. The polite ending is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 支払い | https://kotobank.jp/word/%E6%94%AF%E6%89%95%E3%81%84-522935 | 読み しはらい; 语义 1; 類語に先払い; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - sakibarai
+related_entries:
+  - sakibarai
+audio: oshiharai-kudasai.mp3
+tags:
+  - phrase
+  - soap

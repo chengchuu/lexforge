@@ -1,0 +1,25 @@
+id: deriheru
+language: ja
+word: "デリヘル"
+pronunciation: "デリヘル"
+part_of_speech: noun
+meaning: "A shop that sends her to you."
+context: "This is the online-contact scene. You contact the shop, then wait at a hotel."
+example: "デリヘルを予約しました。"
+notes: |-
+  This is the online-contact scene. The shop has no waiting room. It sends her to the hotel where you wait. The full name on the source page is デリバリーヘルス. There is no デジタル大辞泉 page. The pronunciation is the katakana itself.
+
+  This card does not record a website, a room number, a fare, or a yen amount. The existing LINE reservation line is a soap-desk line. Do not rewrite it.
+
+  Source: [1]
+
+  --- References ---
+  [1] Wikipedia — デリバリーヘルス | https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AA%E3%83%90%E3%83%AA%E3%83%BC%E3%83%98%E3%83%AB%E3%82%B9 | 略称 デリヘル; 词典页なし; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+related_entries:
+  - chokusetsu-renraku-shimasu
+audio: deriheru.mp3
+tags:
+  - noun
+  - soap

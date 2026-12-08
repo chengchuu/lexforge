@@ -1,0 +1,24 @@
+id: ha-o-migaite
+language: ja
+word: "歯を磨いて"
+pronunciation: "はをみがいて"
+part_of_speech: phrase
+meaning: "Brush your teeth."
+context: "In the bathroom, before you are close, or after you finish."
+example: "歯を磨いて。"
+notes: |-
+  You hear this. Brush your teeth. 歯 is read は. Sense 1 is a tooth. 磨く is read みがく. Sense 2 is rubbing something clean, and the dictionary example is 歯を磨く. 磨いて is the request form and is not its own headword. 歯磨き is read はみがき. It names this act and also the paste. It is not a separate card. 歯ブラシ has no dictionary page, so this card does not give it a reading. The whole line is composed.
+
+  Reading sources: [1] [2] [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 歯 | https://kotobank.jp/word/%E6%AD%AF-7128 | 読み は; 语义 1; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 磨く | https://kotobank.jp/word/%E7%A3%A8%E3%81%8F-637209 | 読み みがく; 语义 2; 例句 歯を磨く; accessed 2026-12-01
+  [3] 小学館『デジタル大辞泉』— 歯磨き | https://kotobank.jp/word/%E6%AD%AF%E7%A3%A8%E3%81%8D-116295 | 読み はみがき; accessed 2026-12-01
+word_formation: "歯 plus 磨いて. 磨いて asks you to brush."
+added_on: "2026-12-02"
+learning_priority: 2
+audio: ha-o-migaite.mp3
+tags:
+  - phrase
+  - soap

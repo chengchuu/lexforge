@@ -86,6 +86,20 @@
 
 新增文件为 546 个 entries/*.yml、546 个 media/*.mp3 和本记录；修改原有词条 7 个。dist/vocabulary.tsv 由构建生成且仍被 Git 忽略。未修改用户 Anki 集合，未暂存、提交或推送。
 
+## Deferred gameplay notes
+
+At the close of the gameplay Notes review, seven entries were deferred for the reasons below.
+
+| 稳定 ID | 暂缓原因 |
+| --- | --- |
+| [dagger-weapon](../entries/dagger-weapon.yml) | 短剑或弯刀的外形不足以确认是匕首。暂缺可核实的独立装备或剧情用例。 |
+| [decompose-general](../entries/decompose-general.yml) | 本作有武器腐朽的背景，但未找到适合当前生物腐解义项的场景。 |
+| [eagle-general](../entries/eagle-general.yml) | 会飞、有喙或外形像猛禽不足以确认是鹰。暂缺本作中能核对物种的用例。 |
+| [integrity-general](../entries/integrity-general.yml) | 现有例句用希多说明正直；本轮未找到足以支撑该评价的具体行为或对白，先保留现有例句。 |
+| [quicksave-game](../entries/quicksave-game.yml) | 已有批次记录了本作的手动存档和自动存档。尚未核实另有独立的快捷存档操作。 |
+| [sear-cooking](../entries/sear-cooking.yml) | 已区分炙烤与煎封。现有资料支持整件食材受火烤制，尚无证据表明本作有独立的高温煎封表面操作。 |
+| [waistguard-clothing](../entries/waistguard-clothing.yml) | 目前只有构词证据。腰带、裙甲和上衣垂片的外观不足以确认是护腰。 |
+
 ## Source-to-target decisions
 
 表中列出全部 500 种候选写法；源行号见相关词条 Notes。任务标题和组合的原始拼写保留在 Notes。这里的决策表不声明来源中的全部短语都是实际 UI 文本。

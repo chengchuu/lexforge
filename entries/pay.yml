@@ -1,0 +1,21 @@
+id: pay
+language: en
+word: "pay"
+pronunciation: "/peɪ/"
+part_of_speech: verb
+meaning: "To give money for something."
+context: "When the desk tells you to pay."
+example: "Please pay."
+notes: |-
+  Cambridge sense 1 is to give money to someone for something you want to buy or for services provided.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — pay | https://dictionary.cambridge.org/us/dictionary/english/pay | US /peɪ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: pay.mp3
+tags:
+  - verb
+  - daily

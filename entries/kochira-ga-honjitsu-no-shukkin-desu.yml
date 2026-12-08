@@ -1,0 +1,25 @@
+id: kochira-ga-honjitsu-no-shukkin-desu
+language: ja
+word: "こちらが本日の出勤です"
+pronunciation: "こちらがほんじつのしゅっきんです"
+part_of_speech: phrase
+meaning: "Here is who is working today."
+context: "Staff show the board or the photos. You look, then choose or say フリーでお願いします."
+example: "こちらが本日の出勤です。"
+notes: |-
+  You hear this. 本日 is read ほんじつ, this day. 出勤 is read しゅっきん. The existing honjitsu card is not a prerequisite and does not get the soap tag. The whole line is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 本日 | https://kotobank.jp/word/%E6%9C%AC%E6%97%A5-632174 | 読み ほんじつ; accessed 2026-12-02
+  [2] 小学館『デジタル大辞泉』— 出勤 | https://kotobank.jp/word/%E5%87%BA%E5%8B%A4-179241 | 読み しゅっきん; accessed 2026-12-02
+word_formation: "こちら plus 本日の出勤. Staff show who came to work."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - shukkin
+audio: kochira-ga-honjitsu-no-shukkin-desu.mp3
+tags:
+  - phrase
+  - soap

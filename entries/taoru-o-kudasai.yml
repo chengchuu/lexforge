@@ -1,0 +1,22 @@
+id: taoru-o-kudasai
+language: ja
+word: "タオルをください"
+pronunciation: "タオルをください"
+part_of_speech: phrase
+meaning: "Please hand me a towel."
+context: "When you are wet, after the shower or the wash. You can also ask again before you leave."
+example: "タオルをください。"
+notes: |-
+  Say this when you want a towel. She may say タオルどうぞ. That is the same moment and is not a separate card. The existing towel card stays as it is. Do not add soap to it, and do not list it as a prerequisite. タオル is read タオル. ください is the request ending used on the other cards. The whole line is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— タオル | https://kotobank.jp/word/%E3%81%9F%E3%81%8A%E3%82%8B-3157938 | 読み タオル; accessed 2026-12-01
+word_formation: "タオル plus ください. ください asks her to give it to you."
+added_on: "2026-12-02"
+learning_priority: 2
+audio: taoru-o-kudasai.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,29 @@
+id: junbi-ga-dekimashita
+language: ja
+word: "準備ができました"
+pronunciation: "じゅんびができました"
+part_of_speech: phrase
+meaning: "It is ready."
+context: "In the waiting area, staff say this when you can go in."
+example: "猫様、準備ができました。"
+notes: |-
+  You hear this in the waiting area. Then follow こちらへどうぞ. At a short-visit shop, the booth line is こちらのブースへどうぞ. Do not rewrite those cards.
+
+  準備 is read じゅんび. It means getting things ready beforehand. できる here is sense 4, finished. The dictionary example is したくができる. ました is the polite past. The whole line is composed.
+
+  The name in the example is 猫様, read ねこさま. 猫 here is the guest's name in this scenario. The animal card neko stays as it is. 様 is the respectful suffix さま, more formal than さん. When staff do not use your name, they say お客様. That is a separate card. Do not retag neko, sensei, or san-name-suffix. お待たせしました stays the line for when she enters the room. Do not rewrite it.
+
+  Reading sources: [1] [2] [3] [4]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 準備 | https://kotobank.jp/word/%E6%BA%96%E5%82%99-530101 | 読み じゅんび; 名詞; accessed 2026-12-06
+  [2] 小学館『デジタル大辞泉』— 出来る | https://kotobank.jp/word/%E5%87%BA%E6%9D%A5%E3%82%8B-575490 | 読み できる; 语义 4; 例句 したくができる; accessed 2026-12-06
+  [3] 小学館『デジタル大辞泉』— 猫 | https://kotobank.jp/word/%E7%8C%AB-594782 | 読み ねこ; 沿用 neko; 2026-12-06 仅核对页面仍是这一词
+  [4] 小学館『デジタル大辞泉』— 様 | https://kotobank.jp/word/%E6%A7%98-511903 | 接尾 さま; 沿用 ohitori-sama-desu-ka 的 2026-12-01 记录; 本页今天未重开
+word_formation: "準備 plus ができました. The preparation is finished."
+added_on: "2026-12-06"
+learning_priority: 2
+audio: junbi-ga-dekimashita.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,27 @@
+id: saki-ni-shawaa-o-abite-kudasai
+language: ja
+word: "先にシャワーを浴びてください"
+pronunciation: "さきにシャワーをあびてください"
+part_of_speech: phrase
+meaning: "Please shower first."
+context: "In the room, before the wash. Answer はい and shower first."
+example: "先にシャワーを浴びてください。"
+notes: |-
+  You hear this. Answer はい. 先 is read さき. Sense 9 is earlier in time. 浴びる is read あびる. Sense 1 is water on the body, and the dictionary example is シャワーを浴びる. The shower noun is N06. Casual シャワーどうぞ and シャワー浴びてきて are the same instruction. They are not separate cards, and this plan gives them no extra reading. The whole line is composed.
+
+  Reading sources: [1] [2] [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 先 | https://kotobank.jp/word/%E5%85%88-509271 | 読み さき; 语义 9; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— シャワー | https://kotobank.jp/word/%E3%81%97%E3%82%83%E3%82%8F%E3%83%BC-3154331 | 語頭は片仮名; 语义 1; accessed 2026-12-01
+  [3] 小学館『デジタル大辞泉』— 浴びる | https://kotobank.jp/word/%E6%B5%B4%E3%81%B3%E3%82%8B-426435 | 読み あびる; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - shawaa
+related_entries:
+  - mou-ichido-shawaa-o-abite-kudasai
+audio: saki-ni-shawaa-o-abite-kudasai.mp3
+tags:
+  - phrase
+  - soap

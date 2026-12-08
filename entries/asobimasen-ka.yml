@@ -1,0 +1,27 @@
+id: asobimasen-ka
+language: ja
+word: "遊びませんか"
+pronunciation: "あそびませんか"
+part_of_speech: phrase
+meaning: "Will you come with me?"
+context: "This is the roadside scene. You say this first."
+example: "遊びませんか。"
+notes: |-
+  This is the roadside scene. You say this first. After she agrees, ask いくらですか. If she does not agree, stop. The reading is composed from あそぶ. This card does not record a street name or a yen amount.
+
+  Reading source: [1]
+
+  A report heard 「遊びませんか？いくらですか？」 together. [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 遊ぶ | https://kotobank.jp/word/%E9%81%8A%E3%81%B6-424899 | 読み あそぶ; 语义 3; accessed 2026-12-03
+  [2] MBSニュース — 路上の客待ち | https://newsdig.tbs.co.jp/articles/-/2708034 | 遊びませんか？いくらですか？; accessed 2026-12-03
+word_formation: "遊ぶ plus ませんか. You open with this."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - asobu
+audio: asobimasen-ka.mp3
+tags:
+  - phrase
+  - soap

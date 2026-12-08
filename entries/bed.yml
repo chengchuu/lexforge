@@ -1,0 +1,21 @@
+id: bed
+language: en
+word: "bed"
+pronunciation: "/bed/"
+part_of_speech: noun
+meaning: "The furniture you lie on."
+context: "When you move to the bed."
+example: "Let's go to bed."
+notes: |-
+  Cambridge sense 1 is a large piece of furniture used for sleeping on.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — bed | https://dictionary.cambridge.org/us/dictionary/english/bed | US /bed/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: bed.mp3
+tags:
+  - noun
+  - daily

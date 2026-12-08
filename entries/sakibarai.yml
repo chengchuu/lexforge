@@ -1,0 +1,21 @@
+id: sakibarai
+language: ja
+word: "先払い"
+pronunciation: "さきばらい"
+part_of_speech: noun
+meaning: "Pay first."
+context: "At the desk, before you enter the room. Staff tell you to pay first."
+example: "先払いです。"
+notes: |-
+  Use sense 1: you pay before you receive the service. Sense 2 is cash on delivery. Do not use that sense here.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 先払い | https://kotobank.jp/word/%E5%85%88%E6%89%95%E3%81%84-509409 | 読み さきばらい; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: sakibarai.mp3
+tags:
+  - noun
+  - soap

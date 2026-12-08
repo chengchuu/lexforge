@@ -1,0 +1,21 @@
+id: ikura
+language: ja
+word: "いくら"
+pronunciation: "いくら"
+part_of_speech: noun
+meaning: "How much."
+context: "This is the roadside scene. You use this to ask her charge."
+example: "いくらですか。"
+notes: |-
+  This is the roadside scene. Sense 1 asks an unknown quantity or price. The dictionary headword is 幾ら. The card writes いくら. The salmon-roe word イクラ is a different entry and is not used. This card does not record a yen amount or a street name.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 幾ら | https://kotobank.jp/word/%E5%B9%BE%E3%82%89-431526 | 読み いくら; 语义 1; この本は幾らですか; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: ikura.mp3
+tags:
+  - noun
+  - soap

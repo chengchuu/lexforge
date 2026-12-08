@@ -1,0 +1,22 @@
+id: nanji-no-go-yoyaku-desu-ka
+language: ja
+word: "何時のご予約ですか"
+pronunciation: "なんじのごよやくですか"
+part_of_speech: phrase
+meaning: "What time is your reservation?"
+context: "At the desk, when staff ask the reservation time. Say that hour."
+example: "何時のご予約ですか。"
+notes: |-
+  You hear this. Say the hour you booked. This plan does not add cards for the clock. 何時 on this card is read なんじ, the reading for a clock time. The same page also has いつ and なんどき. Do not use those readings here. 予約 is read よやく, sense 1. The question ending is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 何時 | https://kotobank.jp/word/%E4%BD%95%E6%99%82-433890 | 読み なんじ; いつ と なんどき 不用; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 予約 | https://kotobank.jp/word/%E4%BA%88%E7%B4%84-146506 | 読み よやく; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: nanji-no-go-yoyaku-desu-ka.mp3
+tags:
+  - phrase
+  - soap

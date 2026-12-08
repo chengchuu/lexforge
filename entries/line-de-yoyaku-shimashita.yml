@@ -1,0 +1,19 @@
+id: line-de-yoyaku-shimashita
+language: ja
+word: "LINEで予約しました"
+part_of_speech: phrase
+meaning: "I reserved on LINE."
+context: "At the desk, when you arrive for a LINE reservation. The nomination and the course are already in it."
+example: "LINEで予約しました。"
+notes: |-
+  Say this when you arrive. The nomination and the course were written in the LINE reservation. Lookups for LINE and ライン found no Kotobank page on 2026-12-01. This draft leaves pronunciation out. Do not add a reading for LINE at implementation unless a later lookup finds one. 予約 is read よやく, sense 1, an arrangement made ahead of time. しました uses する.
+
+  Reading source for 予約: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 予約 | https://kotobank.jp/word/%E4%BA%88%E7%B4%84-146506 | 読み よやく; 语义 1; LINE の独立頁なし; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+tags:
+  - phrase
+  - soap

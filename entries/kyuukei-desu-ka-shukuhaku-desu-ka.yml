@@ -1,0 +1,28 @@
+id: kyuukei-desu-ka-shukuhaku-desu-ka
+language: ja
+word: "休憩ですか、宿泊ですか"
+pronunciation: "きゅうけいですか、しゅくはくですか"
+part_of_speech: phrase
+meaning: "A short stay, or overnight?"
+context: "This is the roadside scene. Hotel staff ask which stay."
+example: "休憩ですか、宿泊ですか。"
+notes: |-
+  This is the roadside scene. You hear this at the love hotel. It is not the line that starts the talk on the street. This card does not record a price.
+
+  The whole line is composed. 休憩 is read きゅうけい. 宿泊 is read しゅくはく.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 休憩 | https://kotobank.jp/word/%E4%BC%91%E6%86%A9-476761 | 読み きゅうけい; accessed 2026-12-03
+  [2] 小学館『デジタル大辞泉』— 宿泊 | https://kotobank.jp/word/%E5%AE%BF%E6%B3%8A-528285 | 読み しゅくはく; accessed 2026-12-03
+word_formation: "休憩ですか plus 宿泊ですか. Staff ask which stay."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - kyuukei
+  - shukuhaku
+audio: kyuukei-desu-ka-shukuhaku-desu-ka.mp3
+tags:
+  - phrase
+  - soap

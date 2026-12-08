@@ -1,0 +1,21 @@
+id: honban
+language: ja
+word: "本番"
+pronunciation: "ほんばん"
+part_of_speech: noun
+meaning: "The sex."
+context: "Before sex, when you talk about that part of the visit. The short line is 次は本番で. The fuller line has its own card."
+example: "次は本番で。"
+notes: |-
+  The dictionary sense is the real performance, not a rehearsal. This lookup did not find a separate numbered sense for sex. On this card the word means the sex. Do not use it for a broadcast or a software release.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 本番 | https://kotobank.jp/word/%E6%9C%AC%E7%95%AA-632498 | 読み ほんばん; 语义 1; 性交の番号語義はこの頁にない; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: honban.mp3
+tags:
+  - noun
+  - soap

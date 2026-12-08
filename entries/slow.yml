@@ -1,0 +1,21 @@
+id: slow
+language: en
+word: "slow"
+pronunciation: "/sloʊ/"
+part_of_speech: adjective
+meaning: "Not fast."
+context: "When you ask her to go slower. The visit line uses the comparative."
+example: "A little slower, please."
+notes: |-
+  Cambridge sense 1 is moving, happening, or doing something without much speed.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — slow | https://dictionary.cambridge.org/us/dictionary/english/slow | US /sloʊ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: slow.mp3
+tags:
+  - adjective
+  - daily

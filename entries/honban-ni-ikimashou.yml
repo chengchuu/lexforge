@@ -1,0 +1,28 @@
+id: honban-ni-ikimashou
+language: ja
+word: "本番に行きましょう"
+pronunciation: "ほんばんにいきましょう"
+part_of_speech: phrase
+meaning: "Let's have sex."
+context: "Before sex. Say it to move from the mat to sex, or right after ちょっと待って."
+example: "本番に行きましょう。"
+notes: |-
+  This is the shop line to say before sex starts. 入れてもいい？ is the friendlier question and has its own card. 本番お願いします means the same request as this line and does not get its own card. 行きましょう is the ordinary verb 行く, spoken form いく. It means "let's go." イクよ uses that same sound during sex and means "I'm coming." The whole line is not its own dictionary headword. 本番 is read ほんばん, and いく is the spoken reading of 行く.
+
+  Reading source for 本番: [1]
+  Reading source for 行く: [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 本番 | https://kotobank.jp/word/%E6%9C%AC%E7%95%AA-632498 | 読み ほんばん; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 行く | https://kotobank.jp/word/%E8%A1%8C%E3%81%8F-431393 | 話し言葉は いく; ここは移動の義; accessed 2026-12-01
+word_formation: "本番 plus に行きましょう. 行きましょう uses 行く as let's go."
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - honban
+related_entries:
+  - iku-yo
+audio: honban-ni-ikimashou.mp3
+tags:
+  - phrase
+  - soap

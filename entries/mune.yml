@@ -1,0 +1,21 @@
+id: mune
+language: ja
+word: "胸"
+pronunciation: "むね"
+part_of_speech: noun
+meaning: "The breasts."
+context: "In the room, before you touch her, when you use this word. The question has its own card."
+example: "胸を触ってもいいですか。"
+notes: |-
+  This is the word in 胸を触ってもいいですか. That question stays its own card. Learn this word first. 胸 is read むね. Sense 5 is the breasts. Sense 1 is the chest between the neck and the belly. Sense 6 is the feelings inside. This card uses sense 5. 触る does not get its own card. Other body parts are not cards.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 胸 | https://kotobank.jp/word/%E8%83%B8-477617 | 読み むね; 语义 5; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: mune.mp3
+tags:
+  - noun
+  - soap

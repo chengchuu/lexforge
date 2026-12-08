@@ -1,0 +1,25 @@
+id: chuui-jikou-o-gokakunin-kudasai
+language: ja
+word: "注意事項をご確認ください"
+pronunciation: "ちゅういじこうをごかくにんください"
+part_of_speech: phrase
+meaning: "Please check the rules."
+context: "At the desk, before you go in. Answer はい、知っています."
+example: "注意事項をご確認ください。"
+notes: |-
+  You hear this. Answer はい、知っています. 注意 is read ちゅうい, sense 2, watching so that trouble does not happen. 事項 is read じこう, one item in a list. This lookup found no dictionary page for the compound 注意事項, so that piece is composed. 確認 is read かくにん, sense 1. The polite ending is composed. The full house rules are not a card.
+
+  Reading sources: [1] [2] [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 注意 | https://kotobank.jp/word/%E6%B3%A8%E6%84%8F-97000 | 読み ちゅうい; 语义 2; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 事項 | https://kotobank.jp/word/%E4%BA%8B%E9%A0%85-518549 | 読み じこう; 注意事項の独立頁なし; accessed 2026-12-01
+  [3] 小学館『デジタル大辞泉』— 確認 | https://kotobank.jp/word/%E7%A2%BA%E8%AA%8D-460634 | 読み かくにん; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - shitte-imasu
+audio: chuui-jikou-o-gokakunin-kudasai.mp3
+tags:
+  - phrase
+  - soap

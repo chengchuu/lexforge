@@ -1,0 +1,22 @@
+id: oheya-ni-goannai-shimasu
+language: ja
+word: "お部屋にご案内します"
+pronunciation: "おへやにごあんないします"
+part_of_speech: phrase
+meaning: "I will take you to the room."
+context: "At the desk, when staff will lead you to the room. Follow them."
+example: "お部屋にご案内します。"
+notes: |-
+  You hear this. Follow. 部屋 is read へや. Sense 2, a room you stay in, is the closest sense. 案内 is read あんない, sense 1, guiding someone. こちらへどうぞ is the same walk and does not say they will guide you. The whole line is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 部屋 | https://kotobank.jp/word/%E9%83%A8%E5%B1%8B-130146 | 読み へや; 语义 2; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 案内 | https://kotobank.jp/word/%E6%A1%88%E5%86%85-29545 | 読み あんない; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: oheya-ni-goannai-shimasu.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,21 @@
+id: course-service
+language: en
+word: "course"
+pronunciation: "/kɔːrs/"
+part_of_speech: noun
+meaning: "The time you buy."
+context: "When the desk asks which course you want."
+example: "Which course would you like?"
+notes: |-
+  On this visit, course is the time you buy. The closest Cambridge sense is a fixed number of regular medical treatments. A class, a sports ground, and one part of a meal are other senses. The shop's timed service is not its own numbered sense.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — course | https://dictionary.cambridge.org/us/dictionary/english/course | US /kɔːrs/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: course-service.mp3
+tags:
+  - noun
+  - soap

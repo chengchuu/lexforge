@@ -1,0 +1,21 @@
+id: rinse
+language: en
+word: "rinse"
+pronunciation: "/rɪns/"
+part_of_speech: verb
+meaning: "To wash something off with water."
+context: "During the wash, for a back or for yourself."
+example: "Rinse the back."
+notes: |-
+  Cambridge sense 1 is to use water to clean soap or dirt from something.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — rinse | https://dictionary.cambridge.org/us/dictionary/english/rinse | US /rɪns/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: rinse.mp3
+tags:
+  - verb
+  - soap

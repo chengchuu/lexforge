@@ -1,0 +1,21 @@
+id: asobu
+language: ja
+word: "遊ぶ"
+pronunciation: "あそぶ"
+part_of_speech: verb
+meaning: "To go out for pleasure."
+context: "This is the roadside scene. The opening uses this verb."
+example: "遊びませんか。"
+notes: |-
+  This is the roadside scene. Sense 3 is spending time on drink, sex, or gambling. Sense 1 is sports and hobbies. This card uses sense 3. The line you say is the phrase card. This card does not record a street name or a yen amount.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 遊ぶ | https://kotobank.jp/word/%E9%81%8A%E3%81%B6-424899 | 読み あそぶ; 语义 3; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: asobu.mp3
+tags:
+  - verb
+  - soap

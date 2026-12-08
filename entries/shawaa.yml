@@ -1,0 +1,21 @@
+id: shawaa
+language: ja
+word: "シャワー"
+pronunciation: "シャワー"
+part_of_speech: noun
+meaning: "A shower."
+context: "In the room, before the service, when she tells you to shower. Answer はい."
+example: "シャワーを浴びます。"
+notes: |-
+  This is the shower, sense 1. The particle-shower sense is not this card. Her wording changes, so this plan does not add a separate staff sentence.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— シャワー | https://kotobank.jp/word/%E3%81%97%E3%82%83%E3%82%8F%E3%83%BC-3154331 | 語頭は片仮名; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: shawaa.mp3
+tags:
+  - noun
+  - soap

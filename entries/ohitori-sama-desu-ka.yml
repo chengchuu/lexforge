@@ -1,0 +1,22 @@
+id: ohitori-sama-desu-ka
+language: ja
+word: "お一人様ですか"
+pronunciation: "おひとりさまですか"
+part_of_speech: phrase
+meaning: "Just one person?"
+context: "At the desk, when staff ask if you came alone. Answer はい."
+example: "お一人様ですか。"
+notes: |-
+  You hear this. Answer はい. 一人 is read ひとり. Sense 1 is one person. Sense 2 is that person alone. This card uses those senses. Do not use いちにん. Do not use the unmarried sense. 様 is the respectful suffix さま. The question ending is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 一人 | https://kotobank.jp/word/%E4%B8%80%E4%BA%BA-433437 | 読み ひとり; 语义 1 と 2; いちにん 不用; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 様 | https://kotobank.jp/word/%E6%A7%98-511903 | 接尾 さま; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: ohitori-sama-desu-ka.mp3
+tags:
+  - phrase
+  - soap

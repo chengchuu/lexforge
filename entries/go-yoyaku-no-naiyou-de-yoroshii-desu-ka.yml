@@ -1,0 +1,25 @@
+id: go-yoyaku-no-naiyou-de-yoroshii-desu-ka
+language: ja
+word: "ご予約の内容でよろしいですか"
+pronunciation: "ごよやくのないようでよろしいですか"
+part_of_speech: phrase
+meaning: "Is this reservation correct?"
+context: "At the desk, when staff read the reservation back. Answer はい. Do not say 大丈夫."
+example: "ご予約の内容でよろしいですか。"
+notes: |-
+  You hear this after staff read the nomination and the course from LINE. Answer はい. 大丈夫 can sound like a refusal here. Do not rewrite the existing 大丈夫 card. 内容 is read ないよう, sense 2, the substance of a matter. Do not use sense 1, the things inside a container. よろしい is the polite form, sense 2, acceptable. Do not use sense 1, high quality. Staff may instead ask about the nomination or the course alone. Those are the same check. They are not separate cards, and this plan gives them no extra reading. If the LINE record is missing one of them, use 指名でお願いします or このコースでお願いします. The whole line is composed.
+
+  Reading sources: [1] [2] [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 予約 | https://kotobank.jp/word/%E4%BA%88%E7%B4%84-146506 | 読み よやく; 语义 1; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 内容 | https://kotobank.jp/word/%E5%86%85%E5%AE%B9-107456 | 読み ないよう; 语义 2; accessed 2026-12-01
+  [3] 小学館『デジタル大辞泉』— 宜しい | https://kotobank.jp/word/%E5%AE%9C%E3%81%97%E3%81%84-655269 | 読み よろしい; 语义 2; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - daijoubu
+audio: go-yoyaku-no-naiyou-de-yoroshii-desu-ka.mp3
+tags:
+  - phrase
+  - soap

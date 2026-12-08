@@ -1,0 +1,27 @@
+id: gomu-tsukeru-ne
+language: ja
+word: "ゴムつけるね"
+pronunciation: "ゴムつけるね"
+part_of_speech: phrase
+meaning: "I'll put a condom on."
+context: "Before sex, when she says she is putting it on. This comes before you ask to enter."
+example: "ゴムつけるね。"
+notes: |-
+  You hear this before sex. She is putting the condom on. ゴム is N69. つける is read つける. The wearing sense is 着ける, sense 2. The page has no separate sense for a condom. ね softens the line. 入れてもいい？ is your question after this, not the same sentence. The whole line is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 護謨 | https://kotobank.jp/word/%E8%AD%B7%E8%AC%A8-504639 | 読み ゴム; 语义 3; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 付ける | https://kotobank.jp/word/%E4%BB%98%E3%81%91%E3%82%8B-571592 | 読み つける; 着けるの语义 2; accessed 2026-12-01
+word_formation: "ゴム plus つけるね. つけるね says she is putting it on."
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - gomu
+related_entries:
+  - irete-mo-ii
+audio: gomu-tsukeru-ne.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,21 @@
+id: shoe
+language: en
+word: "shoe"
+pronunciation: "/ʃuː/"
+part_of_speech: noun
+meaning: "A covering for one foot."
+context: "When she tells you to take them off. The visit line uses the plural."
+example: "Please take off your shoes."
+notes: |-
+  Cambridge sense 1 is one of a pair of coverings for the feet.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — shoe | https://dictionary.cambridge.org/us/dictionary/english/shoe | US /ʃuː/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: shoe.mp3
+tags:
+  - noun
+  - daily

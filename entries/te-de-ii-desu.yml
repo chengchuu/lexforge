@@ -1,0 +1,26 @@
+id: te-de-ii-desu
+language: ja
+word: "手でいいです"
+pronunciation: "てでいいです"
+part_of_speech: phrase
+meaning: "By hand is fine."
+context: "In the booth, when you want a handjob."
+example: "手でいいです。"
+notes: |-
+  This is the line to say. 手 is read て, sense 1 ㋑, the hand you use to do something. The existing word for the act is 手コキ. That card already has the soap tag. Do not rewrite it, and do not make it a prerequisite. 手コキでいいです is a different line, for a second round at a soapland. That card already has the soap tag too. Do not rewrite it.
+
+  The whole line is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 手 | https://kotobank.jp/word/%E6%89%8B-171189 | 読み て; 语义 1 ㋑; accessed 2026-12-02
+word_formation: "手 plus でいいです. You choose the hand."
+added_on: "2026-12-05"
+learning_priority: 2
+related_entries:
+  - tekoki-de-ii-desu
+audio: te-de-ii-desu.mp3
+tags:
+  - phrase
+  - soap

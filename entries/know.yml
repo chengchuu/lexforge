@@ -1,0 +1,21 @@
+id: know
+language: en
+word: "know"
+pronunciation: "/noʊ/"
+part_of_speech: verb
+meaning: "To have the fact in your mind."
+context: "When you already know the rules."
+example: "I know."
+notes: |-
+  Cambridge sense 1 is to have information in your mind.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — know | https://dictionary.cambridge.org/us/dictionary/english/know | US /noʊ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: know.mp3
+tags:
+  - verb
+  - daily

@@ -1,0 +1,21 @@
+id: touch
+language: en
+word: "touch"
+pronunciation: "/tʌtʃ/"
+part_of_speech: verb
+meaning: "To put a hand on something."
+context: "Before you touch her."
+example: "May I touch your chest?"
+notes: |-
+  Cambridge sense 1 is to put your hand or another part of your body lightly onto someone or something.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — touch | https://dictionary.cambridge.org/us/dictionary/english/touch | US /tʌtʃ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: touch.mp3
+tags:
+  - verb
+  - daily

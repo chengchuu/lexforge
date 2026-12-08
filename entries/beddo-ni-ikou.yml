@@ -1,0 +1,22 @@
+id: beddo-ni-ikou
+language: ja
+word: "ベッドに行こう"
+pronunciation: "ベッドにいこう"
+part_of_speech: phrase
+meaning: "Let's go to the bed."
+context: "After the wash, before sex, when she wants you to move from the mat to the bed."
+example: "ベッドに行こう。"
+notes: |-
+  You hear this and move to the bed. ベッド has no dictionary page. The pronunciation uses the katakana spelling. 行こう is the let's-go form of 行く. Here いく means go, not the climax sense. イクよ is the climax warning. 本番に行きましょう names the act. This line names the bed. The whole line is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 行く | https://kotobank.jp/word/%E8%A1%8C%E3%81%8F-431393 | 話し言葉は いく; ここは移動の義; accessed 2026-12-01
+word_formation: "ベッド plus に行こう. 行こう means let's go."
+added_on: "2026-12-02"
+learning_priority: 2
+audio: beddo-ni-ikou.mp3
+tags:
+  - phrase
+  - soap

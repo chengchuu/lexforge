@@ -1,0 +1,21 @@
+id: gomu
+language: ja
+word: "ゴム"
+pronunciation: "ゴム"
+part_of_speech: noun
+meaning: "A condom."
+context: "Before sex, when she names it. The full line has its own card."
+example: "ゴムつけるね。"
+notes: |-
+  This is the condom. The dictionary headword is 護謨, read ゴム. Sense 3 is the ordinary name for a condom. Sense 1 is the rubber material. Sense 2 is plant gum. Do not use those here. コンドーム has no dictionary page, so this card uses ゴム.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 護謨 | https://kotobank.jp/word/%E8%AD%B7%E8%AC%A8-504639 | 読み ゴム; 语义 3; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 1
+audio: gomu.mp3
+tags:
+  - noun
+  - soap

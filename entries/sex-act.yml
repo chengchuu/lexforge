@@ -1,0 +1,21 @@
+id: sex-act
+language: en
+word: "sex"
+pronunciation: "/seks/"
+part_of_speech: noun
+meaning: "Sexual intercourse."
+context: "When you move from the mat to sex."
+example: "Let's have sex."
+notes: |-
+  Use the intercourse sense. Cambridge also defines sex as being male or female. That group sense is not this card.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — sex | https://dictionary.cambridge.org/us/dictionary/english/sex | US /seks/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: sex-act.mp3
+tags:
+  - noun
+  - soap

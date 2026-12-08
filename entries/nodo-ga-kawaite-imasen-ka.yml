@@ -1,0 +1,23 @@
+id: nodo-ga-kawaite-imasen-ka
+language: ja
+word: "喉が渇いていませんか"
+pronunciation: "のどがかわいていませんか"
+part_of_speech: phrase
+meaning: "Are you thirsty?"
+context: "In the room, with the drink offer or just after it. はい means you are thirsty."
+example: "喉が渇いていませんか。"
+notes: |-
+  You hear this. はい means you are thirsty. To say you are not, use the existing 大丈夫. Do not rewrite that card. This question can come with お飲み物はいかがですか.
+
+  The set phrase is 喉が渇く, read のどがかわく. Sense 1 is wanting a drink. Sense 2 is envying what someone else has. Do not use sense 2. The question ending is composed from かわく. The whole line is not its own dictionary headword, so the pronunciation is composed. Casual のど渇いてる？ is the same question. It is not a separate card, and this plan gives it no extra reading.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 喉が渇く | https://kotobank.jp/word/%E5%96%89%E3%81%8C%E6%B8%87%E3%81%8F-597094 | 読み のどがかわく; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: nodo-ga-kawaite-imasen-ka.mp3
+tags:
+  - phrase
+  - soap

@@ -1,0 +1,21 @@
+id: kibou
+language: ja
+word: "希望"
+pronunciation: "きぼう"
+part_of_speech: noun
+meaning: "A wish."
+context: "Staff ask which woman you want."
+example: "ご希望はありますか。"
+notes: |-
+  希望 is read きぼう. Sense 1 is wanting something to happen. Sense 2 is hope for the future. Sense 3 is a grammar term. Use sense 1.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 希望 | https://kotobank.jp/word/%E5%B8%8C%E6%9C%9B-51533 | 読み きぼう; 语义 1; accessed 2026-12-02
+added_on: "2026-12-05"
+learning_priority: 1
+audio: kibou.mp3
+tags:
+  - noun
+  - soap

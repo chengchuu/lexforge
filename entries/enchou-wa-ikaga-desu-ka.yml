@@ -1,0 +1,22 @@
+id: enchou-wa-ikaga-desu-ka
+language: ja
+word: "延長はいかがですか"
+pronunciation: "えんちょうはいかがですか"
+part_of_speech: phrase
+meaning: "Would you like more time?"
+context: "When the time is almost over, or already over. はい accepts more time. 大丈夫 declines."
+example: "延長はいかがですか。"
+notes: |-
+  You hear this after the time is up. はい accepts more time. The existing 大丈夫 declines. Do not rewrite that card. 延長 is read えんちょう. Sense 1 is extending a period. いかが is the offer word, adverb sense 3. Do not use いかん. 延長どうですか is the same question. It is not a separate card, and this plan gives it no extra reading. The whole line is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 延長 | https://kotobank.jp/word/%E5%BB%B6%E9%95%B7-38270 | 読み えんちょう; 语义 1; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 如何 | https://kotobank.jp/word/%E5%A6%82%E4%BD%95-430876 | 副詞 いかが; 语义 3; いかん 不用; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: enchou-wa-ikaga-desu-ka.mp3
+tags:
+  - phrase
+  - soap

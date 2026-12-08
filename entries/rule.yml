@@ -1,0 +1,21 @@
+id: rule
+language: en
+word: "rule"
+pronunciation: "/ruːl/"
+part_of_speech: noun
+meaning: "An instruction you must follow."
+context: "When the desk tells you to check the rules. The visit line uses the plural."
+example: "Please check the rules."
+notes: |-
+  Cambridge sense 1 is an accepted instruction that tells you what you are allowed to do. Ruling a country is another sense. This card is not the full shop rule list.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — rule | https://dictionary.cambridge.org/us/dictionary/english/rule | US /ruːl/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: rule.mp3
+tags:
+  - noun
+  - daily

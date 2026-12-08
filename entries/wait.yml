@@ -1,0 +1,21 @@
+id: wait
+language: en
+word: "wait"
+pronunciation: "/weɪt/"
+part_of_speech: verb
+meaning: "To stay until something happens."
+context: "When she tells you to wait."
+example: "Please wait here."
+notes: |-
+  Cambridge sense 1 is to allow time to go by, especially while staying in one place, until someone comes or something happens.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — wait | https://dictionary.cambridge.org/us/dictionary/english/wait | US /weɪt/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: wait.mp3
+tags:
+  - verb
+  - daily

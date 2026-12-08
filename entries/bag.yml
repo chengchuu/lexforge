@@ -1,0 +1,21 @@
+id: bag
+language: en
+word: "bag"
+pronunciation: "/bæɡ/"
+part_of_speech: noun
+meaning: "A container you carry."
+context: "When she tells you where to put your bags. The visit line uses the plural."
+example: "Please put your bags here."
+notes: |-
+  Cambridge's travel sense is a container, usually with a handle, in which you carry personal things. This card uses that sense.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — bag | https://dictionary.cambridge.org/us/dictionary/english/bag | US /bæɡ/; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: bag.mp3
+tags:
+  - noun
+  - daily

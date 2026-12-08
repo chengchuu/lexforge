@@ -1,0 +1,22 @@
+id: otearai-wa-doko-desu-ka
+language: ja
+word: "お手洗いはどこですか"
+pronunciation: "おてあらいはどこですか"
+part_of_speech: phrase
+meaning: "Where is the toilet?"
+context: "Any time you need the toilet, at the desk or in the room."
+example: "お手洗いはどこですか。"
+notes: |-
+  You can ask this at any time. The headword is 手洗い, read てあらい. Sense 2 is the toilet, and the page gives お手洗い. どこ is the reading of 何処, sense 1, which place. Do not use いずこ. The question is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 手洗い | https://kotobank.jp/word/%E6%89%8B%E6%B4%97%E3%81%84-573268 | 読み てあらい; 语义 2; お手洗い; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 何処 | https://kotobank.jp/word/%E4%BD%95%E5%87%A6-432437 | 読み どこ; 语义 1; いずこ 不用; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: otearai-wa-doko-desu-ka.mp3
+tags:
+  - phrase
+  - soap

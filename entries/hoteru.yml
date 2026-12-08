@@ -1,0 +1,21 @@
+id: hoteru
+language: ja
+word: "ホテル"
+pronunciation: "ホテル"
+part_of_speech: noun
+meaning: "A hotel."
+context: "This is the online-contact scene. You wait here."
+example: "ホテルで待っています。"
+notes: |-
+  This is the online-contact scene. The dictionary reading is ほてる. The card writes ホテル. A love hotel is a separate card for the roadside scene. Do not rewrite it. No stable Kotobank page was opened on 2026-12-03.
+
+  Source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』，Weblio 転載 — ホテル | https://www.weblio.jp/content/%E3%83%9B%E3%83%86%E3%83%AB | 読み方 ほてる; 洋式の宿泊施設; accessed 2026-12-03
+added_on: "2026-12-05"
+learning_priority: 1
+audio: hoteru.mp3
+tags:
+  - noun
+  - soap

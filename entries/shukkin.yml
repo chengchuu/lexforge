@@ -1,0 +1,21 @@
+id: shukkin
+language: ja
+word: "出勤"
+pronunciation: "しゅっきん"
+part_of_speech: noun
+meaning: "Coming in to work."
+context: "The board of who is working today."
+example: "本日の出勤です。"
+notes: |-
+  出勤 is read しゅっきん. It means going to one's workplace. The board uses that sense for who came in today. The page has no separate sense for the board itself.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 出勤 | https://kotobank.jp/word/%E5%87%BA%E5%8B%A4-179241 | 読み しゅっきん; accessed 2026-12-02
+added_on: "2026-12-05"
+learning_priority: 1
+audio: shukkin.mp3
+tags:
+  - noun
+  - soap

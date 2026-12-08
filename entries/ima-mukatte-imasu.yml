@@ -1,0 +1,25 @@
+id: ima-mukatte-imasu
+language: ja
+word: "今向かっています"
+pronunciation: "いまむかっています"
+part_of_speech: phrase
+meaning: "I am on the way."
+context: "This is the online-contact scene. She or the shop says this. Answer はい."
+example: "今向かっています。"
+notes: |-
+  This is the online-contact scene. You hear this while you wait. Answer はい. 今 is read いま, sense 1 ㋑, the present time. 向かう is read むかう, sense 3 ㋐. The whole line is composed. Do not make a separate 今 card.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 今 | https://kotobank.jp/word/%E4%BB%8A-435769 | 読み いま; 语义 1 ㋑; accessed 2026-12-03
+  [2] 小学館『デジタル大辞泉』— 向かう | https://kotobank.jp/word/%E5%90%91%E3%81%8B%E3%81%86-640893 | 読み むかう; 语义 3 ㋐; accessed 2026-12-03
+word_formation: "今 plus 向かっています. She is coming now."
+added_on: "2026-12-05"
+learning_priority: 2
+prerequisites:
+  - mukau
+audio: ima-mukatte-imasu.mp3
+tags:
+  - phrase
+  - soap

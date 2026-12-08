@@ -1,0 +1,24 @@
+id: go-yoyaku-desu-ka
+language: ja
+word: "ご予約ですか"
+pronunciation: "ごよやくですか"
+part_of_speech: phrase
+meaning: "Do you have a reservation?"
+context: "At the door. Answer はい if you have one. Answer いいえ if you do not."
+example: "ご予約ですか。"
+notes: |-
+  You hear this. 予約 is read よやく, sense 1, an arrangement made beforehand. Do not use sense 2, a legal contract. The polite ご and ですか are not part of that headword, so the phrase reading is composed.
+
+  There is no separate 予約 card in this plan. The restaurant plan already uses the id yoyaku. A longer soap-desk question also exists. Do not rewrite it.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 予約 | https://kotobank.jp/word/%E4%BA%88%E7%B4%84-146506 | 読み よやく; 语义 1; accessed 2026-12-02
+word_formation: "ご plus 予約 plus ですか. Staff ask about a reservation."
+added_on: "2026-12-05"
+learning_priority: 2
+audio: go-yoyaku-desu-ka.mp3
+tags:
+  - phrase
+  - soap

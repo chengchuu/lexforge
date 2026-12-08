@@ -1,0 +1,21 @@
+id: omatase-shimashita
+language: ja
+word: "お待たせしました"
+pronunciation: "おまたせしました"
+part_of_speech: phrase
+meaning: "Sorry to keep you waiting."
+context: "When she enters the room after you have waited. No reply is required."
+example: "お待たせしました。"
+notes: |-
+  You hear this when she arrives. You do not need a sentence back. The dictionary headword is 待つ, read まつ. That page does not list 待たせる. お待たせしました is composed from まつ. This plan does not treat the causative as a checked headword.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 待つ | https://kotobank.jp/word/%E5%BE%85%E3%81%A4-634693 | 読み まつ; 語義頁に待たせるなし; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: omatase-shimashita.mp3
+tags:
+  - phrase
+  - soap

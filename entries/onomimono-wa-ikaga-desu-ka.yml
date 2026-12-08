@@ -1,0 +1,24 @@
+id: onomimono-wa-ikaga-desu-ka
+language: ja
+word: "お飲み物はいかがですか"
+pronunciation: "おのみものはいかがですか"
+part_of_speech: phrase
+meaning: "Would you like a drink?"
+context: "In the room, before the service. Staff ask if you want a drink. はい means yes. 大丈夫 means no."
+example: "お飲み物はいかがですか。"
+notes: |-
+  You hear this. はい means you want a drink. The existing 大丈夫 can mean you do not want one. Do not rewrite that card. The thirst question can come with this offer.
+
+  The dictionary headword is 飲物, read のみもの. The card spells it 飲み物. いかが is the offer word, adverb sense 3. The same page also has いかん. Do not use that reading. The polite お and ですか are not part of those headwords, so the phrase reading is composed. Casual 何か飲みますか is the same question. It is not a separate card, and this plan gives it no extra reading.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 飲物 | https://kotobank.jp/word/%E9%A3%B2%E7%89%A9-597423 | 読み のみもの; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 如何 | https://kotobank.jp/word/%E5%A6%82%E4%BD%95-430876 | 副詞 いかが; 语义 3; いかん 不用; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+audio: onomimono-wa-ikaga-desu-ka.mp3
+tags:
+  - phrase
+  - soap

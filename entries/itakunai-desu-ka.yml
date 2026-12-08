@@ -1,0 +1,25 @@
+id: itakunai-desu-ka
+language: ja
+word: "痛くないですか"
+pronunciation: "いたくないですか"
+part_of_speech: phrase
+meaning: "Does it hurt?"
+context: "During the wash, on the mat, or during sex, when she asks if it hurts. 大丈夫 means it does not. 痛いです means it does."
+example: "痛くないですか。"
+notes: |-
+  You hear this. It asks whether you are not in pain. If it does not hurt, say 大丈夫. If it hurts, say 痛いです. はい does not mean that it hurts. Do not change the existing はい or 大丈夫 cards. 痛い is read いたい, sense 1, pain in the body. The question ending is composed.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 痛い | https://kotobank.jp/word/%E7%97%9B%E3%81%84-432855 | 読み いたい; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+prerequisites:
+  - itai-desu
+related_entries:
+  - itai-desu
+audio: itakunai-desu-ka.mp3
+tags:
+  - phrase
+  - soap

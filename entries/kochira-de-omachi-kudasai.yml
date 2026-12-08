@@ -1,0 +1,24 @@
+id: kochira-de-omachi-kudasai
+language: ja
+word: "こちらでお待ちください"
+pronunciation: "こちらでおまちください"
+part_of_speech: phrase
+meaning: "Please wait here."
+context: "At the desk, before they take you to the room. Answer はい. This is not the room."
+example: "こちらでお待ちください。"
+notes: |-
+  You hear this. Answer はい and wait at the desk. こちら is the direction near the speaker. Do not use こっち. 待つ is read まつ, sense 1. お部屋でお待ちください also means wait, and it names the room. This line does not. The polite ending is composed.
+
+  Reading sources: [1] [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 此方 | https://kotobank.jp/word/%E6%AD%A4%E6%96%B9-163476 | 読み こちら; こっち 不用; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 待つ | https://kotobank.jp/word/%E5%BE%85%E3%81%A4-634693 | 読み まつ; 语义 1; accessed 2026-12-01
+added_on: "2026-12-02"
+learning_priority: 2
+related_entries:
+  - oheya-de-omachi-kudasai
+audio: kochira-de-omachi-kudasai.mp3
+tags:
+  - phrase
+  - soap
