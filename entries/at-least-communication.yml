@@ -1,0 +1,17 @@
+id: at-least-communication
+language: en
+word: "at least"
+part_of_speech: "phrase"
+meaning: "至少；表示最低数量或要求。"
+example: "We need at least one spare shield."
+notes: |-
+  at least + 数量，表示达到或超过这个下限。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: at least.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: at-least-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - english-learning

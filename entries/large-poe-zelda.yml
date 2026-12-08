@@ -1,0 +1,22 @@
+id: large-poe-zelda
+language: en
+word: "Large Poe"
+part_of_speech: "proper noun"
+meaning: "大魄；大型 Poe。"
+example: "A Large Poe was glowing by the path."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Large Poe.
+
+  --- References ---
+  [1] TotKText — Large Poe | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: MinusRupee_01_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+prerequisites:
+  - poe-zelda
+audio: large-poe-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - depths

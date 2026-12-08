@@ -1,0 +1,21 @@
+id: conversion-general
+language: en
+word: "conversion"
+pronunciation: "/kənˈvɝː.ʒən/"
+part_of_speech: "noun"
+meaning: "转换；换算。"
+example: "The conversion requires a different material."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: conversion.
+
+  --- References ---
+  [1] Cambridge Dictionary — conversion | https://dictionary.cambridge.org/dictionary/english/conversion | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: conversion-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,15 @@
+id: eligibility-general
+language: en
+word: "eligibility"
+part_of_speech: "noun"
+meaning: "资格；符合条件的状态。"
+example: "Check your eligibility before redeeming a reward."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: eligibility.
+added_on: "2026-12-08"
+learning_priority: 2
+audio: eligibility-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

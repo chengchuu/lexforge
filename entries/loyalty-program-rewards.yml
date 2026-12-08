@@ -1,0 +1,19 @@
+id: loyalty-program-rewards
+language: en
+word: "loyalty program"
+part_of_speech: "noun"
+meaning: "会员忠诚度计划；积分奖励计划。"
+example: "Join a loyalty program."
+notes: |-
+  积分达到门槛后可兑换奖励。历史累计积分、已经兑换的奖励和当前可用余额是不同信息。
+
+  earn points 是获得积分，accumulate points 是逐渐累积，redeem points 是将积分换成奖励。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: loyalty program.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: loyalty-program-rewards.mp3
+tags:
+  - game
+  - zelda-totk
+  - rewards

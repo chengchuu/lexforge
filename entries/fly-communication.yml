@@ -1,0 +1,17 @@
+id: fly-communication
+language: en
+word: "fly"
+part_of_speech: "verb"
+meaning: "飞行。"
+example: "The bird flew over the pond."
+notes: |-
+  fly、flew、flown 分别为原形、过去式和过去分词。I flew yesterday. I’ve flown this route before.
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: fly.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: fly-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

@@ -1,0 +1,19 @@
+id: master-kohga-of-the-yiga-clan-zelda
+language: en
+word: "Master Kohga of the Yiga Clan"
+part_of_speech: "proper noun"
+meaning: "依盖队队长——可盖大人的阴谋；游戏中的任务名称。"
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Master Kohga of the Yiga Clan.
+
+  --- References ---
+  [1] TotKText — Master Kohga of the Yiga Clan | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_MinusYiga/0000.json | key: Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: master-kohga-of-the-yiga-clan-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - quest

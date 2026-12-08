@@ -1,0 +1,17 @@
+id: read-communication
+language: en
+word: "read"
+part_of_speech: "verb"
+meaning: "阅读；读取文字。"
+example: "I read the latest report this morning."
+notes: |-
+  read 的原形和过去式、过去分词拼写相同，读音不同。reach a shrine 表示到达神庙。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: read.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: read-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

@@ -1,0 +1,21 @@
+id: blitz-communication
+language: en
+word: "blitz"
+pronunciation: "/blɪts/"
+part_of_speech: "noun"
+meaning: "闪电式行动；快速集中行动。"
+example: "The team ran a short publicity blitz."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: blitz.
+
+  --- References ---
+  [1] Cambridge Dictionary — blitz | https://dictionary.cambridge.org/dictionary/english/blitz | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 3
+audio: blitz-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

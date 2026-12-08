@@ -1,0 +1,23 @@
+id: stage-communication
+language: en
+word: "stage"
+pronunciation: "/steɪdʒ/"
+part_of_speech: "noun"
+meaning: "舞台；供表演者演出的台面。"
+example: "The conductor stepped onto the stage."
+notes: |-
+  stage 也是“阶段”或“关卡”，可说 I’m at the last stage。stanza 指诗节。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: stage.
+
+  --- References ---
+  [1] Cambridge Dictionary — stage | https://dictionary.cambridge.org/dictionary/english/stage | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: stage-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

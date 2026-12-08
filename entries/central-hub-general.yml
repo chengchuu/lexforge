@@ -1,0 +1,17 @@
+id: central-hub-general
+language: en
+word: "central hub"
+part_of_speech: "noun"
+meaning: "核心枢纽；集中服务中心。"
+example: "Lookout Landing serves as a central hub."
+notes: |-
+  中心枢纽把多个服务集中在一处。比如每次回到同一个据点时，可以一次检查任务、升级和补给。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: central hub.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: central-hub-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,21 @@
+id: rewind-motion
+language: en
+word: "rewind"
+pronunciation: "/ˌriːˈwaɪnd/"
+part_of_speech: "verb"
+meaning: "倒回；回退。"
+example: "Rewind the object's motion."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: rewind.
+
+  --- References ---
+  [1] Cambridge Dictionary — rewind | https://dictionary.cambridge.org/dictionary/english/rewind | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: rewind-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion

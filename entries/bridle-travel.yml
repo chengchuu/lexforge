@@ -1,0 +1,23 @@
+id: bridle-travel
+language: en
+word: "bridle"
+pronunciation: "/ˈbraɪ.dəl/"
+part_of_speech: "noun"
+meaning: "马笼头；用于控制马匹的马具。"
+example: "Change the horse's bridle."
+notes: |-
+  bridle 是戴在马头上的整套马笼头，reins 是骑手手持的缰绳。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: bridle.
+
+  --- References ---
+  [1] Cambridge Dictionary — bridle | https://dictionary.cambridge.org/dictionary/english/bridle | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: bridle-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

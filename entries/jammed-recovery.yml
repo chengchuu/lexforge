@@ -1,0 +1,15 @@
+id: jammed-recovery
+language: en
+word: "jammed"
+part_of_speech: "adjective"
+meaning: "卡住的；无法正常移动的。"
+example: "The tower door is jammed."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: jammed.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: jammed-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery

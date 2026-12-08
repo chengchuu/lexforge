@@ -1,0 +1,21 @@
+id: hornist-music
+language: en
+word: "hornist"
+pronunciation: "/ˈhɔːr.nɪst/"
+part_of_speech: "noun"
+meaning: "圆号演奏者。"
+example: "The hornist plays with a traveling troupe."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: hornist.
+
+  --- References ---
+  [1] Cambridge Dictionary — hornist | https://dictionary.cambridge.org/dictionary/english/hornist | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 3
+audio: hornist-music.mp3
+tags:
+  - game
+  - zelda-totk
+  - music

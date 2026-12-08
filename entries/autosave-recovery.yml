@@ -1,0 +1,17 @@
+id: autosave-recovery
+language: en
+word: "autosave"
+part_of_speech: "noun"
+meaning: "自动保存；自动存档。"
+example: "The game creates autosaves automatically."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: autosave.
+added_on: "2026-12-08"
+learning_priority: 1
+prerequisites:
+  - save-game
+audio: autosave-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery

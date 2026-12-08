@@ -1,0 +1,15 @@
+id: serve-as-general
+language: en
+word: "serve as"
+part_of_speech: "verb"
+meaning: "充当；起到……的作用。"
+example: "This cave can serve as a resupply point."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: serve as.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: serve-as-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

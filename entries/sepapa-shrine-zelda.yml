@@ -1,0 +1,21 @@
+id: sepapa-shrine-zelda
+language: en
+word: "Sepapa Shrine"
+part_of_speech: "proper noun"
+meaning: "世帕帕神庙；挑战为 Backtrack（归路）。"
+example: "Look for Sepapa Shrine on the map."
+notes: |-
+  Game text reference: [1] [2]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Sepapa Shrine — Backtrack.
+
+  --- References ---
+  [1] TotKText — Sepapa Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0046, version 1.2.1
+  [2] TotKText — Backtrack | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2046, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: sepapa-shrine-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - shrine

@@ -1,0 +1,23 @@
+id: harness-travel
+language: en
+word: "harness"
+pronunciation: "/ˈhɑːr.nəs/"
+part_of_speech: "noun"
+meaning: "挽具；把拉力传给载具的一套马具。"
+example: "Attach the towing harness."
+notes: |-
+  马具义与软件中的 test harness 和 agent harness 分开学习。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: harness.
+
+  --- References ---
+  [1] Cambridge Dictionary — harness | https://dictionary.cambridge.org/dictionary/english/harness | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: harness-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

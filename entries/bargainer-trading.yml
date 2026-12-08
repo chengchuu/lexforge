@@ -1,0 +1,21 @@
+id: bargainer-trading
+language: en
+word: "bargainer"
+pronunciation: "/ˈbɑːr.ɡɪn.ɚ/"
+part_of_speech: "noun"
+meaning: "讨价还价者；交易者。"
+example: "She is a skilled bargainer."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: bargainer.
+
+  --- References ---
+  [1] Cambridge Dictionary — bargainer | https://dictionary.cambridge.org/dictionary/english/bargainer | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: bargainer-trading.mp3
+tags:
+  - game
+  - zelda-totk
+  - trading

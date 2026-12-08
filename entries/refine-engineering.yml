@@ -1,0 +1,15 @@
+id: refine-engineering
+language: en
+word: "refine"
+part_of_speech: "verb"
+meaning: "提炼；改进；优化。"
+example: "Refine the design before building the final version."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: refine.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: refine-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering

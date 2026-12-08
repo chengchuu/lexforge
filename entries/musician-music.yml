@@ -1,0 +1,21 @@
+id: musician-music
+language: en
+word: "musician"
+pronunciation: "/mjuːˈzɪʃ.ən/"
+part_of_speech: "noun"
+meaning: "音乐家；乐手。"
+example: "Transport the musicians to the Great Fairy."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: musician.
+
+  --- References ---
+  [1] Cambridge Dictionary — musician | https://dictionary.cambridge.org/dictionary/english/musician | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: musician-music.mp3
+tags:
+  - game
+  - zelda-totk
+  - music

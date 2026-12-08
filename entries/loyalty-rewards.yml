@@ -1,0 +1,21 @@
+id: loyalty-rewards
+language: en
+word: "loyalty"
+pronunciation: "/ˈlɔɪ.əl.t̬i/"
+part_of_speech: "noun"
+meaning: "忠诚；忠实。"
+example: "The program rewards customer loyalty."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: loyalty.
+
+  --- References ---
+  [1] Cambridge Dictionary — loyalty | https://dictionary.cambridge.org/dictionary/english/loyalty | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: loyalty-rewards.mp3
+tags:
+  - game
+  - zelda-totk
+  - rewards

@@ -1,0 +1,21 @@
+id: stage-motion
+language: en
+word: "stage"
+pronunciation: "/steɪdʒ/"
+part_of_speech: "noun"
+meaning: "阶段；关卡。"
+example: "I'm at the last stage."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: stage.
+
+  --- References ---
+  [1] Cambridge Dictionary — stage | https://dictionary.cambridge.org/dictionary/english/stage | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: stage-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion

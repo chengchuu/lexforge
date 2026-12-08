@@ -1,0 +1,21 @@
+id: medallion-interface
+language: en
+word: "medallion"
+pronunciation: "/məˈdæl.jən/"
+part_of_speech: "noun"
+meaning: "大型徽章；纪念章。"
+example: "A medallion hung from her neck."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: medallion.
+
+  --- References ---
+  [1] Cambridge Dictionary — medallion | https://dictionary.cambridge.org/dictionary/english/medallion | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: medallion-interface.mp3
+tags:
+  - game
+  - zelda-totk
+  - interface

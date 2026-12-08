@@ -1,0 +1,23 @@
+id: ledger-rewards
+language: en
+word: "ledger"
+pronunciation: "/ˈledʒ.ɚ/"
+part_of_speech: "noun"
+meaning: "账簿；分类账。"
+example: "Check the Pony Points Ledger."
+notes: |-
+  Pony Points Ledger 是驿站会员账本。ledger 在工作中也指记录账户交易的账簿。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: ledger.
+
+  --- References ---
+  [1] Cambridge Dictionary — ledger | https://dictionary.cambridge.org/dictionary/english/ledger | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: ledger-rewards.mp3
+tags:
+  - game
+  - zelda-totk
+  - rewards

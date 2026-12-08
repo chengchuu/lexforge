@@ -1,0 +1,15 @@
+id: hunt-for-trading
+language: en
+word: "hunt for"
+part_of_speech: "verb"
+meaning: "寻找；搜寻。"
+example: "The Hunt for Bubbul Gems!"
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: hunt for.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: hunt-for-trading.mp3
+tags:
+  - game
+  - zelda-totk
+  - trading

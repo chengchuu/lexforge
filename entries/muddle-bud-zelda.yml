@@ -1,0 +1,20 @@
+id: muddle-bud-zelda
+language: en
+word: "Muddle Bud"
+part_of_speech: "proper noun"
+meaning: "混乱花；使敌人陷入混乱的素材。"
+example: "Throw a Muddle Bud near the enemies."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Muddle Bud.
+
+  --- References ---
+  [1] TotKText — Muddle Bud | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: ConfusionFruit_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: muddle-bud-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - depths

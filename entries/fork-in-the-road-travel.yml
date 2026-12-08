@@ -1,0 +1,15 @@
+id: fork-in-the-road-travel
+language: en
+word: "fork in the road"
+part_of_speech: "phrase"
+meaning: "道路岔口。"
+example: "Turn left at the fork in the road."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: fork in the road.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: fork-in-the-road-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

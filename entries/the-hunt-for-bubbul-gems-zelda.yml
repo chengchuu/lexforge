@@ -1,0 +1,19 @@
+id: the-hunt-for-bubbul-gems-zelda
+language: en
+word: "The Hunt for Bubbul Gems!"
+part_of_speech: "proper noun"
+meaning: "寻找！魔犹伊的遗失物；游戏中的任务名称。"
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: The Hunt for Bubbul Gems!.
+
+  --- References ---
+  [1] TotKText — The Hunt for Bubbul Gems! | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_NushiShop_Tutorial/0000.json | key: Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: the-hunt-for-bubbul-gems-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - quest

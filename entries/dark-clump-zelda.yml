@@ -1,0 +1,20 @@
+id: dark-clump-zelda
+language: en
+word: "Dark Clump"
+part_of_speech: "proper noun"
+meaning: "暗之块；可用于抗瘴气相关料理的素材。"
+example: "I saved some Dark Clump for cooking."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Dark Clump.
+
+  --- References ---
+  [1] TotKText — Dark Clump | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Material_11_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: dark-clump-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - depths

@@ -1,0 +1,20 @@
+id: royal-bridle-zelda
+language: en
+word: "Royal Bridle"
+part_of_speech: "proper noun"
+meaning: "王族缰绳；游戏中文把这个马笼头命名为“王族缰绳”。"
+example: "I fitted my horse with the Royal Bridle."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Royal Bridle.
+
+  --- References ---
+  [1] TotKText — Royal Bridle | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Horse/0000.json | key: GameRomHorseReins_02_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: royal-bridle-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - horse

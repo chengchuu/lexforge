@@ -1,0 +1,19 @@
+id: the-hornist-s-dramatic-escape-zelda
+language: en
+word: "The Hornist's Dramatic Escape"
+part_of_speech: "proper noun"
+meaning: "圆号乐手的脱逃剧；游戏中的任务名称。"
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: The Hornist's Dramatic Escape.
+
+  --- References ---
+  [1] TotKText — The Hornist's Dramatic Escape | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Orchestra04/0000.json | key: Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: the-hornist-s-dramatic-escape-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - quest

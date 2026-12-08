@@ -1,0 +1,17 @@
+id: on-board-travel
+language: en
+word: "on board"
+part_of_speech: "phrase"
+meaning: "已上车、登船或登机。"
+example: "All the passengers are on board."
+notes: |-
+  交通语境中表示已上车或在船上。The team is on board with the proposal 表示团队支持这个方案。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: on board.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: on-board-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

@@ -1,0 +1,20 @@
+id: steward-construct-zelda
+language: en
+word: "Steward Construct"
+part_of_speech: "proper noun"
+meaning: "管家魔像。"
+example: "I spoke to a Steward Construct."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Steward Construct.
+
+  --- References ---
+  [1] TotKText — Steward Construct | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0006.json | key: Npc_Zonau_Golem_Servant_BaseCamp_01_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: steward-construct-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - depths

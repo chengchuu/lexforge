@@ -1,0 +1,21 @@
+id: accommodation-rewards
+language: en
+word: "accommodation"
+pronunciation: "/əˌkɑː.məˈdeɪ.ʃən/"
+part_of_speech: "noun"
+meaning: "住宿；住宿设施。"
+example: "Pay for accommodation."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: accommodation.
+
+  --- References ---
+  [1] Cambridge Dictionary — accommodation | https://dictionary.cambridge.org/dictionary/english/accommodation | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: accommodation-rewards.mp3
+tags:
+  - game
+  - zelda-totk
+  - rewards

@@ -1,0 +1,19 @@
+id: great-fairy-cotera-zelda
+language: en
+word: "Great Fairy Cotera"
+part_of_speech: "proper noun"
+meaning: "大妖精可秋拉。"
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Great Fairy Cotera.
+
+  --- References ---
+  [1] TotKText — Great Fairy Cotera | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_DressFairy_00_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: great-fairy-cotera-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - horse

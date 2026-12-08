@@ -1,0 +1,15 @@
+id: lay-the-groundwork-general
+language: en
+word: "lay the groundwork"
+part_of_speech: "phrase"
+meaning: "为后续工作打下基础。"
+example: "This refactoring lays the groundwork for future development."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: lay the groundwork.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: lay-the-groundwork-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,15 @@
+id: catalog-interface
+language: en
+word: "catalog"
+part_of_speech: "verb"
+meaning: "编目；将物品或资料系统地列入目录。"
+example: "Catalog encountered materials."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: catalog.
+added_on: "2026-12-08"
+learning_priority: 2
+audio: catalog-interface.mp3
+tags:
+  - game
+  - zelda-totk
+  - interface

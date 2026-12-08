@@ -1,0 +1,17 @@
+id: shield-guard-equipment
+language: en
+word: "Shield Guard"
+part_of_speech: "noun"
+meaning: "盾牌防御数值；与表示可使用程度的耐久度分开。"
+example: "Compare Shield Guard before choosing a shield."
+notes: |-
+  学习时把 Shield Guard 和 durability 分开。前者是防御数值，后者与装备还能使用多久有关。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Shield Guard.
+added_on: "2026-12-08"
+learning_priority: 2
+audio: shield-guard-equipment.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment

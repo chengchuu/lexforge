@@ -1,0 +1,20 @@
+id: fuse-attack-power-equipment
+language: en
+word: "Fuse Attack Power"
+part_of_speech: "noun"
+meaning: "余料建造攻击力。"
+example: "Check the material’s Fuse Attack Power before choosing it."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Fuse Attack Power.
+
+  --- References ---
+  [1] TotKText — Fuse Attack Power | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/AppPictureBook_00/0000.json | key: Pa_Detail_00-T_SubTitleSc_00, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 2
+audio: fuse-attack-power-equipment.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment

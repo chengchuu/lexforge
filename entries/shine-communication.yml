@@ -1,0 +1,21 @@
+id: shine-communication
+language: en
+word: "shine"
+pronunciation: "/ʃaɪn/"
+part_of_speech: "verb"
+meaning: "发光；闪耀。"
+example: "The light shines through the opening."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: shine.
+
+  --- References ---
+  [1] Cambridge Dictionary — shine | https://dictionary.cambridge.org/dictionary/english/shine | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: shine-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

@@ -1,0 +1,23 @@
+id: disguise-trading
+language: en
+word: "disguise"
+pronunciation: "/dɪsˈɡaɪz/"
+part_of_speech: "noun"
+meaning: "伪装；伪装物。"
+example: "Wear a monster disguise."
+notes: |-
+  在伪装语境里，blend in 表示看起来与周围相似；avoid detection 强调没有被发现的结果。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: disguise.
+
+  --- References ---
+  [1] Cambridge Dictionary — disguise | https://dictionary.cambridge.org/dictionary/english/disguise | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: disguise-trading.mp3
+tags:
+  - game
+  - zelda-totk
+  - trading

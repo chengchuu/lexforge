@@ -8,6 +8,8 @@ notes: |-
   索纳帕诺神庙旁是萨托利山的苹果园。可以把神庙标成采集苹果的补给点。
   玩法来源：[1]
 
+  本次把这座神庙记为可反复访问的补给点。例句：I can resupply here and return to my current location.
+
   Game text reference: [2]
 
   Game text reference: [3]
@@ -15,6 +17,7 @@ notes: |-
   游戏画面：Sonapan Shrine [4]。出处：[5]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Sonapan Shrine — Missing Pathways.
+  Source: lexforge/20261208-lexforge-collect.md.
 
   --- References ---
   [1] Sonapan Shrine（Gamer Guides） | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/database/shrines/surface-shrines/sonapan-shrine
@@ -24,6 +27,7 @@ notes: |-
   [5] Sonapan Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39252
 added_on: "2026-12-05"
 learning_priority: 3
+audio: sonapan-shrine-zelda.mp3
 tags:
   - game
   - zelda-totk

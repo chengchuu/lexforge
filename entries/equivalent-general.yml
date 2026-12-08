@@ -1,0 +1,25 @@
+id: equivalent-general
+language: en
+word: "equivalent"
+pronunciation: "/ɪˈkwɪv.əl.ənt/"
+part_of_speech: "adjective"
+meaning: "等价的；相当的。"
+example: "The two rewards are equivalent in value."
+notes: |-
+  比较等价单位时，把两种资源换算到同一单位再决定怎样交换。用 be equivalent to 表达相同的价值或数量。
+
+  be equivalent to 后接具有同等价值或作用的事物。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: equivalent.
+
+  --- References ---
+  [1] Cambridge Dictionary — equivalent | https://dictionary.cambridge.org/dictionary/english/equivalent | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: equivalent-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,15 @@
+id: hitch-travel
+language: en
+word: "hitch"
+part_of_speech: "verb"
+meaning: "拴住；连接牵引装置。"
+example: "Hitch the wagon to the horse."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: hitch.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: hitch-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

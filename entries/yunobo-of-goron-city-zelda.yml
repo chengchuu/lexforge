@@ -13,6 +13,7 @@ notes: |-
   [1] TotKText — Yunobo of Goron City | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_SageOfFire/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
+audio: yunobo-of-goron-city-zelda.mp3
 tags:
   - game
   - zelda-totk

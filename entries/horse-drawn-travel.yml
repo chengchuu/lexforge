@@ -1,0 +1,21 @@
+id: horse-drawn-travel
+language: en
+word: "horse-drawn"
+pronunciation: "/ˈhɔːrs.drɑːn/"
+part_of_speech: "adjective"
+meaning: "由马牵引的。"
+example: "The musicians traveled in a horse-drawn wagon."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: horse-drawn.
+
+  --- References ---
+  [1] Cambridge Dictionary — horse-drawn | https://dictionary.cambridge.org/dictionary/english/horse-drawn | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: horse-drawn-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

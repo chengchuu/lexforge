@@ -1,0 +1,21 @@
+id: opening-recovery
+language: en
+word: "opening"
+pronunciation: "/ˈoʊp.nɪŋ/"
+part_of_speech: "noun"
+meaning: "开口；入口。"
+example: "The block fits through the opening."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: opening.
+
+  --- References ---
+  [1] Cambridge Dictionary — opening | https://dictionary.cambridge.org/dictionary/english/opening | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: opening-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery

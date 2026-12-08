@@ -1,0 +1,15 @@
+id: customize-general
+language: en
+word: "customize"
+part_of_speech: "noun"
+meaning: "自定义；按需求调整。"
+example: "Customize the equipment before departure."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: customize.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: customize-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

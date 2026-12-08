@@ -1,0 +1,17 @@
+id: once-i-ve-done-x-i-ll-do-y-communication
+language: en
+word: "once I’ve done X, I’ll do Y"
+part_of_speech: "phrase"
+meaning: "等我完成 X，我就会做 Y。"
+example: "Once I’ve finished the review, I’ll merge the pull request."
+notes: |-
+  once 引导时间从句。I’ve finished 表示该动作先完成，主句 I’ll merge 表示后续计划。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: once I’ve done X, I’ll do Y.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: once-i-ve-done-x-i-ll-do-y-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - english-learning

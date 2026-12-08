@@ -1,0 +1,17 @@
+id: bargain-trading
+language: en
+word: "bargain"
+part_of_speech: "noun"
+meaning: "划算的交易；以好价钱买到的东西。"
+example: "We got a bargain at the market."
+notes: |-
+  a bargain 是划算的交易；作动词时 bargain 表示讨价还价。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: bargain.
+added_on: "2026-12-08"
+learning_priority: 2
+audio: bargain-trading.mp3
+tags:
+  - game
+  - zelda-totk
+  - trading

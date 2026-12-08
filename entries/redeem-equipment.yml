@@ -7,14 +7,18 @@ meaning: "兑换；兑现。"
 context: "使用祝福之光获取属性强化。"
 example: "I redeemed my Lights of Blessing for stamina upgrades."
 notes: |-
+  积分用法：redeem points for a reward。用 for 引出换到的奖励。
+
   Pronunciation source: [1]
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: redeem.
+  Source: lexforge/20261208-lexforge-collect.md.
 
   --- References ---
   [1] Cambridge Dictionary — redeem | https://dictionary.cambridge.org/dictionary/english/redeem | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
+audio: redeem-equipment.mp3
 tags:
   - game
   - zelda-totk

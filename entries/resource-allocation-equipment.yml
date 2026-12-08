@@ -11,6 +11,7 @@ added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:
   - allocate-general
+audio: resource-allocation-equipment.mp3
 tags:
   - game
   - zelda-totk

@@ -1,0 +1,20 @@
+id: travel-medallion-zelda
+language: en
+word: "Travel Medallion"
+part_of_speech: "proper noun"
+meaning: "传送标记器。"
+example: "I placed a Travel Medallion at the supply point."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Travel Medallion.
+
+  --- References ---
+  [1] TotKText — Travel Medallion | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0022.json | key: Obj_WarpDLC_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 2
+audio: travel-medallion-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - interface

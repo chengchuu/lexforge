@@ -1,0 +1,21 @@
+id: load-recovery
+language: en
+word: "load"
+pronunciation: "/loʊd/"
+part_of_speech: "verb"
+meaning: "加载；读取。"
+example: "Load the latest configuration."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: load.
+
+  --- References ---
+  [1] Cambridge Dictionary — load | https://dictionary.cambridge.org/dictionary/english/load | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: load-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery

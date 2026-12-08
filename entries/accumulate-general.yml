@@ -1,0 +1,21 @@
+id: accumulate-general
+language: en
+word: "accumulate"
+pronunciation: "/əˈkjuː.mjə.leɪt/"
+part_of_speech: "verb"
+meaning: "积累；逐渐增加。"
+example: "Accumulate enough points to unlock the reward."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: accumulate.
+
+  --- References ---
+  [1] Cambridge Dictionary — accumulate | https://dictionary.cambridge.org/dictionary/english/accumulate | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: accumulate-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

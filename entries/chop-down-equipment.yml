@@ -1,0 +1,15 @@
+id: chop-down-equipment
+language: en
+word: "chop down"
+part_of_speech: "verb"
+meaning: "砍倒。"
+example: "Chop down a tree."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: chop down.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: chop-down-equipment.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment

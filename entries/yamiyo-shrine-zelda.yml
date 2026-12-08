@@ -1,0 +1,21 @@
+id: yamiyo-shrine-zelda
+language: en
+word: "Yamiyo Shrine"
+part_of_speech: "proper noun"
+meaning: "欧亚米欧神庙；挑战为 Combat Training: Throwing（战斗的教导 投掷的精髓）。"
+example: "Look for Yamiyo Shrine on the map."
+notes: |-
+  Game text reference: [1] [2]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Yamiyo Shrine — Combat Training: Throwing.
+
+  --- References ---
+  [1] TotKText — Yamiyo Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0123, version 1.2.1
+  [2] TotKText — Combat Training: Throwing | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2123, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: yamiyo-shrine-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - shrine

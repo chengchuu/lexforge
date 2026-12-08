@@ -1,0 +1,21 @@
+id: groundwork-general
+language: en
+word: "groundwork"
+pronunciation: "/ˈɡraʊnd.wɝːk/"
+part_of_speech: "noun"
+meaning: "基础工作；前期准备。"
+example: "We've laid the groundwork for future exploration."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: groundwork.
+
+  --- References ---
+  [1] Cambridge Dictionary — groundwork | https://dictionary.cambridge.org/dictionary/english/groundwork | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: groundwork-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -5,6 +5,11 @@ part_of_speech: "noun"
 meaning: "现在完成时；用于表达过去发生且与现在有关的动作或经历。"
 example: "I’ve reached the shrine, but I haven’t solved the puzzle yet."
 notes: |-
+  复习自己的原句可以分两步：先修正影响语法或意思的部分，再练习自然的说法。例如 I have open the door → I have opened the door.
+
+  进度练习（EC-04，原始转写）：I have open the door and I activated the Skyville tower
+  纠正：I’ve opened the door and activated the Skyview Tower. have 后用 opened，两个动作可共用 have。Skyville 是可能的转写错误。
+
   汇报进度可以说 I’ve reached Sonapan Shrine. 只表明抵达；I’ve completed the shrine. 才表明完成。
 
   用 have 或 has 加过去分词汇报与现在有关的进度。并列两个已完成动作时可共用助动词：I’ve returned to the stable and spoken to the reporter.
@@ -22,8 +27,10 @@ notes: |-
   I've returned to Lookout Landing.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Present Perfect for Gameplay Progress.
+  Source: lexforge/20261208-lexforge-collect.md.
 added_on: "2026-12-05"
 learning_priority: 1
+audio: present-perfect-communication.mp3
 tags:
   - game
   - zelda-totk

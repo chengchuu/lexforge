@@ -1,0 +1,23 @@
+id: resupply-equipment
+language: en
+word: "resupply"
+pronunciation: "/ˌriː.səˈplaɪ/"
+part_of_speech: "verb"
+meaning: "补给；重新提供物资。"
+example: "Fast-travel to a shrine to resupply."
+notes: |-
+  resupply 强调取得或提供新一批物资；restock 强调补库存；replenish 强调补回已消耗的资源。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: resupply.
+
+  --- References ---
+  [1] Cambridge Dictionary — resupply | https://dictionary.cambridge.org/dictionary/english/resupply | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: resupply-equipment.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment

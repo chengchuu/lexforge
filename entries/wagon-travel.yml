@@ -1,0 +1,21 @@
+id: wagon-travel
+language: en
+word: "wagon"
+pronunciation: "/ˈwæɡ.ən/"
+part_of_speech: "noun"
+meaning: "马车；载货车。"
+example: "Repair the musicians' wagon."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: wagon.
+
+  --- References ---
+  [1] Cambridge Dictionary — wagon | https://dictionary.cambridge.org/dictionary/english/wagon | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: wagon-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

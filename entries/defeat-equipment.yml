@@ -1,0 +1,21 @@
+id: defeat-equipment
+language: en
+word: "defeat"
+pronunciation: "/dɪˈfiːt/"
+part_of_speech: "verb"
+meaning: "击败；战胜。"
+example: "Defeat an Evermean."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: defeat.
+
+  --- References ---
+  [1] Cambridge Dictionary — defeat | https://dictionary.cambridge.org/dictionary/english/defeat | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: defeat-equipment.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment

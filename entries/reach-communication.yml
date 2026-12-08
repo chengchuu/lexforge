@@ -1,0 +1,21 @@
+id: reach-communication
+language: en
+word: "reach"
+pronunciation: "/riːtʃ/"
+part_of_speech: "verb"
+meaning: "到达。"
+example: "I reached the shrine before sunset."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: reach.
+
+  --- References ---
+  [1] Cambridge Dictionary — reach | https://dictionary.cambridge.org/dictionary/english/reach | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: reach-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

@@ -1,0 +1,19 @@
+id: birth-of-the-demon-king-zelda
+language: en
+word: "Birth of the Demon King"
+part_of_speech: "proper noun"
+meaning: "魔王诞生；游戏中的回忆标题。"
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Birth of the Demon King.
+
+  --- References ---
+  [1] TotKText — Birth of the Demon King | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/DragonMemory/0000.json | key: DmT_ZE_Birth_PreRender_Title, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: birth-of-the-demon-king-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - quest

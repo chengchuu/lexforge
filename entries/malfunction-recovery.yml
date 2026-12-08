@@ -1,0 +1,21 @@
+id: malfunction-recovery
+language: en
+word: "malfunction"
+pronunciation: "/ˌmælˈfʌŋk.ʃən/"
+part_of_speech: "noun"
+meaning: "故障；发生故障。"
+example: "A mechanical malfunction prevented the door from opening."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: malfunction.
+
+  --- References ---
+  [1] Cambridge Dictionary — malfunction | https://dictionary.cambridge.org/dictionary/english/malfunction | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: malfunction-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery

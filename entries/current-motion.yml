@@ -1,0 +1,23 @@
+id: current-motion
+language: en
+word: "current"
+pronunciation: "/ˈkɝː.ənt/"
+part_of_speech: "noun"
+meaning: "水流；朝某方向流动的水。"
+example: "Move against the current."
+notes: |-
+  Move against the current 中 current 是名词“水流”。My current location 中 current 是形容词“当前的”。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: current.
+
+  --- References ---
+  [1] Cambridge Dictionary — current | https://dictionary.cambridge.org/dictionary/english/current | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: current-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion

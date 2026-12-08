@@ -1,0 +1,21 @@
+id: administrator-rewards
+language: en
+word: "administrator"
+pronunciation: "/ədˈmɪn.ə.streɪ.t̬ɚ/"
+part_of_speech: "noun"
+meaning: "管理人员；管理员。"
+example: "Ask the administrator about the system."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: administrator.
+
+  --- References ---
+  [1] Cambridge Dictionary — administrator | https://dictionary.cambridge.org/dictionary/english/administrator | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: administrator-rewards.mp3
+tags:
+  - game
+  - zelda-totk
+  - rewards

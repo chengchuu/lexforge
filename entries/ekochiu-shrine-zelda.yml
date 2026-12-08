@@ -5,6 +5,8 @@ part_of_speech: "proper noun"
 meaning: "艾可奇乌神庙；挑战为 Rise and Fall（下落上升）。"
 example: "Look for Ekochiu Shrine on the map."
 notes: |-
+  抵达进度练习（本批检查点）：I’ve reached Ekochiu Shrine. reached 表示已抵达，completed 表示已完成。
+
   Game text reference: [1]
 
   Game text reference: [2]
@@ -12,6 +14,7 @@ notes: |-
   游戏画面：Ekochiu Shrine [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Ekochiu Shrine — Rise and Fall.
+  Source: lexforge/20261208-lexforge-collect.md.
 
   --- References ---
   [1] TotKText — Ekochiu Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0031; version: 1.2.1
@@ -20,6 +23,7 @@ notes: |-
   [4] Ekochiu Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39034
 added_on: "2026-12-05"
 learning_priority: 3
+audio: ekochiu-shrine-zelda.mp3
 tags:
   - game
   - zelda-totk

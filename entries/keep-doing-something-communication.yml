@@ -1,0 +1,17 @@
+id: keep-doing-something-communication
+language: en
+word: "keep doing something"
+part_of_speech: "phrase"
+meaning: "反复或持续做某事。"
+example: "The app keeps crashing."
+notes: |-
+  keep 后面用动词的 -ing 形式，如 The lava keeps flowing。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: keep doing something.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: keep-doing-something-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - english-learning

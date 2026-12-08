@@ -1,0 +1,25 @@
+id: reverse-motion
+language: en
+word: "reverse"
+pronunciation: "/rɪˈvɝːs/"
+part_of_speech: "verb"
+meaning: "反转；逆向运行。"
+example: "Reverse the movement of the platform."
+notes: |-
+  让物体沿原路反向移动和停止流动是两种操作。可以 reverse the platform’s movement，同时让水流继续。
+
+  reverse 改变方向，rewind 回到较早的位置或时刻。Recall 是游戏能力名。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: reverse.
+
+  --- References ---
+  [1] Cambridge Dictionary — reverse | https://dictionary.cambridge.org/dictionary/english/reverse | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: reverse-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion

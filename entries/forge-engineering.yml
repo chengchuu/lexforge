@@ -1,0 +1,21 @@
+id: forge-engineering
+language: en
+word: "forge"
+pronunciation: "/fɔːrdʒ/"
+part_of_speech: "verb"
+meaning: "锻造；通过加热和敲打来塑造金属。"
+example: "The blacksmith forged a new blade."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: forge.
+
+  --- References ---
+  [1] Cambridge Dictionary — forge | https://dictionary.cambridge.org/dictionary/english/forge | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: forge-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering

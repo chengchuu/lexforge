@@ -1,0 +1,21 @@
+id: regular-rewards
+language: en
+word: "regular"
+pronunciation: "/ˈreɡ.jə.lɚ/"
+part_of_speech: "adjective"
+meaning: "普通的；常规的。"
+example: "Choose a regular bed."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: regular.
+
+  --- References ---
+  [1] Cambridge Dictionary — regular | https://dictionary.cambridge.org/dictionary/english/regular | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: regular-rewards.mp3
+tags:
+  - game
+  - zelda-totk
+  - rewards

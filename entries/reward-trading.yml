@@ -1,0 +1,21 @@
+id: reward-trading
+language: en
+word: "reward"
+pronunciation: "/rɪˈwɔːrd/"
+part_of_speech: "noun"
+meaning: "奖励；回报。"
+example: "Receive a quest reward."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: reward.
+
+  --- References ---
+  [1] Cambridge Dictionary — reward | https://dictionary.cambridge.org/dictionary/english/reward | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: reward-trading.mp3
+tags:
+  - game
+  - zelda-totk
+  - trading

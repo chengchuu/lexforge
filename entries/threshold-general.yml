@@ -1,0 +1,21 @@
+id: threshold-general
+language: en
+word: "threshold"
+pronunciation: "/ˈθreʃ.hoʊld/"
+part_of_speech: "noun"
+meaning: "阈值；门槛。"
+example: "Reach the required reward threshold."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: threshold.
+
+  --- References ---
+  [1] Cambridge Dictionary — threshold | https://dictionary.cambridge.org/dictionary/english/threshold | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: threshold-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

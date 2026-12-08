@@ -1,0 +1,20 @@
+id: pico-pond-cave-zelda
+language: en
+word: "Pico Pond Cave"
+part_of_speech: "proper noun"
+meaning: "鲁皮湖的洞窟。"
+example: "I explored Pico Pond Cave."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Pico Pond Cave.
+
+  --- References ---
+  [1] TotKText — Pico Pond Cave | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_HyruleForest_0006, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: pico-pond-cave-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment

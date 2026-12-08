@@ -1,0 +1,21 @@
+id: passenger-travel
+language: en
+word: "passenger"
+pronunciation: "/ˈpæs.ən.dʒɚ/"
+part_of_speech: "noun"
+meaning: "乘客。"
+example: "Transport the passengers safely."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: passenger.
+
+  --- References ---
+  [1] Cambridge Dictionary — passenger | https://dictionary.cambridge.org/dictionary/english/passenger | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: passenger-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

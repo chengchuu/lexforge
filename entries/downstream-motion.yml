@@ -1,0 +1,17 @@
+id: downstream-motion
+language: en
+word: "downstream"
+part_of_speech: "adverb"
+meaning: "向下游；顺流方向。"
+example: "Let the platform drift downstream."
+notes: |-
+  downstream 在工作场景也能指依赖上游产出的服务或流程。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: downstream.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: downstream-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion

@@ -1,0 +1,19 @@
+id: malanya-bed-zelda
+language: en
+word: "Malanya bed"
+part_of_speech: "proper noun"
+meaning: "马泷的床；驿站提供的马泷床位。"
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Malanya Bed.
+
+  --- References ---
+  [1] TotKText — Malanya bed. | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_HyruleWestHatago005/0002.json | key: 7005, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: malanya-bed-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - horse

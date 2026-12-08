@@ -1,0 +1,21 @@
+id: kadaunar-shrine-zelda
+language: en
+word: "Kadaunar Shrine"
+part_of_speech: "proper noun"
+meaning: "卡达乌纳里神庙；挑战为 Water Makes a Way（流水指引之路）。"
+example: "Look for Kadaunar Shrine on the map."
+notes: |-
+  Game text reference: [1] [2]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Kadaunar Shrine — Water Makes a Way.
+
+  --- References ---
+  [1] TotKText — Kadaunar Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0050, version 1.2.1
+  [2] TotKText — Water Makes a Way | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2050, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: kadaunar-shrine-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - shrine

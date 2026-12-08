@@ -1,0 +1,17 @@
+id: blend-in-trading
+language: en
+word: "blend in"
+part_of_speech: "verb"
+meaning: "融入；不引人注意。"
+example: "Blend in with nearby Bokoblins."
+notes: |-
+  blend in with + 周围环境或人群，表示融入其中而不显眼。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: blend in.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: blend-in-trading.mp3
+tags:
+  - game
+  - zelda-totk
+  - trading

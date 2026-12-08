@@ -1,0 +1,21 @@
+id: basic-general
+language: en
+word: "basic"
+pronunciation: "/ˈbeɪ.sɪk/"
+part_of_speech: "adjective"
+meaning: "基础的；普通的。"
+example: "I only need a basic shield."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: basic.
+
+  --- References ---
+  [1] Cambridge Dictionary — basic | https://dictionary.cambridge.org/dictionary/english/basic | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: basic-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

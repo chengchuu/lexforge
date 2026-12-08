@@ -1,0 +1,23 @@
+id: loyalty-card-rewards
+language: en
+word: "loyalty card"
+pronunciation: "/ˈlɔɪ.əl.t̬i ˌkɑːrd/"
+part_of_speech: "noun"
+meaning: "会员积分卡。"
+example: "The Pony Points Card functions like a loyalty card."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: loyalty card.
+
+  --- References ---
+  [1] Cambridge Dictionary — loyalty card | https://dictionary.cambridge.org/dictionary/english/loyalty-card | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+prerequisites:
+  - loyalty-rewards
+audio: loyalty-card-rewards.mp3
+tags:
+  - game
+  - zelda-totk
+  - rewards

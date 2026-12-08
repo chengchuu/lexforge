@@ -1,0 +1,17 @@
+id: conversion-rate-general
+language: en
+word: "conversion rate"
+part_of_speech: "noun"
+meaning: "转换比例；兑换率。"
+example: "Check the conversion rate before exchanging materials."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: conversion rate.
+added_on: "2026-12-08"
+learning_priority: 1
+prerequisites:
+  - conversion-general
+audio: conversion-rate-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

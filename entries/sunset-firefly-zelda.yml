@@ -1,0 +1,20 @@
+id: sunset-firefly-zelda
+language: en
+word: "Sunset Firefly"
+part_of_speech: "proper noun"
+meaning: "静静萤火虫。"
+example: "I collected a Sunset Firefly."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Sunset Firefly.
+
+  --- References ---
+  [1] TotKText — Sunset Firefly | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0000.json | key: Animal_Insect_E_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 2
+audio: sunset-firefly-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - horse

@@ -1,0 +1,23 @@
+id: fabric-music
+language: en
+word: "fabric"
+pronunciation: "/ˈfæb.rɪk/"
+part_of_speech: "noun"
+meaning: "布料；织物。"
+example: "Customize the paraglider using fabric."
+notes: |-
+  fabric 指织物；在 paraglider fabric 中指滑翔帆布料。the fabric of society 则把社会结构比作织物。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: fabric.
+
+  --- References ---
+  [1] Cambridge Dictionary — fabric | https://dictionary.cambridge.org/dictionary/english/fabric | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: fabric-music.mp3
+tags:
+  - game
+  - zelda-totk
+  - music

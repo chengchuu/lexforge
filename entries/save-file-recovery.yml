@@ -1,0 +1,15 @@
+id: save-file-recovery
+language: en
+word: "save file"
+part_of_speech: "noun"
+meaning: "存档文件。"
+example: "The save file contains the current game state."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: save file.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: save-file-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery

@@ -1,0 +1,21 @@
+id: tracking-interface
+language: en
+word: "tracking"
+pronunciation: "/ˈtræk.ɪŋ/"
+part_of_speech: "noun"
+meaning: "跟踪；追踪。"
+example: "Route tracking helps me retrace my steps."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: tracking.
+
+  --- References ---
+  [1] Cambridge Dictionary — tracking | https://dictionary.cambridge.org/dictionary/english/tracking | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: tracking-interface.mp3
+tags:
+  - game
+  - zelda-totk
+  - interface

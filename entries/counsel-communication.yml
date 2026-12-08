@@ -1,0 +1,21 @@
+id: counsel-communication
+language: en
+word: "counsel"
+pronunciation: "/ˈkaʊn.səl/"
+part_of_speech: "noun"
+meaning: "忠告；正式或专业的建议。"
+example: "Seek professional counsel before making an important decision."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: counsel.
+
+  --- References ---
+  [1] Cambridge Dictionary — counsel | https://dictionary.cambridge.org/dictionary/english/counsel | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: counsel-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - english-learning

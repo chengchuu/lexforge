@@ -1,0 +1,19 @@
+id: violynne-zelda
+language: en
+word: "Violynne"
+part_of_speech: "proper noun"
+meaning: "碧欧兰；音乐团体相关角色。"
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Violynne.
+
+  --- References ---
+  [1] TotKText — Violynne | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0004.json | key: Npc_Orchestra_W_00_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 3
+audio: violynne-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - horse

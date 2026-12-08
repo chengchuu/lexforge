@@ -1,0 +1,17 @@
+id: conductor-music
+language: en
+word: "conductor"
+part_of_speech: "noun"
+meaning: "乐队指挥；负责带领演奏的人。"
+example: "The conductor leads the musicians."
+notes: |-
+  此处 conductor 是音乐指挥；物理语境可指传导热或电的导体。
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: conductor.
+added_on: "2026-12-08"
+learning_priority: 2
+audio: conductor-music.mp3
+tags:
+  - game
+  - zelda-totk
+  - music

@@ -1,0 +1,15 @@
+id: energy-storage-engineering
+language: en
+word: "energy storage"
+part_of_speech: "noun"
+meaning: "能源储存。"
+example: "Energy storage keeps the device running between charges."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: energy storage.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: energy-storage-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering

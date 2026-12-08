@@ -1,0 +1,25 @@
+id: obtain-general
+language: en
+word: "obtain"
+pronunciation: "/əbˈteɪn/"
+part_of_speech: "verb"
+meaning: "获得；取得。"
+example: "I've obtained a new item."
+notes: |-
+  I got a new item. 本身语法正确。I’ve obtained a new item. 是较正式且聚焦当前结果的替代表达。
+
+  obtain 表示取得结果；日常口语里也常用 get。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: obtain.
+
+  --- References ---
+  [1] Cambridge Dictionary — obtain | https://dictionary.cambridge.org/dictionary/english/obtain | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: obtain-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

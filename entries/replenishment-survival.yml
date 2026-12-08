@@ -17,6 +17,7 @@ added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:
   - replenish-equipment
+audio: replenishment-survival.mp3
 tags:
   - game
   - zelda-totk

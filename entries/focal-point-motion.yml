@@ -1,0 +1,21 @@
+id: focal-point-motion
+language: en
+word: "focal point"
+pronunciation: "/ˌfoʊ.kəl ˈpɔɪnt/"
+part_of_speech: "noun"
+meaning: "焦点；视觉关注的中心。"
+example: "Locate the focal point of the image."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: focal point.
+
+  --- References ---
+  [1] Cambridge Dictionary — focal point | https://dictionary.cambridge.org/dictionary/english/focal-point | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: focal-point-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion

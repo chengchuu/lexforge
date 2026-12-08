@@ -1,0 +1,21 @@
+id: gadget-communication
+language: en
+word: "gadget"
+pronunciation: "/ˈɡædʒ.ət/"
+part_of_speech: "noun"
+meaning: "小工具；小装置。"
+example: "This gadget records the route."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: gadget.
+
+  --- References ---
+  [1] Cambridge Dictionary — gadget | https://dictionary.cambridge.org/dictionary/english/gadget | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: gadget-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

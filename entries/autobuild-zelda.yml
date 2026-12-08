@@ -8,6 +8,8 @@ notes: |-
   反复要用同一种交通工具时，可以用蓝图重建之前用究极手做过的设计，省下重新对齐零件的时间。
   玩法来源：[1]
 
+  游戏用例：把经常使用的设计保存下来，再用蓝图重建设备。这个做法把一次设计与多次组装分开。
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Game text reference: [2]
@@ -17,6 +19,7 @@ notes: |-
   配图来源：[4]
 
   Source: Prompt/20261104-lexforge.md. Source form: Autobuild.
+  Source: lexforge/20261208-lexforge-collect.md.
 
   --- References ---
   [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html

@@ -9,9 +9,12 @@ notes: |-
   在 Oromuwak Shrine 可以把火箭装到备用盾上。需要升高时举盾，让火箭带动林克上升。
   玩法来源：[1]
 
+  本次选择普通盾牌制作火箭盾，把较强的盾牌留给战斗。这个例子体现 equipment specialization，即为不同任务准备不同装备。
+
   游戏画面：Rocket Shield [2]。出处：[1]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Rocket Shield.
+  Source: lexforge/20261208-lexforge-collect.md.
 
   --- References ---
   [1] Rocket Shield — How to Make & Uses（GameWith） | https://gamewith.net/zelda-totk/article/show/39457
@@ -21,6 +24,7 @@ learning_priority: 2
 prerequisites:
   - rocket-engineering
   - shield-weapon
+audio: rocket-shield-survival.mp3
 tags:
   - game
   - zelda-totk

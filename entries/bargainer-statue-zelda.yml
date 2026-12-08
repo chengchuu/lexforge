@@ -1,0 +1,20 @@
+id: bargainer-statue-zelda
+language: en
+word: "Bargainer Statue"
+part_of_speech: "proper noun"
+meaning: "魔人像；使用 Poe 兑换物品的魔人像。"
+example: "I exchanged Poes at a Bargainer Statue."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Bargainer Statue.
+
+  --- References ---
+  [1] TotKText — Bargainer Statue | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0003.json | key: DemonStatue_00, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 2
+audio: bargainer-statue-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - depths

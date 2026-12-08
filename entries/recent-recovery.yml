@@ -1,0 +1,23 @@
+id: recent-recovery
+language: en
+word: "recent"
+pronunciation: "/ˈriː.sənt/"
+part_of_speech: "adjective"
+meaning: "最近的；近期的。"
+example: "Will the game load the most recent save?"
+notes: |-
+  recent 修饰名词，如 the most recent save。recently 是副词，如 I recently saved the game。
+
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: recent.
+
+  --- References ---
+  [1] Cambridge Dictionary — recent | https://dictionary.cambridge.org/dictionary/english/recent | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: recent-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery

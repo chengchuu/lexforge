@@ -1,0 +1,21 @@
+id: violinist-music
+language: en
+word: "violinist"
+pronunciation: "/ˌvaɪəˈlɪn.ɪst/"
+part_of_speech: "noun"
+meaning: "小提琴演奏者。"
+example: "A violinist performs a serenade."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: violinist.
+
+  --- References ---
+  [1] Cambridge Dictionary — violinist | https://dictionary.cambridge.org/dictionary/english/violinist | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 3
+audio: violinist-music.mp3
+tags:
+  - game
+  - zelda-totk
+  - music

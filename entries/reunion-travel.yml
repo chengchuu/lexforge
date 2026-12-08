@@ -1,0 +1,21 @@
+id: reunion-travel
+language: en
+word: "reunion"
+pronunciation: "/ˌriːˈjuː.njən/"
+part_of_speech: "noun"
+meaning: "重聚；团聚。"
+example: "Help arrange a Korok reunion."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: reunion.
+
+  --- References ---
+  [1] Cambridge Dictionary — reunion | https://dictionary.cambridge.org/dictionary/english/reunion | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 2
+audio: reunion-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

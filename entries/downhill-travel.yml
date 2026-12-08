@@ -1,0 +1,21 @@
+id: downhill-travel
+language: en
+word: "downhill"
+pronunciation: "/ˌdaʊnˈhɪl/"
+part_of_speech: "adverb"
+meaning: "下坡；向山下。"
+example: "Drive carefully downhill."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: downhill.
+
+  --- References ---
+  [1] Cambridge Dictionary — downhill | https://dictionary.cambridge.org/dictionary/english/downhill | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: downhill-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

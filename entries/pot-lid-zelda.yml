@@ -1,0 +1,20 @@
+id: pot-lid-zelda
+language: en
+word: "Pot Lid"
+part_of_speech: "proper noun"
+meaning: "锅盖；锅盖盾牌。"
+example: "Fuse a rocket to the Pot Lid."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Pot Lid.
+
+  --- References ---
+  [1] TotKText — Pot Lid | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0008.json | key: Weapon_Shield_040_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 2
+audio: pot-lid-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment

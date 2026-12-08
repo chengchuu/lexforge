@@ -1,0 +1,21 @@
+id: transport-travel
+language: en
+word: "transport"
+pronunciation: "/trænˈspɔːrt/"
+part_of_speech: "verb"
+meaning: "运输；运送。"
+example: "Transport the musicians to the destination."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: transport.
+
+  --- References ---
+  [1] Cambridge Dictionary — transport | https://dictionary.cambridge.org/dictionary/english/transport | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: transport-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel

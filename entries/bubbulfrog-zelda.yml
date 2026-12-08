@@ -1,0 +1,20 @@
+id: bubbulfrog-zelda
+language: en
+word: "Bubbulfrog"
+part_of_speech: "proper noun"
+meaning: "魔犹伊；洞穴中的特殊青蛙。"
+example: "I spotted a Bubbulfrog in the cave."
+notes: |-
+  Game text reference: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: Bubbulfrog.
+
+  --- References ---
+  [1] TotKText — Bubbulfrog | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_CaveMaster_000_Name, version 1.2.1
+added_on: "2026-12-08"
+learning_priority: 2
+audio: bubbulfrog-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment

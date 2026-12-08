@@ -1,0 +1,15 @@
+id: flow-motion
+language: en
+word: "flow"
+part_of_speech: "verb"
+meaning: "流动；持续地移动。"
+example: "The lava keeps flowing."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: flow.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: flow-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion

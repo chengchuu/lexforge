@@ -1,0 +1,21 @@
+id: drift-motion
+language: en
+word: "drift"
+pronunciation: "/drɪft/"
+part_of_speech: "verb"
+meaning: "漂流；逐渐偏移。"
+example: "Let the stone platform drift toward you."
+notes: |-
+  Pronunciation source: [1]
+
+  Source: lexforge/20261208-lexforge-collect.md. Source form: drift.
+
+  --- References ---
+  [1] Cambridge Dictionary — drift | https://dictionary.cambridge.org/dictionary/english/drift | US, accessed 2026-12-08
+added_on: "2026-12-08"
+learning_priority: 1
+audio: drift-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion

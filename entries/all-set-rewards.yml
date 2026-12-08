@@ -1,0 +1,15 @@
+id: all-set-rewards
+language: en
+word: "all set"
+part_of_speech: "phrase"
+meaning: "一切准备就绪；设置完成。"
+example: "I'm all set. Let's go."
+notes: |-
+  Source: lexforge/20261208-lexforge-collect.md. Source form: all set.
+added_on: "2026-12-08"
+learning_priority: 1
+audio: all-set-rewards.mp3
+tags:
+  - game
+  - zelda-totk
+  - rewards
