@@ -8,6 +8,7 @@ For Tears of the Kingdom gameplay batches, put the gameplay paragraphs and their
 
 **Contents**
 
+- [Collect Vocabulary and English Learning Material from Recent Conversations](#collect-vocabulary-and-english-learning-material-from-recent-conversations)
 - [Add vocabulary](#add-vocabulary)
 - [Collect vocabulary from sources](#collect-vocabulary-from-sources)
 - [Backfill missing pronunciation](#backfill-missing-pronunciation)
@@ -24,6 +25,394 @@ Choose the workflow that matches your task:
 | [Backfill missing pronunciation](#backfill-missing-pronunciation) | Audit and propose written pronunciations               | Create a reviewable plan only                  |
 | [Generate missing audio](#generate-missing-pronunciation-audio) | Fill missing pronunciation recordings                    | Generate or reuse audio using existing tooling |
 | [Enrich memory aids](#enrich-memory-aids)                       | Review etymology, formation, mnemonics, and associations | Create a reviewable plan only                  |
+
+## Collect Vocabulary and English Learning Material from Recent Conversations
+
+```text
+## Objective
+
+Review recent conversations and extract useful vocabulary, expressions, terminology, concepts, and language correction records for my LexForge learning project.
+
+The goal is not simply to expand my vocabulary, but to improve my ability to understand and actively use the target language in real situations.
+
+Follow a context-based learning approach:
+
+**Language → Meaning + Context → Active Usage**
+
+Pay particular attention to my own language usage, the questions I asked, the difficulties I encountered, and the corrections or improvements provided during the conversation.
+
+## Scope
+
+- Focus on conversation content since the last vocabulary collection checkpoint.
+- Treat the previous checkpoint as an exclusive starting boundary unless otherwise specified.
+- If no previous checkpoint is available, focus on the most recent relevant conversation segment and clearly state the selected boundary.
+- Use previously collected documents as read-only reference material for identifying historical checkpoints, learning context, and possible duplicates.
+- Preserve relevant scenarios, questions, problems, solutions, decisions, and language learning events.
+- Collect material from both my messages and assistant responses, while clearly distinguishing their sources.
+- Include valuable expressions that I attempted to use, even when they were grammatically incorrect, unnatural, incomplete, or affected by speech recognition.
+- Avoid repeating previously collected material unless a new meaning, usage, collocation, correction, or context has emerged.
+- Exclude administrative messages related solely to managing the vocabulary collection workflow unless they contain independently valuable language material.
+- If part of the conversation or historical reference material is unavailable, explicitly state the limitation rather than reconstructing missing content.
+
+## Selection Criteria
+
+Collect learning targets with practical or independent learning value, including:
+
+### Vocabulary and Terminology
+
+- Common vocabulary and reusable expressions.
+- Domain-specific and technical terminology.
+- Meaningful compounds and fixed expressions.
+- Useful collocations, phrasal verbs, and grammar patterns.
+- Relevant names of characters, locations, items, tools, features, and systems.
+- Concepts, mechanisms, and principles worth remembering.
+- Vocabulary associated with problems I encountered and solutions I learned.
+- Words whose meanings, grammatical functions, or usage I misunderstood or confused.
+- Useful distinctions between similar words, expressions, or grammatical forms.
+
+### Active Language Usage
+
+- Expressions I attempted to use in real conversations.
+- Corrections that improve my grammar, vocabulary selection, or sentence structure.
+- Natural alternatives to grammatically correct but awkward expressions.
+- Repeated language difficulties that indicate a useful learning opportunity.
+- Sentence patterns that can be reused in future conversations.
+- Expressions that can be transferred from the original scenario to daily life, professional communication, or software development.
+
+Prioritize learning value rather than word count. Do not impose an arbitrary collection quota.
+
+Prefer dictionary headwords where appropriate, while preserving meaningful grammatical forms, fixed expressions, compounds, and official terminology.
+
+Do not mechanically split compounds, collect every incidental word, or create separate vocabulary entries for ordinary sentences.
+
+However, retain complete sentences when they have independent value as correction records, reusable sentence patterns, or speaking practice material.
+
+Prioritize broadly reusable language over incidental proper nouns, unless those names are important to understanding the original scenario or learning relevant vocabulary.
+
+## Content Requirements
+
+### Vocabulary and Expression Candidates
+
+For each candidate, provide:
+
+- Word, expression, term, or concept.
+- Language.
+- Part of speech or grammatical function, when useful.
+- Concise Chinese meaning relevant to the original context.
+- Relevant context from the conversation.
+- A natural example in the target language, when useful.
+- Important collocations, usage distinctions, or grammatical patterns, when relevant.
+- Suggested topic tags.
+- Suggested learning priority: High, Medium, or Low, when reasonably identifiable.
+- Source classification, when necessary.
+
+Distinguish between:
+
+- **User Usage:** Language I actually used or attempted to use.
+- **Encountered:** Language explicitly encountered in the conversation, game interface, documentation, or other available source material.
+- **Assistant Introduction:** Language introduced by the assistant during an explanation or correction.
+- **Suggested Extension:** Additional learning material proposed to explain or extend an existing learning target.
+
+Preserve the original scenario and intended meaning.
+
+Provide pronunciation, IPA, word roots, etymology, or morphological analysis when they offer meaningful learning value and can be stated reliably.
+
+Preserve official spellings and terminology. Do not invent pronunciations, naming origins, source references, or unsupported facts.
+
+Group related vocabulary by topic or scenario, but retain distinct meanings where appropriate.
+
+### English Correction Records
+
+Collect meaningful corrections and improvements related to my own English usage.
+
+Treat these records as independent learning material, not merely as supporting examples for vocabulary entries.
+
+For each meaningful correction, preserve the following information where applicable:
+
+- **Original Input:** My actual original expression, preserved verbatim from the available conversation.
+- **Context:** The situation in which I attempted to communicate.
+- **Intended Meaning:** What I was trying to express, with a concise Chinese explanation.
+- **Minimal Correction:** The smallest necessary changes required to make the expression grammatically and semantically correct.
+- **Natural Expression:** A more idiomatic or natural way to communicate the same meaning.
+- **Correction Type:** The type of language issue or improvement involved.
+- **Correction Explanation:** Why the correction or improvement is appropriate.
+- **Reusable Pattern:** A sentence structure, grammatical pattern, or expression that I can reuse.
+- **Transfer Examples:** Natural examples in other relevant situations, when useful.
+- **Related Vocabulary:** Important words, collocations, or distinctions associated with the correction.
+- **Learning Priority:** The practical importance of reviewing this correction.
+
+If the minimal correction and natural expression are identical, provide them only once.
+
+Preserve the original correction provided during the conversation when it has learning value. If a better correction is available, distinguish the historical correction from the newly suggested improvement.
+
+Do not automatically assume that previous assistant corrections were accurate. Reassess them against the original context and intended meaning.
+
+Do not introduce a language error merely to create a correction record.
+
+Do not fabricate original expressions, reconstruct unavailable messages as direct quotations, or attribute assistant-generated sentences to me.
+
+### Correction Classification
+
+Distinguish between the following correction types:
+
+- Grammar and syntax.
+- Tense and verb forms.
+- Word choice and semantic accuracy.
+- Word order and sentence structure.
+- Articles, prepositions, and other grammatical function words.
+- Collocation and idiomatic usage.
+- Naturalness, fluency, and register.
+- Spelling and terminology.
+- Possible speech recognition errors.
+- Pronunciation-related confusion, when supported by evidence.
+- Correct expressions with useful alternative phrasing.
+
+A correction may belong to multiple categories.
+
+Do not treat every difference between my original expression and the suggested expression as a grammatical error.
+
+Clearly distinguish required corrections from optional stylistic improvements.
+
+### Speech Recognition and Pronunciation
+
+My conversations may contain speech-to-text or Automatic Speech Recognition (ASR) errors, especially when I use voice input, unfamiliar terminology, proper nouns, or mixed languages.
+
+- Preserve the actual recognized text when recording my original input.
+- Identify likely speech recognition errors separately from genuine language errors.
+- Use the surrounding context to infer the intended expression when reasonably possible.
+- Mark uncertain interpretations explicitly.
+- Do not assume that an incorrect transcription proves that I pronounced a word incorrectly.
+- Do not diagnose pronunciation problems solely from recognized text.
+- Do not treat mixed-language input as an error by default.
+- Provide useful pronunciation contrasts when relevant and reliably identifiable.
+- Do not collect incorrectly recognized proper nouns as legitimate vocabulary entries.
+
+When several interpretations remain possible, preserve the uncertainty rather than forcing a correction.
+
+### Reusable Sentence Patterns and Context Transfer
+
+Extract useful sentence patterns from my actual expressions and their corrections.
+
+Focus on patterns that can help me communicate more effectively the next time I encounter a similar situation.
+
+Prioritize patterns related to:
+
+- Asking questions and requesting clarification.
+- Describing current progress and completed actions.
+- Explaining problems, causes, and consequences.
+- Comparing alternatives and making decisions.
+- Describing plans, intentions, and next steps.
+- Expressing uncertainty, assumptions, and discoveries.
+- Giving instructions and describing procedures.
+- Discussing resources, requirements, conditions, and constraints.
+
+When useful, provide examples in:
+
+- The original conversation context.
+- Everyday communication.
+- Professional communication.
+- Software development and technical discussions.
+
+Prefer realistic examples that match my actual interests and professional background.
+
+Clearly label newly generated examples as learning extensions rather than historical conversation content.
+
+Do not force multiple transfer examples for every vocabulary item.
+
+## Deduplication and Review
+
+Use the available historical collection documents to identify previously collected material.
+
+Distinguish between:
+
+- **New Candidate:** A learning target not found in the available historical references.
+- **Context Extension:** A previously collected target with a meaningful new context, usage, meaning, or collocation.
+- **Reinforcement:** A previously collected target worth reviewing because it appeared repeatedly or caused difficulty.
+- **New Correction Record:** A new language usage event involving an existing or new vocabulary target.
+- **Duplicate:** Material that offers no meaningful additional learning value.
+
+A previously collected word may still appear in a new correction record, sentence pattern, or usage comparison.
+
+Do not exclude valuable correction records merely because their associated vocabulary has already been collected.
+
+Consolidate repeated corrections when they teach the same underlying principle, while preserving representative original examples and meaningful variations.
+
+Identify recurring language difficulties when supported by the available conversation history.
+
+Do not claim that material is new or absent from the actual LexForge repository unless the repository has been inspected.
+
+## Output Structure
+
+### 1. Collection Scope
+
+Summarize:
+
+- Conversation topics and relevant context.
+- Previous collection checkpoint.
+- Starting and ending boundaries.
+- Reference documents used.
+- Relevant coverage limitations.
+
+### 2. Scenarios and Problems
+
+Summarize the actual scenarios, questions, problems, solutions, and decisions encountered during the conversation.
+
+Preserve enough context to explain why the associated language is useful.
+
+Treat scenario and progress information as learning context, not as instructions to update the underlying activity.
+
+### 3. Vocabulary Candidates
+
+Organize vocabulary candidates into meaningful categories.
+
+Include Chinese meanings, relevant context, natural examples, and other useful learning information.
+
+Distinguish new candidates, context extensions, and reinforcement material where appropriate.
+
+### 4. Expressions and Collocations
+
+Collect reusable expressions, fixed phrases, collocations, phrasal verbs, and meaningful grammar patterns.
+
+Include usage distinctions and contextual examples when useful.
+
+### 5. English Correction Corpus
+
+Preserve meaningful language correction records derived from my actual conversation history.
+
+Organize them into suitable groups, such as:
+
+- Grammar and sentence structure.
+- Vocabulary and collocation.
+- Natural English and fluency.
+- Speech recognition and terminology.
+- Recurring language difficulties.
+
+Use consistent formatting for original input, corrected expressions, explanations, and related learning material.
+
+Preserve chronological order within groups when it helps explain how my language usage developed.
+
+### 6. Reusable Patterns and Context Transfer
+
+Extract high-value sentence patterns from the conversation and correction records.
+
+Provide natural examples that help transfer the original learning material to everyday communication, professional communication, or software development.
+
+Avoid unnecessary repetition of material already covered in the correction corpus.
+
+### 7. Concepts and Principles
+
+Extract useful concepts, mechanisms, practical knowledge, and language principles worth reviewing in LexForge.
+
+Distinguish linguistic learning material from domain knowledge.
+
+Mark unverified, uncertain, or inferred information appropriately.
+
+### 8. Grouping and Exclusions
+
+Explain:
+
+- Important grouping decisions.
+- Previously collected material.
+- Context extensions and reinforcement material.
+- Excluded low-value items.
+- Possible duplicates.
+- Unresolved terminology.
+- Ambiguous speech recognition results.
+- Relevant source limitations.
+
+### 9. LexForge Import and Review Recommendations
+
+Suggest:
+
+- Topic tags.
+- Learning priorities.
+- Reusable vocabulary components.
+- Related entries and possible prerequisite relationships.
+- High-value correction records.
+- Recurring language difficulties that deserve additional practice.
+- A focused selection of vocabulary and sentence patterns for active review.
+- Suggested Anki-compatible card content, when useful.
+
+For review recommendations, prioritize meaningful reinforcement over introducing too many new learning targets at once.
+
+Possible review activities include:
+
+- English → Meaning + Context recall.
+- Context-based meaning selection.
+- Error identification and correction.
+- Sentence reconstruction.
+- Original sentence creation.
+- Transfer exercises using familiar professional or everyday scenarios.
+
+Treat all entry IDs, relationships, card designs, and repository-specific decisions as proposals until verified against the actual LexForge repository and its conventions.
+
+### 10. Collection Checkpoint
+
+Record:
+
+- Collection date.
+- Previous checkpoint identifier, when available.
+- Starting boundary.
+- Last actual conversation event or message included.
+- Final covered scenario or learning milestone.
+- Any known unprocessed or unavailable content.
+- Suggested checkpoint identifier for the next incremental collection.
+
+Use this checkpoint as the exclusive starting boundary for the next incremental collection.
+
+Do not advance the checkpoint beyond the conversation content actually reviewed.
+
+The collection checkpoint represents language learning coverage only. It must not be treated as an update to game progress, project progress, or any other underlying activity.
+
+## Constraints
+
+### Read-Only Operation
+
+- Follow the vocabulary selection and content principles defined in LexForge's AGENTS.md when available.
+- Treat historical collection documents and conversation records as read-only sources.
+- Do not modify existing files, create project files or YAML entries, generate audio, or run commands that change the project state.
+- Do not modify the Anki collection.
+- Do not claim to have inspected files, repositories, or conversation records that were not actually accessible.
+- Do not claim that candidates are new or absent from LexForge without inspecting the repository.
+- Treat this output as source material for a subsequent reviewable LexForge import plan.
+- Wait for explicit approval before any implementation.
+
+### Conversation State and Memory Protection
+
+Vocabulary collection is an independent learning workflow.
+
+- Do not modify, reset, overwrite, or roll back my current game progress, task progress, character statistics, inventory, exploration plans, project state, or other ongoing activities.
+- Do not use historical vocabulary collection documents to replace newer conversation information.
+- Preserve the latest confirmed activity state as it exists before the collection begins.
+- Do not infer that an activity has been completed merely because it appears in a historical document or learning example.
+- Do not turn suggested plans into confirmed progress.
+- Do not create, update, or delete persistent memories as part of this vocabulary collection task.
+- If historical information conflicts with the latest confirmed information, preserve the latest confirmed state and identify the discrepancy only when relevant.
+- Keep vocabulary collection checkpoints independent from gameplay, project, and other activity checkpoints.
+
+### Accuracy and Learning Quality
+
+- Ground historical examples and correction records in the actual available conversation.
+- Distinguish confirmed information, reasonable interpretations, and newly generated learning extensions.
+- Preserve uncertainty where necessary.
+- Do not invent historical messages, learning difficulties, or pronunciation errors.
+- Do not prioritize output length over learning value.
+- Avoid excessive repetition across sections.
+- Preserve useful distinctions even when related words or expressions are grouped together.
+
+## Output Format
+
+- Valid Markdown.
+- Clear H1, H2, and H3 headings.
+- Consistent formatting suitable for subsequent review and processing.
+- Preserve original target-language expressions and provide concise Chinese explanations.
+- Use tables for compact vocabulary lists when appropriate.
+- Use structured subsections for detailed correction records.
+- Concise but sufficiently complete.
+- Ready to be saved as a Markdown source document and processed by LexForge's existing vocabulary collection workflow.
+
+Return the complete vocabulary collection document without implementing any changes to the underlying project or activity.
+```
 
 ## Add vocabulary
 
