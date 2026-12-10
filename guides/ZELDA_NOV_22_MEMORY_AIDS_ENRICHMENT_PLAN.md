@@ -29,7 +29,7 @@
 
 ## 保留与暂缓
 
-台账的“既有辅助”栏逐条标记需原样保留的 WF、ETY 和 N，“既有邻居”栏包括入站派生的显示。两份已完成的历史记录只提供背景。 [早期增强记录](TOTK_MEMORY_AIDS_ENRICHMENT_PLAN.md) · [后续词汇批次](NINTENDO_SWITCH_TOTK_VOCABULARY_IMPORT_PLAN.md)
+台账的“既有辅助”栏逐条标记需原样保留的 WF、ETY 和 N，“既有邻居”栏包括入站派生的显示。已完成的历史记录只提供背景。 [早期增强记录](TOTK_MEMORY_AIDS_ENRICHMENT_PLAN.md)
 
 保留 spring、pepper、stable、depths 等词条已经写明的辨析。唯一建议移出的 Notes 句子列于 WF08。专名如 Sundelion、Zonaite 和 draconification 保留现有拼法、译名及出处。游戏文本可支持名称和文本键，未提供官方命名动机的证据。名称来源和机制细节在台账中单列暂缓。
 

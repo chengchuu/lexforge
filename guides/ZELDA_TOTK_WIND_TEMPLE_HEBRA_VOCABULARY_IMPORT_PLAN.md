@@ -1,6 +1,6 @@
 # 《王国之泪》增量词汇导入记录 · 风之神殿与海布拉
 
-已按本次实施请求导入。来源为 `Prompt/20261203-lexforge-collect.md`，首次收集日期为 2026-12-03。上批检查点见[利特村导入记录](ZELDA_TOTK_RITO_VILLAGE_VOCABULARY_IMPORT_PLAN.md)。
+已按本次实施请求导入。来源为 `Prompt/20261203-lexforge-collect.md`，首次收集日期为 2026-12-03。上批检查点为 `zelda-totk-20261129-rito-village`。
 
 ## 收集边界与结果
 
