@@ -1,0 +1,29 @@
+id: button-interface
+language: en
+word: "button"
+pronunciation: "/ˈbʌt.ən/"
+part_of_speech: "noun"
+meaning: "按钮。"
+context: "可以按下的控件或物理键。"
+example: "The Save button is grayed out."
+notes: |-
+  button 是按钮。grayed out 表示它变灰，当前不能按。保存按钮变灰不等于进度已经保存。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 button finger 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: button.
+
+  --- References ---
+  [1] Cambridge Dictionary — button | https://dictionary.cambridge.org/dictionary/english/button | US, accessed 2026-12-10
+  [2] button finger · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/button-finger.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: button-interface.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: button-interface.mp3
+tags:
+  - game
+  - zelda-totk
+  - ui

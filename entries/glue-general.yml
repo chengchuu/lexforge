@@ -1,0 +1,29 @@
+id: glue-general
+language: en
+word: "glue"
+pronunciation: "/ɡluː/"
+part_of_speech: "noun"
+meaning: "胶水。"
+context: "用来粘合的材料。也可以作动词。"
+example: "I need some glue."
+notes: |-
+  glue 是胶水。把操纵杆说成 glue 是错误解释。杆本身用 stick。黏的状态用 sticky。
+
+  Pronunciation source: [1]
+
+  配图：Lorc 的 dripping goo 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: glue.
+
+  --- References ---
+  [1] Cambridge Dictionary — glue | https://dictionary.cambridge.org/dictionary/english/glue | US, accessed 2026-12-10
+  [2] dripping goo · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/dripping-goo.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: glue-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: glue-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,24 @@
+id: empty-general
+language: en
+word: "empty"
+pronunciation: "/ˈemp.ti/"
+part_of_speech: "adjective"
+meaning: "空的。"
+context: "里面没有人或东西。"
+example: "I see an empty cart."
+notes: |-
+  an empty cart 是空车。empty 也可以作动词，表示把里面的东西倒空。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: empty.
+
+  --- References ---
+  [1] Cambridge Dictionary — empty | https://dictionary.cambridge.org/dictionary/english/empty | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: empty-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

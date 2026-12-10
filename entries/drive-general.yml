@@ -1,0 +1,29 @@
+id: drive-general
+language: en
+word: "drive"
+pronunciation: "/draɪv/"
+part_of_speech: "verb"
+meaning: "驾驶。"
+context: "操纵车辆。过去式 drove，过去分词 driven。"
+example: "I drove the cart."
+notes: |-
+  drive 强调自己操控车辆。ride 强调骑乘或乘坐。I drove the cart 表示我驾驶了这辆车。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 steering wheel 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: drive.
+
+  --- References ---
+  [1] Cambridge Dictionary — drive | https://dictionary.cambridge.org/dictionary/english/drive | US, accessed 2026-12-10
+  [2] steering wheel · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/steering-wheel.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: drive-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: drive-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

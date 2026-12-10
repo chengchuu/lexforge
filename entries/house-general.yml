@@ -1,0 +1,30 @@
+id: house-general
+language: en
+word: "house"
+pronunciation: "/haʊs/"
+part_of_speech: "noun"
+meaning: "房屋；住宅。"
+context: "名词读音与 mouse 押韵。"
+example: "I live in a house."
+notes: |-
+  house 作名词时结尾是清辅音。horse 带 r 音，表示马。不要把两词听成一个。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 house 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: house.
+
+  --- References ---
+  [1] Cambridge Dictionary — house | https://dictionary.cambridge.org/dictionary/english/house | US, accessed 2026-12-10
+  [2] house · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/house.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: house-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: house-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - pronunciation-confusion
+  - general

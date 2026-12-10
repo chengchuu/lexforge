@@ -1,0 +1,24 @@
+id: update-general
+language: en
+word: "update"
+pronunciation: "/ʌpˈdeɪt/"
+part_of_speech: "verb"
+meaning: "更新。"
+context: "使信息或状态变成新的。"
+example: "The quest did not update."
+notes: |-
+  The quest did not update 表示任务状态没有变化。同一页里，名词 update 的美国英语读音是 /ˈʌp.deɪt/。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: update.
+
+  --- References ---
+  [1] Cambridge Dictionary — update | https://dictionary.cambridge.org/dictionary/english/update | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: update-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

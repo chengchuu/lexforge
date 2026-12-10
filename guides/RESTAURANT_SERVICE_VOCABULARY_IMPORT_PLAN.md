@@ -10,7 +10,7 @@
 
 范围来自本次学习目标：用本仓库学习在普通餐厅从进门到离开时和店员交谈。语言是日语。学习者是客人。少量店员套话只做听懂。不是居酒屋、旅馆餐厅或酒店礼宾的专用说法，也不收录菜单上的菜名。
 
-依据 [AGENTS.md](../AGENTS.md)、[README](../README.md)、[词条规范](ENTRY_SCHEMA.md)、[学习顺序](LEARNING_ORDER.md) 和 [维护提示](MAINTENANCE_PROMPTS.read.md)。没有本地语料文件。下面的词典和用法页面是读音与用法依据，不是词库里已有的来源文件。访问日期都是 2026-12-01。
+依据 [AGENTS.md](../AGENTS.md)、[README](../README.md)、[词条规范](ENTRY_SCHEMA.md)、[学习顺序](LEARNING_ORDER.md) 和 [维护提示](MAINTENANCE.prompt.md)。没有本地语料文件。下面的词典和用法页面是读音与用法依据，不是词库里已有的来源文件。访问日期都是 2026-12-01。
 
 | 编号 | 来源 | 用在本计划里的范围 |
 | --- | --- | --- |

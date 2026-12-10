@@ -1,0 +1,24 @@
+id: dealer-general
+language: en
+word: "dealer"
+pronunciation: "/ˈdiː.lɚ/"
+part_of_speech: "noun"
+meaning: "商人；经销商。"
+context: "买卖某种货物的人。"
+example: "An amber dealer buys amber."
+notes: |-
+  dealer 是做买卖的人。本轮没有确认琥珀是否已经卖出。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: dealer.
+
+  --- References ---
+  [1] Cambridge Dictionary — dealer | https://dictionary.cambridge.org/dictionary/english/dealer | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: dealer-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,27 @@
+id: ready-communication
+language: en
+word: "ready"
+pronunciation: "/ˈred.i/"
+part_of_speech: "adjective"
+meaning: "准备好的。"
+context: "第一个元音接近 red，末尾是 ee 音。"
+example: "I'm ready."
+notes: |-
+  ready 和 reading 容易听混。I'm ready 表示准备好了。I'm reading 表示正在阅读。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: ready.
+
+  --- References ---
+  [1] Cambridge Dictionary — ready | https://dictionary.cambridge.org/dictionary/english/ready | US, accessed 2026-12-10
+related_entries:
+  - reading-communication
+added_on: "2026-12-09"
+learning_priority: 1
+audio: ready-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - pronunciation-confusion
+  - communication

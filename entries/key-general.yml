@@ -1,0 +1,24 @@
+id: key-general
+language: en
+word: "key"
+pronunciation: "/kiː/"
+part_of_speech: "adjective"
+meaning: "关键的。"
+context: "非常重要的。作名词时表示钥匙。不是 React 列表的 key。"
+example: "This is a key step."
+notes: |-
+  a key step 是关键步骤。key 作名词是钥匙。React 用来匹配列表项的 key 是另一个义项。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: key.
+
+  --- References ---
+  [1] Cambridge Dictionary — key | https://dictionary.cambridge.org/dictionary/english/key | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: key-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,24 @@
+id: natural-communication
+language: en
+word: "natural"
+pronunciation: "/ˈnætʃ.ɚ.əl/"
+part_of_speech: "adjective"
+meaning: "自然的；合乎习惯的。"
+context: "用来问一句话是否像平常会说的英语。"
+example: "Is this sentence natural?"
+notes: |-
+  问句子顺不顺，用 natural。简单和自然不是一回事。simple 只表示用词简单。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: natural.
+
+  --- References ---
+  [1] Cambridge Dictionary — natural | https://dictionary.cambridge.org/dictionary/english/natural | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: natural-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

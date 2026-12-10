@@ -1,0 +1,18 @@
+id: get-into-communication
+language: en
+word: "get into"
+part_of_speech: "phrase"
+meaning: "进入。"
+context: "走进车、房间或某种状态。"
+example: "He got into the cart."
+notes: |-
+  get into the cart 是进入矿车。get into 后面接进入的地方。出来用 come out of 或 get out of。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: get into.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: get-into-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

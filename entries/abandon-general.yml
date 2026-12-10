@@ -1,0 +1,24 @@
+id: abandon-general
+language: en
+word: "abandon"
+pronunciation: "/əˈbæn.dən/"
+part_of_speech: "verb"
+meaning: "遗弃；放弃。"
+context: "扔下不管，或停止继续。"
+example: "Don't abandon the cart."
+notes: |-
+  abandon 是动作。abandoned 是被留下或不再使用的状态。过去式和过去分词是 abandoned。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: abandon.
+
+  --- References ---
+  [1] Cambridge Dictionary — abandon | https://dictionary.cambridge.org/dictionary/english/abandon | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: abandon-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

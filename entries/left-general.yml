@@ -1,0 +1,24 @@
+id: left-general
+language: en
+word: "left"
+pronunciation: "/left/"
+part_of_speech: "adjective"
+meaning: "剩下的。"
+context: "表示还剩余，不是左边。"
+example: "I have ten rupees left."
+notes: |-
+  I have ten rupees left 表示还剩 10 卢比。左边那个 left 读音相同，但是另一个意思。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: left.
+
+  --- References ---
+  [1] Cambridge Dictionary — left | https://dictionary.cambridge.org/dictionary/english/left | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: left-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

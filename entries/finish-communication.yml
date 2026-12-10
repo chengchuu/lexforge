@@ -1,0 +1,24 @@
+id: finish-communication
+language: en
+word: "finish"
+pronunciation: "/ˈfɪn.ɪʃ/"
+part_of_speech: "verb"
+meaning: "完成；结束。"
+context: "把事情做完。"
+example: "I finished the shrine."
+notes: |-
+  finish 和 complete 都可以表示做完。finish 更日常。过去式和过去分词是 finished。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: finish.
+
+  --- References ---
+  [1] Cambridge Dictionary — finish | https://dictionary.cambridge.org/dictionary/english/finish | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: finish-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

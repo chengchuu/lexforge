@@ -1,0 +1,24 @@
+id: finally-communication
+language: en
+word: "finally"
+pronunciation: "/ˈfaɪ.nəl.i/"
+part_of_speech: "adverb"
+meaning: "终于；最后。"
+context: "经过等待或多次尝试之后。"
+example: "I finally won."
+notes: |-
+  finally 放在动词前，表示这件期待的事终于发生。它也可以用来引出最后一点。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: finally.
+
+  --- References ---
+  [1] Cambridge Dictionary — finally | https://dictionary.cambridge.org/dictionary/english/finally | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: finally-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

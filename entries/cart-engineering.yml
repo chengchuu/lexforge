@@ -18,6 +18,10 @@ notes: |-
 
   配图来源：[1]
 
+  cart 的结尾是 t，手里的卡片 card 结尾是 d。不要把 cart 理解成 car 加 card。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: cart.
+
   Source: Prompt/20261104-lexforge.md. Source form: Cart.
 
   --- References ---
@@ -33,3 +37,4 @@ tags:
   - "zelda-totk"
   - "engineering"
   - "noun"
+  - "pronunciation-confusion"

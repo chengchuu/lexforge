@@ -1,0 +1,24 @@
+id: restart-recovery
+language: en
+word: "restart"
+pronunciation: "/ˌriːˈstɑːrt/"
+part_of_speech: "verb"
+meaning: "重新启动。"
+context: "把软件、游戏或过程重新打开或重来。"
+example: "Restart the game after it closes."
+notes: |-
+  restart 常指重新启动。start over 强调内容从头再做。resume 是从中断处继续。同一页里，名词 restart 的美国英语读音是 /ˈriːˌstɑːrt/。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: restart.
+
+  --- References ---
+  [1] Cambridge Dictionary — restart | https://dictionary.cambridge.org/dictionary/english/restart | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: restart-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery

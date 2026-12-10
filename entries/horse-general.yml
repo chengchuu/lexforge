@@ -1,0 +1,32 @@
+id: horse-general
+language: en
+word: "horse"
+pronunciation: "/hɔːrs/"
+part_of_speech: "noun"
+meaning: "马。"
+context: "美式英语里带 r 音。"
+example: "I can ride a horse."
+notes: |-
+  horse 与 force 押韵。house 的元音有滑动，名词结尾是 s 音。两词不是同一个词。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 horse head 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: horse.
+
+  --- References ---
+  [1] Cambridge Dictionary — horse | https://dictionary.cambridge.org/dictionary/english/horse | US, accessed 2026-12-10
+  [2] horse head · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/horse-head.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+related_entries:
+  - house-general
+image: horse-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: horse-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - pronunciation-confusion
+  - general

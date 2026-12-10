@@ -1,0 +1,18 @@
+id: trapped-general
+language: en
+word: "trapped"
+part_of_speech: "adjective"
+meaning: "被困住的。"
+context: "因为障碍而出不去。"
+example: "He is trapped in the cave."
+notes: |-
+  trapped 强调被障碍挡住。stranded 强调没有办法离开，即使周围没有把人关住。trap 作动词是困住，作名词是陷阱。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: trapped.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: trapped-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,24 @@
+id: ember-general
+language: en
+word: "ember"
+pronunciation: "/ˈem.bɚ/"
+part_of_speech: "noun"
+meaning: "余烬。"
+context: "还没灭的炭火，通常可以数。"
+example: "The fire still has a few embers."
+notes: |-
+  ember 是余烬。amber 是琥珀，说材料时通常不可数。两词不是同一种东西。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: ember.
+
+  --- References ---
+  [1] Cambridge Dictionary — ember | https://dictionary.cambridge.org/dictionary/english/ember | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 2
+audio: ember-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

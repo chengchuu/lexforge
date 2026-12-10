@@ -1,0 +1,29 @@
+id: sticky-general
+language: en
+word: "sticky"
+pronunciation: "/ˈstɪk.i/"
+part_of_speech: "adjective"
+meaning: "黏的。"
+context: "表面会粘住东西。不是一根杆。"
+example: "This surface is sticky."
+notes: |-
+  sticky 是形容词。stick 是棍或杆，也可以作动词表示粘住。glue 是胶水。Steering Stick 是操纵杆，不是胶水，也不用 sticky 来称呼它。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 sticky boot 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: sticky.
+
+  --- References ---
+  [1] Cambridge Dictionary — sticky | https://dictionary.cambridge.org/dictionary/english/sticky | US, accessed 2026-12-10
+  [2] sticky boot · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/sticky-boot.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: sticky-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: sticky-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

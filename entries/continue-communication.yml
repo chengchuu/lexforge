@@ -1,0 +1,24 @@
+id: continue-communication
+language: en
+word: "continue"
+pronunciation: "/kənˈtɪn.juː/"
+part_of_speech: "verb"
+meaning: "继续。"
+context: "接着做，不强调刚才中断过。"
+example: "I'll continue the main quest."
+notes: |-
+  continue 是继续。resume 更强调中断之后再继续。过去式和过去分词是 continued。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: continue.
+
+  --- References ---
+  [1] Cambridge Dictionary — continue | https://dictionary.cambridge.org/dictionary/english/continue | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: continue-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

@@ -1,0 +1,18 @@
+id: come-out-of-communication
+language: en
+word: "come out of"
+part_of_speech: "phrase"
+meaning: "从某处出来。"
+context: "离开洞穴、车或房间。"
+example: "He came out of the cave."
+notes: |-
+  come out of the cave 表示从洞穴里出来。进去用 go into 或 get into。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: come out of.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: come-out-of-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

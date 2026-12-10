@@ -1,0 +1,24 @@
+id: sentence-communication
+language: en
+word: "sentence"
+pronunciation: "/ˈsen.təns/"
+part_of_speech: "noun"
+meaning: "句子。"
+context: "完整的一句话。"
+example: "This is a short sentence."
+notes: |-
+  sentence 是写出或说出的一个句子。stance 是立场或姿势，两词不是一回事。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: sentence.
+
+  --- References ---
+  [1] Cambridge Dictionary — sentence | https://dictionary.cambridge.org/dictionary/english/sentence | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: sentence-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

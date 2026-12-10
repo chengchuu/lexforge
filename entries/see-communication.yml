@@ -1,0 +1,30 @@
+id: see-communication
+language: en
+word: "see"
+pronunciation: "/siː/"
+part_of_speech: "verb"
+meaning: "看见。"
+context: "元音保持稳定，不要读成 say。"
+example: "I can see the shrine."
+notes: |-
+  see 的过去式是 saw，过去分词是 seen。I saw a dragon 表示看见过。I've seen a dragon 表示至今为止的经历。不要把 I seen a dragon 当作一般现在时或一般过去时。saw 与 law 押韵，和 say 不是同一个音。
+
+  Pronunciation source: [1]
+
+  配图：Lorc 的 eyeball 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: see.
+
+  --- References ---
+  [1] Cambridge Dictionary — see | https://dictionary.cambridge.org/dictionary/english/see | US, accessed 2026-12-10
+  [2] eyeball · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/eyeball.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: see-communication.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: see-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - pronunciation-confusion
+  - communication

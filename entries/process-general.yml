@@ -1,0 +1,24 @@
+id: process-general
+language: en
+word: "process"
+pronunciation: "/ˈprɑː.ses/"
+part_of_speech: "noun"
+meaning: "过程。"
+context: "事情进行的过程。不是已经取得的进度。"
+example: "This process takes time."
+notes: |-
+  process 是过程。progress 是进展。保存游戏时要保存的是 progress，不是 process。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: process.
+
+  --- References ---
+  [1] Cambridge Dictionary — process | https://dictionary.cambridge.org/dictionary/english/process | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: process-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

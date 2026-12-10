@@ -1,0 +1,24 @@
+id: remove-general
+language: en
+word: "remove"
+pronunciation: "/rɪˈmuːv/"
+part_of_speech: "verb"
+meaning: "移除；拿掉。"
+context: "把东西拿走。解除连接时也可以用 detach。"
+example: "Remove the stick from the cart."
+notes: |-
+  remove 强调拿走。detach 强调拆开原来的连接。attach 是装上。软件里可以说 Remove the unused dependency，或 Detach the event listener。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: remove.
+
+  --- References ---
+  [1] Cambridge Dictionary — remove | https://dictionary.cambridge.org/dictionary/english/remove | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: remove-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

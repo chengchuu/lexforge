@@ -1,0 +1,29 @@
+id: win-communication
+language: en
+word: "win"
+pronunciation: "/wɪn/"
+part_of_speech: "verb"
+meaning: "获胜；赢得。"
+context: "过去式和过去分词是 won。赢得比赛用 win，打败对手用 beat。"
+example: "I won."
+notes: |-
+  win 后面通常接比赛、奖励或结果。beat 后面接对手。I won 表示我赢了。I beat him 表示我打败了他。
+
+  Pronunciation source: [1]
+
+  配图：Lorc 的 trophy 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: win.
+
+  --- References ---
+  [1] Cambridge Dictionary — win | https://dictionary.cambridge.org/dictionary/english/win | US, accessed 2026-12-10
+  [2] trophy · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/trophy.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: win-communication.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: win-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

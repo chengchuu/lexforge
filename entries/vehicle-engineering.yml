@@ -1,0 +1,29 @@
+id: vehicle-engineering
+language: en
+word: "vehicle"
+pronunciation: "/ˈviː.ə.kəl/"
+part_of_speech: "noun"
+meaning: "车辆。"
+context: "可以乘坐或操控的交通工具。"
+example: "Steer the vehicle to the left."
+notes: |-
+  vehicle 是车辆的总称。cart、mine cart 和带轮子的装置都可以是 vehicle。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 jeep 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: vehicle.
+
+  --- References ---
+  [1] Cambridge Dictionary — vehicle | https://dictionary.cambridge.org/dictionary/english/vehicle | US, accessed 2026-12-10
+  [2] jeep · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/jeep.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: vehicle-engineering.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: vehicle-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering

@@ -1,0 +1,18 @@
+id: line-up-general
+language: en
+word: "line up"
+part_of_speech: "phrase"
+meaning: "对齐；排成一列。"
+context: "把东西对准，或让人或物排成一行。"
+example: "Line up the cart with the track."
+notes: |-
+  line up the cart with the track 是让矿车对准轨道。line up 也可以表示排队。名词 lineup 或 line-up 常指一份名单，是另一个用法。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: line up.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: line-up-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -27,6 +27,8 @@ audio: railway-track-engineering.mp3
 image: railway-track-engineering.jpg
 prerequisites:
   - rail-engineering
+  - railway-engineering
+  - track-engineering
 tags:
   - noun
   - game

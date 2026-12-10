@@ -1,0 +1,24 @@
+id: alive-general
+language: en
+word: "alive"
+pronunciation: "/əˈlaɪv/"
+part_of_speech: "adjective"
+meaning: "活着的。"
+context: "通常放在动词后面，不放在名词前面。"
+example: "Is it still alive?"
+notes: |-
+  Is it still alive? 用来确认人或动物还活着。alive 一般不说 an alive horse，而说 a living horse。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: alive.
+
+  --- References ---
+  [1] Cambridge Dictionary — alive | https://dictionary.cambridge.org/dictionary/english/alive | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: alive-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

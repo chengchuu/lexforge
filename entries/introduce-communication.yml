@@ -1,0 +1,24 @@
+id: introduce-communication
+language: en
+word: "introduce"
+pronunciation: "/ˌɪn.trəˈduːs/"
+part_of_speech: "verb"
+meaning: "介绍。"
+context: "把人或事物介绍给对方。不是在代码里引入行为。"
+example: "Let me introduce myself."
+notes: |-
+  introduce 强调介绍。guide 强调带着人完成一件事。代码里的“引入”是另一个义项。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: introduce.
+
+  --- References ---
+  [1] Cambridge Dictionary — introduce | https://dictionary.cambridge.org/dictionary/english/introduce | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: introduce-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

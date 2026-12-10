@@ -8,6 +8,10 @@ example: "Defeat an Evermean."
 notes: |-
   Pronunciation source: [1]
 
+  defeat 是击败。defend 是防御或保护。口语里打败对手也可以说 beat。不要把击败说成 defend。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: defeat.
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: defeat.
 
   --- References ---
@@ -19,3 +23,4 @@ tags:
   - game
   - zelda-totk
   - equipment
+  - pronunciation-confusion

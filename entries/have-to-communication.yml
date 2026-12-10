@@ -1,0 +1,18 @@
+id: have-to-communication
+language: en
+word: "have to"
+part_of_speech: "verb"
+meaning: "不得不；必须。"
+context: "表示客观需要做的事。"
+example: "I have to save the game."
+notes: |-
+  have to 表示需要做或必须做。Will I have to start over? 是在问会不会不得不重来。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: have to.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: have-to-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

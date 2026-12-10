@@ -1,0 +1,24 @@
+id: attack-combat
+language: en
+word: "attack"
+pronunciation: "/əˈtæk/"
+part_of_speech: "verb"
+meaning: "攻击。"
+context: "向对手出手。"
+example: "I attacked him."
+notes: |-
+  attack 是一次攻击或发动攻击。fight 是整场战斗。过去式和过去分词是 attacked。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: attack.
+
+  --- References ---
+  [1] Cambridge Dictionary — attack | https://dictionary.cambridge.org/dictionary/english/attack | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: attack-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat

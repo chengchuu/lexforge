@@ -1,0 +1,29 @@
+id: broken-general
+language: en
+word: "broken"
+pronunciation: "/ˈbroʊ.kən/"
+part_of_speech: "adjective"
+meaning: "破损的；断的。"
+context: "已经坏掉或断开。"
+example: "The track is broken."
+notes: |-
+  broken 是 break 的过去分词，也作形容词。The track is broken 表示轨道断了。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 broken wall 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: broken.
+
+  --- References ---
+  [1] Cambridge Dictionary — broken | https://dictionary.cambridge.org/dictionary/english/broken | US, accessed 2026-12-10
+  [2] broken wall · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/broken-wall.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: broken-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: broken-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

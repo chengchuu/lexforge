@@ -23,7 +23,7 @@ Read the applicable guides before editing.
 | Task | Read first |
 | --- | --- |
 | Add or update entries | [Entry schema](guides/ENTRY_SCHEMA.md) and [Add vocabulary during work](guides/ADD_VOCABULARY_DURING_WORK.md) |
-| Collect vocabulary, backfill pronunciation, generate audio, or enrich memory aids in batches | [Maintenance prompts](guides/MAINTENANCE_PROMPTS.read.md) and the relevant topic's `*_VOCABULARY_IMPORT_PLAN.md`, when present |
+| Collect vocabulary, backfill pronunciation, generate audio, or enrich memory aids in batches | [Maintenance prompts](guides/MAINTENANCE.prompt.md) and the relevant topic's `*_VOCABULARY_IMPORT_PLAN.md`, when present |
 | Set collection dates, priorities, prerequisites, or standalone topic tags | [Learning order](guides/LEARNING_ORDER.md) |
 | Add or verify HTML, CSS, Bootstrap, or React snippets | [Frontend code example lab](guides/FRONTEND_CODE_EXAMPLE_LAB.md) |
 | Add or verify NGINX location and routing examples | [NGINX location lab](guides/NGINX_LOCATION_LAB.md) |
@@ -82,7 +82,7 @@ Set `added_on` to the first collection date for new entries as a quoted `YYYY-MM
 
 - Generate pronunciation audio only when requested. Use `media/<id>.mp3` and preserve existing recordings unless explicitly replacing them. Use the generator to attach an existing unreferenced recording after it decodes to audio samples. The generator skips already referenced recordings by default without decoding them.
 - The generator uses local macOS tools `say`, `lame`, and `mpg123` and an installed matching voice. Keep voice and rate overrides in CLI options. Validation and export do not require a voice or synthesis tools.
-- The generator validates the whole collection before selecting entries. Repair invalid references before generation. For mixed-language work, use `--id` and add `--text-source pronunciation` for Japanese entries that should be read from supplied kana. Read [Generate missing pronunciation audio](guides/MAINTENANCE_PROMPTS.read.md#generate-missing-pronunciation-audio) before a batch.
+- The generator validates the whole collection before selecting entries. Repair invalid references before generation. For mixed-language work, use `--id` and add `--text-source pronunciation` for Japanese entries that should be read from supplied kana. Read [Generate missing pronunciation audio](guides/MAINTENANCE.prompt.md#generate-missing-pronunciation-audio) before a batch.
 - Preserve unrelated YAML bytes and existing media. Handle concurrent edits and publish failures without leaving inconsistent references. A failed batch can retain completed entries. Rebuild after successful audio changes.
 - Native Example TTS is separate from word audio. It needs both Example and TTSLanguage. Keep Meaning, Notes, and code outside speech. See the [README playback settings](README.md#example-speech).
 

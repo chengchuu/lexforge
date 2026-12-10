@@ -1,0 +1,20 @@
+id: hot-spring-terrain
+language: en
+word: "hot spring"
+part_of_speech: "noun"
+meaning: "温泉。"
+context: "热水从地下涌出的地方。"
+example: "There's a hot spring nearby."
+notes: |-
+  hot spring 是温泉。spring 单独可以表示泉，也可以表示弹簧。这里是温泉这一整个说法。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: hot spring.
+added_on: "2026-12-09"
+learning_priority: 2
+prerequisites:
+  - spring-water
+audio: hot-spring-terrain.mp3
+tags:
+  - game
+  - zelda-totk
+  - terrain

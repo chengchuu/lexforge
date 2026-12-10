@@ -1,0 +1,29 @@
+id: monster-general
+language: en
+word: "monster"
+pronunciation: "/ˈmɑːn.stɚ/"
+part_of_speech: "noun"
+meaning: "怪物。"
+context: "游戏或故事里的怪物。"
+example: "I beat the monster."
+notes: |-
+  monster 是怪物。dragon 是龙。击败它用 beat 或 defeat。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 ogre 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: monster.
+
+  --- References ---
+  [1] Cambridge Dictionary — monster | https://dictionary.cambridge.org/dictionary/english/monster | US, accessed 2026-12-10
+  [2] ogre · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/ogre.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: monster-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: monster-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

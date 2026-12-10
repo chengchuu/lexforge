@@ -1,0 +1,32 @@
+id: defend-combat
+language: en
+word: "defend"
+pronunciation: "/dɪˈfend/"
+part_of_speech: "verb"
+meaning: "防御；保护。"
+context: "保护自己或别人。击败对手用 defeat 或 beat。"
+example: "I defended myself."
+notes: |-
+  defend 的结尾与 fend 相同。defeat 的结尾与 feet 押韵。I defended myself 是保护了自己。I defeated him 才是击败了他。口语里也可以说 I beat him。
+
+  Pronunciation source: [1]
+
+  配图：sbed 的 shield 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: defend.
+
+  --- References ---
+  [1] Cambridge Dictionary — defend | https://dictionary.cambridge.org/dictionary/english/defend | US, accessed 2026-12-10
+  [2] shield · sbed（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/sbed/shield.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+related_entries:
+  - defeat-equipment
+image: defend-combat.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: defend-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - pronunciation-confusion
+  - combat

@@ -1,0 +1,24 @@
+id: laborer-general
+language: en
+word: "laborer"
+pronunciation: "/ˈleɪ.bɚ.ɚ/"
+part_of_speech: "noun"
+meaning: "劳动者；工人。"
+context: "做体力工作的人。"
+example: "The laborer needs help."
+notes: |-
+  laborer 是干活的人。miner 特指矿工。美式拼写是 laborer。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: laborer.
+
+  --- References ---
+  [1] Cambridge Dictionary — laborer | https://dictionary.cambridge.org/dictionary/english/laborer | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 2
+audio: laborer-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

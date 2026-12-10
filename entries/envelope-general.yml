@@ -1,0 +1,29 @@
+id: envelope-general
+language: en
+word: "envelope"
+pronunciation: "/ˈɑːn.və.loʊp/"
+part_of_speech: "noun"
+meaning: "信封。"
+context: "装信或装物品的封套。"
+example: "I checked the envelope."
+notes: |-
+  envelope 是信封。Cambridge 给出的美国英语读音重音在开头。查看墙上的信封没有让任务更新时，可以说 I checked the envelope, but nothing happened。
+
+  Pronunciation source: [1]
+
+  配图：Lorc 的 envelope 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: envelope.
+
+  --- References ---
+  [1] Cambridge Dictionary — envelope | https://dictionary.cambridge.org/dictionary/english/envelope | US, accessed 2026-12-10
+  [2] envelope · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/envelope.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: envelope-general.png
+added_on: "2026-12-09"
+learning_priority: 2
+audio: envelope-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

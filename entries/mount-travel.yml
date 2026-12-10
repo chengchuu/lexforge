@@ -1,0 +1,24 @@
+id: mount-travel
+language: en
+word: "mount"
+pronunciation: "/maʊnt/"
+part_of_speech: "verb"
+meaning: "骑上；登上。"
+context: "跨上马，或把一件装置装上去。不是把组件接入页面。"
+example: "Mount the horse before you ride."
+notes: |-
+  mount a horse 强调骑上去的动作。ride 强调之后的骑行。软件里把组件挂进页面是另一个义项。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: mount.
+
+  --- References ---
+  [1] Cambridge Dictionary — mount | https://dictionary.cambridge.org/dictionary/english/mount | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: mount-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

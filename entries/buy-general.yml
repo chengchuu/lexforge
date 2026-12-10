@@ -1,0 +1,24 @@
+id: buy-general
+language: en
+word: "buy"
+pronunciation: "/baɪ/"
+part_of_speech: "verb"
+meaning: "购买。"
+context: "付钱取得东西。过去式和过去分词是 bought。"
+example: "I bought the armor."
+notes: |-
+  buy 的过去式和过去分词是 bought。sell 是出售。买完还剩多少，用 have something left。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: buy.
+
+  --- References ---
+  [1] Cambridge Dictionary — buy | https://dictionary.cambridge.org/dictionary/english/buy | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: buy-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

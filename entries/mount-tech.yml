@@ -16,7 +16,10 @@ code_example: |-
       {show && <aside>Ticket mounted</aside>}
     </>;
   }
-notes: "Source: react/react-37721.md."
+notes: |-
+  骑上马或把装置装上去是另一个义项，不是把组件接入页面。
+
+  Source: react/react-37721.md.
 mnemonic: "mount 把组件接入渲染环境，unmount 移除并清理；这里不是软件包的安装与卸载。"
 audio: mount-tech.mp3
 added_on: "2026-10-28"

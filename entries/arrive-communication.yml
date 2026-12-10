@@ -1,0 +1,26 @@
+id: arrive-communication
+language: en
+word: "arrive"
+pronunciation: "/əˈraɪv/"
+part_of_speech: "verb"
+meaning: "到达。"
+context: "到达建筑物或小地点用 arrive at，到达城市或国家用 arrive in。"
+example: "We've arrived at Goron City."
+notes: |-
+  arrive at the station 是到达车站。arrive in Tokyo 是到达东京。arrive home 不加 at。reach 后面直接接地点，不加 at。过去式和过去分词是 arrived。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: arrive.
+
+  --- References ---
+  [1] Cambridge Dictionary — arrive | https://dictionary.cambridge.org/dictionary/english/arrive | US, accessed 2026-12-10
+related_entries:
+  - reach-communication
+added_on: "2026-12-09"
+learning_priority: 1
+audio: arrive-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

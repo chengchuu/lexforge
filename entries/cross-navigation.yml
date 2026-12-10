@@ -1,0 +1,24 @@
+id: cross-navigation
+language: en
+word: "cross"
+pronunciation: "/krɑːs/"
+part_of_speech: "verb"
+meaning: "穿过；越过。"
+context: "从一边到另一边。"
+example: "I crossed the gap."
+notes: |-
+  cross 表示横穿。make it across 更强调最后成功过去。过去式和过去分词是 crossed。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: cross.
+
+  --- References ---
+  [1] Cambridge Dictionary — cross | https://dictionary.cambridge.org/dictionary/english/cross | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: cross-navigation.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation

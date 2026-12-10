@@ -1,0 +1,25 @@
+id: share-communication
+language: en
+word: "share"
+pronunciation: "/ʃer/"
+part_of_speech: "verb"
+meaning: "分享；共同使用。"
+context: "把东西告诉别人或一起使用。不是公司股份。"
+example: "Let me share it with you."
+notes: |-
+  shrine、shine、share 是一组容易听混的词。shrine 是神庙，开头有 shr。shine 是发光，开头没有 r。share 与 care 押韵。股份那一个义项是另一张卡片。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: share.
+
+  --- References ---
+  [1] Cambridge Dictionary — share | https://dictionary.cambridge.org/dictionary/english/share | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: share-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - pronunciation-confusion
+  - communication

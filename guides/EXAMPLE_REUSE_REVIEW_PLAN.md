@@ -135,7 +135,7 @@ EX38–EX47，共 10 条。
 
 本轮有 1,513 条非空例句未提议改动，其中也包括尚未逐句人工复核的条目。后续可从各场景继续提取更能体现词义的候选，优先看过于笼统的句子和会引起义项混淆的重复例句。每轮规模由实际可改进的内容决定。
 
-获批后重新核对 Git 状态、稳定 ID 与原句，记录原始 YAML、导出和媒体哈希。逐条应用批准的 Example。保留 Meaning、Context、Notes、CodeExample、标签、先修关系、关联和媒体。若原句已变化，先重新核对。详见[词条规范](ENTRY_SCHEMA.md)与[维护提示](MAINTENANCE_PROMPTS.read.md)。
+获批后重新核对 Git 状态、稳定 ID 与原句，记录原始 YAML、导出和媒体哈希。逐条应用批准的 Example。保留 Meaning、Context、Notes、CodeExample、标签、先修关系、关联和媒体。若原句已变化，先重新核对。详见[词条规范](ENTRY_SCHEMA.md)与[维护提示](MAINTENANCE.prompt.md)。
 
 实施后运行以下检查。
 

@@ -1,0 +1,18 @@
+id: start-over-communication
+language: en
+word: "start over"
+part_of_speech: "phrase"
+meaning: "重新开始。"
+context: "从头再做一遍，不是从中断的地方继续。"
+example: "Will I have to start over?"
+notes: |-
+  start over 表示前面的步骤可能要重来。resume 是从中断处继续。暂停游戏本身也不会保存进度。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: start over.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: start-over-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

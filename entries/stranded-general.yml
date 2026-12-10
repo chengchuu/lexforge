@@ -1,0 +1,31 @@
+id: stranded-general
+language: en
+word: "stranded"
+pronunciation: "/ˈstræn.dɪd/"
+part_of_speech: "adjective"
+meaning: "滞留；无法离开。"
+context: "因为没有交通或其他办法而走不了。"
+example: "The miner is stranded."
+notes: |-
+  stranded 强调缺少离开的办法，例如停在机场走不了。trapped 强调被物理障碍困住。abandoned 是被丢下或不再使用。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 island 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: stranded.
+
+  --- References ---
+  [1] Cambridge Dictionary — stranded | https://dictionary.cambridge.org/dictionary/english/stranded | US, accessed 2026-12-10
+  [2] island · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/island.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+related_entries:
+  - trapped-general
+image: stranded-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: stranded-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

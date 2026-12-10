@@ -1,0 +1,29 @@
+id: charge-combat
+language: en
+word: "charge"
+pronunciation: "/tʃɑːrdʒ/"
+part_of_speech: "verb"
+meaning: "冲撞；猛冲。"
+context: "向目标冲过去。不是电量，也不是 Zonai Charge。"
+example: "He charges toward the wall."
+notes: |-
+  这里的 charge 是向某处猛冲。Zonai Charge 和 Large Zonai Charge 是能源道具，不是同一种机制。电池里的电量也是另一个义项。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 charging bull 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: charge.
+
+  --- References ---
+  [1] Cambridge Dictionary — charge | https://dictionary.cambridge.org/dictionary/english/charge | US, accessed 2026-12-10
+  [2] charging bull · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/charging-bull.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: charge-combat.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: charge-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat

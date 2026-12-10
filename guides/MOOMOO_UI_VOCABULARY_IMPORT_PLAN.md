@@ -88,7 +88,7 @@
 
 ## 筛选与复用
 
-已读取 [AGENTS.md](../AGENTS.md)、[README.md](../README.md)、[Entry schema](ENTRY_SCHEMA.md)、[Learning order](LEARNING_ORDER.md) 和 [Maintenance prompts](MAINTENANCE_PROMPTS.read.md#collect-vocabulary-from-sources)，并核对现有解析器、17 列导出及双向关联实现。初始 Git 状态干净，现有集合为 **1,242 个词条: 999 个英语、243 个日语**。搜索使用整个集合的稳定 ID、Word、Meaning、Context 和 Notes，不以文件名代替身份，也不只做字符串匹配。
+已读取 [AGENTS.md](../AGENTS.md)、[README.md](../README.md)、[Entry schema](ENTRY_SCHEMA.md)、[Learning order](LEARNING_ORDER.md) 和 [Maintenance prompts](MAINTENANCE.prompt.md#collect-vocabulary-from-sources)，并核对现有解析器、17 列导出及双向关联实现。初始 Git 状态干净，现有集合为 **1,242 个词条: 999 个英语、243 个日语**。搜索使用整个集合的稳定 ID、Word、Meaning、Context 和 Notes，不以文件名代替身份，也不只做字符串匹配。
 
 词库目前偏技术及游戏语境，没有覆盖本批主要金融义项。编程中的 call stack、return type、prototype chain 和 Symbol 不替代金融 call、return、option chain 和 symbol。`pending-tech` 的待处理/待完成核心义可以复用，保留原内容和录音。本批不提议重写已有词条。拟新增 symbol-market 与既有 symbol-javascript 同形但词义不同，预计产生一条合理的重复词警告；两者不合并。
 

@@ -28,7 +28,7 @@ These category counts overlap. Of the 153 entries with target metadata and no `S
 1. Check Git status and repeat the inventory by stable ID. Snapshot the current YAML and build a baseline TSV before editing. Preserve unrelated work.
 2. Move the identified Notes lines with any clearly associated continuations. Preserve prose, metadata wording, source details, and the relative order of other Notes content. If a game-text citation supports a specific claim, keep the citation number beside that claim and reuse it in the moved metadata. Flag unclear associations and mixed prose for review.
 3. Remap citations by first appearance. Apply the same mapping to every repeat citation and its reference record. Compare each citation's full original reference record after remapping. Preserve escaped literal numbers and every reference title, URL, and detail. Follow the [numbered reference format](ENTRY_SCHEMA.md#notes-references) and the [validator and renderer](../internal/vocabulary/notes.go).
-4. Update [Entry schema](ENTRY_SCHEMA.md#notes-references), [Maintenance prompts](MAINTENANCE_PROMPTS.read.md), and [AGENTS.md](../AGENTS.md) to reflect the placement rule. Keep the implementation scoped to Notes and those guides. Preserve stable IDs, other YAML fields, media files, schema, and Anki templates.
+4. Update [Entry schema](ENTRY_SCHEMA.md#notes-references), [Maintenance prompts](MAINTENANCE.prompt.md), and [AGENTS.md](../AGENTS.md) to reflect the placement rule. Keep the implementation scoped to Notes and those guides. Preserve stable IDs, other YAML fields, media files, schema, and Anki templates.
 
 ## Verify and record results
 

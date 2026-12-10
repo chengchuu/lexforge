@@ -1,0 +1,24 @@
+id: gap-general
+language: en
+word: "gap"
+pronunciation: "/ɡæp/"
+part_of_speech: "noun"
+meaning: "缺口；间隙。"
+context: "必须跨过或会掉下去的空档。不是样式表里的间距。"
+example: "There's a gap in the track."
+notes: |-
+  a gap in the track 是轨道中间的缺口。CSS 里设置项目间距的 gap 是另一个义项。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: gap.
+
+  --- References ---
+  [1] Cambridge Dictionary — gap | https://dictionary.cambridge.org/dictionary/english/gap | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: gap-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

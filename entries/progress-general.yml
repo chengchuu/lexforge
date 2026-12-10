@@ -1,0 +1,24 @@
+id: progress-general
+language: en
+word: "progress"
+pronunciation: "/ˈprɑː.ɡres/"
+part_of_speech: "noun"
+meaning: "进度；进展。"
+context: "已经完成到哪一步，或取得的进展。"
+example: "Save your progress."
+notes: |-
+  progress 是进展或进度。process 是过程本身。Save your progress 表示保存已经推进的进度。同一页里，作动词表示取得进展时，美国英语读音是 /prəˈɡres/。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: progress.
+
+  --- References ---
+  [1] Cambridge Dictionary — progress | https://dictionary.cambridge.org/dictionary/english/progress | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: progress-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

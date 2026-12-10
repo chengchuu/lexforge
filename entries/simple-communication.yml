@@ -1,0 +1,24 @@
+id: simple-communication
+language: en
+word: "simple"
+pronunciation: "/ˈsɪm.pəl/"
+part_of_speech: "adjective"
+meaning: "简单的。"
+context: "用常见词和短句。"
+example: "Use simple words."
+notes: |-
+  实时说话时可以先用简单词和短句。更复杂的同义说法不是当时必须换成的表达。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: simple.
+
+  --- References ---
+  [1] Cambridge Dictionary — simple | https://dictionary.cambridge.org/dictionary/english/simple | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: simple-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

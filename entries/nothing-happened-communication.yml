@@ -1,0 +1,18 @@
+id: nothing-happened-communication
+language: en
+word: "nothing happened"
+part_of_speech: "phrase"
+meaning: "什么也没有发生。"
+context: "做了动作，但是状态没有变化。"
+example: "I talked to him, but nothing happened."
+notes: |-
+  任务没有更新、机关没有反应时，可以用 nothing happened。它不表示自己已经完成。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: nothing happened.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: nothing-happened-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

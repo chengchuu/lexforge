@@ -1,0 +1,18 @@
+id: make-it-across-navigation
+language: en
+word: "make it across"
+part_of_speech: "phrase"
+meaning: "成功过去。"
+context: "越过缺口、熔岩或一段危险路。"
+example: "I made it across the lava."
+notes: |-
+  make it across 强调最后成功到达对面。cross 只表示穿过，不强调好不容易过去。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: make it across.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: make-it-across-navigation.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation

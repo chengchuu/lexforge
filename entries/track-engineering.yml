@@ -1,0 +1,24 @@
+id: track-engineering
+language: en
+word: "track"
+pronunciation: "/træk/"
+part_of_speech: "noun"
+meaning: "轨道。"
+context: "供车辆行驶的轨道。不是歌曲，也不是软件追踪。"
+example: "Put the cart on the track."
+notes: |-
+  这里的 track 是矿车或列车走的轨道。rail 是单根钢轨。railway 是铁路。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: track.
+
+  --- References ---
+  [1] Cambridge Dictionary — track | https://dictionary.cambridge.org/dictionary/english/track | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: track-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering

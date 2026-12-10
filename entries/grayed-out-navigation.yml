@@ -5,9 +5,13 @@ part_of_speech: "adjective"
 meaning: "显示为灰色、不可用"
 example: "The option is grayed out."
 notes: |-
+  按钮 grayed out 时显示为灰色，当前不能按。Moragia 战斗中保存按钮曾是灰色的。变灰不等于进度已经保存。网页和应用里的按钮变灰，通常也表示现在不能操作。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: grayed out.
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: grayed out.
 added_on: "2026-12-03"
-learning_priority: 2
+learning_priority: 1
 audio: grayed-out-navigation.mp3
 tags:
   - game

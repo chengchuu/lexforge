@@ -1,0 +1,29 @@
+id: joystick-engineering
+language: en
+word: "joystick"
+pronunciation: "/ˈdʒɔɪ.stɪk/"
+part_of_speech: "noun"
+meaning: "操纵杆。"
+context: "泛指控制方向的杆。游戏里的具体装置名是 Steering Stick。"
+example: "Move the joystick to the right."
+notes: |-
+  joystick 是一类操纵杆。Steering Stick 是《王国之泪》里的左纳乌装置名，不要把它解释成胶水。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 joystick 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: joystick.
+
+  --- References ---
+  [1] Cambridge Dictionary — joystick | https://dictionary.cambridge.org/dictionary/english/joystick | US, accessed 2026-12-10
+  [2] joystick · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/joystick.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: joystick-engineering.png
+added_on: "2026-12-09"
+learning_priority: 2
+audio: joystick-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering

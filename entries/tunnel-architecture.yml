@@ -1,0 +1,24 @@
+id: tunnel-architecture
+language: en
+word: "tunnel"
+pronunciation: "/ˈtʌn.əl/"
+part_of_speech: "noun"
+meaning: "隧道；地下通道。"
+context: "从一处通向另一处的地下通道。"
+example: "Walk through the tunnel."
+notes: |-
+  cave 是最普通的洞穴。cavern 强调较大的地下空间。tunnel 强调能从一端走到另一端。日常优先用 cave，不必为了换词改说 cavern。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: tunnel.
+
+  --- References ---
+  [1] Cambridge Dictionary — tunnel | https://dictionary.cambridge.org/dictionary/english/tunnel | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: tunnel-architecture.mp3
+tags:
+  - game
+  - zelda-totk
+  - architecture

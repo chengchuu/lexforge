@@ -1,0 +1,32 @@
+id: reading-communication
+language: en
+word: "reading"
+pronunciation: "/ˈriː.dɪŋ/"
+part_of_speech: "noun"
+meaning: "阅读。"
+context: "read 的 -ing 形式，和 ready 不是一个词。"
+example: "I'm reading."
+notes: |-
+  I'm reading 表示正在阅读。Cambridge 把 reading 作为名词列出，这个形式和 read 的现在分词同音。不要把它听成 ready。
+
+  Pronunciation source: [1]
+
+  配图：Skoll 的 read 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: reading.
+
+  --- References ---
+  [1] Cambridge Dictionary — reading | https://dictionary.cambridge.org/dictionary/english/reading | US, accessed 2026-12-10
+  [2] read · Skoll（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/skoll/read.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: reading-communication.png
+added_on: "2026-12-09"
+learning_priority: 1
+prerequisites:
+  - read-communication
+audio: reading-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - pronunciation-confusion
+  - communication

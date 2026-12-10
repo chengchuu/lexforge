@@ -5,9 +5,13 @@ part_of_speech: "phrase"
 meaning: "值得做。"
 example: "Is this quest worth doing?"
 notes: |-
+  表示值得做时，worth 后面接动名词，不说 worth to do。Is it worth doing? 是这一句的基本形式。
+
   The chest isn't worth the effort.
 
   Is the monster worth defeating?
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: be worth doing.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: be worth doing.
 added_on: "2026-12-05"

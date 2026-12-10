@@ -1,0 +1,24 @@
+id: crash-general
+language: en
+word: "crash"
+pronunciation: "/kræʃ/"
+part_of_speech: "verb"
+meaning: "猛撞。"
+context: "撞上某物。不是程序崩溃。"
+example: "The cart crashed into the wall."
+notes: |-
+  crash into the wall 表示撞到墙上。程序意外停止是另一个义项。过去式和过去分词是 crashed。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: crash.
+
+  --- References ---
+  [1] Cambridge Dictionary — crash | https://dictionary.cambridge.org/dictionary/english/crash | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: crash-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,26 @@
+id: cost-general
+language: en
+word: "cost"
+pronunciation: "/kɑːst/"
+part_of_speech: "verb"
+meaning: "价钱为；需花费。"
+context: "主语是商品或服务，不是付钱的人。"
+example: "The armor cost 700 rupees."
+notes: |-
+  The armor cost 700 rupees 表示这件防具的价格是 700 卢比。I spent 700 rupees 表示我花了这笔钱。成本、账面代价那一个名词义是另一张卡片。过去式仍然写作 cost。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: cost.
+
+  --- References ---
+  [1] Cambridge Dictionary — cost | https://dictionary.cambridge.org/dictionary/english/cost | US, accessed 2026-12-10
+related_entries:
+  - spend-general
+added_on: "2026-12-09"
+learning_priority: 1
+audio: cost-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

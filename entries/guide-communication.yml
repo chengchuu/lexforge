@@ -1,0 +1,24 @@
+id: guide-communication
+language: en
+word: "guide"
+pronunciation: "/ɡaɪd/"
+part_of_speech: "verb"
+meaning: "指导；引导。"
+context: "带某人逐步完成一件事。"
+example: "Can you guide me through this shrine?"
+notes: |-
+  guide 强调带着人把一件事做完。introduce 强调把人或概念介绍给对方。请求操作步骤时，用 guide me through it，或更简单的 show me how。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: guide.
+
+  --- References ---
+  [1] Cambridge Dictionary — guide | https://dictionary.cambridge.org/dictionary/english/guide | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: guide-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

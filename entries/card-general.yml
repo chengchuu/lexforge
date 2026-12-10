@@ -1,0 +1,32 @@
+id: card-general
+language: en
+word: "card"
+pronunciation: "/kɑːrd/"
+part_of_speech: "noun"
+meaning: "卡片。"
+context: "手里的卡片，或用来付款的卡。不是页面上的卡片容器。"
+example: "I paid by card."
+notes: |-
+  card 的结尾是 d，cart 的结尾是 t。清浊辅音也会影响前面元音的长短。不要把 cart 理解成 car 加 card。页面组件那个 card 是另一个义项。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 id card 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: card.
+
+  --- References ---
+  [1] Cambridge Dictionary — card | https://dictionary.cambridge.org/dictionary/english/card | US, accessed 2026-12-10
+  [2] id card · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/id-card.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+related_entries:
+  - cart-engineering
+image: card-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: card-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - pronunciation-confusion
+  - general

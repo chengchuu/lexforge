@@ -9,9 +9,12 @@ example: "Resume the session after reviewing the recap."
 notes: |-
   在终端运行 codex resume 可选择已有会话，codex resume --last 可继续最近会话。交互界面中的 /resume 用于选择已有会话；/goal resume 则恢复当前目标推进。这里不是表示简历的 résumé。已有 resumption-workflow 是名词，本项学习常用动词与操作含义。
   学习语境: Codex CLI 0.169.0。
+  同一个动词也可以表示中断后继续任务，例如 I'll resume the main quest。继续而没有强调中断时，用 continue。
   操作参考：[1]
   操作参考：[2]
   Pronunciation source: [3]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: resume.
 
   --- References ---
   [1] OpenAI Codex — SlashCommand | https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/slash_command.rs
@@ -26,3 +29,4 @@ tags:
   - general
   - codex-cli
   - verb
+  - zelda-totk

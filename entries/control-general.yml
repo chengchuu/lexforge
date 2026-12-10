@@ -1,0 +1,24 @@
+id: control-general
+language: en
+word: "control"
+pronunciation: "/kənˈtroʊl/"
+part_of_speech: "verb"
+meaning: "控制；操纵。"
+context: "让车辆或装置按自己的操作行动。"
+example: "I can control the cart."
+notes: |-
+  control 是控制整体。steer 专指控制方向。名词 control 读音相同。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: control.
+
+  --- References ---
+  [1] Cambridge Dictionary — control | https://dictionary.cambridge.org/dictionary/english/control | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: control-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

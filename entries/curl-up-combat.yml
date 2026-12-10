@@ -1,0 +1,18 @@
+id: curl-up-combat
+language: en
+word: "curl up"
+part_of_speech: "phrase"
+meaning: "蜷缩起来。"
+context: "把身体缩成一团。"
+example: "He curls up into a ball."
+notes: |-
+  curl up into a ball 表示蜷成一团。这是战斗里观察到的动作，不是一个新的敌人名称。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: curl up.
+added_on: "2026-12-09"
+learning_priority: 2
+audio: curl-up-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat

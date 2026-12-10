@@ -1,0 +1,24 @@
+id: instead-communication
+language: en
+word: "instead"
+pronunciation: "/ɪnˈsted/"
+part_of_speech: "adverb"
+meaning: "作为替代；反而。"
+context: "单独使用。后面要接对象时用 instead of。"
+example: "I'll walk instead."
+notes: |-
+  I'll walk instead 表示改成走路。instead of riding 表示不骑而改做后面的事。instead of 后面接名词或动名词。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: instead.
+
+  --- References ---
+  [1] Cambridge Dictionary — instead | https://dictionary.cambridge.org/dictionary/english/instead | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: instead-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

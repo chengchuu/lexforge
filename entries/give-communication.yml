@@ -1,0 +1,24 @@
+id: give-communication
+language: en
+word: "give"
+pronunciation: "/ɡɪv/"
+part_of_speech: "verb"
+meaning: "给。"
+context: "过去式 gave，过去分词 given。"
+example: "He gave me a reward."
+notes: |-
+  give 的过去式是 gave，过去分词是 given。He gave me a reward 表示他给了我奖励。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: give.
+
+  --- References ---
+  [1] Cambridge Dictionary — give | https://dictionary.cambridge.org/dictionary/english/give | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: give-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

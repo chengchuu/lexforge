@@ -1,0 +1,18 @@
+id: as-a-reward-communication
+language: en
+word: "as a reward"
+part_of_speech: "phrase"
+meaning: "作为奖励。"
+context: "说明给出某样东西的原因是奖励。"
+example: "He gave me a charge as a reward."
+notes: |-
+  as a reward 放在句子后部，说明这件东西是奖励。reward 本身是奖励。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: as a reward.
+added_on: "2026-12-09"
+learning_priority: 1
+audio: as-a-reward-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

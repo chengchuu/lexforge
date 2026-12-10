@@ -1,0 +1,24 @@
+id: conserve-general
+language: en
+word: "conserve"
+pronunciation: "/kənˈsɝːv/"
+part_of_speech: "verb"
+meaning: "节省；保留。"
+context: "不把资源一次用完。"
+example: "Conserve your arrows."
+notes: |-
+  conserve 是主动留着资源。这里只学习动词。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: conserve.
+
+  --- References ---
+  [1] Cambridge Dictionary — conserve | https://dictionary.cambridge.org/dictionary/english/conserve | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: conserve-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

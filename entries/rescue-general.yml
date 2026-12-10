@@ -1,0 +1,29 @@
+id: rescue-general
+language: en
+word: "rescue"
+pronunciation: "/ˈres.kjuː/"
+part_of_speech: "verb"
+meaning: "营救。"
+context: "把无法离开的人救出来。"
+example: "We need to rescue him."
+notes: |-
+  rescue 是把人救出来。它也可以作名词，表示一次救援。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 life buoy 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: rescue.
+
+  --- References ---
+  [1] Cambridge Dictionary — rescue | https://dictionary.cambridge.org/dictionary/english/rescue | US, accessed 2026-12-10
+  [2] life buoy · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/life-buoy.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: rescue-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: rescue-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

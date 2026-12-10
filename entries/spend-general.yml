@@ -1,0 +1,24 @@
+id: spend-general
+language: en
+word: "spend"
+pronunciation: "/spend/"
+part_of_speech: "verb"
+meaning: "花费。"
+context: "主语是付钱或花时间的人。"
+example: "I spent 700 rupees on the armor."
+notes: |-
+  spend 的过去式和过去分词是 spent。人花钱用 spend。商品本身的价格用 cost，例如 The armor cost 700 rupees。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: spend.
+
+  --- References ---
+  [1] Cambridge Dictionary — spend | https://dictionary.cambridge.org/dictionary/english/spend | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: spend-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general

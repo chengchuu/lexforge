@@ -204,7 +204,7 @@ When the same spelling has different readings, keep a recording for each verifie
 2. Keep generation and overwrite operations owner-specific. An ordinary run skips entries already referencing shared audio. An explicit borrower overwrite should fail before writing and name the owner to select. A batch overwrite processes each owner once and skips its borrowers. Document that replacing an owner's recording changes playback for every borrower.
 3. Inventory current recordings, references, sizes, and hashes. For each verified group, retain a suitable existing recording and point borrowers directly to it. When adding a new sense, check for an existing suitable owner before generating audio. If a group needs its first recording, generate it for the chosen owner before attaching borrowers.
 4. Validate and rebuild before cleanup. Remove only superseded MP3s from the reviewed groups after confirming zero references in both the complete source collection and its export. Recheck references after removal. Report files and bytes saved in active media, separately from Git history or media already copied into Anki.
-5. Update the [entry schema](ENTRY_SCHEMA.md), [audio instructions](../README.md#audio), [maintenance prompts](MAINTENANCE_PROMPTS.read.md), and [repository guidance](../AGENTS.md) with the approved ownership and overwrite rules.
+5. Update the [entry schema](ENTRY_SCHEMA.md), [audio instructions](../README.md#audio), [maintenance prompts](MAINTENANCE.prompt.md), and [repository guidance](../AGENTS.md) with the approved ownership and overwrite rules.
 
 ## Acceptance checks
 

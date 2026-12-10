@@ -1,0 +1,24 @@
+id: accept-communication
+language: en
+word: "accept"
+pronunciation: "/əkˈsept/"
+part_of_speech: "verb"
+meaning: "接受。"
+context: "同意收下或答应。"
+example: "I accepted the quest."
+notes: |-
+  accept a quest 表示答应做这个任务。receive 只表示收到。get a quest 更口语，表示得到任务。
+
+  Pronunciation source: [1]
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: accept.
+
+  --- References ---
+  [1] Cambridge Dictionary — accept | https://dictionary.cambridge.org/dictionary/english/accept | US, accessed 2026-12-10
+added_on: "2026-12-09"
+learning_priority: 1
+audio: accept-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication

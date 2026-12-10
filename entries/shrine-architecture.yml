@@ -15,12 +15,19 @@ notes: |-
 
   配图来源：[3]
 
+  shrine、shine、share 容易听混。shrine 是神庙，开头有 shr，与 line 押韵。shine 是发光，开头没有 r。share 是分享，与 care 押韵。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: shrine.
+
   Source: Prompt/20261104-lexforge.md. Source form: Shrine.
 
   --- References ---
   [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [3] earlygame.com《王国之泪》场景示例，图为 Ukouh Shrine | https://earlygame.com/gaming/zelda-tears-of-the-kingdom-how-to-use-ultrahand
+related_entries:
+  - share-communication
+  - shine-communication
 added_on: "2026-11-04"
 learning_priority: 1
 audio: shrine-architecture.mp3
@@ -30,3 +37,4 @@ tags:
   - "zelda-totk"
   - "architecture"
   - "noun"
+  - "pronunciation-confusion"

@@ -1,0 +1,29 @@
+id: spot-general
+language: en
+word: "spot"
+pronunciation: "/spɑːt/"
+part_of_speech: "verb"
+meaning: "发现。"
+context: "突然看见。也可以作名词，表示地点。"
+example: "I've spotted a shrine."
+notes: |-
+  I've spotted a shrine 表示我发现了一座神庙。spot 作名词时可以表示一个地点。
+
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 binoculars 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
+  Source: Prompt/20261209-lexforge-collect.md. Source form: spot.
+
+  --- References ---
+  [1] Cambridge Dictionary — spot | https://dictionary.cambridge.org/dictionary/english/spot | US, accessed 2026-12-10
+  [2] binoculars · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/binoculars.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: spot-general.png
+added_on: "2026-12-09"
+learning_priority: 1
+audio: spot-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
