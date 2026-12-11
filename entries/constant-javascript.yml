@@ -1,0 +1,32 @@
+id: constant-javascript
+language: en
+word: "constant"
+pronunciation: "/ˈkɑːn.stənt/"
+part_of_speech: noun
+meaning: "JavaScript 的 const，固定绑定而非对象内容"
+example: "The const binding still points at the same object."
+code_example: |-
+  const ticket = { seat: "A1" };
+  const original = ticket;
+  ticket.seat = "B2";
+  console.log(original === ticket, original.seat); // true B2
+notes: |-
+  const 固定的是绑定。对象仍是同一个，属性可以修改。
+  Reference: [1]
+
+  Pronunciation source: [2]
+
+  Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+
+  --- References ---
+  [1] MDN — const | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const
+  [2] Cambridge Dictionary — constant (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/constant
+audio: constant-go.mp3
+added_on: "2026-12-11"
+learning_priority: 2
+tags:
+  - tech
+  - programming
+  - javascript
+  - noun
+  - code-js

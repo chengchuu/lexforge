@@ -30,7 +30,7 @@ notes: |-
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:
-  - array-tech
+  - array-go
 audio: slice-go.mp3
 tags:
   - tech

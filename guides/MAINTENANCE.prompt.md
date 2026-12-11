@@ -319,6 +319,9 @@ Inventory every entry and distinguish:
 - No audio field, but an existing media/<id>.mp3 that may be reusable.
 - No audio field and no media/<id>.mp3: a generation candidate.
 - A declared audio reference whose file is missing or invalid.
+- An audio field naming another entry's <owner-id>.mp3. That borrower
+  already has shared audio. Leave the reference in place. Do not generate
+  media/<id>.mp3 for it and do not rewrite it to the borrower ID.
 
 Do not generate audio for: ng-desu, line-de-yoyaku-shimashita,
 prefix-priority-nginx.
@@ -352,13 +355,19 @@ Process candidates individually in stable-ID order:
 Do not use --all for this mixed-language workflow: it defaults to word
 and cannot select Japanese pronunciation input. Do not use --overwrite,
 replace existing files, delete surplus media, or regenerate valid audio.
+Overwrite is owner-specific. --id of a borrower with --overwrite fails
+before writing and names the owner. --all --overwrite replaces each owner
+once, skips borrowers, and changes playback for every entry that uses
+the owner's file.
 Report empty or undecodable existing recordings as repair candidates.
 Referenced files are skipped by the generator without decoding, so do
 not claim that skipping them verifies their contents or pronunciation.
 
 Let the generator attach audio: <id>.mp3 after successful generation or
-reuse. Preserve all other YAML fields, source wording, stable IDs,
-learning metadata, relationships, and existing recording bytes.
+reuse of an owner recording. A borrower keeps the owner's filename when
+the shared reference is valid. Preserve all other YAML fields, source
+wording, stable IDs, learning metadata, relationships, and existing
+recording bytes.
 Generate pronunciation audio only, not Example or Notes recordings.
 
 Record failures per entry. Continue independent candidates when the
@@ -373,8 +382,11 @@ go run scripts/build/main.go
 git diff --check
 
 Inspect new files separately because git diff --check excludes untracked
-files. Confirm new and reused recordings decode to audio samples, all
-new references match their IDs, and existing media hashes are unchanged.
+files. Confirm new and reused owner recordings decode to audio samples.
+A new owner reference uses audio: <id>.mp3. A shared reference names the
+owner's file. Do not rewrite a valid shared reference so the filename
+matches the borrower. Existing media hashes stay unchanged except for an
+owner file you intentionally replaced.
 Compare entry changes against the original contents: only the intended
 audio metadata may change. Never edit dist/ manually.
 

@@ -48,6 +48,12 @@ type Entry struct {
 
 var kebabCase = regexp.MustCompile(`^[a-z0-9]+(-[a-z0-9]+)*$`)
 
+var codeBadgeFiles = map[string]string{
+	"code-js": "_code-js.png",
+	"code-ts": "_code-ts.png",
+	"code-go": "_code-go.png",
+}
+
 // Load reads entries once, reports errors in filename order, and sorts by ID.
 // Repeated words require human review; they may represent distinct meanings.
 func Load(root string) ([]Entry, []string, error) {
@@ -113,6 +119,9 @@ func Load(root string) ([]Entry, []string, error) {
 		return nil, warnings, err
 	}
 	if err := validateRelatedEntries(entries); err != nil {
+		return nil, warnings, err
+	}
+	if err := validateSharedAudio(entries); err != nil {
 		return nil, warnings, err
 	}
 	return entries, warnings, nil
@@ -262,8 +271,9 @@ func validate(entry Entry, root string) error {
 		seen[tag] = true
 	}
 	if entry.Audio != "" {
-		if entry.Audio != entry.ID+".mp3" {
-			return fmt.Errorf("field %q: must be %q, without a directory", "audio", entry.ID+".mp3")
+		stem, ok := strings.CutSuffix(entry.Audio, ".mp3")
+		if !ok || !kebabCase.MatchString(stem) {
+			return fmt.Errorf("field %q: must be a bare stable-ID .mp3 filename, without a directory", "audio")
 		}
 		path := filepath.Join(root, "media", entry.Audio)
 		info, err := os.Lstat(path)
@@ -274,10 +284,87 @@ func validate(entry Entry, root string) error {
 			return fmt.Errorf("field %q: media/%s must be a nonempty regular file", "audio", entry.Audio)
 		}
 	}
+	if err := validateCodeBadge(root, entry); err != nil {
+		return err
+	}
 	if entry.Image != "" {
 		return validateImage(root, entry)
 	}
 	return nil
+}
+
+func validateCodeBadge(root string, entry Entry) error {
+	var found []string
+	for _, tag := range entry.Tags {
+		if _, ok := codeBadgeFiles[tag]; ok {
+			found = append(found, tag)
+		}
+	}
+	if len(found) == 0 {
+		return nil
+	}
+	if len(found) > 1 {
+		return fmt.Errorf("field %q: at most one programming badge; found %s", "tags", strings.Join(found, " and "))
+	}
+	filename := codeBadgeFiles[found[0]]
+	path := filepath.Join(root, "media", filename)
+	info, err := os.Lstat(path)
+	if err != nil {
+		return fmt.Errorf("field %q: cannot read media/%s for %s: %w", "tags", filename, found[0], err)
+	}
+	if !info.Mode().IsRegular() || info.Size() == 0 {
+		return fmt.Errorf("field %q: media/%s for %s must be a nonempty regular file", "tags", filename, found[0])
+	}
+	file, err := os.Open(path)
+	if err != nil {
+		return fmt.Errorf("field %q: cannot read media/%s for %s: %w", "tags", filename, found[0], err)
+	}
+	defer file.Close()
+	config, detected, err := image.DecodeConfig(file)
+	if err != nil || detected != "png" || config.Width <= 0 || config.Height <= 0 {
+		return fmt.Errorf("field %q: media/%s for %s must contain a valid png header", "tags", filename, found[0])
+	}
+	return nil
+}
+
+func normalizedWord(word string) string {
+	return strings.ToLower(strings.Join(strings.Fields(word), " "))
+}
+
+// validateSharedAudio allows several entries to name one owner recording.
+// The owner is the entry whose ID is the filename stem and which declares that same file.
+func validateSharedAudio(entries []Entry) error {
+	byID := make(map[string]Entry, len(entries))
+	for _, entry := range entries {
+		byID[entry.ID] = entry
+	}
+	var problems []error
+	for _, entry := range entries {
+		if entry.Audio == "" {
+			continue
+		}
+		ownerID := strings.TrimSuffix(entry.Audio, ".mp3")
+		owner, ok := byID[ownerID]
+		if !ok || owner.Audio != entry.Audio {
+			if !ok {
+				problems = append(problems, fmt.Errorf("%s: field %q: entry %q: %q has no owner; expected entry %q to declare that file", entry.sourcePath, "audio", entry.ID, entry.Audio, ownerID))
+				continue
+			}
+			declared := owner.Audio
+			if declared == "" {
+				declared = "no audio"
+			}
+			problems = append(problems, fmt.Errorf("%s: field %q: entry %q: %q is not owned by %q (%q declares %s); chains and cycles are not allowed", entry.sourcePath, "audio", entry.ID, entry.Audio, ownerID, ownerID, declared))
+			continue
+		}
+		if owner.ID == entry.ID {
+			continue
+		}
+		if owner.Language != entry.Language || normalizedWord(owner.Word) != normalizedWord(entry.Word) {
+			problems = append(problems, fmt.Errorf("%s: field %q: %q owned by %q has language %q and word %q; %q has language %q and word %q", entry.sourcePath, "audio", entry.Audio, owner.ID, owner.Language, owner.Word, entry.ID, entry.Language, entry.Word))
+		}
+	}
+	return errors.Join(problems...)
 }
 
 func validateImage(root string, entry Entry) error {

@@ -12,7 +12,7 @@ func main() {
 	var options vocabulary.AudioOptions
 	flag.StringVar(&options.ID, "id", "", "generate audio for one stable entry ID")
 	flag.BoolVar(&options.All, "all", false, "process all entries in stable-ID order")
-	flag.BoolVar(&options.Overwrite, "overwrite", false, "explicitly replace existing recordings")
+	flag.BoolVar(&options.Overwrite, "overwrite", false, "replace an owner's existing recording")
 	flag.StringVar(&options.Voice, "voice", "", "installed voice override (requires --id)")
 	flag.IntVar(&options.Rate, "rate", 0, "speech rate; zero uses the language default (requires --id for overrides)")
 	flag.StringVar(&options.TextSource, "text-source", "word", "word or pronunciation (Japanese kana; requires --id)")

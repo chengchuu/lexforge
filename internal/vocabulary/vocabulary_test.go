@@ -74,7 +74,8 @@ func TestValidation(t *testing.T) {
 		{"empty tag", validEntry + "tags: ['']\n", `invalid tag ""`},
 		{"duplicate tag", validEntry + "tags: [tech, tech]\n", `duplicate tag "tech"`},
 		{"missing audio", validEntry + "audio: idiomatic-tech.mp3\n", "cannot read media/idiomatic-tech.mp3"},
-		{"wrong audio id", validEntry + "audio: another.mp3\n", `must be "idiomatic-tech.mp3"`},
+		{"wrong audio id", validEntry + "audio: another.mp3\n", "cannot read media/another.mp3"},
+		{"audio extension", validEntry + "audio: idiomatic-tech.wav\n", "without a directory"},
 		{"audio path", validEntry + "audio: ../idiomatic-tech.mp3\n", "without a directory"},
 		{"alias", strings.ReplaceAll(validEntry, "word: idiomatic", "word: &word idiomatic") + "notes: *word\n", "aliases are not supported"},
 		{"merge key", validEntry + "<<: {notes: merged}\n", "field names must be strings"},
@@ -170,6 +171,132 @@ func TestAudio(t *testing.T) {
 	entries, _, err := Load(root)
 	if err != nil || entries[0].Audio != "idiomatic-tech.mp3" {
 		t.Fatalf("valid reference: %v", err)
+	}
+}
+
+func writeAudioEntry(t *testing.T, root, file, id, language, word, audio string) {
+	t.Helper()
+	writeFile(t, root, file, fmt.Sprintf("id: %s\nlanguage: %s\nword: %s\nmeaning: sense\naudio: %s\n", id, language, word, audio))
+}
+
+func TestSharedAudio(t *testing.T) {
+	t.Run("owner and borrowers", func(t *testing.T) {
+		root := t.TempDir()
+		writeAudioEntry(t, root, "entries/owner.yml", "scope-tech", "en", "Scope", "scope-tech.mp3")
+		writeAudioEntry(t, root, "entries/workflow.yml", "scope-workflow", "en", "scope", "scope-tech.mp3")
+		writeAudioEntry(t, root, "entries/lexical.yml", "scope-lexical", "en", " scope ", "scope-tech.mp3")
+		writeFile(t, root, "media/scope-tech.mp3", "shared")
+		entries, _, err := Load(root)
+		if err != nil || len(entries) != 3 {
+			t.Fatalf("shared audio: %v", err)
+		}
+		for _, entry := range entries {
+			if entry.Audio != "scope-tech.mp3" {
+				t.Fatalf("audio %s: %s", entry.ID, entry.Audio)
+			}
+		}
+	})
+
+	t.Run("missing owner", func(t *testing.T) {
+		root := t.TempDir()
+		writeAudioEntry(t, root, "entries/scope.yml", "scope-tech", "en", "scope", "missing-tech.mp3")
+		writeFile(t, root, "media/missing-tech.mp3", "orphan")
+		_, _, err := Load(root)
+		if err == nil || !strings.Contains(err.Error(), `missing-tech.mp3" has no owner`) || !strings.Contains(err.Error(), "scope-tech") {
+			t.Fatalf("got %v", err)
+		}
+	})
+
+	t.Run("mismatched word and language", func(t *testing.T) {
+		root := t.TempDir()
+		writeAudioEntry(t, root, "entries/owner.yml", "scope-tech", "en", "scope", "scope-tech.mp3")
+		writeAudioEntry(t, root, "entries/other.yml", "other-tech", "en", "other", "scope-tech.mp3")
+		writeAudioEntry(t, root, "entries/ja.yml", "scope-ja", "ja", "scope", "scope-tech.mp3")
+		writeFile(t, root, "media/scope-tech.mp3", "shared")
+		_, _, err := Load(root)
+		if err == nil || !strings.Contains(err.Error(), "other-tech") || !strings.Contains(err.Error(), `word "scope"`) || !strings.Contains(err.Error(), "scope-ja") || !strings.Contains(err.Error(), `language "ja"`) {
+			t.Fatalf("got %v", err)
+		}
+	})
+
+	t.Run("chain and cycle", func(t *testing.T) {
+		root := t.TempDir()
+		writeAudioEntry(t, root, "entries/a.yml", "scope-owner", "en", "scope", "scope-owner.mp3")
+		writeAudioEntry(t, root, "entries/b.yml", "scope-mid", "en", "scope", "scope-owner.mp3")
+		writeAudioEntry(t, root, "entries/c.yml", "scope-end", "en", "scope", "scope-mid.mp3")
+		writeFile(t, root, "media/scope-owner.mp3", "owner")
+		writeFile(t, root, "media/scope-mid.mp3", "indirect")
+		_, _, err := Load(root)
+		if err == nil || !strings.Contains(err.Error(), "scope-end") || !strings.Contains(err.Error(), "chains and cycles") || !strings.Contains(err.Error(), "scope-mid") {
+			t.Fatalf("chain: %v", err)
+		}
+
+		root = t.TempDir()
+		writeAudioEntry(t, root, "entries/a.yml", "left-tech", "en", "scope", "right-tech.mp3")
+		writeAudioEntry(t, root, "entries/b.yml", "right-tech", "en", "scope", "left-tech.mp3")
+		writeFile(t, root, "media/left-tech.mp3", "left")
+		writeFile(t, root, "media/right-tech.mp3", "right")
+		_, _, err = Load(root)
+		if err == nil || !strings.Contains(err.Error(), "left-tech") || !strings.Contains(err.Error(), "right-tech") || !strings.Contains(err.Error(), "chains and cycles") {
+			t.Fatalf("cycle: %v", err)
+		}
+	})
+
+	t.Run("code badges", func(t *testing.T) {
+		pixel := image.NewRGBA(image.Rect(0, 0, 1, 1))
+		var pngImage bytes.Buffer
+		if err := png.Encode(&pngImage, pixel); err != nil {
+			t.Fatal(err)
+		}
+		root := t.TempDir()
+		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [code-unit-tech]\n")
+		if _, _, err := Load(root); err != nil {
+			t.Fatalf("ordinary code tag: %v", err)
+		}
+		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [code-js, code-go]\n")
+		_, _, err := Load(root)
+		if err == nil || !strings.Contains(err.Error(), "at most one programming badge") || !strings.Contains(err.Error(), "code-js and code-go") {
+			t.Fatalf("two badges: %v", err)
+		}
+		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [code-js]\n")
+		_, _, err = Load(root)
+		if err == nil || !strings.Contains(err.Error(), "media/_code-js.png") {
+			t.Fatalf("missing badge: %v", err)
+		}
+		writeFile(t, root, "media/_code-js.png", pngImage.String())
+		entries, _, err := Load(root)
+		if err != nil || len(entries) != 1 || len(entries[0].Tags) != 1 {
+			t.Fatalf("valid badge: %v", err)
+		}
+	})
+}
+
+func TestSharedAudioExport(t *testing.T) {
+	root := t.TempDir()
+	writeAudioEntry(t, root, "entries/owner.yml", "scope-tech", "en", "scope", "scope-tech.mp3")
+	writeAudioEntry(t, root, "entries/other.yml", "scope-workflow", "en", "scope", "scope-tech.mp3")
+	writeFile(t, root, "media/scope-tech.mp3", "shared")
+	if _, _, err := Build(root); err != nil {
+		t.Fatal(err)
+	}
+	data := string(readExport(t, root))
+	if strings.Count(data, "[sound:scope-tech.mp3]") != 2 || strings.Contains(data, "[sound:scope-workflow.mp3]") {
+		t.Fatalf("export sounds:\n%s", data)
+	}
+}
+
+func TestProgrammingBadgeLookupUsesOwnProperties(t *testing.T) {
+	data, err := os.ReadFile(filepath.Join("..", "..", "README.md"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	text := string(data)
+	const own = "Object.prototype.hasOwnProperty.call(badges, tag)"
+	if got := strings.Count(text, own); got != 2 {
+		t.Fatalf("front and back badge checks: got %d, want 2", got)
+	}
+	if strings.Contains(text, "if (badges[tag])") {
+		t.Fatal("badge lookup still walks the prototype chain")
 	}
 }
 

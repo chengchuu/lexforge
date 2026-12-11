@@ -1,0 +1,39 @@
+id: array-go
+language: en
+word: "array"
+pronunciation: "/əˈreɪ/"
+part_of_speech: noun
+meaning: "Go 数组，长度属于类型"
+example: "The array length changes the Go type."
+code_example: |-
+  package main
+
+  import (
+      "fmt"
+  )
+
+  func main() {
+      pair := [2]int{1, 2}
+      triple := [3]int{1, 2, 3}
+      fmt.Printf("%T\n%T\n", pair, triple)
+  }
+notes: |-
+  Go 数组的长度属于类型。\[2]int 与 \[3]int 是不同的类型。
+  Reference: [1]
+
+  Pronunciation source: [2]
+
+  Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+
+  --- References ---
+  [1] Go specification — Array types | https://go.dev/ref/spec#Array_types
+  [2] Collins Dictionary — array; array in American English | https://www.collinsdictionary.com/dictionary/english/array | (accent: US; accessed 2026-11-18).
+audio: array-tech.mp3
+added_on: "2026-12-11"
+learning_priority: 1
+tags:
+  - tech
+  - programming
+  - go
+  - noun
+  - code-go

@@ -87,7 +87,7 @@ Front template:
 
 ```html
 <div class="lexforge-card">
-<div class="word">{{Word}}</div>
+<div class="word"><span class="word-text">{{Word}}</span></div>
 <hr class="answer-divider">
 <div class="pronunciation-row">
 {{#Pronunciation}}<div class="pronunciation">{{Pronunciation}}</div>{{/Pronunciation}}
@@ -96,6 +96,18 @@ Front template:
 <script>
 (function () {
   var card = document.querySelector(".lexforge-card");
+  var badges = {"code-js": ["_code-js.png", "JavaScript"], "code-ts": ["_code-ts.png", "TypeScript"], "code-go": ["_code-go.png", "Go"]};
+  var matched = [];
+  "{{Tags}}".split(/\s+/).forEach(function (tag) {
+    if (Object.prototype.hasOwnProperty.call(badges, tag)) matched.push(tag);
+  });
+  if (matched.length === 1) {
+    var badge = document.createElement("img");
+    badge.className = "code-badge";
+    badge.src = badges[matched[0]][0];
+    badge.alt = badges[matched[0]][1];
+    card.querySelector(".word").appendChild(badge);
+  }
   var example = card.querySelector(".example-speech .replay-button, .example-speech .replaybutton");
   if (example) {
     example.setAttribute("aria-label", "Read example");
@@ -116,7 +128,7 @@ Back template:
 
 ```html
 <div class="lexforge-card">
-<div class="word">{{Word}}</div>
+<div class="word"><span class="word-text">{{Word}}</span></div>
 <hr class="answer-divider">
 <div class="pronunciation-row">
 {{#Pronunciation}}<div class="pronunciation">{{Pronunciation}}</div>{{/Pronunciation}}
@@ -138,6 +150,18 @@ Back template:
 <script>
 (function () {
   var card = document.querySelector(".lexforge-card");
+  var badges = {"code-js": ["_code-js.png", "JavaScript"], "code-ts": ["_code-ts.png", "TypeScript"], "code-go": ["_code-go.png", "Go"]};
+  var matched = [];
+  "{{Tags}}".split(/\s+/).forEach(function (tag) {
+    if (Object.prototype.hasOwnProperty.call(badges, tag)) matched.push(tag);
+  });
+  if (matched.length === 1) {
+    var badge = document.createElement("img");
+    badge.className = "code-badge";
+    badge.src = badges[matched[0]][0];
+    badge.alt = badges[matched[0]][1];
+    card.querySelector(".word").appendChild(badge);
+  }
   var example = card.querySelector(".example-speech .replay-button, .example-speech .replaybutton");
   if (example) {
     example.setAttribute("aria-label", "Read example");
@@ -206,11 +230,27 @@ Styling:
 }
 
 .word {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 0.25em;
+  row-gap: 0.08em;
   color: var(--color-heading);
   font-size: 48px;
   font-size: clamp(48px, 12vw, 56px);
   font-weight: bold;
   line-height: 1.15;
+}
+
+.word-text {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.code-badge {
+  height: 0.42em;
+  width: auto;
+  flex: 0 0 auto;
 }
 
 .answer-divider {
@@ -405,7 +445,7 @@ The styling uses Anki's [night-mode class](https://docs.ankiweb.net/templates/st
 
 The front shows the word, with pronunciation and audio when available. The back adds part of speech, an optional image, meaning, optional context, a prose example, a code example, memory aids, related entries, and notes. A populated `CodeExample` appears below the prose example and scrolls horizontally when a line is too long. Read Aloud uses only the prose example. Absent sections leave no labels, spacing, or replay controls. Japanese pronunciation uses kana.
 
-Tags remain available for Anki searches and filtering, including derived language tags such as `lang-en`, but are hidden on cards. To hide tags on existing cards, replace **Back Template** in your installed note type and sync. No TSV reimport or audio regeneration is needed.
+Tags remain available for Anki searches and filtering, including derived language tags such as `lang-en`, but the tag text is hidden on cards. An entry with exactly one of `code-js`, `code-ts`, or `code-go` shows that language's wordmark beside the headword on both sides. The template reads `{{Tags}}` and appends `_code-js.png`, `_code-ts.png`, or `_code-go.png`. The alternative text is JavaScript, TypeScript, or Go. An entry without one of those tags does not reserve badge space. Copy `media/_code-js.png`, `media/_code-ts.png`, and `media/_code-go.png` into the Anki media folder once; the TSV does not repeat them on each note. The per-entry `Image` field remains the learning illustration. These three files are locally drawn wordmarks, not the language vendors' logos. Replace the front template, back template, and styling in the installed note type, then sync. That update also keeps tag text hidden. It does not require a TSV reimport or audio regeneration.
 
 Both sides render pronunciation and word audio explicitly, once per side. They share a row: long readings wrap while the native replay icon stays beside the reading. Missing pronunciation or audio fields do not leave an empty row.
 
@@ -488,6 +528,8 @@ go run scripts/audio/main.go --all
 
 Select exactly one of `--id` or `--all`. The command validates the collection first. By default, it reads each selected entry's `word` and generates `media/<id>.mp3` using the selected voice and LAME at 96 kbps mono.
 
+One recording has one owner. That entry declares `audio: <id>.mp3`. Another entry may declare the same filename when it uses the same language and normalized word and the recording is the spoken form you want. The validator rejects a directory, a missing owner or file, a chain, a cycle, and a borrower whose language or word differs. Entries that already name a recording, including borrowers, are skipped. A borrower does not get its own generated file.
+
 Before adding the `audio` field, the command verifies that the recording produces decoded audio samples. A successful decoder exit without samples is rejected. Other entry content and formatting are preserved. Omit unverified IPA even when audio is available.
 
 Bare `en`, `ja`, and `ko` prefer Samantha, Kyoko, and Yuna respectively when installed. English defaults to 150 words per minute; other languages use the selected voice's native rate. Japanese and Korean native rates are starting points that need listening review, not a claim of pronunciation quality. Explicit regional tags require a matching region. Other languages use a unique matching installed voice; ambiguous or unavailable matches produce an actionable error.
@@ -496,13 +538,13 @@ Inspect installed voices with `say -v '?'`. For a single entry, choose `--voice 
 
 For a Japanese entry, add `--text-source pronunciation` to a single-entry command to speak its supplied kana reading instead of `word`. This accepts ordinary sentence punctuation and removes the grammar placeholders `～` and `〜` from speech input only; the YAML reading stays unchanged. It rejects missing readings, readings without kana, unsupported characters, and non-Japanese entries. It does not guarantee correct pitch accent. No voice selection is needed to validate or export vocabulary.
 
-Existing referenced audio is skipped. A correctly named MP3 without an `audio` reference is decode-checked and reused. Replace a recording only when intended:
+Existing referenced audio is skipped. A correctly named MP3 without an `audio` reference is decode-checked and reused. Replace an owner's recording only when intended:
 
 ```bash
 go run scripts/audio/main.go --id preserve-tech --overwrite
 ```
 
-`--all --overwrite` replaces every recording. Without `--overwrite`, reruns preserve existing recordings. An empty or undecodable unreferenced MP3 causes an error instead of being silently replaced. Validation errors, including missing referenced files, must be resolved before generation.
+`--id` with `--overwrite` on a borrower fails before any file is written and names the owner to select. `--all --overwrite` replaces each owner once and skips borrowers. Replacing an owner's file changes playback for every entry that references it. Without `--overwrite`, reruns preserve existing recordings. An empty or undecodable unreferenced MP3 causes an error instead of being silently replaced. Validation errors, including missing referenced files, must be resolved before generation. `--overwrite` does not bypass a missing declared file.
 
 Batch processing follows stable-ID order and stops at the first failure with a nonzero exit status and the affected entry ID. Completed entries remain valid. Without `--overwrite`, rerun the same command to resume while preserving completed recordings.
 
@@ -517,11 +559,11 @@ go run scripts/build/main.go
 
 Generation requires macOS; validation, export, and the resulting MP3s remain portable. Decoding checks confirm that files are readable, not that every technical term is pronounced correctly. Audition unfamiliar terms before importing them into Anki.
 
-Alternatively, add a pronunciation MP3 at `media/<id>.mp3` and set the entry's `audio` field to that filename. The build emits `[sound:<id>.mp3]` without modifying the media file.
+Alternatively, point `audio` at an existing owner's `<owner-id>.mp3` when the entries share the spoken word. A recording you add for a new owner is still `media/<id>.mp3`. The build emits `[sound:<owner-id>.mp3]` from the declared `audio` value without modifying the media file.
 
 Before importing, copy referenced MP3 files directly into your Anki profile's `collection.media` folder, without subdirectories. Anki's **Tools → Check Media** command helps identify missing files. See [Anki file locations](https://docs.ankiweb.net/files.html) to find your profile. Sync media through AnkiWeb to AnkiDroid.
 
-The validator checks the filename and that the file is a nonempty regular file; it does not decode MP3 data. The build does not synthesize audio or require a TTS service. Keep media in Git and reuse existing files; replace audio only when you intend to update it.
+The validator checks that `audio` is a bare stable-ID filename, that the owner declares that same file, and that the file is a nonempty regular file. It does not decode MP3 data or decide whether two readings match. The build does not synthesize audio or require a TTS service. Keep media in Git and reuse existing files; replace an owner's audio only when you intend to update every entry that plays it.
 
 The five original sample pronunciations were generated locally with macOS's Samantha voice (US English) at 150 words per minute and encoded as 96 kbps mono MP3s using LAME through `lameenc` 1.9.0. The `vocabulary` recording and subsequent recordings use LAME CLI. Existing recordings do not need to be regenerated.
 

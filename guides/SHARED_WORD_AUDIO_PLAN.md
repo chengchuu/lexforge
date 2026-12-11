@@ -1,6 +1,6 @@
 # Shared word audio plan
 
-**All eight programming examples and their CodeExample designs are approved for the plan:** array, interface, type assertion, any, defer, map, constant, and type alias. Implementation and media cleanup require separate approval.
+**Implemented on 2026-12-11.** The eight programming examples were approved for the plan, and implementation, including the interface recording cleanup, was approved the same day. The design below is unchanged. The result is recorded at the end.
 
 Use one MP3 for entries in the same language that teach the same word with the same spoken pronunciation. Each sense keeps its stable ID, meaning, and learning order. Apply this convention to the current collection and to new entries to reduce the size of the active media directory.
 
@@ -212,3 +212,31 @@ When the same spelling has different readings, keep a recording for each verifie
 - Test self-owned audio, multiple borrowers, missing owners or files, invalid filenames, mismatched words or languages, and indirect references. Verify that borrower overwrite leaves all files intact and that batch overwrite generates a shared recording once.
 - Check a same-pronunciation group and a different-pronunciation group. Confirm that every exported ID references the intended recording and that the latter group's notes explain both readings. Verify retained recording hashes and unrelated entry fields against the inventory.
 - Run `go test ./...`, `go vet ./...`, vocabulary validation, the export build, and `git diff --check`. Build twice and compare TSV bytes. Report unresolved candidates and distinguish listening checks from file validation.
+
+## Implementation result
+
+Checked on 2026-12-11. The collection validates as 3020 entries. No new speech was generated.
+
+Shared references now in source, each exported as the owner's `[sound:…]` value:
+
+| Borrower | Owner file | Check |
+| --- | --- | --- |
+| `array-go` | `array-tech.mp3` | Approved owner. The file was not auditioned. |
+| `interface-typescript` | `interface-go.mp3` | The two previous files were byte-identical, SHA-256 `88fc4fd3bc10c822939bc26ed3d1d80ba5352c6ebb93de003ca8f9db2e896118`, 15046 bytes. |
+| `type-assertion-go` | `type-assertion-tech.mp3` | Approved owner. The file was not auditioned. The Go card has no IPA because the existing phrase transcription has no dictionary citation. |
+| `any-go` | `any-typescript.mp3` | Approved owner. IPA copied from the TypeScript card with its Cambridge citation. |
+| `map-javascript` | `map-go.mp3` | Approved owner. IPA copied from the Go card with its Cambridge citation. |
+| `constant-javascript` | `constant-go.mp3` | Approved owner. IPA copied from the Go card with its Cambridge citation. |
+| `type-alias-go` | `type-alias-typescript.mp3` | Approved owner. Neither card has IPA. |
+
+`interface-typescript.mp3` was removed after entries and `dist/vocabulary.tsv` had no remaining reference. Active media lost that one 15046-byte file. Git history and any copy already in Anki are separate. The export bytes were unchanged by the deletion. Both array rows export `[sound:array-tech.mp3]`.
+
+`defer-tech.mp3` is SHA-256 `695193dffc90a5b198fde97aa9af9b731ef08501ed7c9c5f1babb58a283e4e7c`, 7523 bytes. `defer-go.mp3` is SHA-256 `3a6cb999e9f2a35e4dcef4de9ffff324b7d05c9085d307dc9f6aacfe7bc1f8af`, 10971 bytes. No owner was chosen. The written IPA stays `/dɪˈfər/` and `/dɪˈfɝː/`. A file-size difference is not a listening result.
+
+`slice-go` now depends on `array-go`. `tuple-typescript`, `array-spread-tech`, `rest-parameter-typescript`, and `array-hole-javascript` still depend on `array-tech`. `array-go` is StudyOrder 0001. `slice-go` is 1469, and `length-go`, `append-go`, `backing-array-go`, `make-go`, and `range-go` follow it. `any-go` and `type-assertion-go` depend on `interface-go`, so `method-tech`, `receiver-go`, `method-set-go`, and `interface-go` take StudyOrder 0002, 0005, 0006, and 0007 in this export. Live Anki was not repositioned.
+
+The runnable snippets printed `[2]int` and `[3]int`, `0 false`, `7 true`, the defer lines `body` / `second deferred` / `first deferred`, `main.TicketID 42`, interface `2` and `5`, Map `A1 undefined true` / `B2 undefined false`, const `true B2`, and TypeScript `HELLO`, `7`, and `undefined`.
+
+A headless Chrome page using the card CSS showed the JS, Go, and TS wordmarks on the array and type-assertion cards, in light and dark, with no badge gap on an untagged card. `type assertion` wrapped inside a 320px card, and its badge moved to the next line. The preview supplied the tag list directly. Anki's `{{Tags}}` replacement, live Anki, AnkiDroid, and offline media sync were not checked.
+
+Other same-word groups were inventoried and left on their current files. Forty-six groups have byte-identical extra copies, including `confirmed-tech` / `confirmed-reservation` and `map-go` / `map-ui`. Twenty-five groups have more than one written pronunciation; the differences are existing transcriptions, not a reviewed heteronym pair, so no contrast notes were added. The lead/lead sentence above remains an example of the convention.

@@ -1,0 +1,38 @@
+id: any-go
+language: en
+word: "any"
+pronunciation: "/ˈen.i/"
+part_of_speech: predeclared identifier
+meaning: "Go 的 any，空接口的别名"
+example: "A variable of type any can hold an integer."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func main() {
+      var input any = 7
+      number, ok := input.(int)
+      fmt.Println(number, ok) // 7 true
+  }
+notes: |-
+  any 是空接口的别名。把整数存入 any 后，两次结果的类型断言可以取回 7 和 true。
+  Reference: [1]
+
+  Pronunciation source: [2]
+
+  Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+
+  --- References ---
+  [1] Go specification — Interface types | https://go.dev/ref/spec#Interface_types
+  [2] Cambridge Dictionary — any (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/any
+audio: any-typescript.mp3
+added_on: "2026-12-11"
+learning_priority: 2
+prerequisites:
+  - interface-go
+tags:
+  - tech
+  - programming
+  - go
+  - code-go

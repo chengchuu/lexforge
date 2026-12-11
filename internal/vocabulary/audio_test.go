@@ -150,6 +150,63 @@ func TestAudioGenerationReuseAndSkip(t *testing.T) {
 	}
 }
 
+func TestSharedAudioOverwrite(t *testing.T) {
+	root := t.TempDir()
+	owner := validEntry + "audio: idiomatic-tech.mp3\n"
+	borrower := strings.ReplaceAll(validEntry, "id: idiomatic-tech", "id: idiomatic-workflow") + "audio: idiomatic-tech.mp3\n"
+	writeFile(t, root, "entries/owner.yml", owner)
+	writeFile(t, root, "entries/borrower.yml", borrower)
+	writeFile(t, root, "media/idiomatic-tech.mp3", "old MP3")
+
+	summary, _, err := generateAudio(root, AudioOptions{All: true}, io.Discard, fakeAudioTools(t, func(string, []string) error {
+		t.Fatal("shared audio invoked a subprocess")
+		return nil
+	}))
+	if err != nil || summary.Skipped != 2 {
+		t.Fatalf("ordinary skip: %+v %v", summary, err)
+	}
+
+	before, err := os.ReadFile(filepath.Join(root, "media/idiomatic-tech.mp3"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	_, _, err = generateAudio(root, AudioOptions{ID: "idiomatic-workflow", Overwrite: true}, io.Discard, func() (audioTools, error) {
+		t.Fatal("borrower overwrite reached speech tools")
+		return audioTools{}, nil
+	})
+	after, _ := os.ReadFile(filepath.Join(root, "media/idiomatic-tech.mp3"))
+	if err == nil || !strings.Contains(err.Error(), "idiomatic-workflow") || !strings.Contains(err.Error(), "idiomatic-tech") || !bytes.Equal(before, after) {
+		t.Fatalf("borrower overwrite: %v %q", err, after)
+	}
+	if _, statErr := os.Stat(filepath.Join(root, "media/idiomatic-workflow.mp3")); !os.IsNotExist(statErr) {
+		t.Fatalf("borrower recording created: %v", statErr)
+	}
+	borrowerAfter, _ := os.ReadFile(filepath.Join(root, "entries/borrower.yml"))
+	if string(borrowerAfter) != borrower {
+		t.Fatalf("borrower source changed: %s", borrowerAfter)
+	}
+
+	var output bytes.Buffer
+	var spoken []string
+	summary, _, err = generateAudio(root, AudioOptions{All: true, Overwrite: true}, &output, fakeAudioTools(t, func(name string, args []string) error {
+		if name == "say" {
+			data, readErr := os.ReadFile(args[len(args)-3])
+			if readErr != nil {
+				return readErr
+			}
+			spoken = append(spoken, string(data))
+		}
+		return nil
+	}))
+	replaced, _ := os.ReadFile(filepath.Join(root, "media/idiomatic-tech.mp3"))
+	if err != nil || summary != (AudioSummary{Generated: 1, Skipped: 1}) || output.String() != "idiomatic-tech: generated\nidiomatic-workflow: skipped\n" || !reflect.DeepEqual(spoken, []string{"idiomatic"}) || string(replaced) != "new MP3" {
+		t.Fatalf("batch overwrite: %+v %v %q spoken %v file %q", summary, err, output.String(), spoken, replaced)
+	}
+	if _, statErr := os.Stat(filepath.Join(root, "media/idiomatic-workflow.mp3")); !os.IsNotExist(statErr) {
+		t.Fatalf("batch created a borrower recording: %v", statErr)
+	}
+}
+
 func TestAudioFailuresPreserveEntryAndRecording(t *testing.T) {
 	for _, existing := range []bool{false, true} {
 		for _, failure := range []string{"say", "lame", "mpg123", "source-change"} {

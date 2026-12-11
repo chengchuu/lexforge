@@ -128,12 +128,20 @@ func generateAudio(root string, options AudioOptions, output io.Writer, prepare 
 			return summary, warnings, err
 		}
 	}
+	if options.Overwrite && !options.All {
+		if owner, borrowed := borrowedAudio(entries[0]); borrowed {
+			return summary, warnings, fmt.Errorf("%s borrows %s from %s; select the owner to overwrite", entries[0].ID, entries[0].Audio, owner)
+		}
+	}
 	t, err := prepare()
 	if err != nil {
 		return summary, warnings, err
 	}
 	settings := make(map[string]speechSettings)
 	for _, entry := range entries {
+		if _, borrowed := borrowedAudio(entry); borrowed {
+			continue
+		}
 		_, statErr := os.Lstat(filepath.Join(root, "media", entry.ID+".mp3"))
 		if !options.Overwrite && (entry.Audio != "" || statErr == nil) {
 			continue
@@ -148,6 +156,11 @@ func generateAudio(root string, options AudioOptions, output io.Writer, prepare 
 		settings[entry.ID] = speech
 	}
 	for _, entry := range entries {
+		if _, borrowed := borrowedAudio(entry); borrowed {
+			fmt.Fprintf(output, "%s: skipped\n", entry.ID)
+			summary.Skipped++
+			continue
+		}
 		status, err := t.process(root, entry, options.Overwrite, settings[entry.ID])
 		if err != nil {
 			return summary, warnings, fmt.Errorf("%s (%s): %w", entry.ID, entry.sourcePath, err)
@@ -188,10 +201,23 @@ func sourceUnchanged(path string, expected []byte) error {
 	return nil
 }
 
+func borrowedAudio(entry Entry) (string, bool) {
+	if entry.Audio == "" || entry.Audio == entry.ID+".mp3" {
+		return "", false
+	}
+	return strings.TrimSuffix(entry.Audio, ".mp3"), true
+}
+
 func (t audioTools) process(root string, entry Entry, overwrite bool, speech speechSettings) (string, error) {
 	source := filepath.Join(root, entry.sourcePath)
 	if err := sourceUnchanged(source, entry.sourceData); err != nil {
 		return "", err
+	}
+	if owner, borrowed := borrowedAudio(entry); borrowed {
+		if overwrite {
+			return "", fmt.Errorf("borrows %s from %s; select the owner to overwrite", entry.Audio, owner)
+		}
+		return "skipped", nil
 	}
 	if entry.Audio != "" && !overwrite {
 		return "skipped", nil

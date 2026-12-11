@@ -25,9 +25,10 @@ added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
   - property-tech
-audio: interface-typescript.mp3
+audio: interface-go.mp3
 tags:
   - tech
   - programming
   - typescript
   - noun
+  - code-ts

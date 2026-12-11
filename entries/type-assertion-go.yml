@@ -1,0 +1,36 @@
+id: type-assertion-go
+language: en
+word: "type assertion"
+part_of_speech: noun
+meaning: "Go 类型断言，失败时返回零值和 false"
+example: "The type assertion fails when the value is not an int."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func main() {
+      var input any = "7"
+      number, ok := input.(int)
+      fmt.Println(number, ok) // 0 false
+  }
+notes: |-
+  两次结果的类型断言在运行时检查接口值。值不是 int 时，结果是 0 和 false。这与 TypeScript 里编译期的 as 不同。
+  Reference: [1]
+
+  Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+
+  --- References ---
+  [1] Go specification — Type assertions | https://go.dev/ref/spec#Type_assertions
+audio: type-assertion-tech.mp3
+added_on: "2026-12-11"
+learning_priority: 3
+prerequisites:
+  - interface-go
+tags:
+  - tech
+  - programming
+  - go
+  - noun
+  - phrase
+  - code-go
