@@ -10,8 +10,13 @@ notes: |-
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
 
+  配图：Delapouite 的 amphora 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+
   --- References ---
   [1] Goddess Statue（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Goddess_Statue
+  [2] amphora · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/amphora.svg
+  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: vessel-container.png
 added_on: "2026-11-30"
 learning_priority: 2
 audio: vessel-container.mp3

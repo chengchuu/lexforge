@@ -6,6 +6,13 @@ meaning: "能源储存。"
 example: "Energy storage keeps the device running between charges."
 notes: |-
   Source: lexforge/20261208-lexforge-collect.md. Source form: energy storage.
+
+  配图：PriorBlue 的 battery 100 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
+
+  --- References ---
+  [1] battery 100 · PriorBlue（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/priorblue/battery-100.svg
+  [2] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+image: energy-storage-engineering.png
 added_on: "2026-12-08"
 learning_priority: 1
 audio: energy-storage-engineering.mp3
