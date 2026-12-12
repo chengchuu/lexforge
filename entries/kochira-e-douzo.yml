@@ -4,7 +4,7 @@ word: "こちらへどうぞ"
 pronunciation: "こちらへどうぞ"
 part_of_speech: phrase
 meaning: "This way, please."
-context: "At the desk, or on the way to the room, when staff want you to follow. Answer はい and follow."
+context: "At the desk, or on the way to the room or a restaurant seat, when staff want you to follow. Answer はい and follow."
 example: "こちらへどうぞ。"
 notes: |-
   You hear this. Answer はい and follow. Use こちら, the direction near the speaker. The same page also has こっち. Do not use that reading. どうぞ sense 2 lets the other person go ahead. お部屋にご案内します is the same walk and adds that they will lead you. The whole line is not its own dictionary headword, so the pronunciation is composed.
@@ -18,7 +18,9 @@ added_on: "2026-12-02"
 learning_priority: 2
 related_entries:
   - oheya-ni-goannai-shimasu
+  - kochira-wa-san-desu
 audio: kochira-e-douzo.mp3
 tags:
   - phrase
   - soap
+  - restaurant

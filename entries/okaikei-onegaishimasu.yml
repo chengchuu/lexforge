@@ -1,0 +1,27 @@
+id: okaikei-onegaishimasu
+language: ja
+word: "お会計お願いします"
+pronunciation: "おかいけいおねがいします"
+part_of_speech: phrase
+meaning: "The check, please."
+context: "Say this when you have finished and want to pay."
+example: "お会計お願いします。"
+word_formation: "お会計 plus お願いします. You ask the staff to bring the check."
+notes: |-
+  The check is a service, so お会計ください sounds wrong. 注文お願いします starts the order. This line asks to pay after the meal.
+
+  Reading source for 会計: [1]
+  Usage source: [2]
+  Why not ください: [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 会計 | https://kotobank.jp/word/%E4%BC%9A%E8%A8%88-42288 | 読み かいけい; 语义 1; accessed 2026-12-01
+  [2] YOLO DISCOVER — 餐厅短语 | https://discover.yolo-japan.com/ja/column/phrase-01/ | 「お会計お願いします」; accessed 2026-12-01
+  [3] コトハジメ — お願いします与ください | https://cotohajime.net/onegaishimasu-kudasai/ | 将「お会計、ください」标为不自然; accessed 2026-12-01
+added_on: "2026-12-12"
+learning_priority: 1
+prerequisites:
+  - okaikei
+tags:
+  - phrase
+  - restaurant

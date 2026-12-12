@@ -1,0 +1,22 @@
+id: kore
+language: ja
+word: "これ"
+pronunciation: "これ"
+part_of_speech: pronoun
+meaning: "This."
+context: "It points to something in your hand or next to you. Use it to point at one item on the menu."
+example: "これは何ですか。"
+notes: |-
+  This is the word for something near you. The dictionary also has a calling word これ, close to 'hey'. Do not mix them up. For something near the other person, use the existing card それ.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 此れ | https://kotobank.jp/word/%E6%AD%A4%E3%82%8C-505397 | 読み これ; 代词语义 1，说话人身边的物; accessed 2026-12-01
+related_entries:
+  - sore
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - pronoun
+  - restaurant

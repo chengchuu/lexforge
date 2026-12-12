@@ -1,0 +1,22 @@
+id: okaikei
+language: ja
+word: "お会計"
+pronunciation: "おかいけい"
+part_of_speech: noun
+meaning: "The check."
+context: "After the meal, this is the bill. The dictionary headword is 会計. In a restaurant you say お会計."
+example: "お会計はどこですか。"
+notes: |-
+  The dictionary headword 会計 is read かいけい. Use sense 1, paying the bill, not sense 2, the accounting system. The お in front is a polite prefix. The existing card お金 means money. Do not change that card into 'the check.'
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 会計 | https://kotobank.jp/word/%E4%BC%9A%E8%A8%88-42288 | 読み かいけい; 语义 1，付账; accessed 2026-12-01
+related_entries:
+  - okane
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - noun
+  - restaurant

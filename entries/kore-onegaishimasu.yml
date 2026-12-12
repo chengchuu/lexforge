@@ -1,0 +1,27 @@
+id: kore-onegaishimasu
+language: ja
+word: "これお願いします"
+pronunciation: "これおねがいします"
+part_of_speech: phrase
+meaning: "This one, please."
+context: "Say this while you point at one item on the menu."
+example: "これお願いします。"
+word_formation: "これ plus お願いします. これ is the item you are pointing at."
+notes: |-
+  Point so the staff can see it. For a dish or a drink, ください is also fine. For the check, do not say お会計ください.
+
+  Reading source for これ: [1]
+  Usage source: [2]
+  ください and お願いします: [3]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 此れ | https://kotobank.jp/word/%E6%AD%A4%E3%82%8C-505397 | 読み これ; accessed 2026-12-01
+  [2] YOLO DISCOVER — 餐厅短语 | https://discover.yolo-japan.com/ja/column/phrase-01/ | 指着菜单说「これお願いします」; accessed 2026-12-01
+  [3] コトハジメ — お願いします与ください | https://cotohajime.net/onegaishimasu-kudasai/ | 要物时常可互换，要服务时用お願いします; accessed 2026-12-01
+added_on: "2026-12-12"
+learning_priority: 1
+prerequisites:
+  - kore
+tags:
+  - phrase
+  - restaurant

@@ -1,0 +1,20 @@
+id: chuumon
+language: ja
+word: "注文"
+pronunciation: "ちゅうもん"
+part_of_speech: noun
+meaning: "An order."
+context: "You name the food and ask the shop to make or bring it. Staff often say ご注文."
+example: "注文をお願いします。"
+notes: |-
+  Dictionary sense 1 is to name the kind and number and ask someone to make, send, or sell it. At a restaurant, use that sense.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 注文 | https://kotobank.jp/word/%E6%B3%A8%E6%96%87-176961 | 読み ちゅうもん; 语义 1; accessed 2026-12-01
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - noun
+  - restaurant

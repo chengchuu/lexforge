@@ -1,0 +1,20 @@
+id: yoyaku
+language: ja
+word: "予約"
+pronunciation: "よやく"
+part_of_speech: noun
+meaning: "A reservation."
+context: "Use this at the door to say if you booked a table."
+example: "予約しています。"
+notes: |-
+  If you did not book, say 予約していません. This means a booked table. It is not the legal-contract sense in the dictionary.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 予約 | https://kotobank.jp/word/%E4%BA%88%E7%B4%84-146506 | 読み よやく; 语义 1; accessed 2026-12-01
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - noun
+  - restaurant

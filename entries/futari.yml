@@ -1,0 +1,22 @@
+id: futari
+language: ja
+word: "二人"
+pronunciation: "ふたり"
+part_of_speech: noun
+meaning: "Two people."
+context: "Say this when two of you come in and staff ask 何名様ですか."
+example: "二人です。"
+notes: |-
+  For the number of people, read it ふたり. The dictionary also allows ににん. This card does not use that reading.
+
+  Reading source: [1]
+  Usage source: [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 二人 | https://kotobank.jp/word/%E4%BA%8C%E4%BA%BA-592512 | 読み ふたり; 补说亦可读 ににん; accessed 2026-12-01
+  [2] YOLO DISCOVER — 餐厅短语 | https://discover.yolo-japan.com/ja/column/phrase-01/ | 客人说两人; accessed 2026-12-01
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - noun
+  - restaurant

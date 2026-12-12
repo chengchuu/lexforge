@@ -1,0 +1,23 @@
+id: omizu-kudasai
+language: ja
+word: "お水ください"
+pronunciation: "おみずください"
+part_of_speech: phrase
+meaning: "Water, please."
+context: "Ask the staff for drinking water. They may call cold water お冷や. お水ください is enough."
+example: "お水ください。"
+word_formation: "お plus 水 plus ください. お is a polite prefix. 水 is read みず."
+notes: |-
+  お冷や (おひや) at a restaurant usually means cold drinking water. It began as a women's palace word. The same word can also mean cold rice. When staff say お冷や at the table, they mean cold water. It does not get its own card.
+
+  Reading source for 水: [1]
+  Reading source for お冷や: [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 水 | https://kotobank.jp/word/%E6%B0%B4-138560 | 訓 みず; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 御冷や | https://kotobank.jp/word/%E5%BE%A1%E5%86%B7%E3%82%84-454075 | 読み おひや; 语义 1，冷的饮用水; accessed 2026-12-01
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - phrase
+  - restaurant

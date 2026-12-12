@@ -1,0 +1,27 @@
+id: chuumon-onegaishimasu
+language: ja
+word: "注文お願いします"
+pronunciation: "ちゅうもんおねがいします"
+part_of_speech: phrase
+meaning: "I'd like to order."
+context: "Say this to call the staff and start your order. Then point to the food."
+example: "すみません、注文お願いします。"
+word_formation: "注文 plus お願いします. You say that you are ready to order."
+notes: |-
+  This is not よろしくお願いします. That line asks someone to look after you, and it already has its own card.
+
+  Reading source for 注文: [1]
+  Usage source: [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 注文 | https://kotobank.jp/word/%E6%B3%A8%E6%96%87-176961 | 読み ちゅうもん; accessed 2026-12-01
+  [2] Native Camp — 餐厅点餐流程 | https://ja.nativecamp.net/zh-tw/blog/20261013_konbini_restaurant_order_japanese/ | 「すみません、注文お願いします」; accessed 2026-12-01
+related_entries:
+  - okaikei-onegaishimasu
+added_on: "2026-12-12"
+learning_priority: 1
+prerequisites:
+  - chuumon
+tags:
+  - phrase
+  - restaurant

@@ -1,0 +1,23 @@
+id: gochuumon-wa-okimari-desu-ka
+language: ja
+word: "ご注文はお決まりですか"
+part_of_speech: phrase
+meaning: "Are you ready to order?"
+context: "Staff ask this when you can order. You can say 注文お願いします, or point and say これお願いします."
+example: "ご注文はお決まりですか。"
+notes: |-
+  御決 (おきまり) means something that is always the same. It is not this question, so this line has no pronunciation. 注文 is read ちゅうもん. You only need to understand this line.
+
+  Reading source for 注文: [1]
+  御決 is a different word: [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 注文 | https://kotobank.jp/word/%E6%B3%A8%E6%96%87-176961 | 読み ちゅうもん; accessed 2026-12-01
+  [2] 精選版 日本国語大辞典 — 御決 | https://kotobank.jp/word/%E5%BE%A1%E6%B1%BA-2015562 | 読み おきまり; 语义 1，一向如此; accessed 2026-12-12
+added_on: "2026-12-12"
+learning_priority: 2
+prerequisites:
+  - chuumon
+tags:
+  - phrase
+  - restaurant

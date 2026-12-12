@@ -1,0 +1,25 @@
+id: de-onegaishimasu
+language: ja
+word: "～でお願いします"
+pronunciation: "でおねがいします"
+part_of_speech: phrase
+meaning: "By ~, please."
+context: "When you pay, put the method before で. For a card, say カードでお願いします."
+example: "カードでお願いします。"
+word_formation: "A method plus で plus お願いします. で names the way you pay."
+notes: |-
+  For cash, replace カード with 現金 (げんきん) and say 現金でお願いします. Do not add separate cards for カード and 現金. The dictionary excerpt seen for カード was mostly paper cards and playing cards. The payment-card sense was not checked on its own, so this batch does not add a カード headword. The reading of 現金 is checked.
+
+  Reading source for 現金: [1]
+  Usage source for the pattern: [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 現金 | https://kotobank.jp/word/%E7%8F%BE%E9%87%91-491684 | 読み げんきん; 语义 1，当场可以交付的钱; accessed 2026-12-01
+  [2] Native Camp — 餐厅点餐流程 | https://ja.nativecamp.net/zh-tw/blog/20261013_konbini_restaurant_order_japanese/ | 「～でお願いします」用于点餐和付款方式; accessed 2026-12-01
+added_on: "2026-12-12"
+learning_priority: 2
+prerequisites:
+  - okaikei-onegaishimasu
+tags:
+  - phrase
+  - restaurant

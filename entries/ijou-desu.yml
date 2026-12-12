@@ -1,0 +1,22 @@
+id: ijou-desu
+language: ja
+word: "以上です"
+pronunciation: "いじょうです"
+part_of_speech: phrase
+meaning: "That is all."
+context: "Say this when you have finished ordering and want nothing more."
+example: "以上です。"
+notes: |-
+  Here it means 'the end.' You say 以上です. Do not learn ご注文は以上でよろしかったでしょうか. That is an over-polite staff line.
+
+  Reading source: [1]
+  Staff line not used as a card: [2]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 以上 | https://kotobank.jp/word/%E4%BB%A5%E4%B8%8A-432324 | 読み いじょう; 语义 4，写在末尾表示结束; accessed 2026-12-01
+  [2] 小学館『デジタル大辞泉』— 商業敬語 | https://kotobank.jp/word/%E5%95%86%E6%A5%AD%E6%95%AC%E8%AA%9E-531127 | 例：ご注文は以上でよろしかったでしょうか; accessed 2026-12-01
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - phrase
+  - restaurant

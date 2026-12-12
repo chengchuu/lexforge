@@ -7,7 +7,7 @@ meaning: "Thank you."
 context: "Say this to a person when they have finished doing something for you."
 example: "ありがとうございました。"
 notes: |-
-  The dictionary headword is ありがとう. Add ございます to be polite. The past form ありがとうございました is the line you say when it is over. At the end of this visit, this thanks her as the person. お疲れ様でした thanks her for the work. Say both. The same ID is reserved by the restaurant plan for leaving a restaurant. Do not create a second card.
+  The dictionary headword is ありがとう. Add ございます to be polite. The past form ありがとうございました is the line you say when it is over. At the end of this visit, this thanks her as the person. お疲れ様でした thanks her for the work. Say both. When you leave a restaurant, this thanks the staff. For the meal itself, use ごちそうさまでした.
 
   Reading source: [1]
 
@@ -15,7 +15,10 @@ notes: |-
   [1] 小学館『デジタル大辞泉』— 有り難う | https://kotobank.jp/word/%E6%9C%89%E9%9B%A3%E3%81%86-428222 | 読み ありがとう; 郑重时加ございます; accessed 2026-12-01
 added_on: "2026-12-02"
 learning_priority: 1
+related_entries:
+  - gochisousama-deshita
 audio: arigatou-gozaimashita.mp3
 tags:
   - phrase
   - soap
+  - restaurant

@@ -1,0 +1,22 @@
+id: hitori
+language: ja
+word: "一人"
+pronunciation: "ひとり"
+part_of_speech: noun
+meaning: "One person."
+context: "Say this when staff ask how many people. If you are alone, say 一人です."
+example: "一人です。"
+notes: |-
+  The reading is ひとり. The dictionary also has いちにん. Do not use that reading for this answer.
+
+  Reading source: [1]
+
+  --- References ---
+  [1] 小学館『デジタル大辞泉』— 一人 | https://kotobank.jp/word/%E4%B8%80%E4%BA%BA-433437 | 読み ひとり; 语义 1，人数为 1; accessed 2026-12-01
+related_entries:
+  - futari
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - noun
+  - restaurant
