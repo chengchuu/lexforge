@@ -1,0 +1,18 @@
+id: start-with-communication
+language: en
+word: "start with"
+part_of_speech: "phrase"
+meaning: "从……开始。"
+context: "先做最容易的一项。easy 是容易，easiest 是最容易。"
+example: "Let's start with the easiest test."
+notes: |-
+  想先解最简单的一把锁，说 I want to start with the easiest lock。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: start with.
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - phrase

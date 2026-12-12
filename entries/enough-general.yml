@@ -1,0 +1,23 @@
+id: enough-general
+language: en
+word: "enough"
+pronunciation: "/əˈnʌf/"
+part_of_speech: "pronoun"
+meaning: "足够；够用。"
+context: "刚才那一次不够，用 wasn't enough。现在仍然不够，用 isn't enough。"
+example: "One retry wasn't enough."
+notes: |-
+  一枚火箭没能让你过去，说 One rocket wasn't enough。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: enough.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — enough | https://dictionary.cambridge.org/us/pronunciation/english/enough | US, accessed 2026-12-12
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

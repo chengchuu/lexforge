@@ -8,8 +8,11 @@ context: "表示还剩余，不是左边。"
 example: "I have ten rupees left."
 notes: |-
   I have ten rupees left 表示还剩 10 卢比。左边那个 left 读音相同，但是另一个意思。
+  I don't have any left 表示上文提到的东西已经一点不剩。I sold all my amber. I don't have any left。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: left.
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: not have any left.
 
   Pronunciation source: [1]
 

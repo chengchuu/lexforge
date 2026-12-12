@@ -8,8 +8,11 @@ context: "供车辆行驶的轨道。不是歌曲，也不是软件追踪。"
 example: "Put the cart on the track."
 notes: |-
   这里的 track 是矿车或列车走的轨道。rail 是单根钢轨。railway 是铁路。
+  轨道上有许多石头，说 There are many rocks on the tracks。已经清掉它们，说 I used Ultrahand to clear the tracks。正在清的时候用 I'm using。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: track.
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: track.
 
   Pronunciation source: [1]
 

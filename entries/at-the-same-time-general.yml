@@ -1,0 +1,18 @@
+id: at-the-same-time-general
+language: en
+word: "at the same time"
+part_of_speech: "phrase"
+meaning: "同时。"
+context: "问两件事能不能一起发生。"
+example: "Can I run both scripts at the same time?"
+notes: |-
+  问能不能同时召唤两个伙伴，说 Can I summon both of them at the same time? enable 是启用，summon 是召唤。每批多少用 at a time。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: at the same time.
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

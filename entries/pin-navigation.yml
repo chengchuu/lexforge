@@ -6,8 +6,11 @@ meaning: "图钉；导航标记"
 example: "Place a pin near the cave entrance."
 notes: |-
   用 pin 指引当前路线，用 stamp 标记以后想再去的地点。
+  看到地图上的黄点，问要不要过去可以说 Should I go there? 或 Should I follow the marker? go there 不加 to。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: pin.
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: pin.
 
   配图：Delapouite 的 position marker 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
 

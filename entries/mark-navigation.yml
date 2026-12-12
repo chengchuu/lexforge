@@ -1,0 +1,23 @@
+id: mark-navigation
+language: en
+word: "mark"
+pronunciation: "/mɑːrk/"
+part_of_speech: "verb"
+meaning: "标记；标出。"
+context: "还不确定是图章、图钉还是任务标记时，先用这个动词。"
+example: "I marked it on the map."
+notes: |-
+  标记是过去的事，回来是以后的事。要说明用的是游戏地图图章，说 I added a stamp to the map。给待处理的问题留位置，可以说 I bookmarked the issue. I'll come back to it later。标在地图上只表示先记下位置。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: mark.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — mark | https://dictionary.cambridge.org/us/pronunciation/english/mark | US, accessed 2026-12-12
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

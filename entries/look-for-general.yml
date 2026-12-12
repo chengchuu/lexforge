@@ -1,0 +1,18 @@
+id: look-for-general
+language: en
+word: "look for"
+part_of_speech: "phrase"
+meaning: "寻找。"
+context: "还在找。找到了用 find。"
+example: "I'm looking for the cave entrance."
+notes: |-
+  对话推测找到并标记的是 Lake Darman Monster Den。它和任务洞穴 Lizard's Burrow 不是同一个地点，也不表示已经拿到宝藏。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: look for.
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

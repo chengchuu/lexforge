@@ -1,0 +1,18 @@
+id: end-with-communication
+language: en
+word: "end with"
+part_of_speech: "phrase"
+meaning: "以……结尾。"
+context: "看标题或句子末尾的标点。用 ends with，不用 is ended with。"
+example: "The title ends with a question mark."
+notes: |-
+  支线标题以问号结尾，只说明标题的标点。不表示已经交任务或领到奖励。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: end with.
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - phrase

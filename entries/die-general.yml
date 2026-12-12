@@ -1,0 +1,23 @@
+id: die-general
+language: en
+word: "die"
+pronunciation: "/daɪ/"
+part_of_speech: "verb"
+meaning: "死。"
+context: "说刚才死了，用过去式 died。"
+example: "I died again."
+notes: |-
+  原话 I die again 改成 I died again。He attacked me once, and I died。once 这里是打了一下。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: die.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — die | https://dictionary.cambridge.org/us/pronunciation/english/die | US, accessed 2026-12-12
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

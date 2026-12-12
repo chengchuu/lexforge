@@ -1,0 +1,23 @@
+id: food-general
+language: en
+word: "food"
+pronunciation: "/fuːd/"
+part_of_speech: "noun"
+meaning: "食物。"
+context: "泛指食物时通常不可数。用 a lot of food，不用 very food。"
+example: "I used a lot of food in the last fight."
+notes: |-
+  上一场战斗用了很多食物，说 I used a lot of food in the last fight。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: food.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — food | https://dictionary.cambridge.org/us/pronunciation/english/food | US, accessed 2026-12-12
+added_on: "2026-12-12"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - food

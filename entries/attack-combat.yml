@@ -8,8 +8,11 @@ context: "向对手出手。"
 example: "I attacked him."
 notes: |-
   attack 是一次攻击或发动攻击。fight 是整场战斗。过去式和过去分词是 attacked。
+  He attacked me once, and I died。once 这里是打了一下，不是 once I've done X。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: attack.
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: attack.
 
   Pronunciation source: [1]
 

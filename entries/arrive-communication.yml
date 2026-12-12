@@ -8,8 +8,11 @@ context: "到达建筑物或小地点用 arrive at，到达城市或国家用 ar
 example: "We've arrived in Goron City."
 notes: |-
   arrive at the station 是到达车站。arrive in Tokyo 是到达东京。arrive home 不加 at。reach 后面直接接地点，不加 at。过去式和过去分词是 arrived。
+  报到达用 I've arrived at the fourth floor。报位置用 I'm on the fourth floor。不要把 I'm 和 arrived 拼在一起。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: arrive.
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: arrive.
 
   Pronunciation source: [1]
 

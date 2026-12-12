@@ -1,0 +1,23 @@
+id: floor-architecture
+language: en
+word: "floor"
+pronunciation: "/flɔːr/"
+part_of_speech: "noun"
+meaning: "楼层。"
+context: "建筑物里的一层。报位置用 on。floor switch 是地面开关，不是楼层。"
+example: "I'm on the fourth floor."
+notes: |-
+  five floors 是一共五层。the fifth floor 是第五层。four 对 fourth 也一样：four locks 是四把锁，the fourth lock 是第四把锁。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: floor.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — floor | https://dictionary.cambridge.org/us/pronunciation/english/floor | US, accessed 2026-12-12
+added_on: "2026-12-12"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - architecture

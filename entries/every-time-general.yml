@@ -1,0 +1,18 @@
+id: every-time-general
+language: en
+word: "every time"
+part_of_speech: "phrase"
+meaning: "每一次；每次都。"
+context: "强调每次都这样，不是这一批的数量。"
+example: "This test fails every time."
+notes: |-
+  I cook three apples every time 表示每次都煮三个苹果。如果只是说这一锅煮三个，用 at a time。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: every time.
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

@@ -8,8 +8,11 @@ context: "游戏或故事里的怪物。"
 example: "I beat the monster."
 notes: |-
   monster 是怪物。dragon 是龙。击败它用 beat 或 defeat。
+  some 后面的可数名词用复数：There are some monsters。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: monster.
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: monster.
 
   Pronunciation source: [1]
 

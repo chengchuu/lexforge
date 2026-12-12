@@ -1,0 +1,23 @@
+id: clear-general
+language: en
+word: "clear"
+pronunciation: "/klɪr/"
+part_of_speech: "verb"
+meaning: "打通；清除。"
+context: "打通神殿、清除障碍或清空缓存。不是形容词“清楚的”。"
+example: "I cleared both temples."
+notes: |-
+  clear the tracks 是清除轨道上的障碍。clear a cache 是清空缓存。I used Ultrahand to clear the tracks 只表示清过轨道，不表示支线已经交付。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: clear.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — clear | https://dictionary.cambridge.org/us/pronunciation/english/clear | US, accessed 2026-12-12
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -1,0 +1,18 @@
+id: at-a-time-general
+language: en
+word: "at a time"
+part_of_speech: "phrase"
+meaning: "一次；每批。"
+context: "说这一批做多少。不是两个动作同时开始，也不是每一次都如此。"
+example: "I run three tests at a time."
+notes: |-
+  煮苹果可以说 I cook three apples at a time。每一次都这样用 every time。两件事同时用 at the same time。
+
+  Source: game-zelda-num/20261212-lexforge-collect.md. Source form: at a time.
+added_on: "2026-12-12"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase
