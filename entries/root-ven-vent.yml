@@ -1,0 +1,34 @@
+id: root-ven-vent
+language: en
+word: "ven / vent"
+part_of_speech: root
+meaning: "词根家族：come（来、到来）；与拉丁语 venire 有关。"
+context: "用来看出 inventory、convention、invent、intervene、prevent 的历史联系。现代词义要整词记忆。"
+example: "Our team follows a consistent naming convention."
+notes: |-
+  ven- 和 vent- 是同一个拉丁动词的两个词干。Lewis and Short 记录 venio, vēnī, ventum，意思是 to come。ven- 来自现在时词干，vent- 来自目的分词 ventum。[1]
+
+  inventory 不是“来到里面”。它经中古英语来自中世纪拉丁语 inventorium，这个形式改写自晚期拉丁语 inventarium，源头是 invenio（碰上、找到）。invenio 的目的分词是 inventum。[2][3]
+  convention 来自拉丁语 conventio（聚集、协议），动词是 convenio，即 con-（一起）加 venio（来）。[4]
+  intervene 和 prevent 也被 Etymonline 列在 venire 这一族里。这里只记词族，不把现代的“介入”或“防止”定义成“来”。[5]
+
+  英语名词 vent（开口、通风口）是另一个词，来自法语 eventer 和拉丁语 ventus（风）。不要用它来记 ven / vent。[6]
+
+  Source: Prompt/20261208-lexforge-ven-vers.md.
+
+  --- References ---
+  [1] Charlton T. Lewis and Charles Short — venio | https://www.alatius.com/ls/index.php?l=venio | venio, vēnī, ventum, to come; accessed 2026-12-12
+  [2] Wiktionary — inventory | https://en.wiktionary.org/wiki/inventory | Medieval Latin inventorium, Late Latin inventarium, from invenio; accessed 2026-12-12
+  [3] Wiktionary — invenio | https://en.wiktionary.org/wiki/invenio | in- + venio, supine inventum, to find; accessed 2026-12-12
+  [4] Wiktionary — convention | https://en.wiktionary.org/wiki/convention | Latin conventio, from convenio, con- + venio; accessed 2026-12-12
+  [5] Online Etymology Dictionary — venire | https://www.etymonline.com/word/venire | Latin venire "to come"; lists convention, invent, inventory, intervene, prevent; accessed 2026-12-12
+  [6] Online Etymology Dictionary — vent | https://www.etymonline.com/word/vent | English vent "opening", from French eventer and Latin ventus "wind"; accessed 2026-12-12
+etymology: "拉丁语 venire 的意思是 to come。ven- 与 vent- 是这个动词的两个历史词干，不是两个互不相关的词根。"
+word_formation: "invenire（碰上、找到）→ invent → inventory。convenire（来到一起）→ convention。intervenire（来到其间）→ intervene。"
+mnemonic: "记忆口诀，不是词源：ven / vent 先记 come。convention 可以想成人们来到一起。inventory 仍按“找到的物品清单”来记，不要记成来到里面。"
+added_on: "2026-12-08"
+learning_priority: 1
+audio: root-ven-vent.mp3
+tags:
+  - latin-roots
+  - general

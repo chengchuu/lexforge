@@ -1,0 +1,31 @@
+id: root-vers-vert
+language: en
+word: "vers / vert"
+part_of_speech: root
+meaning: "词根家族：turn（转动、转向、改变方向）；与拉丁语 vertere 有关。"
+context: "用来看出 conversation、convert、version、reverse、invert、revert 的历史联系。conversation 的现代意思是交谈。"
+example: "We need to convert the data to a different format."
+notes: |-
+  vers- 和 vert- 属于同一个拉丁动词。vertere 的意思是 to turn；词典词条写作 verto, vertere, vertī, versum。vert- 是现在时词干，vers- 来自目的分词 versum。[1][2]
+
+  convert 对应 convertere（转身、转变）。Etymonline 把 convert 和 version 列在表示 turn 的词根下，并把 revertere 解释为 re-（向回）加 vertere（to turn）。[3]
+  version 对应拉丁语 versio，是由 vertere 构成的动作名词，本义与 turning 有关。[2][3]
+
+  conversation 不能按现代英语理解成“一起转动”。它来自拉丁语 conversari（共同生活、与人相处）。这个动词字面上是 conversare（来回转动）的被动形式，conversare 又是 vertere 的重复体。英语里“交谈”这一义出现在 16 世纪 70 年代，比“居住、往来”的旧义更晚。[4]
+
+  Source: Prompt/20261208-lexforge-ven-vers.md.
+
+  --- References ---
+  [1] Charlton T. Lewis and Charles Short — verto | https://classics.andrewgadsden.com/lewisandshort/entry/n50654 | verto, to turn; accessed 2026-12-12
+  [2] Wiktionary data — verto | https://kaikki.org/dictionary/Latin/meaning/v/ve/verto.html | vertō, vertere, vertī, versum; derived versiō, convertō, revertō; accessed 2026-12-12
+  [3] Online Etymology Dictionary — revert | https://www.etymonline.com/word/revert | Latin revertere "turn back", re- + vertere "to turn"; *wer- (2) lists convert and version; accessed 2026-12-12
+  [4] Online Etymology Dictionary — conversation | https://www.etymonline.com/word/conversation | Latin conversari "live with, keep company with"; spoken-interchange sense from the 1570s; accessed 2026-12-12
+etymology: "拉丁语 vertere 的意思是 to turn。vers- 与 vert- 是这个动词的两个历史词干，属于同一个词源家族。"
+word_formation: "convertere（转身、转变）→ convert。revertere（转回）→ revert。versio（转动）→ version。conversari（与人相处）→ conversation。最后一条的现代意思是交谈，不是字面的一起转动。"
+mnemonic: "记忆口诀，不是词源：vers / vert 先记 turn。convert 想成改变形式，revert 想成转回去。conversation 单独记成交谈。"
+added_on: "2026-12-08"
+learning_priority: 1
+audio: root-vers-vert.mp3
+tags:
+  - latin-roots
+  - general
