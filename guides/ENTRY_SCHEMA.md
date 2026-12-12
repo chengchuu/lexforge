@@ -64,12 +64,16 @@ tags
 
 ## Notes references
 
-Place `Source:` provenance lines after the learning prose, immediately before `--- References ---` or at the end of Notes if there is no reference block. Keep associated details such as `Source form:`, `Related form:`, `Source example:`, and revision information with their source. If a `Source:` line also contains a citation for a specific claim, put that citation on its own line beside the claim before moving the provenance. Flag source lines with unclear boundaries for review.
+Keep learning prose first. For Tears of the Kingdom entries, keep each `玩法来源` line with its gameplay paragraph. Place each `Source:` provenance group after that prose. Keep associated details such as `Source form:`, `Related form:`, `Source example:`, and revision information with their source. When an entry has several groups, the later metadata follows the last one. Then place `Pronunciation source`, `配图来源` or `配图`, and `Game text reference` or `Game text source`, preserving the order those lines already have. If there is no `Source:` line, that metadata ends the Notes body. Keep `--- References ---` last. If a `Source:` line also contains a citation for a specific claim, put that citation on its own line beside the claim. A game-text citation that supports a specific claim stays beside the claim and is reused on the moved metadata line. Flag unclear boundaries for review.
 
 Use numbered citations for web sources in Notes. Put `[1]`, `[2]`, and subsequent numbers beside the text they support. Start a final block with the exact line `--- References ---` after a blank line. Write one record per line and number the records in the order their citations first appear.
 
 ```yaml
 notes: |-
+  Prefer the usual American pronunciation.
+
+  Source: Prompt/example.md.
+
   Pronunciation source: [1]
 
   --- References ---

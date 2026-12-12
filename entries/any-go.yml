@@ -19,9 +19,9 @@ notes: |-
   any 是空接口的别名。把整数存入 any 后，两次结果的类型断言可以取回 7 和 true。
   Reference: [1]
 
-  Pronunciation source: [2]
-
   Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Go specification — Interface types | https://go.dev/ref/spec#Interface_types

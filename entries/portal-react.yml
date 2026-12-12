@@ -17,13 +17,13 @@ code_example: |-
     </section>;
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — portal (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/portal
-  [2] React docs — createPortal | https://react.dev/reference/react-dom/createPortal
+  [1] React docs — createPortal | https://react.dev/reference/react-dom/createPortal
+  [2] Cambridge Dictionary — portal (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/portal
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

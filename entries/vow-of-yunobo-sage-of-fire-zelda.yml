@@ -5,16 +5,16 @@ part_of_speech: "proper noun"
 meaning: "和火之贤者阿沅的盟约。"
 example: "I want to unlock the Vow of Yunobo, Sage of Fire."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Vow of Yunobo, Sage of Fire [2]。出处：[3]。
+  游戏画面：Vow of Yunobo, Sage of Fire [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Vow of Yunobo, Sage of Fire.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — Vow of Yunobo, Sage of Fire | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SageSoul_Goron_Name; version: 1.2.1
-  [2] Vow of Yunobo, Sage of Fire · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/8/82/TotK_Vow_of_Yunobo%2C_Sage_of_Fire_Icon.png
-  [3] Vow of Yunobo, Sage of Fire（Zelda Wiki） | https://zeldawiki.wiki/wiki/Vow_of_Yunobo%2C_Sage_of_Fire
+  [1] Vow of Yunobo, Sage of Fire · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/8/82/TotK_Vow_of_Yunobo%2C_Sage_of_Fire_Icon.png
+  [2] Vow of Yunobo, Sage of Fire（Zelda Wiki） | https://zeldawiki.wiki/wiki/Vow_of_Yunobo%2C_Sage_of_Fire
+  [3] TotKText — Vow of Yunobo, Sage of Fire | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SageSoul_Goron_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: vow-of-yunobo-sage-of-fire-zelda.mp3

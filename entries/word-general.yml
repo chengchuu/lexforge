@@ -9,9 +9,10 @@ example: "Use this word in a natural example."
 notes: |-
   LexForge 的 Word 是字段标签，可填写单词、表达、术语或概念名称，并不要求内容只有一个英语单词。Word 与 Formation 在本批分别学习，组合 word formation 指构词。
   Reference: [1]
-  Pronunciation source: [2]
 
   Source: user-supplied LexForge field-label vocabulary.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Merriam-Webster: word | https://www.merriam-webster.com/dictionary/word

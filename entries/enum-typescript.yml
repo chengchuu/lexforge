@@ -16,9 +16,10 @@ notes: |-
   按 TypeScript 枚举解释；enum 是 enumeration 的缩略用法。
 
   Reference: [1]
-  Pronunciation source: [2]
 
   Source: reports/typescript-20261030.md. Source form: enum. Historical source: server Git revision 47d01e69.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] TypeScript Handbook: Enums | https://www.typescriptlang.org/docs/handbook/enums.html

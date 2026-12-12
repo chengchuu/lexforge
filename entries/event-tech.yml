@@ -8,6 +8,7 @@ example: "Register a callback for the event."
 notes: |-
   在 DOM 中，事件对象可携带类型、目标等信息，监听器响应事件。事件不只来自鼠标或键盘，也可以由程序触发。事件循环、捕获、冒泡与委托是围绕事件的不同机制。
   来源：[1]
+
   Pronunciation source: [2]
 
   --- References ---

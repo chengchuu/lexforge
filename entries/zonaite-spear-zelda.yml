@@ -6,15 +6,15 @@ meaning: "左纳尼乌姆之枪"
 context: "根据装备栏中的英文名称辨认长枪。"
 example: "My Zonaite Spear glows."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Zonaite Spear [2]。
+  游戏画面：Zonaite Spear [1]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Zonaite Spear.
 
+  Game text reference: [2]
+
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0009.json | key: Weapon_Spear_101_Name; version: 1.2.1.
-  [2] Zonaite Spear · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Zonaite_Spear_Model.png
+  [1] Zonaite Spear · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Zonaite_Spear_Model.png
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0009.json | key: Weapon_Spear_101_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

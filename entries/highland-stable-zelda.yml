@@ -4,9 +4,9 @@ word: "Highland Stable"
 part_of_speech: "proper noun"
 meaning: "高原驿站。"
 notes: |-
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Highland Stable.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — Highland Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0005.json | key: FaronHatago002, version 1.2.1

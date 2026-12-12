@@ -8,6 +8,7 @@ example: "Review the configuration before starting the session."
 notes: |-
   配置可能控制模型选择、插件和权限等。配置文件、命令行参数等如何合并和覆盖依工具而异，不把单个产品的优先级当作通用规则。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

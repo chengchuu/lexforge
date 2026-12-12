@@ -16,9 +16,9 @@ notes: |-
   Map.get 在键缺失和值为 undefined 时都返回 undefined。Map.has 只说明键是否存在。
   Reference: [1] [2]
 
-  Pronunciation source: [3]
-
   Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+
+  Pronunciation source: [3]
 
   --- References ---
   [1] MDN — Map.prototype.get | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/get

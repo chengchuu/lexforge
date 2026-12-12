@@ -5,16 +5,16 @@ part_of_speech: "proper noun"
 meaning: "阿沅队本部。"
 example: "YunoboCo HQ is a planned destination."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：YunoboCo HQ [2]。出处：[3]。
+  游戏画面：YunoboCo HQ [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: YunoboCo HQ.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — YunoboCo HQ | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0009.json | key: Mine; version: 1.2.1
-  [2] YunoboCo HQ · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/55/TotK_YunoboCo_HQ.png/320px-TotK_YunoboCo_HQ.png
-  [3] YunoboCo HQ（Zelda Wiki） | https://zeldawiki.wiki/wiki/YunoboCo_HQ
+  [1] YunoboCo HQ · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/55/TotK_YunoboCo_HQ.png/320px-TotK_YunoboCo_HQ.png
+  [2] YunoboCo HQ（Zelda Wiki） | https://zeldawiki.wiki/wiki/YunoboCo_HQ
+  [3] TotKText — YunoboCo HQ | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0009.json | key: Mine; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: yunoboco-hq-zelda.mp3

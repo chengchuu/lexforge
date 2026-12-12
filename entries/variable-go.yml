@@ -18,13 +18,13 @@ code_example: |-
       fmt.Println(count) // 4
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — variable (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/variable
-  [2] Go specification — Variables | https://go.dev/ref/spec#Variables
+  [1] Go specification — Variables | https://go.dev/ref/spec#Variables
+  [2] Cambridge Dictionary — variable (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/variable
 added_on: "2026-11-19"
 learning_priority: 1
 audio: variable-go.mp3

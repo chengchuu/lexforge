@@ -18,13 +18,13 @@ code_example: |-
       fmt.Println(secondsPerHour) // 3600
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — constant (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/constant
-  [2] Go specification | https://go.dev/ref/spec
+  [1] Go specification | https://go.dev/ref/spec
+  [2] Cambridge Dictionary — constant (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/constant
 added_on: "2026-11-19"
 learning_priority: 1
 audio: constant-go.mp3

@@ -5,9 +5,9 @@ part_of_speech: "proper noun"
 meaning: "图鉴感应器。"
 example: "Use Sensor + to look for a target from the compendium."
 notes: |-
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Sensor +.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — Sensor + | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SheikSensorLv2_Name, version 1.2.1

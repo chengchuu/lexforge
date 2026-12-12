@@ -8,6 +8,7 @@ example: "Disable the extension if it is no longer needed."
 notes: |-
   这里学习软件扩展义，不是文件扩展名。不同产品可能把提示、工具连接或技能等打包为扩展；extension 与 plugin 的边界依宿主约定，不能推定固定包含关系。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

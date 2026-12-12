@@ -14,13 +14,13 @@ code_example: |-
     return <Notice><strong>Bring your ticket.</strong></Notice>;
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — children (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/children
-  [2] React docs — Quick Start | https://react.dev/learn
+  [1] React docs — Quick Start | https://react.dev/learn
+  [2] Cambridge Dictionary — children (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/children
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

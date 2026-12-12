@@ -5,9 +5,9 @@ part_of_speech: "noun phrase"
 meaning: "放电；电荷释放或转移的过程"
 example: "The device produces an electric discharge."
 notes: |-
-  配图：Lorc 的 lightning arc 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
-
   Source: Prompt/20261203-lexforge-collect.md. Source form: electric discharge.
+
+  配图：Lorc 的 lightning arc 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
 
   --- References ---
   [1] lightning arc · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/lightning-arc.svg

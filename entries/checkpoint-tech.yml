@@ -8,6 +8,7 @@ example: "Create a checkpoint before applying the changes."
 notes: |-
   保存和恢复哪些内容依工具而异。检查点不一定是项目 Git 提交，也不保证撤销网络请求、外部服务操作或所有文件变更；使用前应核对范围。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

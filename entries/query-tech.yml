@@ -8,9 +8,9 @@ example: "The query returned three matching issues."
 notes: |-
   此处包括 GitHub 查询和 API 请求，不限定为 SQL。
 
-  Pronunciation source: [1]
-
   Source: reports/typescript-20261027.md. Source form: query. Historical source: server Git revision 47d01e69.
+
+  Pronunciation source: [1]
 
   --- References ---
   [1] Collins Dictionary — query; query in American English | https://www.collinsdictionary.com/dictionary/english/query | (accent: US; accessed 2026-11-18).

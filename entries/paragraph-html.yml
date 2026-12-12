@@ -9,13 +9,13 @@ code_example: |-
   <p>The north entrance is open.</p>
   <p>Use the south entrance after 6 p.m.</p>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — paragraph (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/paragraph
-  [2] MDN — Structuring content with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+  [1] MDN — Structuring content with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+  [2] Cambridge Dictionary — paragraph (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/paragraph
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

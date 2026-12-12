@@ -9,11 +9,11 @@ example: "I can ride a horse."
 notes: |-
   ride 可以是骑马，也可以是乘坐。drive 才是操控车辆。跨上马的动作可以用 mount。
 
+  Source: Prompt/20261209-lexforge-collect.md. Source form: ride.
+
   Pronunciation source: [1]
 
   配图：Skoll 的 mounted knight 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
-
-  Source: Prompt/20261209-lexforge-collect.md. Source form: ride.
 
   --- References ---
   [1] Cambridge Dictionary — ride | https://dictionary.cambridge.org/dictionary/english/ride | US, accessed 2026-12-10

@@ -5,19 +5,19 @@ part_of_speech: "proper noun"
 meaning: "欧罗奇乌姆神庙；挑战为 Courage to Fall（坠落之勇）。"
 example: "Look for Orochium Shrine on the map."
 notes: |-
-  Game text reference: [1]
-
-  Game text reference: [2]
-
-  游戏画面：Orochium Shrine [3]。出处：[4]。
+  游戏画面：Orochium Shrine [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Orochium Shrine — Courage to Fall.
 
+  Game text reference: [3]
+
+  Game text reference: [4]
+
   --- References ---
-  [1] TotKText — Orochium Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0019; version: 1.2.1
-  [2] TotKText — Courage to Fall | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2019; version: 1.2.1
-  [3] Orochium Shrine · 图片 | https://img.gamewith.jp/img/f762f68c60d6a3a8922bf059957aef5b.png
-  [4] Orochium Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39038
+  [1] Orochium Shrine · 图片 | https://img.gamewith.jp/img/f762f68c60d6a3a8922bf059957aef5b.png
+  [2] Orochium Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39038
+  [3] TotKText — Orochium Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0019; version: 1.2.1
+  [4] TotKText — Courage to Fall | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2019; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: orochium-shrine-zelda.mp3

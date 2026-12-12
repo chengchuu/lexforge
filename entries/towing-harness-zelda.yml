@@ -7,9 +7,9 @@ example: "Attach the wagon to the Towing Harness."
 notes: |-
   hitch the wagon to the harness 描述连接动作；tow the wagon 描述连接后拉动车辆。
 
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Towing Harness.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — Towing Harness | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Horse/0000.json | key: GameRomHorseSaddle_07_Name, version 1.2.1

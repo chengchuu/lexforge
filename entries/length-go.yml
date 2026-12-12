@@ -17,13 +17,13 @@ code_example: |-
       fmt.Println(len(s)) // 2; the slice currently has two elements.
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — length (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/length
-  [2] Go specification — Built-in functions | https://go.dev/ref/spec#Built-in_functions
+  [1] Go specification — Built-in functions | https://go.dev/ref/spec#Built-in_functions
+  [2] Cambridge Dictionary — length (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/length
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

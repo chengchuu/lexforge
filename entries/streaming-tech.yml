@@ -8,6 +8,7 @@ example: "Streaming lets the client process events as they arrive."
 notes: |-
   输出可能包含消息片段、工具事件和最终结果。已显示部分内容不表示任务已完成；实际事件格式和结束标志依接口而异。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

@@ -7,9 +7,9 @@ example: "The mechanical linkage transfers motion from one gear to the next."
 notes: |-
   齿轮或转轴可以传递转动，带动另一侧的机关。
 
-  配图：LexForge 原创助记示意图。橙色连杆的两端分别铰接在两个齿轮的偏心销上。一个齿轮转动时，连杆带动另一个齿轮转动。
-
   Source: Prompt/20261203-lexforge-collect.md. Source form: mechanical linkage.
+
+  配图：LexForge 原创助记示意图。橙色连杆的两端分别铰接在两个齿轮的偏心销上。一个齿轮转动时，连杆带动另一个齿轮转动。
 image: mechanical-linkage-puzzle.png
 added_on: "2026-12-03"
 learning_priority: 3

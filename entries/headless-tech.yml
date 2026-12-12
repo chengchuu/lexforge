@@ -8,6 +8,7 @@ example: "Run the agent in headless mode for automation."
 notes: |-
   这里学习软件运行模式义，常用于脚本或流水线。headless 不等于没有输出，也不代表自动批准操作或取消权限限制。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

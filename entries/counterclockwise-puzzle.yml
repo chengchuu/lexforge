@@ -6,9 +6,9 @@ meaning: "逆时针地。"
 context: "调整旋转方向。"
 example: "Turn the wheel counterclockwise."
 notes: |-
-  配图：Delapouite 的 anticlockwise rotation 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
-
   Source: Prompt/20261205-lexforge-collect.md. Source form: counterclockwise.
+
+  配图：Delapouite 的 anticlockwise rotation 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
 
   --- References ---
   [1] anticlockwise rotation — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/anticlockwise-rotation.svg

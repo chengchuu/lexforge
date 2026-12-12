@@ -5,9 +5,9 @@ part_of_speech: "proper noun"
 meaning: "白诘报社的布料。"
 example: "I received the Lucky Clover Gazette Fabric."
 notes: |-
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Lucky Clover Gazette Fabric.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — Lucky Clover Gazette Fabric | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SubstituteCloth_11_Name, version 1.2.1

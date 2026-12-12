@@ -1,6 +1,6 @@
 # Notes metadata order plan
 
-**Status:** Pending implementation approval. This plan covers Notes in all LexForge entries and the guidance for future batches.
+**Status:** Implemented on 2026-12-12. This plan covers Notes in all LexForge entries and the guidance for future batches.
 
 ## Proposed order
 
@@ -43,3 +43,11 @@ git diff --check
 ```
 
 Compare the rebuilt TSV with the baseline by stable ID. Check that Notes is the only changed column and that all rows retain their original `StudyOrder`. Check the final metadata placement, unchanged citation targets, and files with no `Source:` or no `References` where applicable. Verify that only the intended Notes blocks and guide text changed. Record the counts of changed, renumbered, and deferred entries here. Report export verification separately from live Anki rendering. Updating the live collection requires separate authorization.
+
+## Implementation result
+
+The inventory was repeated on commit `98281349` before editing. The collection had 3,020 entries. Of the entries that contain `Pronunciation source`, `配图来源` or `配图`, or `Game text reference`, 129 already had that metadata after the last `Source:` group, or at the end of the Notes body when no `Source:` line exists. Those files were left unchanged. 1,577 entries were reordered. Citation numbers changed in 202 of them. No entry was deferred.
+
+`日文名称参考`, `Dictionary source`, `Sense source`, and `Plural source` stayed where they were. They are separate labels, not continuations of the moved lines. In `hylian-zelda`, the adjective sentence stayed with the learning prose, and `Game text reference` moved below `Source:`. A game-text citation that also supports a claim stayed beside that claim. Reference titles, URLs, and details stayed with their citations. Escaped literal numbers were left in place. Outside each Notes block, the YAML bytes are unchanged.
+
+`go test ./...`, `go vet ./...`, and validation passed: 3,020 entries. Two builds of `dist/vocabulary.tsv` were byte-identical. Compared with the pre-edit export by stable ID, Notes changed in 1,577 rows and no other column changed. Every `StudyOrder` value is unchanged. `git diff --check` passed. Live Anki rendering was not checked.

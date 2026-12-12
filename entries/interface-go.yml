@@ -22,13 +22,13 @@ code_example: |-
       fmt.Println(value.Size()) // 2
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Collins Dictionary — interface; American English | https://www.collinsdictionary.com/dictionary/english/interface | (accent: US; accessed 2026-11-22).
-  [2] Go specification — Interface types | https://go.dev/ref/spec#Interface_types
+  [1] Go specification — Interface types | https://go.dev/ref/spec#Interface_types
+  [2] Collins Dictionary — interface; American English | https://www.collinsdictionary.com/dictionary/english/interface | (accent: US; accessed 2026-11-22).
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

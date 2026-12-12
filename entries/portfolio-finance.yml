@@ -8,16 +8,17 @@ example: "The portfolio contains several positions."
 notes: |-
   此处不是设计作品集；% Portfolio 表示持仓在组合中的占比标签，具体分母与估值口径需看平台说明。
   Reference: [1]
-  Pronunciation source: [2]
 
-  Memory-aid source: [3]
+  Memory-aid source: [2]
 
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6；原标签: % Portfolio。
 
+  Pronunciation source: [3]
+
   --- References ---
   [1] Investment Company Institute — ETF Basics and Structure: FAQs | https://www.ici.org/faqs/faqs_etfs
-  [2] Collins Dictionary — portfolio; portfolio in American English | https://www.collinsdictionary.com/dictionary/english/portfolio | (accent: US; accessed 2026-11-18).
-  [3] Online Etymology Dictionary — portfolio | https://www.etymonline.com/word/portfolio
+  [2] Online Etymology Dictionary — portfolio | https://www.etymonline.com/word/portfolio
+  [3] Collins Dictionary — portfolio; portfolio in American English | https://www.collinsdictionary.com/dictionary/english/portfolio | (accent: US; accessed 2026-11-18).
 etymology: "portfolio 借自意大利语 portafoglio，原指携带散页的文件夹。portare 是“携带”，foglio 是“纸页”。可以用一只夹子收纳多页的画面记住现代投资组合中的“一组资产”。"
 related_entries:
   - position-finance

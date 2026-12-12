@@ -10,17 +10,18 @@ notes: |-
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
-  Game text reference: [2]
-  日文名称参考：[3]
-
-  配图来源：[4]
+  日文名称参考：[2]
 
   Source: Prompt/20261104-lexforge.md. Source form: Mineru.
 
+  Game text reference: [3]
+
+  配图来源：[4]
+
   --- References ---
   [1] Guidance From Ages Past（Nintendo Life） | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-guidance-from-ages-past-quest-construct-factory-spirit-temple-walkthrough
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Dm_Npc_Raumi_Name; version: 1.2.1.
-  [3] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Mineru 与「ミネル」的名称对应; 查阅日期: 2026-11-18。
+  [2] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Mineru 与「ミネル」的名称对应; 查阅日期: 2026-11-18。
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Dm_Npc_Raumi_Name; version: 1.2.1.
   [4] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/Mineru
 mnemonic: "日文名称联想：Mineru 对应「ミネル」。仅用于识别和联想，不代表英文发音或词源。"
 added_on: "2026-11-04"

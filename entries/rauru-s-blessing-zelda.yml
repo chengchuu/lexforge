@@ -6,15 +6,15 @@ meaning: "劳鲁的祝福"
 context: "祝福神庙，无内部解谜"
 example: "The shrine trial is called Rauru's Blessing."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Rauru's Blessing [2]。
+  游戏画面：Rauru's Blessing [1]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Rauru's Blessing.
 
+  Game text reference: [2]
+
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: Ref_DungeonOfBlessingSuffix; version: 1.2.1.
-  [2] Rauru's Blessing · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rauru%27s_Blessing_Shrine_Interior.png
+  [1] Rauru's Blessing · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rauru%27s_Blessing_Shrine_Interior.png
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: Ref_DungeonOfBlessingSuffix; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

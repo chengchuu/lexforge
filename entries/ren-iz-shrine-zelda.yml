@@ -5,9 +5,9 @@ part_of_speech: "proper noun"
 meaning: "雷恩伊杰神庙；挑战为 Jump the Gaps（起飞之形）。"
 example: "Look for Ren-iz Shrine on the map."
 notes: |-
-  Game text reference: [1] [2]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Ren-iz Shrine — Jump the Gaps.
+
+  Game text reference: [1] [2]
 
   --- References ---
   [1] TotKText — Ren-iz Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0006, version 1.2.1

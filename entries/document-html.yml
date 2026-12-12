@@ -11,13 +11,13 @@ code_example: |-
     document.querySelector('output').value = document.documentElement.tagName;
   </script>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — document (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/document
-  [2] WHATWG DOM Standard | https://dom.spec.whatwg.org/
+  [1] WHATWG DOM Standard | https://dom.spec.whatwg.org/
+  [2] Cambridge Dictionary — document (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/document
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

@@ -12,9 +12,10 @@ notes: |-
   同一个动词也可以表示中断后继续任务，例如 I'll resume the main quest。继续而没有强调中断时，用 continue。
   操作参考：[1]
   操作参考：[2]
-  Pronunciation source: [3]
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: resume.
+
+  Pronunciation source: [3]
 
   --- References ---
   [1] OpenAI Codex — SlashCommand | https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/slash_command.rs

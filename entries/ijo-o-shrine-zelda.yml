@@ -8,15 +8,15 @@ example: "I came across Ijo-o Shrine."
 notes: |-
   Ijo-o 的首字母是大写 I。
 
-  Game text reference: [1]
-
-  游戏画面：Ijo-o Shrine [2]。
+  游戏画面：Ijo-o Shrine [1]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Ijo-o Shrine.
 
+  Game text reference: [2]
+
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0038; version: 1.2.1.
-  [2] Ijo-o Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Ijo-o_Shrine.png
+  [1] Ijo-o Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Ijo-o_Shrine.png
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0038; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

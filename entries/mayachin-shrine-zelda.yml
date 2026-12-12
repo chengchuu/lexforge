@@ -5,19 +5,19 @@ part_of_speech: "proper noun"
 meaning: "马亚奇诺乌神庙；挑战为 A Fixed Device（固定之物）。"
 example: "Look for Mayachin Shrine on the map."
 notes: |-
-  Game text reference: [1]
-
-  Game text reference: [2]
-
-  游戏画面：Mayachin Shrine [3]。出处：[4]。
+  游戏画面：Mayachin Shrine [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Mayachin Shrine — A Fixed Device.
 
+  Game text reference: [3]
+
+  Game text reference: [4]
+
   --- References ---
-  [1] TotKText — Mayachin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0004; version: 1.2.1
-  [2] TotKText — A Fixed Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2004; version: 1.2.1
-  [3] Mayachin Shrine · 图片 | https://img.gamewith.jp/img/fe675e5b94c9258d1397a2a2f7a6f0ee.png
-  [4] Mayachin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39033
+  [1] Mayachin Shrine · 图片 | https://img.gamewith.jp/img/fe675e5b94c9258d1397a2a2f7a6f0ee.png
+  [2] Mayachin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39033
+  [3] TotKText — Mayachin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0004; version: 1.2.1
+  [4] TotKText — A Fixed Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2004; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: mayachin-shrine-zelda.mp3

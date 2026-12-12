@@ -19,13 +19,13 @@ code_example: |-
       fmt.Println(n, found, missing) // 2 true false
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — map (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/map
-  [2] Go specification — Types | https://go.dev/ref/spec#Types
+  [1] Go specification — Types | https://go.dev/ref/spec#Types
+  [2] Cambridge Dictionary — map (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/map
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

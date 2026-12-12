@@ -19,9 +19,10 @@ notes: |-
   与统计学方差区分。常见方向包括协变、逆变和不变；三者的类型兼容要求不同。
 
   Reference: [1]
-  Pronunciation source: [2]
 
   Source: reports/typescript-20261029.md. Source form: variance.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] TypeScript 4.7: Optional Variance Annotations for Type Parameters | https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-7.html#optional-variance-annotations-for-type-parameters

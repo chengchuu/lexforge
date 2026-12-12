@@ -8,6 +8,7 @@ example: "Review the saved memory before reusing it."
 notes: |-
   这里是智能体的信息保留机制，不是故事中的个人回忆。它不保证逐字保存全部对话，也不保证内容永远正确；保存、加载和更新方式依工具而异。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

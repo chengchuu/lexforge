@@ -5,16 +5,16 @@ part_of_speech: "proper noun"
 meaning: "森林驿站。"
 example: "We'll visit Woodland Stable on the way to Eldin."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Woodland Stable [2]。出处：[3]。
+  游戏画面：Woodland Stable [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Woodland Stable.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — Woodland Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0005.json | key: ForestHatago; version: 1.2.1
-  [2] Woodland Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/99/TotK_Woodland_Stable.png/320px-TotK_Woodland_Stable.png
-  [3] Woodland Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/Woodland_Stable
+  [1] Woodland Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/99/TotK_Woodland_Stable.png/320px-TotK_Woodland_Stable.png
+  [2] Woodland Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/Woodland_Stable
+  [3] TotKText — Woodland Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0005.json | key: ForestHatago; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: woodland-stable-zelda.mp3

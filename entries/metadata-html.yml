@@ -16,13 +16,13 @@ code_example: |-
   <body><h1>Plan your visit</h1></body>
   </html>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — metadata (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/metadata
-  [2] WHATWG HTML — The elements of HTML | https://html.spec.whatwg.org/multipage/semantics.html
+  [1] WHATWG HTML — The elements of HTML | https://html.spec.whatwg.org/multipage/semantics.html
+  [2] Cambridge Dictionary — metadata (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/metadata
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

@@ -9,9 +9,9 @@ notes: |-
   采用闭区间 [left, right] 时，目标小于中点则 right = mid - 1，大于中点则 left = mid + 1。left > right 时停止。每轮严格缩小区间，时间复杂度为 O(log n)。重复值的首末位置需要单独定义返回规则，空数组也应正常结束。
   Verified reference: NIST DADS: binary search: [1]
 
-  Pronunciation source: [2]
-
   Source: Interviews/AprilSkill.md.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Verified reference: NIST DADS: binary search | https://xlinux.nist.gov/dads/HTML/binarySearch.html

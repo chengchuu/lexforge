@@ -8,6 +8,7 @@ example: "Run the formatter from a hook after an edit."
 notes: |-
   不同工具支持的事件和处理动作不同，不一定只执行 shell 命令。此义与 React Hook 不同，不能套用 React 的调用规则；一个 hook 是否能阻止操作要看宿主约定。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

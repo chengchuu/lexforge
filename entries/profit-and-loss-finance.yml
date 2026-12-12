@@ -9,9 +9,9 @@ notes: |-
   P/L 是常见缩写，也可见 P&L。保留 Today’s P/L 与 Total Position P/L 作为标签用例，不为每个组合单独建卡；具体期间、费用和已实现/未实现口径不能仅凭截图确定。
   Reference: [1]
 
-  Pronunciation source: [2]
-
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6、S7、S8；原标签: P/L Analysis；Today’s P/L；Total Position P/L。
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Moomoo API — Get Account Funds | https://openapi.moomoo.com/moomoo-api-doc/en/trade/get-funds.html

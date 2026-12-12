@@ -9,9 +9,10 @@ notes: |-
   BP = buying power。Max Buying Power 与 Cash BP 是不同标签；不把最大购买力当作自有现金，也不从截图规定固定杠杆倍数或实际可买数量。
   Reference: [1]
   Reference: [2]
-  Pronunciation source: [3]
 
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6；原标签: Max Buying Power；Cash BP。
+
+  Pronunciation source: [3]
 
   --- References ---
   [1] Moomoo API — Get Account Funds | https://openapi.moomoo.com/moomoo-api-doc/en/trade/get-funds.html

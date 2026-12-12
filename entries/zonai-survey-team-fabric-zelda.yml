@@ -5,16 +5,16 @@ part_of_speech: "proper noun"
 meaning: "左纳乌调查队的布料；可用于更换滑翔帆外观的布料。"
 example: "I’d like to use the Zonai Survey Team Fabric on my paraglider."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Zonai Survey Team Fabric [2]。出处：[3]。
+  游戏画面：Zonai Survey Team Fabric [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Zonai Survey Team Fabric.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — Zonai Survey Team Fabric | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SubstituteCloth_08_Name; version: 1.2.1
-  [2] Zonai Survey Team Fabric · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/8/8b/TotK_Zonai_Survey_Team_Fabric_Icon.png
-  [3] Zonai Survey Team Fabric（Zelda Wiki） | https://zeldawiki.wiki/wiki/Zonai_Survey_Team_Fabric
+  [1] Zonai Survey Team Fabric · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/8/8b/TotK_Zonai_Survey_Team_Fabric_Icon.png
+  [2] Zonai Survey Team Fabric（Zelda Wiki） | https://zeldawiki.wiki/wiki/Zonai_Survey_Team_Fabric
+  [3] TotKText — Zonai Survey Team Fabric | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SubstituteCloth_08_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: zonai-survey-team-fabric-zelda.mp3

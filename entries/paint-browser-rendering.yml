@@ -9,9 +9,9 @@ notes: |-
   绘制涉及文字、颜色、边框和阴影等视觉内容。改变颜色可能需要重绘而不改变几何布局。合成负责组合图层，不能把布局、绘制和合成看作同一步，也不能保证所有样式变化都经过完整流程。
   Verified reference: MDN: How browsers work: [1]
 
-  Pronunciation source: [2]
-
   Source: Interviews/AprilSkill.md.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Verified reference: MDN: How browsers work | https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work

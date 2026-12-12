@@ -10,6 +10,7 @@ notes: |-
   Codex CLI 接受任务提示作为输入。提示词可描述任务目标、修改边界和检查要求。这是撰写建议，不是 CLI 强制的固定格式。这里不是表示及时的形容词，也不专指 Shell 命令提示符。
   学习语境: Codex CLI 0.169.0。
   操作参考：[1]
+
   Pronunciation source: [2]
 
   --- References ---

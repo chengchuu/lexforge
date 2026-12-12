@@ -8,9 +8,9 @@ example: "The spread operand must be iterable."
 notes: |-
   这里针对数组展开；不要概括为对象展开也必须可迭代。
 
-  Pronunciation source: [1]
-
   Source: react/react-38094-compiler.md. Source form: operand.
+
+  Pronunciation source: [1]
 
   --- References ---
   [1] Collins Dictionary — operand; operand in American English | https://www.collinsdictionary.com/dictionary/english/operand | (accent: US; accessed 2026-11-18).

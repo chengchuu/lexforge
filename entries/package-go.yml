@@ -14,13 +14,13 @@ code_example: |-
   printf 'package greeting\nconst Bye = "bye"\n' > bye.go
   go list -f '{{.Name}} {{.GoFiles}}' . # greeting [bye.go hello.go]
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — package (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/package
-  [2] Create a Go module | https://go.dev/doc/tutorial/create-module
+  [1] Create a Go module | https://go.dev/doc/tutorial/create-module
+  [2] Cambridge Dictionary — package (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/package
 added_on: "2026-11-19"
 learning_priority: 1
 audio: package-go.mp3

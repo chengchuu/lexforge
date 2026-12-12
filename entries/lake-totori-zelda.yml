@@ -6,15 +6,15 @@ meaning: "利利特特湖"
 context: "村庄周边湖泊"
 example: "Glide across Lake Totori."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Lake Totori [2]。
+  游戏画面：Lake Totori [1]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Lake Totori.
 
+  Game text reference: [2]
+
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: RiritotoLake; version: 1.2.1.
-  [2] Lake Totori · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Lake_Totori.png
+  [1] Lake Totori · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Lake_Totori.png
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: RiritotoLake; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: lake-totori-zelda.mp3

@@ -7,20 +7,20 @@ example: "Look for Mayausiy Shrine on the map."
 notes: |-
   本次把神庙作为装置补给路线的参考点。Building Blocks 仍是挑战名称。
 
-  Game text reference: [1]
-
-  Game text reference: [2]
-
-  游戏画面：Mayausiy Shrine [3]。出处：[4]。
+  游戏画面：Mayausiy Shrine [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Mayausiy Shrine — Building Blocks.
   Source: lexforge/20261208-lexforge-collect.md.
 
+  Game text reference: [3]
+
+  Game text reference: [4]
+
   --- References ---
-  [1] TotKText — Mayausiy Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0028; version: 1.2.1
-  [2] TotKText — Building Blocks | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2028; version: 1.2.1
-  [3] Mayausiy Shrine · 图片 | https://img.gamewith.jp/img/9800b27bd7285bd1d4f80669717fc60b.png
-  [4] Mayausiy Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39268
+  [1] Mayausiy Shrine · 图片 | https://img.gamewith.jp/img/9800b27bd7285bd1d4f80669717fc60b.png
+  [2] Mayausiy Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39268
+  [3] TotKText — Mayausiy Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0028; version: 1.2.1
+  [4] TotKText — Building Blocks | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2028; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: mayausiy-shrine-zelda.mp3

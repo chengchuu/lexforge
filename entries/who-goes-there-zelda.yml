@@ -5,16 +5,16 @@ part_of_speech: "proper noun"
 meaning: "寻找声音的主人；《王国之泪》中的任务名称。"
 example: "I accepted Who Goes There? after speaking to Jerrin."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Who Goes There? [2]。出处：[3]。
+  游戏画面：Who Goes There? [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Who Goes There?.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — Who Goes There? | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_LookingForTheVoiceLord/0000.json | key: Name; version: 1.2.1
-  [2] Who Goes There? · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/c4/TotK_Who_Goes_There%3F.png/320px-TotK_Who_Goes_There%3F.png
-  [3] Who Goes There?（Zelda Wiki） | https://zeldawiki.wiki/wiki/Who_Goes_There%3F
+  [1] Who Goes There? · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/c4/TotK_Who_Goes_There%3F.png/320px-TotK_Who_Goes_There%3F.png
+  [2] Who Goes There?（Zelda Wiki） | https://zeldawiki.wiki/wiki/Who_Goes_There%3F
+  [3] TotKText — Who Goes There? | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_LookingForTheVoiceLord/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 2
 audio: who-goes-there-zelda.mp3

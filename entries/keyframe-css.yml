@@ -17,13 +17,13 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Wiktionary — keyframe (English pronunciation) | https://en.wiktionary.org/w/index.php?title=keyframe&oldid=87981835 | (accent: US; accessed 2026-11-22).
-  [2] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [2] Wiktionary — keyframe (English pronunciation) | https://en.wiktionary.org/w/index.php?title=keyframe&oldid=87981835 | (accent: US; accessed 2026-11-22).
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

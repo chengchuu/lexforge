@@ -7,9 +7,9 @@ example: "Place a pin near the cave entrance."
 notes: |-
   用 pin 指引当前路线，用 stamp 标记以后想再去的地点。
 
-  配图：Delapouite 的 position marker 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
-
   Source: Prompt/20261203-lexforge-collect.md. Source form: pin.
+
+  配图：Delapouite 的 position marker 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
 
   --- References ---
   [1] position marker · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/position-marker.svg

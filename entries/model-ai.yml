@@ -8,6 +8,7 @@ example: "Choose a model that fits the task."
 notes: |-
   这里学习语言模型的技术含义。模型不等于管理工具执行和会话状态的 harness，也不等于提供模型访问接口的 provider。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

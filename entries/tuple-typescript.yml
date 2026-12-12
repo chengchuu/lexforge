@@ -10,13 +10,13 @@ code_example: |-
   const [id, name] = record;
   console.log(id.toFixed(0), name.toUpperCase());
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Wiktionary — tuple; English Pronunciation, US | https://en.wiktionary.org/w/index.php?title=tuple&oldid=89359660 | (accent: US; accessed 2026-11-22).
-  [2] TypeScript Handbook — Object Types | https://www.typescriptlang.org/docs/handbook/2/objects.html
+  [1] TypeScript Handbook — Object Types | https://www.typescriptlang.org/docs/handbook/2/objects.html
+  [2] Wiktionary — tuple; English Pronunciation, US | https://en.wiktionary.org/w/index.php?title=tuple&oldid=89359660 | (accent: US; accessed 2026-11-22).
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

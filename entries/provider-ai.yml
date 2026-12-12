@@ -8,6 +8,7 @@ example: "Select a provider, then choose an available model."
 notes: |-
   这里按模型接入语境理解；provider 不一定指模型开发公司，也可能接入本地运行后端。切换 provider 与切换模型、运行框架是不同选择。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

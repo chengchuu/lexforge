@@ -16,13 +16,13 @@ code_example: |-
     return <><button onClick={handleConfirm}>Confirm</button><output>{status}</output></>;
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] S. M. H. Collin — Dictionary of Computing, 5th ed., p. 128 (event handler) | https://image.slidesharecdn.com/dictionaryofcomputing-120601123423-phpapp02/75/Dictionary-of-computing-135-2048.jpg | (accent: UK; accessed 2026-11-22).
-  [2] React docs — Quick Start | https://react.dev/learn
+  [1] React docs — Quick Start | https://react.dev/learn
+  [2] S. M. H. Collin — Dictionary of Computing, 5th ed., p. 128 (event handler) | https://image.slidesharecdn.com/dictionaryofcomputing-120601123423-phpapp02/75/Dictionary-of-computing-135-2048.jpg | (accent: UK; accessed 2026-11-22).
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

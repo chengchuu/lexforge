@@ -5,16 +5,16 @@ part_of_speech: "proper noun"
 meaning: "北塔邦挞雪原。"
 example: "I crossed North Tabantha Snowfield on foot."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：North Tabantha Snowfield [2]。出处：[3]。
+  游戏画面：North Tabantha Snowfield [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: North Tabantha Snowfield.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — North Tabantha Snowfield | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: TabantaSnow_North; version: 1.2.1
-  [2] North Tabantha Snowfield · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/9d/TotK_North_Tabantha_Snowfield.png/320px-TotK_North_Tabantha_Snowfield.png
-  [3] North Tabantha Snowfield（Zelda Wiki） | https://zeldawiki.wiki/wiki/North_Tabantha_Snowfield
+  [1] North Tabantha Snowfield · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/9d/TotK_North_Tabantha_Snowfield.png/320px-TotK_North_Tabantha_Snowfield.png
+  [2] North Tabantha Snowfield（Zelda Wiki） | https://zeldawiki.wiki/wiki/North_Tabantha_Snowfield
+  [3] TotKText — North Tabantha Snowfield | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: TabantaSnow_North; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: north-tabantha-snowfield-zelda.mp3

@@ -5,9 +5,9 @@ part_of_speech: "proper noun"
 meaning: "足迹模式。"
 example: "Use Hero’s Path Mode to retrace your route."
 notes: |-
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Hero's Path Mode.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — Hero's Path Mode | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/AppMenuOverlay_00/0000.json | key: 1019, version 1.2.1

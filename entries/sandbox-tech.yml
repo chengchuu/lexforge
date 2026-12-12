@@ -10,6 +10,7 @@ notes: |-
   Codex CLI 的 --sandbox 选项选择执行隔离策略。本机帮助列出 read-only、workspace-write 和 danger-full-access。这里学习策略名称和边界含义，不建议为了方便自动扩大权限。沙箱策略与审批策略需要分开核对。
   学习语境: Codex CLI 0.169.0。
   操作参考：[1]
+
   Pronunciation source: [2]
 
   --- References ---

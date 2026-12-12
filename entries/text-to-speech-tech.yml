@@ -9,9 +9,10 @@ example: "Text-to-speech reads the example aloud."
 notes: |-
   作为 TTS language 的可复用基础子项。语音合成的语言、语音和可用能力取决于具体系统。不要把生成单词录音与 Anki 播放示例的原生 TTS 混为一谈。
   Reference: [1]
-  Pronunciation source: [2]
 
   Source: user-supplied LexForge field-label vocabulary.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] MDN: SpeechSynthesis | https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis | LexForge README.md, Audio.

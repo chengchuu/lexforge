@@ -6,15 +6,15 @@ meaning: "卡邦达；扶举招牌的角色"
 context: "出洞后遇到的可选解谜"
 example: "Addison needs help with a sign."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Addison [2]。
+  游戏画面：Addison [1]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Addison.
 
+  Game text reference: [2]
+
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_CraftSignboard001_Name; version: 1.2.1.
-  [2] Addison · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Addison_Model.png
+  [1] Addison · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Addison_Model.png
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_CraftSignboard001_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: addison-zelda.mp3

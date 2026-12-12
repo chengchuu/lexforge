@@ -11,18 +11,19 @@ notes: |-
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
-  Game text reference: [3]
-  日文名称参考：[4]
-
-  配图来源：[5]
+  日文名称参考：[3]
 
   Source: Prompt/20261104-lexforge.md. Source form: Josha.
+
+  Game text reference: [4]
+
+  配图来源：[5]
 
   --- References ---
   [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
   [2] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_BaseCamp_Assistant_Name; version: 1.2.1.
-  [4] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Josha 与「ジョシュア」的名称对应; 查阅日期: 2026-11-18。
+  [3] en.wikipedia.org | https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda:_Breath_of_the_Wild_and_Tears_of_the_Kingdom_characters#Notes | Wikipedia — List of The Legend of Zelda: Breath of the Wild and Tears of the Kingdom characters (Notes) · 核对内容: Josha 与「ジョシュア」的名称对应; 查阅日期: 2026-11-18。
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Npc_BaseCamp_Assistant_Name; version: 1.2.1.
   [5] zeldadungeon.net《王国之泪》游戏画面 | https://www.zeldadungeon.net/wiki/File%3AJosha_-_TotK_Character_Profile_art.png
 mnemonic: "日文名称联想：Josha 对应「ジョシュア」。仅用于识别和联想，不代表英文发音或词源。"
 added_on: "2026-11-04"

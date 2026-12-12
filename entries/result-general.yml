@@ -8,6 +8,7 @@ example: "Check the result before continuing."
 notes: |-
   result 不保证表示成功；错误信息也可能是一次操作返回的结果。这里保留通用义，不限定某种协议的字段名。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

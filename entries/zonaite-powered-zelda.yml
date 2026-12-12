@@ -6,16 +6,16 @@ meaning: "使用左纳尼乌姆材料强化；武器特性名称"
 context: "查看武器说明中的特性。"
 example: "Look for the Zonaite-Powered trait in the weapon description."
 notes: |-
-  Game text reference: [1]
-
-  武器说明中的搭配效果：截图 [2]，攻略出处 [3]。
+  武器说明中的搭配效果：截图 [1]，攻略出处 [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Zonaite-Powered.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/HiddenEssence/0000.json | key: ZonauDamageUp_Name; version: 1.2.1.
-  [2] Zonaite Sword · 拾取界面（Gamepressure） | https://www.gamepressure.com/the-legend-of-zelda-tears-of-the-kingdom/gfx/word/197620156.jpg
-  [3] Kyononis Shrine · Gamepressure | https://www.gamepressure.com/the-legend-of-zelda-tears-of-the-kingdom/kyononis-shrine/za10bcd
+  [1] Zonaite Sword · 拾取界面（Gamepressure） | https://www.gamepressure.com/the-legend-of-zelda-tears-of-the-kingdom/gfx/word/197620156.jpg
+  [2] Kyononis Shrine · Gamepressure | https://www.gamepressure.com/the-legend-of-zelda-tears-of-the-kingdom/kyononis-shrine/za10bcd
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/HiddenEssence/0000.json | key: ZonauDamageUp_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

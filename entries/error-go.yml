@@ -21,13 +21,13 @@ code_example: |-
       fmt.Println(err.Error()) // invalid input
   }
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — error (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/error
-  [2] Error handling and Go | https://go.dev/blog/error-handling-and-go
+  [1] Error handling and Go | https://go.dev/blog/error-handling-and-go
+  [2] Cambridge Dictionary — error (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/error
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

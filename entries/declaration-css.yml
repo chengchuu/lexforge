@@ -12,13 +12,13 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Collins Dictionary — declaration; American English | https://www.collinsdictionary.com/dictionary/english/declaration | (accent: US; accessed 2026-11-22).
-  [2] MDN — CSS styling basics | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+  [1] MDN — CSS styling basics | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+  [2] Collins Dictionary — declaration; American English | https://www.collinsdictionary.com/dictionary/english/declaration | (accent: US; accessed 2026-11-22).
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

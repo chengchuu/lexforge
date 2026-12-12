@@ -11,13 +11,13 @@ code_example: |-
   </style>
   <div class="sample"><span>One</span><span>Two</span><span>Three</span></div>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — display (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/display
-  [2] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [2] Cambridge Dictionary — display (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/display
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

@@ -5,16 +5,16 @@ part_of_speech: "proper noun"
 meaning: "博嘉多；Impa 的同行人员。"
 example: "Look for Cado before you continue."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Cado [2]。出处：[3]。
+  游戏画面：Cado [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Cado.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — Cado | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0003.json | key: Npc_Kakariko005_Name; version: 1.2.1
-  [2] Cado · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/74/TotK_Cado_Model.png/186px-TotK_Cado_Model.png
-  [3] Cado（Zelda Wiki） | https://zeldawiki.wiki/wiki/Cado
+  [1] Cado · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/74/TotK_Cado_Model.png/186px-TotK_Cado_Model.png
+  [2] Cado（Zelda Wiki） | https://zeldawiki.wiki/wiki/Cado
+  [3] TotKText — Cado | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0003.json | key: Npc_Kakariko005_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: cado-zelda.mp3

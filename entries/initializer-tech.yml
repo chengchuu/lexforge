@@ -8,9 +8,9 @@ example: "The initializer calls a helper function."
 notes: |-
   这里取变量或枚举成员初始化表达式的含义；不与整个初始化阶段等同。
 
-  Pronunciation source: [1]
-
   Source: reports/typescript-20261030.md. Source form: initializer. Historical source: server Git revision 47d01e69.
+
+  Pronunciation source: [1]
 
   --- References ---
   [1] Youdao Dictionary — initializer, programming noun | https://dict.youdao.com/result?lang=en&word=initializer | (accent: US; accessed 2026-11-28).

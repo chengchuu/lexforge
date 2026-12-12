@@ -8,9 +8,10 @@ example: "Transfer cash between the accounts."
 notes: |-
   Cash Transfer 作为界面搭配保留，不为每个现金划转组合另外建卡。此处不是文件传输。
   Reference: [1]
-  Pronunciation source: [2]
 
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S7；原标签: Cash Transfer。
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Moomoo API — Get Account Funds | https://openapi.moomoo.com/moomoo-api-doc/en/trade/get-funds.html

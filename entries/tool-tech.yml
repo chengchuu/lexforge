@@ -8,6 +8,7 @@ example: "The agent uses a tool to inspect the files."
 notes: |-
   这里学习软件工具义，范围可包含检索、文件操作和命令执行。工具是否可用以及能访问什么，由实际运行环境和权限决定。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

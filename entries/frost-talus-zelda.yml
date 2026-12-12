@@ -6,15 +6,15 @@ meaning: "冰岩巨人"
 context: "野外强敌标记"
 example: "Avoid the Frost Talus for now."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Frost Talus [2]。
+  游戏画面：Frost Talus [1]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Frost Talus.
 
+  Game text reference: [2]
+
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Attachment/0000.json | key: Item_Enemy_141_Adjective; version: 1.2.1.
-  [2] Frost Talus · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Frost_Talus_Model.png
+  [1] Frost Talus · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Frost_Talus_Model.png
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Attachment/0000.json | key: Item_Enemy_141_Adjective; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: frost-talus-zelda.mp3

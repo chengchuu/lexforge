@@ -5,16 +5,16 @@ part_of_speech: "proper noun"
 meaning: "避难壕；监视堡垒的地下设施。"
 example: "Meet me in the Emergency Shelter."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Emergency Shelter [2]。出处：[3]。
+  游戏画面：Emergency Shelter [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Emergency Shelter.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — Emergency Shelter | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: BaseCamp_Shelter; version: 1.2.1
-  [2] Emergency Shelter · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/33/TotK_Emergency_Shelter.png/320px-TotK_Emergency_Shelter.png
-  [3] Emergency Shelter（Zelda Wiki） | https://zeldawiki.wiki/wiki/Emergency_Shelter
+  [1] Emergency Shelter · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/33/TotK_Emergency_Shelter.png/320px-TotK_Emergency_Shelter.png
+  [2] Emergency Shelter（Zelda Wiki） | https://zeldawiki.wiki/wiki/Emergency_Shelter
+  [3] TotKText — Emergency Shelter | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: BaseCamp_Shelter; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 2
 audio: emergency-shelter-zelda.mp3

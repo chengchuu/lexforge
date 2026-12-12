@@ -13,9 +13,9 @@ code_example: |-
 notes: |-
   mapped type 表示映射类型，return type 表示返回类型；这里的 type 均采用编程含义。
 
-  Pronunciation source: [1]
-
   Source: typescript/typescript-64965-compiler.md. Source form: type.
+
+  Pronunciation source: [1]
 
   --- References ---
   [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).

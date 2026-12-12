@@ -20,9 +20,9 @@ notes: |-
   useEffect 可建立订阅、连接等同步关系。依赖变化时先清理旧同步再建立新同步，卸载时也要清理。开发环境 Strict Mode 会额外执行设置与清理检查。只为渲染推导数据时通常不需要 Effect，也不应把所有计算都放进 Effect。
   Verified reference: React: Synchronizing with Effects: [1]
 
-  Pronunciation source: [2]
-
   Source: Interviews/AprilSkill.md.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Verified reference: React: Synchronizing with Effects | https://react.dev/learn/synchronizing-with-effects

@@ -12,13 +12,13 @@ code_example: |-
     </li>
   </ul>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Collins Dictionary — nesting; British English | https://www.collinsdictionary.com/dictionary/english/nesting | (accent: UK; accessed 2026-11-22).
-  [2] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
+  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
+  [2] Collins Dictionary — nesting; British English | https://www.collinsdictionary.com/dictionary/english/nesting | (accent: UK; accessed 2026-11-22).
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

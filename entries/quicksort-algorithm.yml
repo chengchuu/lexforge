@@ -9,9 +9,9 @@ notes: |-
   分区把元素按与基准的比较结果分开，再处理更小的子问题。空区间和单元素区间无需继续。常见随机化版本的期望时间为 O(n log n)，最坏可到 O(n²)。原地与额外数组版本的空间不同，重复值需保证每轮推进。
   Verified reference: NIST DADS: quicksort: [1]
 
-  Pronunciation source: [2]
-
   Source: Interviews/AprilSkill.md.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Verified reference: NIST DADS: quicksort | https://xlinux.nist.gov/dads/HTML/quicksort.html

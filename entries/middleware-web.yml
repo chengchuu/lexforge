@@ -9,9 +9,9 @@ notes: |-
   可处理日志、认证、错误等横切行为。注册顺序和是否向下游传递控制会影响结果。不同框架的 next 语义不同，应按框架约定处理返回值、异步等待和错误。
   Verified reference: Koa: Cascading: [1]
 
-  Pronunciation source: [2]
-
   Source: Interviews/AprilSkill.md.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Verified reference: Koa: Cascading | https://koajs.com/

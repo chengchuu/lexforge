@@ -8,6 +8,7 @@ example: "Check the plugin’s compatibility before loading it."
 notes: |-
   plugin 也写作 plug-in；本条以软件界面常见的 plugin 为词头。实际加载形式依宿主而异，不必是单个脚本文件。已有 JavaScript plugin 条目侧重 Bootstrap，本条学习通用插件概念。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

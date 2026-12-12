@@ -5,9 +5,9 @@ part_of_speech: "proper noun"
 meaning: "沉睡于地底神殿的谜团；《王国之泪》中的任务名称。"
 example: "I’ve put A Mystery in the Depths on hold."
 notes: |-
-  Game text reference: [1]
-
   Source: Prompt/20261205-lexforge-collect.md. Source form: A Mystery in the Depths.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — A Mystery in the Depths | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_DeepHoleSurvey2/0000.json | key: Name; version: 1.2.1

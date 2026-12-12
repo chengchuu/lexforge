@@ -14,9 +14,9 @@ notes: |-
   const 固定的是绑定。对象仍是同一个，属性可以修改。
   Reference: [1]
 
-  Pronunciation source: [2]
-
   Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] MDN — const | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const

@@ -6,15 +6,15 @@ meaning: "冰雪长袍魔法师"
 context: "对话中，玩家用火属性箭矢击败了这个敌人。"
 example: "I used a fire arrow against the Ice Wizzrobe."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Ice Wizzrobe [2]。
+  游戏画面：Ice Wizzrobe [1]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Ice Wizzrobe.
 
+  Game text reference: [2]
+
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Wizzrobe_Ice_Name; version: 1.2.1.
-  [2] Ice Wizzrobe · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Ice_Wizzrobe_Model.png
+  [1] Ice Wizzrobe · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Ice_Wizzrobe_Model.png
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Wizzrobe_Ice_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

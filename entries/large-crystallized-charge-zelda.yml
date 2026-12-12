@@ -5,9 +5,9 @@ part_of_speech: "proper noun"
 meaning: "左纳乌能源大结晶。"
 example: "I found a Large Crystallized Charge."
 notes: |-
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Large Crystallized Charge.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — Large Crystallized Charge | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0011.json | key: Energy_Material_03_Name, version 1.2.1

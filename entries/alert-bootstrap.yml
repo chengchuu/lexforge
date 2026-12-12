@@ -8,13 +8,13 @@ example: "Show an alert when the form cannot be saved."
 code_example: |-
   <div class="alert alert-success">Your settings were saved.</div>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Collins Dictionary — alert; American English | https://www.collinsdictionary.com/dictionary/english/alert | (accent: US; accessed 2026-11-22).
-  [2] Bootstrap 5.3 documentation — alerts | https://getbootstrap.com/docs/5.3/components/alerts/
+  [1] Bootstrap 5.3 documentation — alerts | https://getbootstrap.com/docs/5.3/components/alerts/
+  [2] Collins Dictionary — alert; American English | https://www.collinsdictionary.com/dictionary/english/alert | (accent: US; accessed 2026-11-22).
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

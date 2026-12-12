@@ -8,6 +8,7 @@ example: "Load the skill when its workflow fits the task."
 notes: |-
   在 Agent Skills 格式中，核心是 SKILL.md；还可包含脚本和参考材料。技能指导如何完成任务，不等于工具本身，也不保证加载后每个脚本都会执行。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

@@ -8,9 +8,10 @@ example: "The screen includes futures quotes."
 notes: |-
   保留金融词常用复数 futures，不按普通 future 的将来义处理。不判断 NVDA Futures 的具体交易所、结算方式或合约规格。
   Reference: [1]
-  Pronunciation source: [2]
 
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S5；原标签: Futures。
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] CME Group — Definition of a Futures Contract | https://www.cmegroup.com/education/courses/introduction-to-futures/definition-of-a-futures-contract

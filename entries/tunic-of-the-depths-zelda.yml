@@ -5,9 +5,9 @@ part_of_speech: "proper noun"
 meaning: "暗黑服；地底套装的上衣。"
 example: "I plan to get the Tunic of the Depths."
 notes: |-
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Tunic of the Depths.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — Tunic of the Depths | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0007.json | key: Armor_1141_Upper_Name, version 1.2.1

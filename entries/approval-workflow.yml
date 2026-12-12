@@ -10,6 +10,7 @@ notes: |-
   approval 关注某次操作是否获准，permission 关注允许的访问和操作范围。审批方式受会话策略影响。这里学习批准操作的含义，不把某个审批策略作为所有会话的固定默认值。
   学习语境: Codex CLI 0.169.0。
   操作参考：[1]
+
   Pronunciation source: [2]
 
   --- References ---

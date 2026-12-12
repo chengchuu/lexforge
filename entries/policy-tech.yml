@@ -8,6 +8,7 @@ example: "The policy requires approval for this operation."
 notes: |-
   此处不是保险单。策略规则、某次审批结果和自然语言指令是不同概念；具体规则是否生效、在哪一层执行，应查实际工具实现。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

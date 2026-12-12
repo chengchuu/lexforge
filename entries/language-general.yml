@@ -9,9 +9,10 @@ example: "Choose a voice that matches the language."
 notes: |-
   在朗读设置中，language 指要朗读的语言。词条语言、释义使用的语言和设备已安装的语音是不同概念。
   Reference: [1]
-  Pronunciation source: [2]
 
   Source: user-supplied LexForge field-label vocabulary.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Merriam-Webster: language | https://www.merriam-webster.com/dictionary/language

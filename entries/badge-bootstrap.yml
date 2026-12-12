@@ -8,13 +8,13 @@ example: "The badge shows the number of unread messages."
 code_example: |-
   <span class="badge text-bg-primary">New</span>
 notes: |-
-  Pronunciation source: [1]
+  Source: [1]
 
-  Source: [2]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — badge (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/badge
-  [2] Bootstrap 5.3 documentation — badge | https://getbootstrap.com/docs/5.3/components/badge/
+  [1] Bootstrap 5.3 documentation — badge | https://getbootstrap.com/docs/5.3/components/badge/
+  [2] Cambridge Dictionary — badge (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/badge
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

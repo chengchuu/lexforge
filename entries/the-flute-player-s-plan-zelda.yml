@@ -4,9 +4,9 @@ word: "The Flute Player's Plan"
 part_of_speech: "proper noun"
 meaning: "吹笛少年寻找之物；游戏中的任务名称。"
 notes: |-
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: The Flute Player's Plan.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — The Flute Player's Plan | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Orchestra03/0000.json | key: Name, version 1.2.1

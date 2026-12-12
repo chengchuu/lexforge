@@ -8,6 +8,7 @@ example: "Use delegation for a focused review task."
 notes: |-
   任务委派应说明范围、预期结果和约束。它不同于 DOM 的 event delegation；也不必意味着交接整个任务或启动并行执行。
   Reference: [1]
+
   Pronunciation source: [2]
 
   --- References ---

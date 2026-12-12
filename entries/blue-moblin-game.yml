@@ -6,16 +6,16 @@ meaning: "蓝色莫力布林。"
 context: "玩家在瞭望塔附近确认的敌人。"
 example: "I decided not to fight the Blue Moblin."
 notes: |-
-  Game text reference: [1]
-
-  游戏画面：Blue Moblin [2]。出处：[3]。
+  游戏画面：Blue Moblin [1]。出处：[2]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Blue Moblin.
 
+  Game text reference: [3]
+
   --- References ---
-  [1] TotKText — Blue Moblin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Moriblin_Middle_Name; version: 1.2.1
-  [2] Blue Moblin · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d1/TotK_Blue_Moblin_Model.png/277px-TotK_Blue_Moblin_Model.png
-  [3] Blue Moblin（Zelda Wiki） | https://zeldawiki.wiki/wiki/Blue_Moblin
+  [1] Blue Moblin · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d1/TotK_Blue_Moblin_Model.png/277px-TotK_Blue_Moblin_Model.png
+  [2] Blue Moblin（Zelda Wiki） | https://zeldawiki.wiki/wiki/Blue_Moblin
+  [3] TotKText — Blue Moblin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Moriblin_Middle_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 2
 audio: blue-moblin-game.mp3

@@ -12,19 +12,19 @@ notes: |-
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
-  Game text reference: [2]
-
-  Memory-aid source: [3]
-
-  配图来源：[4]
+  Memory-aid source: [2]
 
   Source: Prompt/20261104-lexforge.md. Source form: Autobuild.
   Source: lexforge/20261208-lexforge-collect.md.
 
+  Game text reference: [3]
+
+  配图来源：[4]
+
   --- References ---
   [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_AutoBuilder_Name; version: 1.2.1.
-  [3] Merriam-Webster.com Dictionary — auto- | https://www.merriam-webster.com/dictionary/auto-
+  [2] Merriam-Webster.com Dictionary — auto- | https://www.merriam-webster.com/dictionary/auto-
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_AutoBuilder_Name; version: 1.2.1.
   [4] nintendo.com《王国之泪》游戏画面 | https://www.nintendo.com/en-za/Games/Smart-device-games/ZELDA-NOTES-2790439.html
 word_formation: "auto- (自动) + build (建造)。这是可辨认的英语构成说明，不表示已核实命名史。"
 added_on: "2026-11-04"

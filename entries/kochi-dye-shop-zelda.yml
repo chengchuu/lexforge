@@ -4,9 +4,9 @@ word: "Kochi Dye Shop"
 part_of_speech: "proper noun"
 meaning: "珂奇屋；哈特诺村的染色店。"
 notes: |-
-  Game text reference: [1]
-
   Source: lexforge/20261208-lexforge-collect.md. Source form: Kochi Dye Shop.
+
+  Game text reference: [1]
 
   --- References ---
   [1] TotKText — Kochi Dye Shop | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json | key: HatenoShop_Somemono, version 1.2.1

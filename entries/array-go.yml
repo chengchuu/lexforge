@@ -21,9 +21,9 @@ notes: |-
   Go 数组的长度属于类型。\[2]int 与 \[3]int 是不同的类型。
   Reference: [1]
 
-  Pronunciation source: [2]
-
   Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] Go specification — Array types | https://go.dev/ref/spec#Array_types

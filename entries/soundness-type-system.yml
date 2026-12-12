@@ -16,9 +16,9 @@ notes: |-
 
   Reference: [1]
 
-  Pronunciation source: [2]
-
   Source: reports/typescript-20261029.md. Source form: soundness.
+
+  Pronunciation source: [2]
 
   --- References ---
   [1] TypeScript Handbook: Type Compatibility / A Note on Soundness | https://www.typescriptlang.org/docs/handbook/type-compatibility.html#a-note-on-soundness
