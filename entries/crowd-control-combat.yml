@@ -5,7 +5,14 @@ part_of_speech: "noun phrase"
 meaning: "群体控制；限制敌人行动"
 example: "Freezing is useful for crowd control."
 notes: |-
+  发音提示：crowd —；control /kənˈtroʊl/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: crowd control.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — control | https://dictionary.cambridge.org/dictionary/english/control | US, accessed 2026-12-10
 added_on: "2026-12-03"
 learning_priority: 2
 audio: crowd-control-combat.mp3

@@ -6,15 +6,20 @@ meaning: "茨茨齐齐雪原 鸟望台"
 context: "对话结束时，玩家把这座鸟望台定为下一站。"
 example: "Pikida Stonegrove Skyview Tower is my next destination."
 notes: |-
-  游戏画面：Pikida Stonegrove Skyview Tower [1]。
+  发音提示：Pikida —；Stonegrove —；Skyview —；Tower /ˈtaʊər/ [1]
+
+  游戏画面：Pikida Stonegrove Skyview Tower [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Pikida Stonegrove Skyview Tower.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] Pikida Stonegrove Skyview Tower · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Pikida_Stonegrove_Skyview_Tower.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Tower03; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/tower | Collins Dictionary — tower; tower in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Pikida Stonegrove Skyview Tower · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Pikida_Stonegrove_Skyview_Tower.png
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Tower03; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

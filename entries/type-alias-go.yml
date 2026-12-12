@@ -18,13 +18,19 @@ code_example: |-
       fmt.Printf("%T %v\n", booking, ticket) // main.TicketID 42
   }
 notes: |-
+  发音提示：type /taɪp/ [1]；alias /ˈeɪ.li.əs/ [2]
+
   BookingID 是 TicketID 的别名，二者类型相同，可以直接赋值。%T 打印原定义类型的名字。
-  Reference: [1]
+  Reference: [3]
 
   Source: guides/SHARED_WORD_AUDIO_PLAN.md.
 
+  Pronunciation source: [1] [2]
+
   --- References ---
-  [1] Go specification — Alias declarations | https://go.dev/ref/spec#Alias_declarations
+  [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+  [2] Cambridge Dictionary — alias | https://dictionary.cambridge.org/dictionary/english/alias | (US, accessed 2026-11-20).
+  [3] Go specification — Alias declarations | https://go.dev/ref/spec#Alias_declarations
 audio: type-alias-typescript.mp3
 added_on: "2026-12-11"
 learning_priority: 2

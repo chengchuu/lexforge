@@ -5,7 +5,14 @@ part_of_speech: "noun phrase"
 meaning: "悬崖壁"
 example: "The cave opens onto a cliff face."
 notes: |-
+  发音提示：cliff /klɪf/ [1]；face —
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: cliff face.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cliff | Collins Dictionary — cliff; cliff in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 added_on: "2026-12-03"
 learning_priority: 2
 prerequisites:

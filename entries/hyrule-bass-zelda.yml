@@ -5,22 +5,27 @@ part_of_speech: "noun"
 meaning: "海拉鲁鲈鱼；《王国之泪》中的材料名称。"
 example: "Cook a Hyrule Bass on its own to make a fish skewer."
 notes: |-
+  发音提示：Hyrule —；Bass /bæs/ [1]
+
   烹饪：手上只有 Hyrule Bass 时，也可以单独入锅做 Fish Skewer。煮熟比直接生吃能回复更多红心。
-  玩法来源：[1]
   玩法来源：[2]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Hyrule Bass.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
 
-  配图来源：[2]
+  Game text reference: [4]
+
+  配图来源：[3]
 
   --- References ---
-  [1] Fish Skewer 配方表 | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Recipes
-  [2] Kiranico《王国之泪》材料图标 | https://zelda.kiranico.com/totk/data/materials/Item_FishGet_A | Hyrule Bass 物品说明（Kiranico）
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0017.json | key: Item_FishGet_A_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/bass | Collins Dictionary — bass; bass in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Fish Skewer 配方表 | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Recipes
+  [3] Kiranico《王国之泪》材料图标 | https://zelda.kiranico.com/totk/data/materials/Item_FishGet_A | Hyrule Bass 物品说明（Kiranico）
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0017.json | key: Item_FishGet_A_Name; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

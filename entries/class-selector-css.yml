@@ -10,10 +10,15 @@ code_example: |-
   </style>
   <p class="highlight">Deadline: Friday</p>
 notes: |-
-  Source: [1]
+  发音提示：class —；selector /səˈlek.tɚ/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] W3C — Selectors Level 4 | https://www.w3.org/TR/selectors-4/
+  [1] Cambridge Dictionary — selector (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/selector
+  [2] W3C — Selectors Level 4 | https://www.w3.org/TR/selectors-4/
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

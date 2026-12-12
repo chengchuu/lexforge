@@ -5,19 +5,24 @@ part_of_speech: "proper noun"
 meaning: "献给大妖精的小夜曲；《王国之泪》中的任务名称。"
 example: "I plan to start Serenade to a Great Fairy later."
 notes: |-
+  发音提示：Serenade /ˌser.əˈneɪd/ [1]；to —；a —；Great —；Fairy —
+
   报告接到支线可说 I’ve accepted Serenade to a Great Fairy. 用 completed 表示已完成。
 
-  游戏画面：Serenade to a Great Fairy [1]。出处：[2]。
+  游戏画面：Serenade to a Great Fairy [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Serenade to a Great Fairy.
   Source: lexforge/20261208-lexforge-collect.md.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
+
+  Game text reference: [4]
 
   --- References ---
-  [1] Serenade to a Great Fairy · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d5/TotK_Serenade_to_a_Great_Fairy.png/320px-TotK_Serenade_to_a_Great_Fairy.png
-  [2] Serenade to a Great Fairy（Zelda Wiki） | https://zeldawiki.wiki/wiki/Serenade_to_a_Great_Fairy
-  [3] TotKText — Serenade to a Great Fairy | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Tribune16/0000.json | key: Name; version: 1.2.1
+  [1] Cambridge Dictionary — serenade | https://dictionary.cambridge.org/dictionary/english/serenade | US; accessed 2026-12-05
+  [2] Serenade to a Great Fairy · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d5/TotK_Serenade_to_a_Great_Fairy.png/320px-TotK_Serenade_to_a_Great_Fairy.png
+  [3] Serenade to a Great Fairy（Zelda Wiki） | https://zeldawiki.wiki/wiki/Serenade_to_a_Great_Fairy
+  [4] TotKText — Serenade to a Great Fairy | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Tribune16/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 2
 audio: serenade-to-a-great-fairy-zelda.mp3

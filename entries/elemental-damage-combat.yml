@@ -5,9 +5,16 @@ part_of_speech: "noun phrase"
 meaning: "元素伤害"
 example: "The attack deals elemental damage."
 notes: |-
+  发音提示：elemental —；damage /ˈdæmɪdʒ/ [1]
+
   判断抗性时要区分箭矢命中的伤害和附带的属性伤害。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: elemental damage.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/damage | Collins Dictionary — damage; damage in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 added_on: "2026-12-03"
 learning_priority: 2
 audio: elemental-damage-combat.mp3

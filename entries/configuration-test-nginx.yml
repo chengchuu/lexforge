@@ -7,13 +7,19 @@ example: "Run a configuration test before reloading the server."
 code_example: |-
   nginx -p "$LAB/" -c nginx.conf -e stderr -t
 notes: |-
+  发音提示：configuration /kənˌfɪɡjəˈreɪʃən/ [1]；test /tɛst/ [2]
+
   先按实验指南创建 LAB 和 nginx.conf。此命令对应 nginx -t。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] NGINX documentation — Command-line parameters | https://nginx.org/en/docs/switches.html
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/configuration | Collins Dictionary — configuration; configuration in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+  [2] Collins Dictionary — test; test in American English 1 | https://www.collinsdictionary.com/dictionary/english/test | (accent: US; accessed 2026-11-18).
+  [3] NGINX documentation — Command-line parameters | https://nginx.org/en/docs/switches.html
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

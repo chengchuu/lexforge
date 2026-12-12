@@ -5,16 +5,23 @@ part_of_speech: "proper noun"
 meaning: "和火之贤者阿沅的盟约。"
 example: "I want to unlock the Vow of Yunobo, Sage of Fire."
 notes: |-
-  游戏画面：Vow of Yunobo, Sage of Fire [1]。出处：[2]。
+  发音提示：Vow /vaʊ/ [1]；of —；Yunobo —；Sage /seɪdʒ/ [2]；of —；Fire /faɪr/ [3]
+
+  游戏画面：Vow of Yunobo, Sage of Fire [4]。出处：[5]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Vow of Yunobo, Sage of Fire.
 
-  Game text reference: [3]
+  Pronunciation source: [1] [2] [3]
+
+  Game text reference: [6]
 
   --- References ---
-  [1] Vow of Yunobo, Sage of Fire · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/8/82/TotK_Vow_of_Yunobo%2C_Sage_of_Fire_Icon.png
-  [2] Vow of Yunobo, Sage of Fire（Zelda Wiki） | https://zeldawiki.wiki/wiki/Vow_of_Yunobo%2C_Sage_of_Fire
-  [3] TotKText — Vow of Yunobo, Sage of Fire | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SageSoul_Goron_Name; version: 1.2.1
+  [1] Oxford Advanced Learner’s Dictionary — vow | https://www.oxfordlearnersdictionaries.com/definition/english/vow_2 | accent: US; accessed 2026-12-05.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sage | Collins Dictionary — sage; sage in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/fire | Collins Dictionary — fire; fire in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] Vow of Yunobo, Sage of Fire · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/8/82/TotK_Vow_of_Yunobo%2C_Sage_of_Fire_Icon.png
+  [5] Vow of Yunobo, Sage of Fire（Zelda Wiki） | https://zeldawiki.wiki/wiki/Vow_of_Yunobo%2C_Sage_of_Fire
+  [6] TotKText — Vow of Yunobo, Sage of Fire | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SageSoul_Goron_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: vow-of-yunobo-sage-of-fire-zelda.mp3

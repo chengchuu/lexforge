@@ -5,11 +5,13 @@ part_of_speech: "phrase"
 meaning: "耐寒；承受寒冷环境影响的能力。"
 example: "Wear armor that offers cold resistance."
 notes: |-
+  发音提示：cold —；resistance /rɪˈzɪstəns/ [1]
+
   要去海布拉等寒冷地区，可以在出发前吃一份 Spicy Sautéed Peppers，先取得 Cold Resistance 效果。
-  玩法来源：[1]
+  玩法来源：[2]
 
   同时穿戴 Archaic Warm Greaves 与 Snowquill Tunic 时，两件防具各提供一级耐寒，合计二级。耐寒用于应对低温环境。冰属性攻击和冰冷水域有各自的伤害规则。
-  玩法来源：[2] [3] [4]
+  玩法来源：[3] [4] [5]
 
   本作 Spicy 料理可提供耐寒效果；不要因为 spicy 的字面义而误认为增加耐热。
 
@@ -17,14 +19,17 @@ notes: |-
 
   Source: Prompt/20261104-lexforge.md. Source form: Cold Resistance.
 
-  配图来源：[5]
+  Pronunciation source: [1]
+
+  配图来源：[6]
 
   --- References ---
-  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
-  [2] Archaic Warm Greaves（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Archaic_Warm_Greaves
-  [3] Snowquill Tunic（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Snowquill_Tunic
-  [4] Chill-Proof（Zelda Wiki，《王国之泪》段落） | https://zeldawiki.wiki/wiki/Chill-Proof#Tears_of_the_Kingdom
-  [5] Zelda Central《王国之泪》状态效果图标，图为 Cold Resistance | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/resistance | Collins Dictionary — resistance; resistance in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [3] Archaic Warm Greaves（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Archaic_Warm_Greaves
+  [4] Snowquill Tunic（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Snowquill_Tunic
+  [5] Chill-Proof（Zelda Wiki，《王国之泪》段落） | https://zeldawiki.wiki/wiki/Chill-Proof#Tears_of_the_Kingdom
+  [6] Zelda Central《王国之泪》状态效果图标，图为 Cold Resistance | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
 added_on: "2026-11-04"
 learning_priority: 1
 prerequisites:

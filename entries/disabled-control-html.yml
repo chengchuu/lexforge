@@ -9,12 +9,17 @@ code_example: |-
     <label>Region <input name="region" value="West" disabled></label>
   </form>
 notes: |-
+  发音提示：disabled —；control /kənˈtroʊl/ [1]
+
   禁用控件通常不可聚焦，也不进入表单数据。readonly 只在支持它的控件上阻止编辑，和 disabled 的行为不同。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
+  [1] Cambridge Dictionary — control | https://dictionary.cambridge.org/dictionary/english/control | US, accessed 2026-12-10
+  [2] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

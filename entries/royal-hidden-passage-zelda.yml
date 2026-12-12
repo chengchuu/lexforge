@@ -5,12 +5,19 @@ part_of_speech: "proper noun"
 meaning: "王族的密道。"
 example: "Enter the Royal Hidden Passage."
 notes: |-
+  发音提示：Royal /ˈrɔɪəl/ [1]；Hidden /ˈhɪdən/ [2]；Passage /ˈpæsɪdʒ/ [3]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: Royal Hidden Passage.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2] [3]
+
+  Game text reference: [4]
 
   --- References ---
-  [1] TotKText — Royal Hidden Passage | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: Cave_CentralHyrule_0018; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/royal | Collins Dictionary — royal; royal in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hidden | Collins Dictionary — hidden; hidden in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/passage | Collins Dictionary — passage; passage in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] TotKText — Royal Hidden Passage | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: Cave_CentralHyrule_0018; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: royal-hidden-passage-zelda.mp3

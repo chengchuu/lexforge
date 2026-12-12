@@ -10,10 +10,16 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Source: [1]
+  发音提示：CSS /ˌsiː.esˈes/ [1]；property /ˈprɑpərti/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [1] Cambridge Dictionary — CSS (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/css
+  [2] Collins Dictionary — property; property in American English | https://www.collinsdictionary.com/dictionary/english/property | (accent: US; accessed 2026-11-18).
+  [3] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

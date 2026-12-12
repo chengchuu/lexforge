@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "从上次中断处继续"
 example: "I'll pick up where I left off tomorrow."
 notes: |-
+  发音提示：pick —；up —；where —；one —；left /left/ [1]；off —
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: pick up where one left off.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — left | https://dictionary.cambridge.org/dictionary/english/left | US, accessed 2026-12-10
 added_on: "2026-12-03"
 learning_priority: 1
 audio: pick-up-where-one-left-off-navigation.mp3

@@ -10,12 +10,17 @@ code_example: |-
   copy.user.name = "Grace";
   console.log(original.user.name, copy.user.name); // Ada Grace
 notes: |-
+  发音提示：deep —；copy /ˈkɑpi/ [1]
+
   先确定需要支持的类型和共享引用语义。structuredClone 支持多种类型和循环引用，但不能复制函数等所有值。JSON 往返会丢失或改变部分数据，也不能处理循环引用，不是通用深拷贝方案。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: Deep copy: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: Deep copy: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Verified reference: MDN: Deep copy | https://developer.mozilla.org/en-US/docs/Glossary/Deep_copy
+  [1] Collins Dictionary — copy; copy in American English | https://www.collinsdictionary.com/dictionary/english/copy | (accent: US; accessed 2026-11-18).
+  [2] Verified reference: MDN: Deep copy | https://developer.mozilla.org/en-US/docs/Glossary/Deep_copy
 related_entries:
   - shallow-copy-javascript
 added_on: "2026-10-31"

@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "从未做过某事。"
 example: "I've never upgraded my stamina."
 notes: |-
+  发音提示：have —；never /ˈnev.ɚ/ [1]；done —；something —
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: have never done something.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — never (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/dictionary/english/never?topic=balance-and-imbalance
 added_on: "2026-12-05"
 learning_priority: 1
 audio: have-never-done-something-communication.mp3

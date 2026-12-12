@@ -5,20 +5,26 @@ part_of_speech: "noun"
 meaning: "浮游石；《王国之泪》中的左纳乌装置。"
 example: "A Hover Stone can stay suspended in the air."
 notes: |-
+  发音提示：Hover /ˈhʌvər/ [1]；Stone /stoʊn/ [2]
+
   装置：需要在半空中停住一块平台时，可以用 Hover Stone。把它放到合适的位置再启动，浮游石会悬停在那里。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Hover Stone.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[1]
+  Game text reference: [4]
+
+  配图来源：[3]
 
   --- References ---
-  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FloatingStone_A_01 | Hover Stone 装置说明（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_FloatingStone_Capsule_A_01_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hover | Collins Dictionary — hover; hover in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stone | Collins Dictionary — stone; stone in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_FloatingStone_A_01 | Hover Stone 装置说明（Kiranico）
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_FloatingStone_Capsule_A_01_Name; version: 1.2.1.
 word_formation: "hover (悬停) + stone (石头)。说明英文名称构成；游戏简体中文名为浮游石。"
 added_on: "2026-11-04"
 learning_priority: 2

@@ -13,12 +13,17 @@ code_example: |-
     return <><Fare quantity={2} price={5} /><Fare quantity={2} price={5} /></>;
   }
 notes: |-
+  发音提示：pure —；component /kəmˈpoʊ.nənt/ [1]
+
   这里指通用的渲染纯性。React.PureComponent 则是具体的类组件 API。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] React docs — Keeping Components Pure | https://react.dev/learn/keeping-components-pure
+  [1] Cambridge Dictionary — component (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/component
+  [2] React docs — Keeping Components Pure | https://react.dev/learn/keeping-components-pure
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

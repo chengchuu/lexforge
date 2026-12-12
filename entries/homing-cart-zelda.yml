@@ -5,20 +5,26 @@ part_of_speech: "noun"
 meaning: "追踪平台车；《王国之泪》中的左纳乌装置。"
 example: "Once it is running, the Homing Cart heads toward nearby enemies."
 notes: |-
+  发音提示：Homing /ˈhoʊmɪŋ/ [1]；Cart /kɑrt/ [2]
+
   装置：想让攻击装置主动靠近怪物，可以把它装在 Homing Cart 上。启动后，车会自行朝怪物移动。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Homing Cart.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[1]
+  Game text reference: [4]
+
+  配图来源：[3]
 
   --- References ---
-  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Chaser_A_01 | Homing Cart 装置说明（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_Chaser_Capsule_A_01_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/homing | Collins Dictionary — homing; homing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cart | Collins Dictionary — cart; cart in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_Chaser_A_01 | Homing Cart 装置说明（Kiranico）
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_Chaser_Capsule_A_01_Name; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

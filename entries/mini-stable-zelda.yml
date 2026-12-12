@@ -5,16 +5,21 @@ part_of_speech: "proper noun"
 meaning: "驿站分站。"
 example: "The Mini Stable needs a roof repair."
 notes: |-
-  游戏画面：Mini Stable [1]。出处：[2]。
+  发音提示：Mini —；Stable /ˈsteɪbəl/ [1]
+
+  游戏画面：Mini Stable [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Mini Stable.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
+
+  Game text reference: [4]
 
   --- References ---
-  [1] Mini Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/35/TotK_Mini_Stable.png/320px-TotK_Mini_Stable.png
-  [2] Mini Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/Mini_Stable
-  [3] TotKText — Mini Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: HorseStableBranchOffice_BaseCamp; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stable | Collins Dictionary — stable; stable in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Mini Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/35/TotK_Mini_Stable.png/320px-TotK_Mini_Stable.png
+  [3] Mini Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/Mini_Stable
+  [4] TotKText — Mini Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: HorseStableBranchOffice_BaseCamp; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: mini-stable-zelda.mp3

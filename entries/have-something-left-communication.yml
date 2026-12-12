@@ -5,9 +5,16 @@ part_of_speech: "phrase"
 meaning: "还有……剩下；还剩某物。"
 example: "I only have one Korok Seed left."
 notes: |-
+  发音提示：have —；something —；left /left/ [1]
+
   I still have some time left.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: have one left.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — left | https://dictionary.cambridge.org/dictionary/english/left | US, accessed 2026-12-10
 added_on: "2026-12-05"
 learning_priority: 1
 audio: have-something-left-communication.mp3

@@ -10,10 +10,15 @@ code_example: |-
     <button>Reserve</button>
   </form>
 notes: |-
-  Source: [1]
+  发音提示：constraint /kənˈstreɪnt/ [1]；validation —
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
+  [1] Cambridge Dictionary — constraint | https://dictionary.cambridge.org/dictionary/english/constraint | US; accessed 2026-12-05
+  [2] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

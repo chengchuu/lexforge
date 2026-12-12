@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "排除一种可能性。"
 example: "We can rule out one possible cause."
 notes: |-
+  发音提示：rule /ruːl/ [1]；out —
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: rule out a possibility.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — rule | https://dictionary.cambridge.org/us/dictionary/english/rule | US /ruːl/; accessed 2026-12-03
 added_on: "2026-12-05"
 learning_priority: 1
 audio: rule-out-communication.mp3

@@ -21,10 +21,16 @@ code_example: |-
       fmt.Println(c.n) // 1
   }
 notes: |-
-  Source: [1]
+  发音提示：pointer /ˈpɔɪn.t̬ɚ/ [1]；receiver /rɪˈsiː.vɚ/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Go specification — Method sets | https://go.dev/ref/spec#Method_sets
+  [1] Cambridge Dictionary — pointer (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/pointer
+  [2] Cambridge Dictionary — receiver (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/receiver
+  [3] Go specification — Method sets | https://go.dev/ref/spec#Method_sets
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

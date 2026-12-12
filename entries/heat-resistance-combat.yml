@@ -5,8 +5,10 @@ part_of_speech: "phrase"
 meaning: "耐热；承受酷暑环境影响的能力。"
 example: "This gear offers heat resistance for trips across the desert."
 notes: |-
+  发音提示：heat —；resistance /rɪˈzɪstəns/ [1]
+
   白天要经过炎热地区时，可以用 Chilly Elixir 获得 Heat Resistance。看效果名就能判断它对应高温环境。
-  玩法来源：[1]
+  玩法来源：[2]
 
   耐热针对酷暑，与火山高温或火焰环境所需的耐火防护不是同一机制。
 
@@ -14,11 +16,14 @@ notes: |-
 
   Source: Prompt/20261104-lexforge.md. Source form: Heat Resistance.
 
-  配图来源：[2]
+  Pronunciation source: [1]
+
+  配图来源：[3]
 
   --- References ---
-  [1] Chilly Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Chilly_Elixir
-  [2] The Nerd Stash《王国之泪》物品栏截图，以 Chilly Elixir 的 Heat Resistance 效果为例 | https://thenerdstash.com/the-best-items-to-use-for-elixirs-in-tears-of-the-kingdom/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/resistance | Collins Dictionary — resistance; resistance in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Chilly Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Chilly_Elixir
+  [3] The Nerd Stash《王国之泪》物品栏截图，以 Chilly Elixir 的 Heat Resistance 效果为例 | https://thenerdstash.com/the-best-items-to-use-for-elixirs-in-tears-of-the-kingdom/
 added_on: "2026-11-04"
 learning_priority: 1
 prerequisites:

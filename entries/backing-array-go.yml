@@ -18,10 +18,15 @@ code_example: |-
       fmt.Println(a) // [1 9 3]
   }
 notes: |-
-  Source: [1]
+  发音提示：backing —；array /əˈreɪ/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Go specification — Types | https://go.dev/ref/spec#Types
+  [1] Collins Dictionary — array; array in American English | https://www.collinsdictionary.com/dictionary/english/array | (accent: US; accessed 2026-11-18).
+  [2] Go specification — Types | https://go.dev/ref/spec#Types
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

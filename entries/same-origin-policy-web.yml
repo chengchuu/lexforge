@@ -5,12 +5,17 @@ part_of_speech: noun phrase
 meaning: "同源策略；限制脚本访问不同源资源的浏览器安全机制。"
 example: "The same-origin policy restricts cross-origin reads."
 notes: |-
+  发音提示：same-origin —；policy /ˈpɑləsi/ [1]
+
   源通常由协议、主机和端口共同确定。跨源读取受到限制，不等于所有跨源请求都无法发送。嵌入资源、导航与脚本读取的规则不同；CORS 可授权特定跨源读取。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: Same-origin policy: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: Same-origin policy: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Verified reference: MDN: Same-origin policy | https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/policy | Collins Dictionary — policy; policy in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+  [2] Verified reference: MDN: Same-origin policy | https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy
 added_on: "2026-10-31"
 learning_priority: 1
 audio: same-origin-policy-web.mp3

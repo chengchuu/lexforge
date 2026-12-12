@@ -5,20 +5,25 @@ part_of_speech: "noun"
 meaning: "士兵之剑；《王国之泪》中的装备名称。"
 example: "The Soldier's Broadsword lets you charge attacks faster."
 notes: |-
+  发音提示：Soldier's —；Broadsword /ˈbrɔdˌsɔrd/ [1]
+
   武器：想更快打出蓄力攻击，可以选 Soldier's Broadsword。这里的 charged attack 指游戏中的蓄力攻击。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Soldier's Broadsword.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[1]
+  Game text reference: [3]
+
+  配图来源：[2]
 
   --- References ---
-  [1] Kiranico《王国之泪》武器图标，对应词条所引的游戏文本编号 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_112 | Soldier's Broadsword 武器说明（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json | key: Weapon_Sword_112_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/broadsword | Collins Dictionary — broadsword; broadsword in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Kiranico《王国之泪》武器图标，对应词条所引的游戏文本编号 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_112 | Soldier's Broadsword 武器说明（Kiranico）
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json | key: Weapon_Sword_112_Name; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

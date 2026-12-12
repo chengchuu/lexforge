@@ -6,6 +6,8 @@ meaning: "任务状态。"
 context: "区分已领取、进行中、未解锁和完成。"
 example: "The quest state hasn't changed."
 notes: |-
+  发音提示：quest /kwɛst/ [1]；state /steɪt/ [2]
+
   任务是否已接取与地图上是否已有传送点是两种状态。检查冒险日志可以确认任务进度。
 
   The map marker hasn't turned blue.
@@ -13,6 +15,12 @@ notes: |-
   The quest has been updated.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: quest state.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/quest | Collins Dictionary — quest; quest in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Cambridge Dictionary — state (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/state
 added_on: "2026-12-05"
 learning_priority: 2
 audio: quest-state-exploration.mp3

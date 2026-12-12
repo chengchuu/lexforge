@@ -16,12 +16,18 @@ code_example: |-
     return <button id="city" onClick={() => setCity('Kyoto')}>Switch from {city}</button>;
   }
 notes: |-
+  发音提示：dependency /dɪˈpen.dən.si/ [1]；array /əˈreɪ/ [2]
+
   例如 useEffect 的第二个参数。省略数组与提供空数组有不同含义。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] React docs — Lifecycle of Reactive Effects | https://react.dev/learn/lifecycle-of-reactive-effects
+  [1] Cambridge Dictionary — dependency (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/dependency
+  [2] Collins Dictionary — array; array in American English | https://www.collinsdictionary.com/dictionary/english/array | (accent: US; accessed 2026-11-18).
+  [3] React docs — Lifecycle of Reactive Effects | https://react.dev/learn/lifecycle-of-reactive-effects
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

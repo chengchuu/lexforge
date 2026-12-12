@@ -5,13 +5,18 @@ part_of_speech: "phrase"
 meaning: "超出范围；距离远到某种动作或设备无法触及"
 example: "Stay out of range of the enemy's attacks."
 notes: |-
+  发音提示：out —；of —；range /reɪndʒ/ [1]
+
   用 ZL 锁定前，先靠近到可以选中目标的位置。目标过远时，可缩短距离后再尝试。
-  玩法来源：[1]
+  玩法来源：[2]
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §4.
 
+  Pronunciation source: [1]
+
   --- References ---
-  [1] TotK Controls（QuestFern） | https://questfern.com/totk/guides/controls/
+  [1] Cambridge Dictionary — range (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/range
+  [2] TotK Controls（QuestFern） | https://questfern.com/totk/guides/controls/
 added_on: "2026-11-30"
 learning_priority: 2
 audio: out-of-range-general.mp3

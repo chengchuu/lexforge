@@ -5,13 +5,20 @@ part_of_speech: "noun"
 meaning: "恐惧与贪婪指数；用于概括市场偏恐惧或偏贪婪情绪的指标。"
 example: "The fear and greed index summarizes market sentiment."
 notes: |-
+  发音提示：fear /fɪr/ [1]；and —；greed /ɡrid/ [2]；index /ˈɪnˌdɛks/ [3]
+
   只收录指标名称与一般用途。提供方算法、权重、分数阈值和统计范围未核实，不写进字段，也不把某个读数当成未来涨跌的保证。
-  Reference: [1]
+  Reference: [4]
 
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S2；原标签: Fear & Greed Index。
 
+  Pronunciation source: [1] [2] [3]
+
   --- References ---
-  [1] Moomoo Open API — Crypto fear-and-greed history and overview | https://open.moomoo.com/api/quote/crypto-market/crypto-fear-greed-history
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/fear | Collins Dictionary — fear; fear in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accessed 2026-11-06).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/greed | Collins Dictionary — greed; greed in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accessed 2026-11-06).
+  [3] Collins Dictionary — index; index in American English | https://www.collinsdictionary.com/dictionary/english/index | (accent: US; accessed 2026-11-18).
+  [4] Moomoo Open API — Crypto fear-and-greed history and overview | https://open.moomoo.com/api/quote/crypto-market/crypto-fear-greed-history
 added_on: "2026-11-06"
 learning_priority: 2
 prerequisites:

@@ -4,12 +4,18 @@ word: "The Flute Player's Plan"
 part_of_speech: "proper noun"
 meaning: "吹笛少年寻找之物；游戏中的任务名称。"
 notes: |-
+  发音提示：The —；Flute /fluːt/ [1]；Player's —；Plan /plæn/ [2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: The Flute Player's Plan.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] TotKText — The Flute Player's Plan | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Orchestra03/0000.json | key: Name, version 1.2.1
+  [1] Cambridge Dictionary — flute | https://dictionary.cambridge.org/dictionary/english/flute | US, accessed 2026-12-08
+  [2] Cambridge Dictionary — plan | https://dictionary.cambridge.org/dictionary/english/plan | (US, accessed 2026-11-20).
+  [3] TotKText — The Flute Player's Plan | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Orchestra03/0000.json | key: Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: the-flute-player-s-plan-zelda.mp3

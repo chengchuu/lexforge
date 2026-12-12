@@ -10,12 +10,17 @@ code_example: |-
     <tr><td>Monday</td><td>9 a.m.</td></tr>
   </table>
 notes: |-
+  发音提示：column /ˈkɑləm/ [1]；span —
+
   用 colspan 指定跨列范围。表头单元格与数据单元格均可使用。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Tabular data | https://html.spec.whatwg.org/multipage/tables.html
+  [1] Collins Dictionary — column; American English | https://www.collinsdictionary.com/dictionary/english/column | (accent: US; accessed 2026-11-22).
+  [2] WHATWG HTML — Tabular data | https://html.spec.whatwg.org/multipage/tables.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

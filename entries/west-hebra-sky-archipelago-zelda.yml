@@ -6,15 +6,21 @@ meaning: "西海布拉天空诸岛"
 context: "Ijo-o Shrine 所在区域"
 example: "Explore the West Hebra Sky Archipelago."
 notes: |-
-  游戏画面：West Hebra Sky Archipelago [1]。
+  发音提示：West —；Hebra —；Sky /skaɪ/ [1]；Archipelago /ˌɑrkəˈpɛləˌɡoʊ/ [2]
+
+  游戏画面：West Hebra Sky Archipelago [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: West Hebra Sky Archipelago.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [4]
 
   --- References ---
-  [1] West Hebra Sky Archipelago · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_West_Hebra_Sky_Archipelago.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: SkyIslands_Hebra04; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sky | Collins Dictionary — sky; sky in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/archipelago | Collins Dictionary — archipelago; archipelago in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] West Hebra Sky Archipelago · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_West_Hebra_Sky_Archipelago.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: SkyIslands_Hebra04; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

@@ -5,21 +5,26 @@ part_of_speech: "noun"
 meaning: "防御提升；《王国之泪》中的能力效果名称。"
 example: "Drink an elixir with Defense Up before a tough fight."
 notes: |-
+  发音提示：Defense /dɪˈfɛns/ [1]；Up —
+
   要打容易受伤的一场战斗时，可以先喝 Tough Elixir 获得暂时的防御提升。Defense Up 对应防御数值的提升。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Defense Up.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[3]
+  Game text reference: [3]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Tough Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tough_Elixir
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Buff/0000.json | key: DefenseUp; version: 1.2.1.
-  [3] Zelda Central《王国之泪》状态效果图标，图为 Defense Up | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/defense | Collins Dictionary — defense; defense in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Tough Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tough_Elixir
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Buff/0000.json | key: DefenseUp; version: 1.2.1.
+  [4] Zelda Central《王国之泪》状态效果图标，图为 Defense Up | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
 added_on: "2026-11-04"
 learning_priority: 2
 audio: defense-up-zelda.mp3

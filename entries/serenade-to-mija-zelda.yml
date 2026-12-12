@@ -4,12 +4,17 @@ word: "Serenade to Mija"
 part_of_speech: "proper noun"
 meaning: "献给弥佳的小夜曲；游戏中的任务名称。"
 notes: |-
+  发音提示：Serenade /ˌser.əˈneɪd/ [1]；to —；Mija —
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Serenade to Mija.
 
-  Game text reference: [1]
+  Pronunciation source: [1]
+
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Serenade to Mija | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Fairy2/0000.json | key: Name, version 1.2.1
+  [1] Cambridge Dictionary — serenade | https://dictionary.cambridge.org/dictionary/english/serenade | US; accessed 2026-12-05
+  [2] TotKText — Serenade to Mija | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Fairy2/0000.json | key: Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: serenade-to-mija-zelda.mp3

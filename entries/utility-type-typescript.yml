@@ -10,10 +10,15 @@ code_example: |-
   const published: Readonly<Config> = { timeout: 500, retries: 1, ...update };
   console.log(published.retries); // 3
 notes: |-
-  Source: [1]
+  发音提示：utility —；type /taɪp/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
+  [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+  [2] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

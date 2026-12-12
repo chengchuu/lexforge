@@ -5,20 +5,25 @@ part_of_speech: "noun"
 meaning: "操纵杆；《王国之泪》中的左纳乌装置。"
 example: "Attach a Steering Stick to the cart to control its direction."
 notes: |-
+  发音提示：Steering —；Stick /stɪk/ [1]
+
   装置：把 Steering Stick 装到车上就能控制方向。操作它时，还会一并启动连接好的左纳乌装置。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Steering Stick.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[1]
+  Game text reference: [3]
+
+  配图来源：[2]
 
   --- References ---
-  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_ControlStick_A_01 | Steering Stick 装置说明（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_ControlStick_Capsule_A_01_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stick | Collins Dictionary — stick; stick in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_ControlStick_A_01 | Steering Stick 装置说明（Kiranico）
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_ControlStick_Capsule_A_01_Name; version: 1.2.1.
 word_formation: "steering（控制方向）+ stick（杆）；组合表示操纵杆。"
 added_on: "2026-11-04"
 learning_priority: 2

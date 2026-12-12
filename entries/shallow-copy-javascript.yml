@@ -10,12 +10,17 @@ code_example: |-
   copy.user.name = "Grace";
   console.log(copy !== original, original.user.name); // true Grace
 notes: |-
+  发音提示：shallow —；copy /ˈkɑpi/ [1]
+
   对象展开或 Object.assign 可创建外层副本。修改副本的普通自有值不改变原对象，但修改共享的嵌套对象会影响两边。复制属性不等于保留全部原型或属性描述符。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: Shallow copy: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: Shallow copy: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Verified reference: MDN: Shallow copy | https://developer.mozilla.org/en-US/docs/Glossary/Shallow_copy
+  [1] Collins Dictionary — copy; copy in American English | https://www.collinsdictionary.com/dictionary/english/copy | (accent: US; accessed 2026-11-18).
+  [2] Verified reference: MDN: Shallow copy | https://developer.mozilla.org/en-US/docs/Glossary/Shallow_copy
 added_on: "2026-10-31"
 learning_priority: 1
 prerequisites:

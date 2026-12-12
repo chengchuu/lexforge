@@ -5,20 +5,26 @@ part_of_speech: "noun"
 meaning: "冰龙头；《王国之泪》中的左纳乌装置。"
 example: "The Frost Emitter blows a stream of cold air."
 notes: |-
+  发音提示：Frost /frɔst/ [1]；Emitter /iˈmɪtər/ [2]
+
   装置：想用冷气拖慢敌人时，可以朝它开启 Frost Emitter。对能受冰冻影响的敌人尤其有用。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Frost Emitter.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[1]
+  Game text reference: [4]
+
+  配图来源：[3]
 
   --- References ---
-  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SnowMachine_A_01 | Frost Emitter 装置说明（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_SnowMachine_Capsule_A_01_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/frost | Collins Dictionary — frost; frost in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/emitter | Collins Dictionary — emitter; emitter in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SnowMachine_A_01 | Frost Emitter 装置说明（Kiranico）
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_SnowMachine_Capsule_A_01_Name; version: 1.2.1.
 word_formation: "frost (冰霜) + emitter (发射装置)。说明名称构成；游戏简体中文名为冰龙头。"
 added_on: "2026-11-04"
 learning_priority: 2

@@ -5,11 +5,18 @@ part_of_speech: "phrase"
 meaning: "偶然遇到；发现"
 example: "I came across a shrine on the way."
 notes: |-
+  发音提示：come /kʌm/ [1]；across —
+
   I ran into a monster 也是偶然遇到。已经遇见用 met。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: come across.
 
   Source: game-zelda-num/20261212-lexforge-collect.md. Source form: come across.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — come | https://dictionary.cambridge.org/us/dictionary/english/come | US /kʌm/; accessed 2026-12-03
 added_on: "2026-12-03"
 learning_priority: 1
 audio: come-across-navigation.mp3

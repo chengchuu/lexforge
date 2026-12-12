@@ -5,12 +5,18 @@ part_of_speech: "proper noun"
 meaning: "王族马鞍。"
 example: "I selected the Royal Saddle."
 notes: |-
+  发音提示：Royal /ˈrɔɪəl/ [1]；Saddle /ˈsæd.əl/ [2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Royal Saddle.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] TotKText — Royal Saddle | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Horse/0000.json | key: GameRomHorseSaddle_02_Name, version 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/royal | Collins Dictionary — royal; royal in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Cambridge Dictionary — saddle | https://dictionary.cambridge.org/dictionary/english/saddle | US, accessed 2026-12-08
+  [3] TotKText — Royal Saddle | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Horse/0000.json | key: GameRomHorseSaddle_02_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: royal-saddle-zelda.mp3

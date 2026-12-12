@@ -5,16 +5,22 @@ part_of_speech: "proper noun"
 meaning: "给地底人拍照！；《王国之泪》中的任务名称。"
 example: "I've completed Camera Work in the Depths."
 notes: |-
-  游戏画面：Camera Work in the Depths [1]。出处：[2]。
+  发音提示：Camera —；Work /wɜrk/ [1]；in —；the —；Depths UK /dɛpθs/ [2]
+
+  游戏画面：Camera Work in the Depths [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Camera Work in the Depths.
 
-  Game text reference: [3]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [5]
 
   --- References ---
-  [1] Camera Work in the Depths · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/eb/TotK_Camera_Work_in_the_Depths.png/320px-TotK_Camera_Work_in_the_Depths.png
-  [2] Camera Work in the Depths（Zelda Wiki） | https://zeldawiki.wiki/wiki/Camera_Work_in_the_Depths
-  [3] TotKText — Camera Work in the Depths | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_GetCamera/0000.json | key: Name; version: 1.2.1
+  [1] Collins Dictionary — work; work in American English | https://www.collinsdictionary.com/dictionary/english/work | (accent: US; accessed 2026-11-19).
+  [2] Collins Dictionary — depths; depths in British English | https://www.collinsdictionary.com/dictionary/english/depths | (accent: UK; accessed 2026-11-18).
+  [3] Camera Work in the Depths · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/eb/TotK_Camera_Work_in_the_Depths.png/320px-TotK_Camera_Work_in_the_Depths.png
+  [4] Camera Work in the Depths（Zelda Wiki） | https://zeldawiki.wiki/wiki/Camera_Work_in_the_Depths
+  [5] TotKText — Camera Work in the Depths | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_GetCamera/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 2
 audio: camera-work-in-the-depths-zelda.mp3

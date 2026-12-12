@@ -10,10 +10,15 @@ code_example: |-
     <span class="visually-hidden">Close preview</span>
   </button>
 notes: |-
-  Source: [1]
+  发音提示：visually —；hidden /ˈhɪdən/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Bootstrap 5.3 documentation — visually hidden | https://getbootstrap.com/docs/5.3/helpers/visually-hidden/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hidden | Collins Dictionary — hidden; hidden in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Bootstrap 5.3 documentation — visually hidden | https://getbootstrap.com/docs/5.3/helpers/visually-hidden/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

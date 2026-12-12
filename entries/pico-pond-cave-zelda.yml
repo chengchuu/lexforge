@@ -5,12 +5,18 @@ part_of_speech: "proper noun"
 meaning: "鲁皮湖的洞窟。"
 example: "I explored Pico Pond Cave."
 notes: |-
+  发音提示：Pico —；Pond /pɑːnd/ [1]；Cave /keɪv/ [2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Pico Pond Cave.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] TotKText — Pico Pond Cave | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_HyruleForest_0006, version 1.2.1
+  [1] Oxford Advanced Learner’s Dictionary — pond | https://www.oxfordlearnersdictionaries.com/definition/english/pond | accent: US; accessed 2026-12-05.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cave | Collins Dictionary — cave; cave in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] TotKText — Pico Pond Cave | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_HyruleForest_0006, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: pico-pond-cave-zelda.mp3

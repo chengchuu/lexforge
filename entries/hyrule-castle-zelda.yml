@@ -5,8 +5,10 @@ part_of_speech: "noun"
 meaning: "海拉鲁城堡；《王国之泪》中的地点或设施。"
 example: "Follow the quest marker toward Hyrule Castle."
 notes: |-
+  发音提示：Hyrule —；Castle /ˈkæsəl/ [1]
+
   在冒险日志看到 Crisis at Hyrule Castle 后，可以跟着地图目标推进。拿到滑翔帆以前，这条主线值得先跟。
-  玩法来源：[1]
+  玩法来源：[2]
 
   来源组合或标题: Crisis at Hyrule Castle。
 
@@ -14,14 +16,17 @@ notes: |-
 
   Source: Prompt/20261104-lexforge.md. Source form: Hyrule Castle.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[3]
+  Game text reference: [3]
+
+  配图来源：[4]
 
   --- References ---
-  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0007.json | key: LargeDungeonHyruleCastle; version: 1.2.1.
-  [3] VoxGaming《王国之泪》海拉鲁城堡截图 | https://www.voxgaming.fr/blog/tuto/comment-avoir-la-tunique-du-prodige-tears-of-the-kingdom--115.php
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/castle | Collins Dictionary — castle; castle in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0007.json | key: LargeDungeonHyruleCastle; version: 1.2.1.
+  [4] VoxGaming《王国之泪》海拉鲁城堡截图 | https://www.voxgaming.fr/blog/tuto/comment-avoir-la-tunique-du-prodige-tears-of-the-kingdom--115.php
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

@@ -5,8 +5,10 @@ part_of_speech: "noun"
 meaning: "白龙；本作在空中飞行的一条龙。"
 example: "Look for the Master Sword on the Light Dragon's head."
 notes: |-
+  发音提示：Light /laɪt/ [1]；Dragon /ˈdræɡən/ [2]
+
   想拔剑时，要抵达白龙头部并准备至少两整圈常规精力。精力不足时，可以先做神庙提高上限。
-  玩法来源：[1]
+  玩法来源：[3]
 
   本作剧情中与塞尔达的龙化有关；包含剧情剧透。
 
@@ -14,14 +16,18 @@ notes: |-
 
   Source: Prompt/20261104-lexforge-background.md. Source form: Light Dragon.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[3]
+  Game text reference: [4]
+
+  配图来源：[5]
 
   --- References ---
-  [1] Recovering the Hero’s Sword（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Recovering_the_Hero%27s_Sword
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Dragon_Light_001_Name; version: 1.2.1.
-  [3] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Dragon_Light_001
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/light | Collins Dictionary — light; light in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/dragon | Collins Dictionary — dragon; dragon in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Recovering the Hero’s Sword（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Recovering_the_Hero%27s_Sword
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0001.json | key: Enemy_Dragon_Light_001_Name; version: 1.2.1.
+  [5] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Dragon_Light_001
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

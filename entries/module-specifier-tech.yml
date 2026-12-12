@@ -15,9 +15,16 @@ code_example: |-
   import { greeting } from "./greet"; // "./greet" is the module specifier.
   console.log(greeting);
 notes: |-
+  发音提示：module /ˈmɑː.dʒuːl/ [1]；specifier —
+
   模块说明符不保证是文件路径，也可能是包名。原文采用 module-specifier 的连字符形式。
 
   Source: reports/typescript-20261029.md. Source form: module-specifier.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — module (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/module
 added_on: "2026-11-03"
 learning_priority: 2
 prerequisites:

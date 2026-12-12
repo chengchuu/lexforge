@@ -11,12 +11,17 @@ code_example: |-
     docker pull "$ref"
   )
 notes: |-
+  发音提示：image /ˈɪm.ɪdʒ/ [1]；digest —
+
   先通过标签拉取镜像，再取出注册中心提供的摘要引用并用它拉取。标签可以移动，摘要由内容决定。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Docker Docs — docker image pull | https://docs.docker.com/reference/cli/docker/image/pull/
+  [1] Cambridge Dictionary — image | https://dictionary.cambridge.org/dictionary/english/image | (US, accessed 2026-11-20).
+  [2] Docker Docs — docker image pull | https://docs.docker.com/reference/cli/docker/image/pull/
 added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:

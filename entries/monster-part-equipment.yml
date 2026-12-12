@@ -5,9 +5,16 @@ part_of_speech: "noun phrase"
 meaning: "怪物部件"
 example: "Mix a critter with a monster part."
 notes: |-
+  发音提示：monster /ˈmɑːn.stɚ/ [1]；part —
+
   准备使用稀有素材前，先考虑要把它留作融合材料还是药剂材料。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: monster part.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — monster | https://dictionary.cambridge.org/dictionary/english/monster | US, accessed 2026-12-10
 added_on: "2026-12-03"
 learning_priority: 2
 audio: monster-part-equipment.mp3

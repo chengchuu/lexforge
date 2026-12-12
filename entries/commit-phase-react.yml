@@ -15,10 +15,15 @@ code_example: |-
     </>;
   }
 notes: |-
-  Source: [1]
+  发音提示：commit /kəˈmɪt/ [1]；phase —
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] React docs — Render and Commit | https://react.dev/learn/render-and-commit
+  [1] Collins Dictionary — commit; commit in American English | https://www.collinsdictionary.com/dictionary/english/commit | (accent: US; accessed 2026-11-18).
+  [2] React docs — Render and Commit | https://react.dev/learn/render-and-commit
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

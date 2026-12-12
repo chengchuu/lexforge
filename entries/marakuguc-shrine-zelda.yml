@@ -5,19 +5,24 @@ part_of_speech: "proper noun"
 meaning: "马拉克古奇神庙；挑战为 Wheeled Wonders（冲刺之物）。"
 example: "Look for Marakuguc Shrine on the map."
 notes: |-
-  游戏画面：Marakuguc Shrine [1]。出处：[2]。
+  发音提示：Marakuguc —；Shrine /ʃraɪn/ [1]
+
+  游戏画面：Marakuguc Shrine [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Marakuguc Shrine — Wheeled Wonders.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
 
   Game text reference: [4]
 
+  Game text reference: [5]
+
   --- References ---
-  [1] Marakuguc Shrine · 图片 | https://img.gamewith.jp/img/27b525682907b9aa77a9a2ee2ec215aa.png
-  [2] Marakuguc Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39035
-  [3] TotKText — Marakuguc Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0064; version: 1.2.1
-  [4] TotKText — Wheeled Wonders | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2064; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Marakuguc Shrine · 图片 | https://img.gamewith.jp/img/27b525682907b9aa77a9a2ee2ec215aa.png
+  [3] Marakuguc Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39035
+  [4] TotKText — Marakuguc Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0064; version: 1.2.1
+  [5] TotKText — Wheeled Wonders | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2064; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: marakuguc-shrine-zelda.mp3

@@ -5,14 +5,19 @@ part_of_speech: "noun phrase"
 meaning: "缓存失效处理；在依赖变化后使旧缓存结果不再被当作有效结果使用。"
 example: "Cache invalidation prevents stale completion results."
 notes: |-
+  发音提示：cache /kæʃ/ [1]；invalidation —
+
   这里指通用的缓存失效处理，不等同于 HTTP 缓存再验证。
 
-  Memory-aid source: [1]
+  Memory-aid source: [2]
 
   Source: reports/typescript-20261029.md. Source form: cache invalidation.
 
+  Pronunciation source: [1]
+
   --- References ---
-  [1] MDN — HTTP caching | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cache | Collins Dictionary — cache; cache in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] MDN — HTTP caching | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching
 mnemonic: "记忆画面：缓存柜上有两张标签。失效时把旧结果标成“先别用”，再验证时拿着旧凭据问“还能用吗”。"
 related_entries:
   - cache-revalidation-web

@@ -10,10 +10,16 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Source: [1]
+  发音提示：shorthand /ˈʃɔrtˌhænd/ [1]；property /ˈprɑpərti/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] W3C — CSS Cascading and Inheritance Level 5 | https://www.w3.org/TR/css-cascade-5/
+  [1] Collins Dictionary — shorthand; shorthand in American English | https://www.collinsdictionary.com/dictionary/english/shorthand | (accent: US; accessed 2026-11-18).
+  [2] Collins Dictionary — property; property in American English | https://www.collinsdictionary.com/dictionary/english/property | (accent: US; accessed 2026-11-18).
+  [3] W3C — CSS Cascading and Inheritance Level 5 | https://www.w3.org/TR/css-cascade-5/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

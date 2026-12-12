@@ -5,22 +5,27 @@ part_of_speech: "proper noun"
 meaning: "马亚乌希尤神庙；挑战为 Building Blocks（排列组合）。"
 example: "Look for Mayausiy Shrine on the map."
 notes: |-
+  发音提示：Mayausiy —；Shrine /ʃraɪn/ [1]
+
   本次把神庙作为装置补给路线的参考点。Building Blocks 仍是挑战名称。
 
-  游戏画面：Mayausiy Shrine [1]。出处：[2]。
+  游戏画面：Mayausiy Shrine [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Mayausiy Shrine — Building Blocks.
   Source: lexforge/20261208-lexforge-collect.md.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
 
   Game text reference: [4]
 
+  Game text reference: [5]
+
   --- References ---
-  [1] Mayausiy Shrine · 图片 | https://img.gamewith.jp/img/9800b27bd7285bd1d4f80669717fc60b.png
-  [2] Mayausiy Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39268
-  [3] TotKText — Mayausiy Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0028; version: 1.2.1
-  [4] TotKText — Building Blocks | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2028; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Mayausiy Shrine · 图片 | https://img.gamewith.jp/img/9800b27bd7285bd1d4f80669717fc60b.png
+  [3] Mayausiy Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39268
+  [4] TotKText — Mayausiy Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0028; version: 1.2.1
+  [5] TotKText — Building Blocks | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2028; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: mayausiy-shrine-zelda.mp3

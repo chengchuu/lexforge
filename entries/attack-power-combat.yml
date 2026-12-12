@@ -5,18 +5,24 @@ part_of_speech: "phrase"
 meaning: "攻击力"
 example: "Compare the attack power of the two swords before you choose one."
 notes: |-
+  发音提示：attack /əˈtæk/ [1]；power /ˈpaʊ̯.ɚ/ [2]
+
   在材料栏找适合附到武器上的东西时，可以用 Fuse Attack Power 排序。先按这项找到候选，再看材料的额外用途。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: attack power.
 
-  配图来源：[2]
+  Pronunciation source: [1] [2]
+
+  配图来源：[4]
 
   --- References ---
-  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
-  [2] dengekionline.com《王国之泪》游戏截图，以武器详情里剑形图标旁的攻击数值为例 | https://dengekionline.com/articles/185831/images/10/
+  [1] Cambridge Dictionary — attack | https://dictionary.cambridge.org/dictionary/english/attack | US, accessed 2026-12-10
+  [2] Wiktionary《power》英语 General American 读音 | https://en.wiktionary.org/wiki/power | accent: US; accessed 2026-11-30.
+  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [4] dengekionline.com《王国之泪》游戏截图，以武器详情里剑形图标旁的攻击数值为例 | https://dengekionline.com/articles/185831/images/10/
 word_formation: "attack (攻击) + power (力量、能力)，整体表示攻击力。"
 added_on: "2026-11-04"
 learning_priority: 1

@@ -7,10 +7,15 @@ example: "The end tag closes the paragraph in the markup."
 code_example: |-
   <p>Arrive <em>early</em> to check in.</p>
 notes: |-
-  Source: [1]
+  发音提示：end —；tag /tæɡ/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
+  [1] Cambridge Dictionary — tag (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/tag
+  [2] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

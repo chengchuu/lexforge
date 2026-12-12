@@ -5,22 +5,27 @@ part_of_speech: noun
 meaning: 附加电池；提高电池容量的道具
 example: An Energy Well lets you run the devices longer.
 notes: |-
+  发音提示：Energy —；Well /wɛl/ [1]
+
   在电池制造机用能源结晶获得附加电池后，随身电池能存下更多能量。Energy Well 记成扩容用的部件。
-  玩法来源：[1]
   玩法来源：[2]
+  玩法来源：[3]
 
   来源释义：能量单元。游戏简体中文用「附加电池」。
 
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
 
-  配图来源：[2]
+  Game text reference: [4]
+
+  配图来源：[3]
 
   --- References ---
-  [1] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
-  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/key_items/Obj_EnergyUtuwa_A_01
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_EnergyUtuwa_A_01_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/well | Collins Dictionary — well; well in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/key_items/Obj_EnergyUtuwa_A_01
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_EnergyUtuwa_A_01_Name; version: 1.2.1.
 mnemonic: "记忆画面：随身电池旁多出一格空容量。Energy Cell 是供能的电池，Energy Well 是让容量增加的那一格。"
 added_on: "2026-11-20"
 learning_priority: 3

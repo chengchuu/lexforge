@@ -5,13 +5,18 @@ part_of_speech: "noun"
 meaning: "《王国之泪》中的神庙；挑战主题为 Combat Training: Archery"
 example: "Practice archery in Makurukis Shrine."
 notes: |-
+  发音提示：Makurukis —；Shrine /ʃraɪn/ [1]
+
   训练要求用弓箭命中魔像头部。
-  玩法来源：[1]
+  玩法来源：[2]
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.15.
 
+  Pronunciation source: [1]
+
   --- References ---
-  [1] Makurukis Shrine（QuestFern） | https://questfern.com/totk/shrines/makurukis-shrine/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Makurukis Shrine（QuestFern） | https://questfern.com/totk/shrines/makurukis-shrine/
 added_on: "2026-11-30"
 learning_priority: 3
 prerequisites:

@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "返回向某人汇报。"
 example: "I need to report back to Josha."
 notes: |-
+  发音提示：report —；back /bæk/ [1]；to —
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: report back to someone.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — back | https://dictionary.cambridge.org/us/dictionary/english/back | US /bæk/; accessed 2026-12-03
 added_on: "2026-12-05"
 learning_priority: 1
 audio: report-back-to-communication.mp3

@@ -7,12 +7,17 @@ example: "Give the decorative image an empty alt attribute."
 code_example: |-
   <p><img src="/blue.svg" width="16" height="16" alt=""> Forecast</p>
 notes: |-
+  发音提示：decorative —；image /ˈɪm.ɪdʒ/ [1]
+
   对于纯装饰的 img，使用 alt=""，让辅助技术能够跳过图像。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] W3C WAI — Images Tutorial | https://www.w3.org/WAI/tutorials/images/
+  [1] Cambridge Dictionary — image | https://dictionary.cambridge.org/dictionary/english/image | (US, accessed 2026-11-20).
+  [2] W3C WAI — Images Tutorial | https://www.w3.org/WAI/tutorials/images/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

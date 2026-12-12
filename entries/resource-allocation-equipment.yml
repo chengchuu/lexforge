@@ -6,7 +6,14 @@ meaning: "资源分配。"
 context: "选择生命值或精力升级。"
 example: "Good resource allocation improves exploration efficiency."
 notes: |-
+  发音提示：resource —；allocation /ˌæl.əˈkeɪ.ʃən/ [1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: resource allocation.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — allocation | https://dictionary.cambridge.org/dictionary/english/allocation | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:

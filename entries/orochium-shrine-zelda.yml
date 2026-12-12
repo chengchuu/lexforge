@@ -5,19 +5,24 @@ part_of_speech: "proper noun"
 meaning: "欧罗奇乌姆神庙；挑战为 Courage to Fall（坠落之勇）。"
 example: "Look for Orochium Shrine on the map."
 notes: |-
-  游戏画面：Orochium Shrine [1]。出处：[2]。
+  发音提示：Orochium —；Shrine /ʃraɪn/ [1]
+
+  游戏画面：Orochium Shrine [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Orochium Shrine — Courage to Fall.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
 
   Game text reference: [4]
 
+  Game text reference: [5]
+
   --- References ---
-  [1] Orochium Shrine · 图片 | https://img.gamewith.jp/img/f762f68c60d6a3a8922bf059957aef5b.png
-  [2] Orochium Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39038
-  [3] TotKText — Orochium Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0019; version: 1.2.1
-  [4] TotKText — Courage to Fall | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2019; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Orochium Shrine · 图片 | https://img.gamewith.jp/img/f762f68c60d6a3a8922bf059957aef5b.png
+  [3] Orochium Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39038
+  [4] TotKText — Orochium Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0019; version: 1.2.1
+  [5] TotKText — Courage to Fall | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2019; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: orochium-shrine-zelda.mp3

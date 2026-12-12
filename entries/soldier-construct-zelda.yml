@@ -5,20 +5,25 @@ part_of_speech: "noun"
 meaning: "兵队魔像；《王国之泪》中的怪物或首领名称。"
 example: "A Soldier Construct stood at the entrance to the shrine."
 notes: |-
+  发音提示：Soldier /ˈsoʊldʒər/ [1]；Construct —
+
   以 Soldier Construct I 为例，它头顶的装饰像刀刃一样锋利。观察它的头部动作后再贴身。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Soldier Construct.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[1]
+  Game text reference: [3]
+
+  配图来源：[2]
 
   --- References ---
-  [1] Kiranico《王国之泪》图鉴，图为 Soldier Construct I | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zonau_Robot_Junior
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: SoldierGolem; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/soldier | Collins Dictionary — soldier; soldier in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Kiranico《王国之泪》图鉴，图为 Soldier Construct I | https://zelda.kiranico.com/totk/data/enemies/Enemy_Zonau_Robot_Junior
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: SoldierGolem; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

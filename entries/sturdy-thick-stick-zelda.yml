@@ -5,12 +5,18 @@ part_of_speech: "proper noun"
 meaning: "结实粗棒。"
 example: "Keep the Sturdy Thick Stick for combat."
 notes: |-
+  发音提示：Sturdy /ˈstɜrdi/ [1]；Thick —；Stick /stɪk/ [2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Sturdy Thick Stick.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] TotKText — Sturdy Thick Stick | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0007.json | key: Weapon_Lsword_108_Name, version 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sturdy | Collins Dictionary — sturdy; sturdy in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stick | Collins Dictionary — stick; stick in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] TotKText — Sturdy Thick Stick | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0007.json | key: Weapon_Lsword_108_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: sturdy-thick-stick-zelda.mp3

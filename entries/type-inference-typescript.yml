@@ -9,10 +9,15 @@ code_example: |-
   const doubled = values.map(value => value * 2); // value is inferred as number.
   console.log(doubled.join(","));
 notes: |-
-  Source: [1]
+  发音提示：type /taɪp/ [1]；inference —
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+  [2] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

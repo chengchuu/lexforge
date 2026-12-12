@@ -9,12 +9,17 @@ code_example: |-
     <label>Order number <input name="order" value="A17" readonly></label>
   </form>
 notes: |-
+  发音提示：read-only —；control /kənˈtroʊl/ [1]
+
   readonly 适用于 textarea 及某些 input 类型。只读控件一般可聚焦，符合其他提交条件时仍进入表单数据。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — The input element | https://html.spec.whatwg.org/multipage/input.html
+  [1] Cambridge Dictionary — control | https://dictionary.cambridge.org/dictionary/english/control | US, accessed 2026-12-10
+  [2] WHATWG HTML — The input element | https://html.spec.whatwg.org/multipage/input.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

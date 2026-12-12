@@ -5,18 +5,23 @@ part_of_speech: "noun"
 meaning: "《王国之泪》中的神庙；挑战主题为 A Launching Device"
 example: "In Oromuwak Shrine, attach a rocket to the mine cart."
 notes: |-
+  发音提示：Oromuwak —；Shrine /ʃraɪn/ [1]
+
   把火箭装到矿车上，再启动火箭让矿车沿轨道前进。
-  玩法来源：[1]
+  玩法来源：[2]
 
   也可以把这里记作火箭盾补给点。在入口附近把火箭装到备用盾上，之后带盾离开。
-  玩法来源：[2]
+  玩法来源：[3]
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.15.
   Source: Prompt/20261205-lexforge-collect.md.
 
+  Pronunciation source: [1]
+
   --- References ---
-  [1] Oromuwak Shrine（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Oromuwak_Shrine
-  [2] Rocket Shield — How to Make & Uses（GameWith） | https://gamewith.net/zelda-totk/article/show/39457
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Oromuwak Shrine（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Oromuwak_Shrine
+  [3] Rocket Shield — How to Make & Uses（GameWith） | https://gamewith.net/zelda-totk/article/show/39457
 added_on: "2026-11-30"
 learning_priority: 3
 prerequisites:

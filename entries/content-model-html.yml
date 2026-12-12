@@ -8,10 +8,15 @@ code_example: |-
   <!-- A paragraph accepts phrasing content such as strong. -->
   <p>Bring your <strong>ticket</strong>.</p>
 notes: |-
-  Source: [1]
+  发音提示：content —；model /ˈmɑdəl/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Content models | https://html.spec.whatwg.org/multipage/dom.html#content-models
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/model | Collins Dictionary — model; model in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+  [2] WHATWG HTML — Content models | https://html.spec.whatwg.org/multipage/dom.html#content-models
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

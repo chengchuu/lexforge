@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "与……接触。"
 example: "The wheel must make contact with the rail."
 notes: |-
+  发音提示：make /meɪk/ [1]；contact —；with —
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: make contact with.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — make (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/make
 added_on: "2026-12-05"
 learning_priority: 1
 audio: make-contact-with-communication.mp3

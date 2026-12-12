@@ -13,10 +13,15 @@ code_example: |-
 
   console.log(renderToString(<Ticket />));
 notes: |-
-  Source: [1]
+  发音提示：server /ˈsɝː.vɚ/ [1]；rendering —
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] React docs — Server React DOM APIs | https://react.dev/reference/react-dom/server
+  [1] Cambridge Dictionary — server | https://dictionary.cambridge.org/dictionary/english/server | (US, accessed 2026-11-20).
+  [2] React docs — Server React DOM APIs | https://react.dev/reference/react-dom/server
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

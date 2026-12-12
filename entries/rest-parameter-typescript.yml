@@ -10,10 +10,15 @@ code_example: |-
   }
   console.log(sum(2, 3, 4)); // 9
 notes: |-
-  Source: [1]
+  发音提示：rest —；parameter /pəˈræmətər/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
+  [1] Collins Dictionary — parameter; parameter in American English | https://www.collinsdictionary.com/dictionary/english/parameter | (accent: US; accessed 2026-11-18).
+  [2] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

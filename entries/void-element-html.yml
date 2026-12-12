@@ -7,12 +7,18 @@ example: "The img element is a void element."
 code_example: |-
   <p>42 Market Street<br>Portland, OR</p>
 notes: |-
+  发音提示：void /vɔɪd/ [1]；element /ˈel.ə.mənt/ [2]
+
   例如 img、input 和 br。写成 <img /> 不会形成独立的结束标签，斜杠对 HTML 空元素没有自闭合作用。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
+  [1] Cambridge Dictionary — void (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/void
+  [2] Cambridge Dictionary — element (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/element
+  [3] WHATWG HTML — Syntax | https://html.spec.whatwg.org/multipage/syntax.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

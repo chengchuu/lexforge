@@ -13,10 +13,15 @@ code_example: |-
   printf 'package greet\n' > greet/greet.go
   go list ./greet # example.com/study/greet
 notes: |-
-  Source: [1]
+  发音提示：module /ˈmɑː.dʒuːl/ [1]；path —
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] go.mod file reference | https://go.dev/doc/modules/gomod-ref
+  [1] Cambridge Dictionary — module (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/module
+  [2] go.mod file reference | https://go.dev/doc/modules/gomod-ref
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

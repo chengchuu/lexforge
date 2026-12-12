@@ -5,12 +5,18 @@ part_of_speech: "proper noun"
 meaning: "与恶魔的契约；《王国之泪》中的任务名称。"
 example: "Look for A Deal With the Statue in the quest list."
 notes: |-
+  发音提示：A —；Deal /diːl/ [1]；With —；the —；Statue /ˈstætʃu/ [2]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: A Deal With the Statue.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] TotKText — A Deal With the Statue | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_StatueDevilTutorial/0000.json | key: Name; version: 1.2.1
+  [1] Cambridge Dictionary — deal | https://dictionary.cambridge.org/dictionary/english/deal | US; accessed 2026-12-05
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/statue | Collins Dictionary — statue; statue in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] TotKText — A Deal With the Statue | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_StatueDevilTutorial/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: a-deal-with-the-statue-zelda.mp3

@@ -5,19 +5,24 @@ part_of_speech: "proper noun"
 meaning: "斯斯亚伊神庙；挑战为 A Spinning Device（飞驰之物）。"
 example: "Look for Susuyai Shrine on the map."
 notes: |-
-  游戏画面：Susuyai Shrine [1]。出处：[2]。
+  发音提示：Susuyai —；Shrine /ʃraɪn/ [1]
+
+  游戏画面：Susuyai Shrine [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Susuyai Shrine — A Spinning Device.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
 
   Game text reference: [4]
 
+  Game text reference: [5]
+
   --- References ---
-  [1] Susuyai Shrine · 图片 | https://img.gamewith.jp/img/d6a1b432eade4d5efa4a7482b4d5c196.png
-  [2] Susuyai Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39011
-  [3] TotKText — Susuyai Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0048; version: 1.2.1
-  [4] TotKText — A Spinning Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2048; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Susuyai Shrine · 图片 | https://img.gamewith.jp/img/d6a1b432eade4d5efa4a7482b4d5c196.png
+  [3] Susuyai Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39011
+  [4] TotKText — Susuyai Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0048; version: 1.2.1
+  [5] TotKText — A Spinning Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2048; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: susuyai-shrine-zelda.mp3

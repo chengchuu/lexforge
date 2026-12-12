@@ -5,21 +5,26 @@ part_of_speech: "noun"
 meaning: "沃托里村；《王国之泪》中的地点或设施。"
 example: "Bring logs to help rebuild Lurelin Village."
 notes: |-
+  发音提示：Lurelin —；Village /ˈvɪlɪdʒ/ [1]
+
   解放沃托里村后可以找 Bolson 开始重建。他会要求 20 份海拉鲁米和 15 根原木，原木可从附近山坡的树取得。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Lurelin Village.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[3]
+  Game text reference: [3]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Lurelin Village Restoration Project（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Lurelin_Village_Restoration_Project
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Taura; version: 1.2.1.
-  [3] Zelda Wiki《王国之泪》沃托里村海岸截图 | https://zeldawiki.wiki/wiki/Lurelin_Village
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/village | Collins Dictionary — village; village in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Lurelin Village Restoration Project（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Lurelin_Village_Restoration_Project
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Taura; version: 1.2.1.
+  [4] Zelda Wiki《王国之泪》沃托里村海岸截图 | https://zeldawiki.wiki/wiki/Lurelin_Village
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

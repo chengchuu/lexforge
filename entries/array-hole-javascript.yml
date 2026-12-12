@@ -9,14 +9,19 @@ code_example: |-
   console.log(sparse.length); // 2
   console.log(Object.hasOwn(sparse, 0), Object.hasOwn(sparse, 1)); // false true
 notes: |-
+  发音提示：array /əˈreɪ/ [1]；hole —
+
   原文 holes 出现在数组语境中，因此规范为 array hole。空槽不是值为 undefined 的元素。
 
-  Reference: [1]
+  Reference: [2]
 
   Source: react/react-38094-compiler.md. Source form: holes.
 
+  Pronunciation source: [1]
+
   --- References ---
-  [1] MDN: Indexed collections | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections
+  [1] Collins Dictionary — array; array in American English | https://www.collinsdictionary.com/dictionary/english/array | (accent: US; accessed 2026-11-18).
+  [2] MDN: Indexed collections | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections
 related_entries:
   - own-property-javascript
 added_on: "2026-11-03"

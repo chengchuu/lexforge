@@ -5,21 +5,26 @@ part_of_speech: "noun"
 meaning: "克洛格森林；《王国之泪》中的地点或设施。"
 example: "Use Ascend to reach Korok Forest from below."
 notes: |-
+  发音提示：Korok —；Forest /ˈfɔrɪst/ [1]
+
   从地表穿不过迷失森林时，可以尝试从地底绕到克洛格森林下方，再在相应的柱子处用通天术上去。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Korok Forest.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[3]
+  Game text reference: [3]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Gloom Spawn · Korok Forest（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Gloom_Spawn
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0003.json | key: Cokiri; version: 1.2.1.
-  [3] GameWith《王国之泪》克洛格森林截图 | https://gamewith.net/zelda-totk/article/show/39187
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/forest | Collins Dictionary — forest; forest in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Gloom Spawn · Korok Forest（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Gloom_Spawn
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0003.json | key: Cokiri; version: 1.2.1.
+  [4] GameWith《王国之泪》克洛格森林截图 | https://gamewith.net/zelda-totk/article/show/39187
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

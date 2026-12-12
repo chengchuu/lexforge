@@ -5,19 +5,24 @@ part_of_speech: "proper noun"
 meaning: "萨喜罗瓦神庙；挑战为 Aid from Above（救赎在天）。"
 example: "I've completed Sahirow Shrine."
 notes: |-
-  游戏画面：Sahirow Shrine [1]。出处：[2]。
+  发音提示：Sahirow —；Shrine /ʃraɪn/ [1]
+
+  游戏画面：Sahirow Shrine [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Sahirow Shrine — Aid from Above.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
 
   Game text reference: [4]
 
+  Game text reference: [5]
+
   --- References ---
-  [1] Sahirow Shrine · 图片 | https://img.gamewith.jp/img/616be76767a22701b35b0cb1547165f8.png
-  [2] Sahirow Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39031
-  [3] TotKText — Sahirow Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0007; version: 1.2.1
-  [4] TotKText — Aid from Above | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2007; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Sahirow Shrine · 图片 | https://img.gamewith.jp/img/616be76767a22701b35b0cb1547165f8.png
+  [3] Sahirow Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39031
+  [4] TotKText — Sahirow Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0007; version: 1.2.1
+  [5] TotKText — Aid from Above | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2007; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: sahirow-shrine-zelda.mp3

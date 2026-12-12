@@ -12,12 +12,17 @@ code_example: |-
     </div>
   </div>
 notes: |-
+  发音提示：grid —；system /ˈsɪstəm/ [1]
+
   这里指 Bootstrap 5.3 的默认 Flexbox 栅格。CSS Grid 是不同的布局系统。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Bootstrap 5.3 documentation — grid | https://getbootstrap.com/docs/5.3/layout/grid/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/system | Collins Dictionary — system; system in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Bootstrap 5.3 documentation — grid | https://getbootstrap.com/docs/5.3/layout/grid/
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

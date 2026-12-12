@@ -5,12 +5,17 @@ part_of_speech: noun phrase
 meaning: "事件冒泡；可冒泡事件从目标向祖先传播的阶段。"
 example: "Event bubbling lets the parent observe a child click."
 notes: |-
+  发音提示：event /iˈvɛnt/ [1]；bubbling —
+
   默认注册的普通监听器在目标或冒泡阶段处理事件。不是所有事件都会冒泡。stopPropagation 阻止后续传播；preventDefault 用于取消可取消的默认行为，两者不同。
 
-  Source: Interviews/AprilSkill.md. Also: Interviews/March.md. Verified reference: MDN: Event bubbling: [1]
+  Source: Interviews/AprilSkill.md. Also: Interviews/March.md. Verified reference: MDN: Event bubbling: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Verified reference: MDN: Event bubbling | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling
+  [1] Collins Dictionary — event; event in American English | https://www.collinsdictionary.com/dictionary/english/event | (accent: US; accessed 2026-11-18).
+  [2] Verified reference: MDN: Event bubbling | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling
 related_entries:
   - event-capturing-dom
   - event-delegation-dom

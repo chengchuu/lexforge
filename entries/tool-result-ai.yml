@@ -5,11 +5,17 @@ part_of_speech: "noun phrase"
 meaning: "工具结果；工具执行后返回给调用方的内容或错误信息。"
 example: "The tool result shows that the regression test failed."
 notes: |-
+  发音提示：tool /tul/ [1]；result /rɪˈzʌlt/ [2]
+
   区分请求执行的 tool call 与执行后返回的 tool result。结果可以包含文本或其他结构化内容；收到结果不等于操作成功。
-  Reference: [1]
+  Reference: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Model Context Protocol — Tools (2025-06-18) | https://modelcontextprotocol.io/specification/2025-06-18/server/tools | (accessed 2026-11-19).
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/tool | Collins Dictionary — tool; tool in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/result | Collins Dictionary — result; result in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+  [3] Model Context Protocol — Tools (2025-06-18) | https://modelcontextprotocol.io/specification/2025-06-18/server/tools | (accessed 2026-11-19).
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

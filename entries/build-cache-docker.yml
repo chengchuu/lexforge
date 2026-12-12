@@ -15,12 +15,18 @@ code_example: |-
     build_demo && build_demo
   )
 notes: |-
+  发音提示：build /bɪld/ [1]；cache /kæʃ/ [2]
+
   使用支持 BuildKit 的 Docker。连续两次执行相同的构建，观察第二次输出是否将 RUN 标记为 CACHED。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Docker Docs — Build cache | https://docs.docker.com/build/cache/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/build | Collins Dictionary — build; build in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cache | Collins Dictionary — cache; cache in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Docker Docs — Build cache | https://docs.docker.com/build/cache/
 added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:

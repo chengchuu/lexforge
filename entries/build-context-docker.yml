@@ -18,12 +18,17 @@ code_example: |-
     docker run --rm lexforge-context-demo
   )
 notes: |-
+  发音提示：build /bɪld/ [1]；context —
+
   命令最后的路径指定构建上下文。COPY 从该临时目录读取 message.txt。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Docker Docs — Build context | https://docs.docker.com/build/concepts/context/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/build | Collins Dictionary — build; build in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Docker Docs — Build context | https://docs.docker.com/build/concepts/context/
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

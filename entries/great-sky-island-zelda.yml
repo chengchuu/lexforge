@@ -5,21 +5,27 @@ part_of_speech: "noun"
 meaning: "初始空岛；《王国之泪》中的地点或设施。"
 example: "Look for shrines as you explore Great Sky Island."
 notes: |-
+  发音提示：Great —；Sky /skaɪ/ [1]；Island /ˈaɪlənd/ [2]
+
   在初始空岛，从高处用望远镜找远处的神庙。认出目标后可以直接标记，再从地图上确认方向。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Great Sky Island.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[3]
+  Game text reference: [4]
+
+  配图来源：[5]
 
   --- References ---
-  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: BeginningIsland; version: 1.2.1.
-  [3] Thonky《王国之泪》初始空岛截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/great-sky-island
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sky | Collins Dictionary — sky; sky in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/island | Collins Dictionary — island; island in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: BeginningIsland; version: 1.2.1.
+  [5] Thonky《王国之泪》初始空岛截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/great-sky-island
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

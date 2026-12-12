@@ -10,9 +10,17 @@ code_example: |-
   }
   console.log(sum(2, 3)); // 5; the return type is number.
 notes: |-
+  发音提示：return /rɪˈtɜrn/ [1]；type /taɪp/ [2]
+
   return-type queries 指针对返回类型的查询。函数抛出异常与返回一个异常对象不同。
 
   Source: reports/typescript-20261030.md. Source form: return-type. Historical source: server Git revision 47d01e69.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Collins Dictionary — return; return in American English | https://www.collinsdictionary.com/dictionary/english/return | (accent: US; accessed 2026-11-18).
+  [2] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
 added_on: "2026-11-03"
 learning_priority: 2
 prerequisites:

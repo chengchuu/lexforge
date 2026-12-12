@@ -5,9 +5,16 @@ part_of_speech: "noun phrase"
 meaning: "基础攻击力"
 example: "The weapon has a low base attack."
 notes: |-
+  发音提示：base —；attack /əˈtæk/ [1]
+
   比较两把武器时要区分基础攻击力、融合素材和武器特性。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: base attack.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — attack | https://dictionary.cambridge.org/dictionary/english/attack | US, accessed 2026-12-10
 added_on: "2026-12-03"
 learning_priority: 2
 audio: base-attack-equipment.mp3

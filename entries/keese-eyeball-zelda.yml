@@ -6,17 +6,22 @@ meaning: "蝙蝠的眼珠"
 context: "把眼珠融合到箭上，便于追踪移动的目标。"
 example: "Fuse a Keese Eyeball to an arrow."
 notes: |-
+  发音提示：Keese —；Eyeball /ˈaɪbɔːl/ [1]
+
   这里用眼珠帮助箭追踪目标，翅膀则用于增加射程。
 
-  游戏画面：Keese Eyeball [1]。
+  游戏画面：Keese Eyeball [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Keese Eyeball.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] Keese Eyeball · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Keese_Eyeball_Model.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0004.json | key: Item_Enemy_19_Name; version: 1.2.1.
+  [1] Oxford Advanced Learner’s Dictionary — eyeball | https://www.oxfordlearnersdictionaries.com/definition/english/eyeball_1 | accent: US; accessed 2026-12-05.
+  [2] Keese Eyeball · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Keese_Eyeball_Model.png
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0004.json | key: Item_Enemy_19_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

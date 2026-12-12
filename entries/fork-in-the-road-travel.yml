@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "道路岔口。"
 example: "Turn left at the fork in the road."
 notes: |-
+  发音提示：fork /fɔrk/ [1]；in —；the —；road —
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: fork in the road.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — fork; fork in American English | https://www.collinsdictionary.com/dictionary/english/fork | (accent: US; accessed 2026-11-19).
 added_on: "2026-12-08"
 learning_priority: 1
 audio: fork-in-the-road-travel.mp3

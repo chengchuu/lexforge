@@ -17,10 +17,16 @@ code_example: |-
       fmt.Println(count, ready) // 3 true
   }
 notes: |-
-  Source: [1]
+  发音提示：short —；variable /ˈver.i.ə.bəl/ [1]；declaration /ˌdɛkləˈreɪʃən/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Go specification — Short variable declarations | https://go.dev/ref/spec#Short_variable_declarations
+  [1] Cambridge Dictionary — variable (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/variable
+  [2] Collins Dictionary — declaration; American English | https://www.collinsdictionary.com/dictionary/english/declaration | (accent: US; accessed 2026-11-22).
+  [3] Go specification — Short variable declarations | https://go.dev/ref/spec#Short_variable_declarations
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

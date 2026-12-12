@@ -5,21 +5,27 @@ part_of_speech: "noun"
 meaning: "魔王；加侬多夫在本作中的称号。"
 example: "In the memories, Ganondorf becomes the Demon King."
 notes: |-
+  发音提示：Demon /ˈdimən/ [1]；King /kɪŋ/ [2]
+
   回看加侬多夫获得秘石之后的情节，可以辨认 Demon King 是他成为魔王后的称号。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Demon King.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[3]
+  Game text reference: [4]
+
+  配图来源：[5]
 
   --- References ---
-  [1] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Enemy_Ganondorf_Name; version: 1.2.1.
-  [3] shacknews.com《王国之泪》游戏画面，展示游戏里加侬多夫的 Demon King 称号 | https://www.shacknews.com/article/138144/tloz-tears-of-the-kingdom-review-score
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/demon | Collins Dictionary — demon; demon in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/king | Collins Dictionary — king; king in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] The Legend of Zelda: Tears of the Kingdom · Plot（Wikipedia） | https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Plot
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | key: Enemy_Ganondorf_Name; version: 1.2.1.
+  [5] shacknews.com《王国之泪》游戏画面，展示游戏里加侬多夫的 Demon King 称号 | https://www.shacknews.com/article/138144/tloz-tears-of-the-kingdom-review-score
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

@@ -5,11 +5,18 @@ part_of_speech: "phrase"
 meaning: "暂时搁置某事。"
 example: "I've put the quest on hold."
 notes: |-
+  发音提示：put —；something —；on —；hold /hoʊld/ [1]
+
   工程语境：We've put the feature on hold until the requirements are clearer.
 
   暂缓一个任务时，其他没有依赖它的目标仍可继续。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: put something on hold.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hold | Collins Dictionary — hold; hold in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 added_on: "2026-12-05"
 learning_priority: 1
 audio: put-something-on-hold-communication.mp3

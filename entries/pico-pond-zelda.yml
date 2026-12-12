@@ -5,12 +5,17 @@ part_of_speech: "proper noun"
 meaning: "鲁皮湖；驿站附近的池塘。"
 example: "The cave entrance is near Pico Pond."
 notes: |-
+  发音提示：Pico —；Pond /pɑːnd/ [1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Pico Pond.
 
-  Game text reference: [1]
+  Pronunciation source: [1]
+
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Pico Pond | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: SanrosaLake, version 1.2.1
+  [1] Oxford Advanced Learner’s Dictionary — pond | https://www.oxfordlearnersdictionaries.com/definition/english/pond | accent: US; accessed 2026-12-05.
+  [2] TotKText — Pico Pond | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: SanrosaLake, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: pico-pond-zelda.mp3

@@ -5,21 +5,28 @@ part_of_speech: "noun"
 meaning: "高级兽肉；《王国之泪》中的材料名称。"
 example: "A Prime Spiced Meat Skewer uses Raw Prime Meat and Goron Spice."
 notes: |-
+  发音提示：Raw /rɔ/ [1]；Prime /praɪm/ [2]；Meat /mit/ [3]
+
   烹饪：Raw Prime Meat 加 Goron Spice 可做 Prime Spiced Meat Skewer。材料名和菜名都保留了 prime，表示这一级的肉。
-  玩法来源：[1]
+  玩法来源：[4]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Raw Prime Meat.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2] [3]
 
-  配图来源：[3]
+  Game text reference: [5]
+
+  配图来源：[6]
 
   --- References ---
-  [1] Prime Spiced Meat Skewer 配方 | https://www.zeldadungeon.net/wiki/Prime_Spiced_Meat_Skewer
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Meat_02_Name; version: 1.2.1.
-  [3] Kiranico《王国之泪》物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_Meat_02
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/raw | Collins Dictionary — raw; raw in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/prime | Collins Dictionary — prime; prime in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/meat | Collins Dictionary — meat; meat in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] Prime Spiced Meat Skewer 配方 | https://www.zeldadungeon.net/wiki/Prime_Spiced_Meat_Skewer
+  [5] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Meat_02_Name; version: 1.2.1.
+  [6] Kiranico《王国之泪》物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_Meat_02
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

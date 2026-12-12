@@ -5,8 +5,10 @@ part_of_speech: "noun"
 meaning: "电池制造机；《王国之泪》中的地点或设施。"
 example: "Take your Crystallized Charges to a Crystal Refinery."
 notes: |-
+  发音提示：Crystal /ˈkrɪstəl/ [1]；Refinery /rɪˈfaɪnəri/ [2]
+
   攒好能源结晶后，可以到监视堡垒北出口附近的 Crystal Refinery 扩充电池。
-  玩法来源：[1]
+  玩法来源：[3]
 
   refinery 的普通词义是精炼设施。本作 Crystal Refinery 对应简体中文名电池制造机，不应按字面误当作矿石开采点。
 
@@ -14,15 +16,19 @@ notes: |-
 
   Source: Prompt/20261104-lexforge.md. Source form: Crystal Refinery.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：GameWith《王国之泪》电池制造机截图。[3] 截图文件：[4]
+  Game text reference: [4]
+
+  配图来源：GameWith《王国之泪》电池制造机截图。[5] 截图文件：[6]
 
   --- References ---
-  [1] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: BatteryExchangeShop_00; version: 1.2.1.
-  [3] GameWith · 电池制造机截图来源 | https://gamewith.net/zelda-totk/article/show/39060
-  [4] GameWith · 截图文件 | https://img.gamewith.jp/img/e53cf5e0149c5aeaaffbf6452d743984.png
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/crystal | Collins Dictionary — crystal; crystal in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/refinery | Collins Dictionary — refinery; refinery in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0000.json | key: BatteryExchangeShop_00; version: 1.2.1.
+  [5] GameWith · 电池制造机截图来源 | https://gamewith.net/zelda-totk/article/show/39060
+  [6] GameWith · 截图文件 | https://img.gamewith.jp/img/e53cf5e0149c5aeaaffbf6452d743984.png
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

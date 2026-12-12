@@ -5,12 +5,19 @@ part_of_speech: noun
 meaning: HDMI A 型连接器
 example: The cable has a full-size HDMI Type A connector at each end.
 notes: |-
+  发音提示：HDMI /ˌeɪtʃ.diː.emˈaɪ/ [1]；Type /taɪp/ [2]；A —；connector /kəˈnek.tɚ/ [3]
+
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Source form: Type-A connector. The HDMI terminology is Type A. HDMI Licensing Administrator — HDMI Passive Adapters. [1]
+  Source form: Type-A connector. The HDMI terminology is Type A. HDMI Licensing Administrator — HDMI Passive Adapters. [4]
+
+  Pronunciation source: [1] [2] [3]
 
   --- References ---
-  [1] HDMI Licensing Administrator — HDMI Passive Adapters | https://www.hdmi.org/spec/passive
+  [1] Cambridge Dictionary — HDMI | https://dictionary.cambridge.org/us/dictionary/english/hdmi | (US, accessed 2026-11-20).
+  [2] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+  [3] Cambridge Dictionary — connector | https://dictionary.cambridge.org/us/dictionary/english/connector | (US, accessed 2026-11-20).
+  [4] HDMI Licensing Administrator — HDMI Passive Adapters | https://www.hdmi.org/spec/passive
 added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:

@@ -16,10 +16,15 @@ code_example: |-
     </>;
   }
 notes: |-
-  Source: [1]
+  发音提示：derived —；state /steɪt/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] React docs — Managing State | https://react.dev/learn/managing-state
+  [1] Cambridge Dictionary — state (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/state
+  [2] React docs — Managing State | https://react.dev/learn/managing-state
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

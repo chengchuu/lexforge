@@ -5,16 +5,21 @@ part_of_speech: "proper noun"
 meaning: "神兽兵装·鲁达尼亚。"
 example: "Vah Rudania Divine Helm is an optional equipment objective."
 notes: |-
-  游戏画面：Vah Rudania Divine Helm [1]。出处：[2]。
+  发音提示：Vah —；Rudania —；Divine —；Helm /hɛlm/ [1]
+
+  游戏画面：Vah Rudania Divine Helm [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Vah Rudania Divine Helm.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
+
+  Game text reference: [4]
 
   --- References ---
-  [1] Vah Rudania Divine Helm · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/6/61/TotK_Vah_Rudania_Divine_Helm_Icon.png
-  [2] Vah Rudania Divine Helm（Zelda Wiki） | https://zeldawiki.wiki/wiki/Vah_Rudania_Divine_Helm
-  [3] TotKText — Vah Rudania Divine Helm | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0009.json | key: Armor_183_Head_Name; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/helm | Collins Dictionary — helm; helm in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Vah Rudania Divine Helm · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/6/61/TotK_Vah_Rudania_Divine_Helm_Icon.png
+  [3] Vah Rudania Divine Helm（Zelda Wiki） | https://zeldawiki.wiki/wiki/Vah_Rudania_Divine_Helm
+  [4] TotKText — Vah Rudania Divine Helm | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0009.json | key: Armor_183_Head_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: vah-rudania-divine-helm-zelda.mp3

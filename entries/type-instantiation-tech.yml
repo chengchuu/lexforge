@@ -12,9 +12,16 @@ code_example: |-
   const textBox: TextBox = { value: "go" };
   console.log(numberBox.value, textBox.value);
 notes: |-
+  发音提示：type /taɪp/ [1]；instantiation —
+
   来源形式只有 instantiation counts，结合映射类型语境规范化；不是创建运行时对象实例。
 
   Source: reports/typescript-20261029.md. Source form: instantiation counts.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
 added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:

@@ -6,15 +6,20 @@ meaning: "通往天空的连绵岛屿"
 context: "登上风之神殿"
 example: "Climb the Rising Island Chain."
 notes: |-
-  游戏画面：Rising Island Chain [1]。
+  发音提示：Rising —；Island /ˈaɪlənd/ [1]；Chain —
+
+  游戏画面：Rising Island Chain [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Rising Island Chain.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] Rising Island Chain · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rising_Island_Chain.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: Rito_SkyHighIsland; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/island | Collins Dictionary — island; island in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Rising Island Chain · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rising_Island_Chain.png
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: Rito_SkyHighIsland; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

@@ -6,15 +6,22 @@ meaning: "和风之贤者丘栗的盟约；可在重要物品中查看的盟约"
 context: "解锁灵体和阵风能力"
 example: "Look for the Vow of Tulin, Sage of Wind in Key Items."
 notes: |-
-  游戏画面：Vow of Tulin, Sage of Wind [1]。
+  发音提示：Vow /vaʊ/ [1]；of —；Tulin —；Sage /seɪdʒ/ [2]；of —；Wind /wɪnd/ [3]
+
+  游戏画面：Vow of Tulin, Sage of Wind [4]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Vow of Tulin, Sage of Wind.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2] [3]
+
+  Game text reference: [5]
 
   --- References ---
-  [1] Vow of Tulin, Sage of Wind · Ghirathem（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Vow_of_Tulin%2C_Sage_of_Wind_Model.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SageSoul_Rito_Name; version: 1.2.1.
+  [1] Oxford Advanced Learner’s Dictionary — vow | https://www.oxfordlearnersdictionaries.com/definition/english/vow_2 | accent: US; accessed 2026-12-05.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sage | Collins Dictionary — sage; sage in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/wind | Collins Dictionary — wind; wind in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] Vow of Tulin, Sage of Wind · Ghirathem（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Vow_of_Tulin%2C_Sage_of_Wind_Model.png
+  [5] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SageSoul_Rito_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

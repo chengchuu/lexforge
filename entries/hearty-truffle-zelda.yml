@@ -5,20 +5,26 @@ part_of_speech: "noun"
 meaning: "生命松露；《王国之泪》中的材料名称。"
 example: "Save a Hearty Truffle for a meal that restores health and adds extra hearts."
 notes: |-
+  发音提示：Hearty /ˈhɑrti/ [1]；Truffle /ˈtrʌfəl/ [2]
+
   烹饪：用 Hearty Truffle 做一道备用的回血料理。它的 Hearty 效果包括回满红心和暂时增加最大红心数。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Hearty Truffle.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[1]
+  Game text reference: [4]
+
+  配图来源：[3]
 
   --- References ---
-  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_Mushroom_F | Hearty Truffle 物品说明（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Mushroom_F_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/hearty | Collins Dictionary — hearty; hearty in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/truffle | Collins Dictionary — truffle; truffle in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_Mushroom_F | Hearty Truffle 物品说明（Kiranico）
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Mushroom_F_Name; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

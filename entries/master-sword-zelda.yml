@@ -5,8 +5,10 @@ part_of_speech: "noun"
 meaning: "大师之剑；《王国之泪》中的装备名称。"
 example: "Build up your stamina before trying to pull out the Master Sword."
 notes: |-
+  发音提示：Master —；Sword /sɔrd/ [1]
+
   尝试拔出白龙头上的大师之剑前，先准备至少两整圈常规精力。精力不足时，可继续做神庙挑战并提高上限后再来。
-  玩法来源：[1]
+  玩法来源：[2]
 
   来源组合或标题: Trail of the Master Sword。
 
@@ -14,14 +16,17 @@ notes: |-
 
   Source: Prompt/20261104-lexforge.md. Source form: Master Sword.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[3]
+  Game text reference: [3]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Recovering the Hero's Sword（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Recovering_the_Hero%27s_Sword
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json | key: Weapon_Sword_070_Name; version: 1.2.1.
-  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_070
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sword | Collins Dictionary — sword; sword in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Recovering the Hero's Sword（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Recovering_the_Hero%27s_Sword
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json | key: Weapon_Sword_070_Name; version: 1.2.1.
+  [4] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/weapons/Weapon_Sword_070
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

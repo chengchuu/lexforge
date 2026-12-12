@@ -9,12 +9,18 @@ code_example: |-
   docker pull docker.io/library/alpine:3.22 &&
   docker image ls alpine
 notes: |-
+  发音提示：image /ˈɪm.ɪdʒ/ [1]；repository /rɪˈpɑzəˌtɔri/ [2]
+
   这两个引用都属于 Docker Hub 的 library/alpine 仓库。镜像列表显示相同仓库名下的两个标签。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Docker Docs — Build, tag, and publish an image | https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/
+  [1] Cambridge Dictionary — image | https://dictionary.cambridge.org/dictionary/english/image | (US, accessed 2026-11-20).
+  [2] Collins Dictionary — repository; repository in American English | https://www.collinsdictionary.com/dictionary/english/repository | (accent: US; accessed 2026-11-18).
+  [3] Docker Docs — Build, tag, and publish an image | https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

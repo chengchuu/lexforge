@@ -14,10 +14,15 @@ code_example: |-
     document.querySelector('output').value = location.search || '(none yet)';
   </script>
 notes: |-
-  Source: [1]
+  发音提示：form /fɔːrm/ [1]；submission —
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
+  [1] Cambridge Dictionary — form (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/form
+  [2] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

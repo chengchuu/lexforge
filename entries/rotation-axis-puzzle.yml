@@ -6,9 +6,16 @@ meaning: "旋转轴；物体转动所围绕的直线。"
 context: "Jiosin Shrine 的三维物体旋转。"
 example: "Adjust one rotation axis at a time."
 notes: |-
+  发音提示：rotation /rəʊˈteɪʃn/ [1]；axis —
+
   The object rotates around a fixed axis.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: rotation axis.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — rotation | https://www.oxfordlearnersdictionaries.com/definition/english/rotation | accent: US; accessed 2026-12-05.
 added_on: "2026-12-05"
 learning_priority: 2
 audio: rotation-axis-puzzle.mp3

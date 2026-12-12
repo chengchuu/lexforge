@@ -5,12 +5,18 @@ part_of_speech: noun phrase
 meaning: "事件委托；在祖先上监听并处理后代元素的事件。"
 example: "Use event delegation for dynamically added buttons."
 notes: |-
+  发音提示：event /iˈvɛnt/ [1]；delegation /ˌdɛləˈɡeɪʃən/ [2]
+
   常用冒泡把多个后代的监听合并到祖先；也可利用捕获处理合适的事件。event.target 指向目标，currentTarget 指向当前监听器所在元素。筛选目标时检查是否属于委托容器，并考虑传播被阻止的情况。
 
-  Source: Interviews/AprilSkill.md. Also: Interviews/March.md. Verified reference: MDN: Event bubbling: [1]
+  Source: Interviews/AprilSkill.md. Also: Interviews/March.md. Verified reference: MDN: Event bubbling: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Verified reference: MDN: Event bubbling | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling
+  [1] Collins Dictionary — event; event in American English | https://www.collinsdictionary.com/dictionary/english/event | (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/delegation | Collins Dictionary — delegation; delegation in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+  [3] Verified reference: MDN: Event bubbling | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling
 added_on: "2026-10-31"
 learning_priority: 2
 prerequisites:

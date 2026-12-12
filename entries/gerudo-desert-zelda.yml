@@ -5,21 +5,26 @@ part_of_speech: "noun"
 meaning: "格鲁德沙漠；《王国之泪》中的地点或设施。"
 example: "The dust made it hard to see the road through the Gerudo Desert."
 notes: |-
+  发音提示：Gerudo —；Desert /ˈdɛzərt/ [1]
+
   进入被沙尘包围的路线时，视野不清可以先退回已知位置。攻略给出的进沙漠方式之一是从东边接近 Kara Kara Bazaar。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Gerudo Desert.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[3]
+  Game text reference: [3]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Riju of Gerudo Town（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Riju_of_Gerudo_Town
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: MapArea_GerudoDesert; version: 1.2.1.
-  [3] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Gerudo_Desert_%28Voice_Memory%29
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/desert | Collins Dictionary — desert; desert in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Riju of Gerudo Town（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Riju_of_Gerudo_Town
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: MapArea_GerudoDesert; version: 1.2.1.
+  [4] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Gerudo_Desert_%28Voice_Memory%29
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

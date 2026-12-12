@@ -5,7 +5,14 @@ part_of_speech: "noun phrase"
 meaning: "键盘快捷键"
 example: "Use a keyboard shortcut to start dictation."
 notes: |-
+  发音提示：keyboard —；shortcut /ˈʃɔrtˌkʌt/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: keyboard shortcut.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — shortcut | https://dictionary.cambridge.org/dictionary/english/shortcut | US; accessed 2026-12-05
 added_on: "2026-12-03"
 learning_priority: 1
 audio: keyboard-shortcut-general.mp3

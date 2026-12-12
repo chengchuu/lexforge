@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "持续记录或掌握……的情况"
 example: "The map keeps track of discovered locations."
 notes: |-
+  发音提示：keep —；track /træk/ [1]；of —
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: keep track of.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — track | https://dictionary.cambridge.org/dictionary/english/track | US, accessed 2026-12-10
 added_on: "2026-12-03"
 learning_priority: 1
 audio: keep-track-of-navigation.mp3

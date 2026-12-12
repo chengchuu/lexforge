@@ -5,7 +5,14 @@ part_of_speech: "noun phrase"
 meaning: "紧急降落"
 example: "Prepare for an emergency landing."
 notes: |-
+  发音提示：emergency —；landing /ˈlændɪŋ/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: emergency landing.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/landing | Collins Dictionary — landing; landing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 added_on: "2026-12-03"
 learning_priority: 2
 audio: emergency-landing-survival.mp3

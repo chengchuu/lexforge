@@ -5,12 +5,17 @@ part_of_speech: noun phrase
 meaning: "堆内存；运行时管理动态分配对象的内存区域。"
 example: "The runtime allocates objects in heap memory."
 notes: |-
+  发音提示：heap —；memory /ˈmɛməri/ [1]
+
   在 JavaScript 的概念模型中，对象使用堆内存。变量可能持有对象引用，具体存储布局由引擎决定。JavaScript 通常自动回收内存，不能套用手动释放的通用说明。
 
-  Source: Interviews/AprilSkill.md. Also: Interviews/March.md. Verified reference: MDN: Memory management: [1]
+  Source: Interviews/AprilSkill.md. Also: Interviews/March.md. Verified reference: MDN: Memory management: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Verified reference: MDN: Memory management | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/memory | Collins Dictionary — memory; memory in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+  [2] Verified reference: MDN: Memory management | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management
 added_on: "2026-10-31"
 learning_priority: 2
 audio: heap-memory-javascript.mp3

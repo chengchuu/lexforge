@@ -5,14 +5,19 @@ part_of_speech: "proper noun"
 meaning: "牵引挽具；把马车等载具连接到马上的挽具。"
 example: "Attach the wagon to the Towing Harness."
 notes: |-
+  发音提示：Towing —；Harness /ˈhɑːr.nəs/ [1]
+
   hitch the wagon to the harness 描述连接动作；tow the wagon 描述连接后拉动车辆。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: Towing Harness.
 
-  Game text reference: [1]
+  Pronunciation source: [1]
+
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Towing Harness | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Horse/0000.json | key: GameRomHorseSaddle_07_Name, version 1.2.1
+  [1] Cambridge Dictionary — harness | https://dictionary.cambridge.org/dictionary/english/harness | US, accessed 2026-12-08
+  [2] TotKText — Towing Harness | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Horse/0000.json | key: GameRomHorseSaddle_07_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 prerequisites:

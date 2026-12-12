@@ -6,19 +6,25 @@ meaning: "火箭盾；装上火箭、可将持盾者带向高处的盾。"
 context: "从此前移动工具扩展为神庙核心解谜工具。"
 example: "I used a rocket shield to reach the ledge."
 notes: |-
+  发音提示：Rocket /ˈrɑkɪt/ [1]；Shield /ʃild/ [2]
+
   在 Oromuwak Shrine 可以把火箭装到备用盾上。需要升高时举盾，让火箭带动林克上升。
-  玩法来源：[1]
+  玩法来源：[3]
 
   本次选择普通盾牌制作火箭盾，把较强的盾牌留给战斗。这个例子体现 equipment specialization，即为不同任务准备不同装备。
 
-  游戏画面：Rocket Shield [2]。出处：[1]。
+  游戏画面：Rocket Shield [4]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Rocket Shield.
   Source: lexforge/20261208-lexforge-collect.md.
 
+  Pronunciation source: [1] [2]
+
   --- References ---
-  [1] Rocket Shield — How to Make & Uses（GameWith） | https://gamewith.net/zelda-totk/article/show/39457
-  [2] Rocket Shield · 图片 | https://img.gamewith.jp/img/ffd214e60b12dff05e731fab9fbff935.png
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/rocket | Collins Dictionary — rocket; rocket in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shield | Collins Dictionary — shield; shield in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Rocket Shield — How to Make & Uses（GameWith） | https://gamewith.net/zelda-totk/article/show/39457
+  [4] Rocket Shield · 图片 | https://img.gamewith.jp/img/ffd214e60b12dff05e731fab9fbff935.png
 added_on: "2026-12-05"
 learning_priority: 2
 prerequisites:

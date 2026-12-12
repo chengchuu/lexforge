@@ -10,12 +10,17 @@ code_example: |-
   CMD ["echo", "Built on Alpine"]
   DOCKERFILE
 notes: |-
+  发音提示：base —；image /ˈɪm.ɪdʒ/ [1]
+
   直接把下方命令交给 shell。Docker 从标准输入读取 Dockerfile，并以 Alpine 作为基础镜像。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Docker Docs — Dockerfile overview | https://docs.docker.com/build/concepts/dockerfile/
+  [1] Cambridge Dictionary — image | https://dictionary.cambridge.org/dictionary/english/image | (US, accessed 2026-11-20).
+  [2] Docker Docs — Dockerfile overview | https://docs.docker.com/build/concepts/dockerfile/
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

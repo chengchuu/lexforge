@@ -5,12 +5,19 @@ part_of_speech: "noun"
 meaning: "余料建造攻击力。"
 example: "Check the material’s Fuse Attack Power before choosing it."
 notes: |-
+  发音提示：Fuse /fjuz/ [1]；Attack /əˈtæk/ [2]；Power /ˈpaʊ̯.ɚ/ [3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Fuse Attack Power.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2] [3]
+
+  Game text reference: [4]
 
   --- References ---
-  [1] TotKText — Fuse Attack Power | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/AppPictureBook_00/0000.json | key: Pa_Detail_00-T_SubTitleSc_00, version 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/fuse | Collins Dictionary — fuse; fuse in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Cambridge Dictionary — attack | https://dictionary.cambridge.org/dictionary/english/attack | US, accessed 2026-12-10
+  [3] Wiktionary《power》英语 General American 读音 | https://en.wiktionary.org/wiki/power | accent: US; accessed 2026-11-30.
+  [4] TotKText — Fuse Attack Power | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/AppPictureBook_00/0000.json | key: Pa_Detail_00-T_SubTitleSc_00, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: fuse-attack-power-equipment.mp3

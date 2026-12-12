@@ -9,13 +9,18 @@ code_example: |-
       proxy_pass http://lab_backends/;
   }
 notes: |-
+  发音提示：load /loʊd/ [1]；balancing —
+
   在本实验中，两台后端权重相同，默认轮询。重复请求可观察两种响应。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] NGINX documentation — Using nginx as HTTP load balancer | https://nginx.org/en/docs/http/load_balancing.html
+  [1] Cambridge Dictionary — load | https://dictionary.cambridge.org/dictionary/english/load | US, accessed 2026-12-08
+  [2] NGINX documentation — Using nginx as HTTP load balancer | https://nginx.org/en/docs/http/load_balancing.html
 added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:

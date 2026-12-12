@@ -12,12 +12,17 @@ code_example: |-
     return <><button onClick={() => setStatus('Ready to board')}>Enable boarding</button><output>{status}</output></>;
   }
 notes: |-
+  发音提示：state /steɪt/ [1]；setter —
+
   例如 useState 返回的 setCount。setter 可以接收下一个值，也可以接收 updater function。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] React docs — Queueing a Series of State Updates | https://react.dev/learn/queueing-a-series-of-state-updates
+  [1] Cambridge Dictionary — state (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/state
+  [2] React docs — Queueing a Series of State Updates | https://react.dev/learn/queueing-a-series-of-state-updates
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

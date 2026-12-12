@@ -5,21 +5,27 @@ part_of_speech: "noun"
 meaning: "风之神殿；《王国之泪》中的地点或设施。"
 example: "Check the map to see which turbines still need to be activated in the Wind Temple."
 notes: |-
+  发音提示：Wind /wɪnd/ [1]；Temple /ˈtɛmpəl/ [2]
+
   寻找风之神殿的入口时，可以跟丘栗沿空中的落脚点和船帆往上走。抵达后要启动五台涡轮，可按地图标记逐一找。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Wind Temple.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[3]
+  Game text reference: [4]
+
+  配图来源：[5]
 
   --- References ---
-  [1] Wind Temple Walkthrough（QuestFern） | https://questfern.com/totk/guides/wind-temple-walkthrough/
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: LargeDungeonWind; version: 1.2.1.
-  [3] GGRecon《王国之泪》风之神殿截图 | https://www.ggrecon.com/guides/zelda-tears-of-the-kingdom-wind-temple-walkthrough-five-locks-puzzle/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/wind | Collins Dictionary — wind; wind in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/temple | Collins Dictionary — temple; temple in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Wind Temple Walkthrough（QuestFern） | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: LargeDungeonWind; version: 1.2.1.
+  [5] GGRecon《王国之泪》风之神殿截图 | https://www.ggrecon.com/guides/zelda-tears-of-the-kingdom-wind-temple-walkthrough-five-locks-puzzle/
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

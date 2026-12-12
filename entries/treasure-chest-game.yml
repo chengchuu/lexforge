@@ -5,17 +5,22 @@ part_of_speech: "noun"
 meaning: "宝箱；存放奖励或道具的箱子"
 example: "Open the treasure chest before you leave."
 notes: |-
+  发音提示：treasure —；chest /tʃest/ [1]
+
   弓箭训练完成后，可以在后面的房间找宝箱。Makurukis Shrine 的箱中可取得 Strong Construct Bow。
-  玩法来源：[1]
+  玩法来源：[2]
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
 
-  配图：Delapouite 的 chest 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  Pronunciation source: [1]
+
+  配图：Delapouite 的 chest 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Makurukis Shrine（QuestFern） | https://questfern.com/totk/shrines/makurukis-shrine/
-  [2] chest · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/chest.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Cambridge Dictionary — chest | https://dictionary.cambridge.org/us/dictionary/english/chest | US /tʃest/; accessed 2026-12-03
+  [2] Makurukis Shrine（QuestFern） | https://questfern.com/totk/shrines/makurukis-shrine/
+  [3] chest · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/chest.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: treasure-chest-game.png
 added_on: "2026-11-30"
 learning_priority: 2

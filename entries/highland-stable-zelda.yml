@@ -4,12 +4,17 @@ word: "Highland Stable"
 part_of_speech: "proper noun"
 meaning: "高原驿站。"
 notes: |-
+  发音提示：Highland —；Stable /ˈsteɪbəl/ [1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Highland Stable.
 
-  Game text reference: [1]
+  Pronunciation source: [1]
+
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Highland Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0005.json | key: FaronHatago002, version 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stable | Collins Dictionary — stable; stable in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] TotKText — Highland Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0005.json | key: FaronHatago002, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: highland-stable-zelda.mp3

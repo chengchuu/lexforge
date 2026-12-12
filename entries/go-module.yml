@@ -14,12 +14,17 @@ code_example: |-
   printf 'package second\n' > second/second.go
   go list ./...
 notes: |-
+  发音提示：Go —；module /ˈmɑː.dʒuːl/ [1]
+
   Go 模块是分发和版本管理单位。package 是组织和编译 Go 源文件的单位。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Create a Go module | https://go.dev/doc/tutorial/create-module
+  [1] Cambridge Dictionary — module (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/module
+  [2] Create a Go module | https://go.dev/doc/tutorial/create-module
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

@@ -4,12 +4,17 @@ word: "Hateno Village Research Lab"
 part_of_speech: "proper noun"
 meaning: "哈特诺村的研究所；游戏中的任务名称。"
 notes: |-
+  发音提示：Hateno —；Village /ˈvɪlɪdʒ/ [1]；Research —；Lab —
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Hateno Village Research Lab.
 
-  Game text reference: [1]
+  Pronunciation source: [1]
+
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Hateno Village Research Lab | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_FindWithSensors/0000.json | key: Name, version 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/village | Collins Dictionary — village; village in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] TotKText — Hateno Village Research Lab | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_FindWithSensors/0000.json | key: Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: hateno-village-research-lab-zelda.mp3

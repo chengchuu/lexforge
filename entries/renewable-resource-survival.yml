@@ -6,9 +6,16 @@ meaning: "可再生资源。"
 context: "可长期重复利用的补给点。"
 example: "This location provides renewable resources."
 notes: |-
+  发音提示：renewable /rɪˈnuː.ə.bəl/ [1]；resource —
+
   能再次获得的资源适合标记补给地点；标记本身不说明要等多久才能再次采集。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: renewable resource.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — renewable | https://dictionary.cambridge.org/dictionary/english/renewable | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:

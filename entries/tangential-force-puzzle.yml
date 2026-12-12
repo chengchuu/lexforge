@@ -6,9 +6,16 @@ meaning: "切向力。"
 context: "火箭带动齿轮旋转。"
 example: "A tangential force can generate torque."
 notes: |-
+  发音提示：tangential /tænˈdʒen.ʃəl/ [1]；force —
+
   Apply a force in the correct direction.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: tangential force.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — tangential | https://dictionary.cambridge.org/dictionary/english/tangential | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 2
 prerequisites:

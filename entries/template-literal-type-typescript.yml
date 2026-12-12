@@ -10,10 +10,15 @@ code_example: |-
   const event: ChangeEvent = "emailChanged";
   console.log(event);
 notes: |-
-  Source: [1]
+  发音提示：template —；literal —；type /taɪp/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TypeScript Handbook — Template Literal Types | https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html
+  [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+  [2] TypeScript Handbook — Template Literal Types | https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

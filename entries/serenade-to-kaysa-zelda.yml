@@ -4,12 +4,17 @@ word: "Serenade to Kaysa"
 part_of_speech: "proper noun"
 meaning: "献给西莎的小夜曲；游戏中的任务名称。"
 notes: |-
+  发音提示：Serenade /ˌser.əˈneɪd/ [1]；to —；Kaysa —
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Serenade to Kaysa.
 
-  Game text reference: [1]
+  Pronunciation source: [1]
+
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Serenade to Kaysa | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Fairy4/0000.json | key: Name, version 1.2.1
+  [1] Cambridge Dictionary — serenade | https://dictionary.cambridge.org/dictionary/english/serenade | US; accessed 2026-12-05
+  [2] TotKText — Serenade to Kaysa | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Fairy4/0000.json | key: Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: serenade-to-kaysa-zelda.mp3

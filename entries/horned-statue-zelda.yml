@@ -5,16 +5,22 @@ part_of_speech: "proper noun"
 meaning: "恶魔像；与林克交易生命和精力的雕像。"
 example: "The Horned Statue offers attribute conversion."
 notes: |-
-  游戏画面：Horned Statue [1]。出处：[2]。
+  发音提示：Horned /hɔːrnd/ [1]；Statue /ˈstætʃu/ [2]
+
+  游戏画面：Horned Statue [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Horned Statue.
 
-  Game text reference: [3]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [5]
 
   --- References ---
-  [1] Horned Statue · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/7d/TotK_Horned_Statue_Model.png/199px-TotK_Horned_Statue_Model.png
-  [2] Horned Statue（Zelda Wiki） | https://zeldawiki.wiki/wiki/Horned_Statue
-  [3] TotKText — Horned Statue | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0007.json | key: TwnObj_DemonStatue_A_01_Name; version: 1.2.1
+  [1] Cambridge Dictionary — horned | https://dictionary.cambridge.org/dictionary/english/horned | US; accessed 2026-12-05
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/statue | Collins Dictionary — statue; statue in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Horned Statue · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/7d/TotK_Horned_Statue_Model.png/199px-TotK_Horned_Statue_Model.png
+  [4] Horned Statue（Zelda Wiki） | https://zeldawiki.wiki/wiki/Horned_Statue
+  [5] TotKText — Horned Statue | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0007.json | key: TwnObj_DemonStatue_A_01_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 2
 audio: horned-statue-zelda.mp3

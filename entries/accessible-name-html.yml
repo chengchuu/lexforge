@@ -7,12 +7,17 @@ example: "Give the icon button an accessible name that describes its action."
 code_example: |-
   <button type="button" aria-label="Close"><span aria-hidden="true">×</span></button>
 notes: |-
+  发音提示：accessible /əkˈses.ə.bəl/ [1]；name —
+
   名称可以来自可见标签、文本内容或适用的 ARIA 命名机制。占位符不能代替对输入用途的清楚标注。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] W3C — Accessible Name and Description Computation | https://www.w3.org/TR/accname-1.2/
+  [1] Cambridge Dictionary — accessible | https://dictionary.cambridge.org/dictionary/english/accessible | US; accessed 2026-12-05
+  [2] W3C — Accessible Name and Description Computation | https://www.w3.org/TR/accname-1.2/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

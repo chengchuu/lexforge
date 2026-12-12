@@ -5,22 +5,27 @@ part_of_speech: noun
 meaning: 完美防御；在攻击命中前一刻用盾牌弹开攻击
 example: Time your Perfect Guard just before the attack lands.
 notes: |-
+  发音提示：Perfect —；Guard /ɡɑːrd/ [1]
+
   攻击快打到盾牌时按 A，把这次攻击弹开。成功后可利用敌人露出的空当反击。
-  玩法来源：[1]
+  玩法来源：[2]
 
   Nintendo 英文攻略也称这一动作为 parry。
-  Nintendo — More tips for your The Legend of Zelda: Tears of the Kingdom adventures! [1]
+  Nintendo — More tips for your The Legend of Zelda: Tears of the Kingdom adventures! [2]
 
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[3]
+  Game text reference: [3]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Nintendo — More tips for your The Legend of Zelda: Tears of the Kingdom adventures! | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/SystemActionGuide_00/0000.json | key: 0007; version: 1.2.1.
-  [3] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Perfect_Guard
+  [1] Cambridge Dictionary — guard | https://dictionary.cambridge.org/us/dictionary/english/guard | (US, accessed 2026-11-20).
+  [2] Nintendo — More tips for your The Legend of Zelda: Tears of the Kingdom adventures! | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/SystemActionGuide_00/0000.json | key: 0007; version: 1.2.1.
+  [4] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Perfect_Guard
 related_entries:
   - perfect-dodge-zelda
 added_on: "2026-11-20"

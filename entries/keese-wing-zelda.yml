@@ -6,15 +6,20 @@ meaning: "蝙蝠的翅膀"
 context: "用作箭矢的融合材料。"
 example: "A Keese Wing is useful for long shots."
 notes: |-
-  游戏画面：Keese Wing [1]。
+  发音提示：Keese —；Wing /wɪŋ/ [1]
+
+  游戏画面：Keese Wing [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Keese Wing.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] Keese Wing · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Keese_Wing_Model.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0016.json | key: Item_Enemy_18_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/wing | Collins Dictionary — wing; wing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Keese Wing · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Keese_Wing_Model.png
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0016.json | key: Item_Enemy_18_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

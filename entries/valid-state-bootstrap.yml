@@ -10,10 +10,15 @@ code_example: |-
          aria-describedby="email-feedback" value="name@example.com">
   <div id="email-feedback" class="valid-feedback">Email looks good.</div>
 notes: |-
-  Source: [1]
+  发音提示：valid —；state /steɪt/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Bootstrap 5.3 documentation — validation | https://getbootstrap.com/docs/5.3/forms/validation/
+  [1] Cambridge Dictionary — state (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/state
+  [2] Bootstrap 5.3 documentation — validation | https://getbootstrap.com/docs/5.3/forms/validation/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

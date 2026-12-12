@@ -5,18 +5,24 @@ part_of_speech: "phrase"
 meaning: "抗电；抵抗电击影响的能力。"
 example: "This armor offers shock resistance."
 notes: |-
+  发音提示：shock /ʃɑːk/ [1]；resistance /rɪˈzɪstəns/ [2]
+
   预计会遇到电属性敌人时，可以先喝 Electro Elixir。这里的 shock resistance 指降低电击的影响。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Shock Resistance.
 
-  配图来源：[2]
+  Pronunciation source: [1] [2]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Electro Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Electro_Elixir
-  [2] Zelda Central《王国之泪》状态效果图标，图为 Shock Resistance | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
+  [1] Oxford Advanced Learner’s Dictionary — shock | https://www.oxfordlearnersdictionaries.com/definition/english/shock_1 | accent: US; accessed 2026-12-05.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/resistance | Collins Dictionary — resistance; resistance in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Electro Elixir（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Electro_Elixir
+  [4] Zelda Central《王国之泪》状态效果图标，图为 Shock Resistance | https://zeldacentral.com/games/tears-of-the-kingdom/game-data/status-effects/
 added_on: "2026-11-04"
 learning_priority: 1
 prerequisites:

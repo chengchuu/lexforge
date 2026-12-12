@@ -5,7 +5,14 @@ part_of_speech: "noun"
 meaning: "转换比例；兑换率。"
 example: "Check the conversion rate before exchanging materials."
 notes: |-
+  发音提示：conversion /kənˈvɝː.ʒən/ [1]；rate —
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: conversion rate.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — conversion | https://dictionary.cambridge.org/dictionary/english/conversion | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 prerequisites:

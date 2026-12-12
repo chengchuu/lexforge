@@ -5,9 +5,16 @@ part_of_speech: "phrase"
 meaning: "已上车、登船或登机。"
 example: "All the passengers are on board."
 notes: |-
+  发音提示：on —；board /bɔrd/ [1]
+
   交通语境中表示已上车或在船上。The team is on board with the proposal 表示团队支持这个方案。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: on board.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins English Dictionary — board (American English) | https://www.collinsdictionary.com/dictionary/english/board | accent: US; accessed 2026-11-29.
 added_on: "2026-12-08"
 learning_priority: 1
 audio: on-board-travel.mp3

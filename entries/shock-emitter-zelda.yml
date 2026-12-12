@@ -5,20 +5,26 @@ part_of_speech: "noun"
 meaning: "雷龙头；《王国之泪》中的左纳乌装置。"
 example: "Point the Shock Emitter toward the target before you turn it on."
 notes: |-
+  发音提示：Shock /ʃɑːk/ [1]；Emitter /iˈmɪtər/ [2]
+
   装置：把 Shock Emitter 的角对准想放电的方向。它启动时从角尖放电，安装时先看清角朝哪边。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Shock Emitter.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[1]
+  Game text reference: [4]
+
+  配图来源：[3]
 
   --- References ---
-  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_ElectricBoxGenerator | Shock Emitter 装置说明（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_ElectricBoxGenerator_Capsule_A_01_Name; version: 1.2.1.
+  [1] Oxford Advanced Learner’s Dictionary — shock | https://www.oxfordlearnersdictionaries.com/definition/english/shock_1 | accent: US; accessed 2026-12-05.
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/emitter | Collins Dictionary — emitter; emitter in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_ElectricBoxGenerator | Shock Emitter 装置说明（Kiranico）
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_ElectricBoxGenerator_Capsule_A_01_Name; version: 1.2.1.
 word_formation: "shock 在此取电击义，emitter 表示发射装置；游戏简体中文名为雷龙头，不取惊讶义。"
 added_on: "2026-11-04"
 learning_priority: 2

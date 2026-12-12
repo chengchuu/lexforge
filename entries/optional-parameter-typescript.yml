@@ -10,10 +10,16 @@ code_example: |-
   }
   console.log(greet("Ada"), greet("Ada", "Dr.")); // Ada Dr. Ada
 notes: |-
-  Source: [1]
+  发音提示：optional /ˈɑːp.ʃən.əl/ [1]；parameter /pəˈræmətər/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
+  [1] Cambridge Dictionary — optional | https://dictionary.cambridge.org/us/dictionary/english/optional | (US, accessed 2026-11-20).
+  [2] Collins Dictionary — parameter; parameter in American English | https://www.collinsdictionary.com/dictionary/english/parameter | (accent: US; accessed 2026-11-18).
+  [3] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

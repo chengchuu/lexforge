@@ -5,7 +5,14 @@ part_of_speech: "noun phrase"
 meaning: "批量烹饪"
 example: "Batch cooking would save time."
 notes: |-
+  发音提示：batch /bætʃ/ [1]；cooking —
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: batch cooking.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — batch | https://www.oxfordlearnersdictionaries.com/definition/english/batch_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 prerequisites:

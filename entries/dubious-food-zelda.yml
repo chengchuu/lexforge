@@ -5,13 +5,19 @@ part_of_speech: "noun"
 meaning: "可疑料理；不合适的食材组合可能做出的料理"
 example: "Adding the wrong ingredient can result in Dubious Food."
 notes: |-
+  发音提示：Dubious /ˈduːbiəs/ [1]；Food /fuːd/ [2]
+
   dubious 带有可疑或让人没把握的语气。这里是特定料理名。
-  玩法来源：[1]
+  玩法来源：[3]
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.11.
 
+  Pronunciation source: [1] [2]
+
   --- References ---
-  [1] Dubious Food（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/food/Item_Cook_O_01
+  [1] Collins English Dictionary — dubious (American English) | https://www.collinsdictionary.com/dictionary/english/dubious | accent: US; accessed 2026-11-29.
+  [2] Cambridge Dictionary — food | https://dictionary.cambridge.org/us/pronunciation/english/food | US, accessed 2026-12-12
+  [3] Dubious Food（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/food/Item_Cook_O_01
 added_on: "2026-11-30"
 learning_priority: 3
 prerequisites:

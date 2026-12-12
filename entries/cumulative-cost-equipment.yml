@@ -6,9 +6,16 @@ meaning: "累积成本。"
 context: "计算连续扩容的总消耗。"
 example: "Consider the cumulative cost before upgrading everything."
 notes: |-
+  发音提示：cumulative /ˈkjuː.mjə.lə.t̬ɪv/ [1]；cost —
+
   工程语境：The cumulative maintenance cost is becoming significant.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: cumulative cost.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — cumulative | https://dictionary.cambridge.org/dictionary/english/cumulative | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:

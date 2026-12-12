@@ -12,13 +12,18 @@ code_example: |-
       document.querySelector('#product').dataset.sku;
   </script>
 notes: |-
-  Source: [1]
+  发音提示：data —；attribute /ˈæt.rɪ.bjuːt/ [1]
 
   Source: [2]
 
+  Source: [3]
+
+  Pronunciation source: [1]
+
   --- References ---
-  [1] WHATWG HTML — Custom data attributes | https://html.spec.whatwg.org/multipage/dom.html#embedding-custom-non-visible-data-with-the-data-*-attributes
-  [2] Bootstrap 5.3 documentation — javascript | https://getbootstrap.com/docs/5.3/getting-started/javascript/
+  [1] Cambridge Dictionary — attribute (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/attribute
+  [2] WHATWG HTML — Custom data attributes | https://html.spec.whatwg.org/multipage/dom.html#embedding-custom-non-visible-data-with-the-data-*-attributes
+  [3] Bootstrap 5.3 documentation — javascript | https://getbootstrap.com/docs/5.3/getting-started/javascript/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

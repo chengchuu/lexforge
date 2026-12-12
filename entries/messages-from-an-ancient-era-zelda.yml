@@ -5,12 +5,18 @@ part_of_speech: "proper noun"
 meaning: "来自古代的信息；《王国之泪》中的任务名称。"
 example: "Check Messages from an Ancient Era before you photograph the next tablet."
 notes: |-
+  发音提示：Messages —；from —；an —；Ancient /ˈeɪntʃənt/ [1]；Era /ˈer.ə/ [2]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: Messages from an Ancient Era.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] TotKText — Messages from an Ancient Era | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_ZonauReliefSearch/0000.json | key: Name; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/ancient | Collins Dictionary — ancient; ancient in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Cambridge Dictionary — era | https://dictionary.cambridge.org/dictionary/english/era | US; accessed 2026-12-05
+  [3] TotKText — Messages from an Ancient Era | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_ZonauReliefSearch/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 2
 audio: messages-from-an-ancient-era-zelda.mp3

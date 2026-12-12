@@ -5,20 +5,25 @@ part_of_speech: "noun"
 meaning: "大轮胎；《王国之泪》中的左纳乌装置。"
 example: "Use Big Wheels on a cart that needs to cross rough ground."
 notes: |-
+  发音提示：Big —；Wheel /hwil/ [1]
+
   装置：路线经过碎石、起伏地面或浅水时，可以优先选 Big Wheel。它更适合小轮胎难走的地形。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Big Wheel.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[1]
+  Game text reference: [3]
+
+  配图来源：[2]
 
   --- References ---
-  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SwitchWheel_B_01 | Big Wheel 装置说明（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_FastWheel_Capsule_B_01_Name; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/wheel | Collins Dictionary — wheel; wheel in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_SwitchWheel_B_01 | Big Wheel 装置说明（Kiranico）
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json | key: SpObj_FastWheel_Capsule_B_01_Name; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

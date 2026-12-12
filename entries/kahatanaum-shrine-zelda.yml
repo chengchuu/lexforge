@@ -6,15 +6,20 @@ meaning: "卡哈塔纳乌每神庙"
 context: "在风暴附近的空岛上辨认神庙。"
 example: "I stopped at Kahatanaum Shrine before entering the storm."
 notes: |-
-  游戏画面：Kahatanaum Shrine [1]。
+  发音提示：Kahatanaum —；Shrine /ʃraɪn/ [1]
+
+  游戏画面：Kahatanaum Shrine [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Kahatanaum Shrine.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] Kahatanaum Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Kahatanaum_Shrine.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0105; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Kahatanaum Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Kahatanaum_Shrine.png
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0105; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

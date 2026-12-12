@@ -6,15 +6,21 @@ meaning: "海布拉山南岳的洞窟"
 context: "前往 Tulin 的路线"
 example: "I passed through Hebra South Summit Cave on the way up."
 notes: |-
-  游戏画面：Hebra South Summit Cave [1]。
+  发音提示：Hebra —；South —；Summit /ˈsʌmɪt/ [1]；Cave /keɪv/ [2]
+
+  游戏画面：Hebra South Summit Cave [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Hebra South Summit Cave.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [4]
 
   --- References ---
-  [1] Hebra South Summit Cave · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Hebra_South_Summit_Cave.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_Hebra_0030; version: 1.2.1.
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/summit | Collins Dictionary — summit; summit in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cave | Collins Dictionary — cave; cave in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Hebra South Summit Cave · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Hebra_South_Summit_Cave.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_Hebra_0030; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: hebra-south-summit-cave-zelda.mp3

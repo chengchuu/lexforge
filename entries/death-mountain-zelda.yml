@@ -5,8 +5,10 @@ part_of_speech: "noun"
 meaning: "死亡之山；《王国之泪》中的地点或设施。"
 example: "Check your armor before entering the hot caves near Death Mountain."
 notes: |-
+  发音提示：Death —；Mountain /ˈmaʊntən/ [1]
+
   在死亡之山一带看到岩浆或高温洞穴时，先检查是否需要 Flame Guard。鼓隆地区可入手相应防具。
-  玩法来源：[1]
+  玩法来源：[2]
 
   Death Mountain 一般不加 the。报当前位置可以说 I'm at Death Mountain。
 
@@ -16,14 +18,17 @@ notes: |-
 
   Source: game-zelda-num/20261212-lexforge-collect.md. Source form: Death Mountain.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[3]
+  Game text reference: [3]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Goron City Walkthrough（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Walkthrough%3AGoron_City_%28Tears_of_the_Kingdom%29
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: MapArea_DeathMountain; version: 1.2.1.
-  [3] pcgames.de《王国之泪》游戏画面 | https://www.pcgames.de/The-Legend-of-Zelda-Tears-of-the-Kingdom-Spiel-67721/Specials/Vergleich-Grafik-Spielwelt-Breath-of-the-Wild-BotW-Orte-Hyrule-1420020/
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/mountain | Collins Dictionary — mountain; mountain in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Goron City Walkthrough（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Walkthrough%3AGoron_City_%28Tears_of_the_Kingdom%29
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: MapArea_DeathMountain; version: 1.2.1.
+  [4] pcgames.de《王国之泪》游戏画面 | https://www.pcgames.de/The-Legend-of-Zelda-Tears-of-the-Kingdom-Spiel-67721/Specials/Vergleich-Grafik-Spielwelt-Breath-of-the-Wild-BotW-Orte-Hyrule-1420020/
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

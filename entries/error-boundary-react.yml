@@ -28,10 +28,16 @@ code_example: |-
     return <Boundary><Ticket /></Boundary>;
   }
 notes: |-
-  Source: [1]
+  发音提示：error /ˈer.ɚ/ [1]；boundary /ˈbaʊn.dər.i/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] React docs — Component — Catching rendering errors with an error boundary | https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary
+  [1] Cambridge Dictionary — error (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/error
+  [2] Cambridge Dictionary — boundary | https://dictionary.cambridge.org/dictionary/english/boundary | US; accessed 2026-12-05
+  [3] React docs — Component — Catching rendering errors with an error boundary | https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

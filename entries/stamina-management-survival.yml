@@ -5,9 +5,16 @@ part_of_speech: "noun phrase"
 meaning: "精力管理"
 example: "Stamina management matters when the next ledge is far below."
 notes: |-
+  发音提示：stamina /ˈstæmənə/ [1]；management —
+
   滑翔前留意精力和下一个能落脚的平台，预留降落余量。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: stamina management.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stamina | Collins Dictionary — stamina; stamina in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 added_on: "2026-12-03"
 learning_priority: 2
 prerequisites:

@@ -5,13 +5,18 @@ part_of_speech: "noun"
 meaning: "现金归集；将符合条件的闲置现金转入指定现金管理或生息安排。"
 example: "The account offers a cash sweep program."
 notes: |-
+  发音提示：cash /kæʃ/ [1]；sweep —
+
   Moomoo 历史客户协议将该计划归为闲置现金管理安排；当前参与银行、归集时间、利率和保障范围未在本次核实，不写入词条。
-  Reference: [1]
+  Reference: [2]
 
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6；原标签: Cash Sweep。
 
+  Pronunciation source: [1]
+
   --- References ---
-  [1] Moomoo Financial Inc. — Customer Agreement, May 28, 2024 | https://foss-us-sec.moomoo.com/customer_file_service/prod/disclosure_1717572128614_16222017.pdf
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cash | Collins Dictionary — cash; cash in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accessed 2026-11-06).
+  [2] Moomoo Financial Inc. — Customer Agreement, May 28, 2024 | https://foss-us-sec.moomoo.com/customer_file_service/prod/disclosure_1717572128614_16222017.pdf
 added_on: "2026-11-06"
 learning_priority: 3
 prerequisites:

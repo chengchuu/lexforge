@@ -5,12 +5,17 @@ part_of_speech: "proper noun"
 meaning: "左纳乌能源特大结晶。"
 example: "The reward was a Huge Crystallized Charge."
 notes: |-
+  发音提示：Huge —；Crystallized /ˈkrɪs.təl.aɪzd/ [1]；Charge —
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Huge Crystallized Charge.
 
-  Game text reference: [1]
+  Pronunciation source: [1]
+
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Huge Crystallized Charge | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0011.json | key: Energy_Material_04_Name, version 1.2.1
+  [1] Cambridge Dictionary — crystallized | https://dictionary.cambridge.org/us/dictionary/english/crystallized | (US, accessed 2026-11-20).
+  [2] TotKText — Huge Crystallized Charge | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0011.json | key: Energy_Material_04_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 prerequisites:

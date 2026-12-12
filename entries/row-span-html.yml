@@ -10,12 +10,17 @@ code_example: |-
     <tr><td>Afternoon</td></tr>
   </table>
 notes: |-
+  发音提示：row /roʊ/ [1]；span —
+
   用 rowspan 指定跨行范围。表头单元格与数据单元格均可使用。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Tabular data | https://html.spec.whatwg.org/multipage/tables.html
+  [1] Cambridge Dictionary — row (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/row
+  [2] WHATWG HTML — Tabular data | https://html.spec.whatwg.org/multipage/tables.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

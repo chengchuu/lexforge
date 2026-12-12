@@ -16,12 +16,17 @@ code_example: |-
   outer();
   // Output: enter outer → inner → leave outer.
 notes: |-
+  发音提示：call —；stack /stæk/ [1]
+
   调用函数时压入调用帧，返回时弹出。递归过深可能耗尽栈空间。调用栈描述执行顺序，不等于所有变量的物理存储位置。
 
-  Source: Interviews/AprilSkill.md. Also: Interviews/March.md. Verified reference: MDN: JavaScript execution model: [1]
+  Source: Interviews/AprilSkill.md. Also: Interviews/March.md. Verified reference: MDN: JavaScript execution model: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Verified reference: MDN: JavaScript execution model | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model
+  [1] Collins Dictionary — stack; stack in American English | https://www.collinsdictionary.com/dictionary/english/stack | (accent: US; accessed 2026-11-18).
+  [2] Verified reference: MDN: JavaScript execution model | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model
 related_entries:
   - stack-trace-tech
 added_on: "2026-10-31"

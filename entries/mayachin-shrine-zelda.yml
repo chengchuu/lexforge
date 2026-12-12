@@ -5,19 +5,24 @@ part_of_speech: "proper noun"
 meaning: "马亚奇诺乌神庙；挑战为 A Fixed Device（固定之物）。"
 example: "Look for Mayachin Shrine on the map."
 notes: |-
-  游戏画面：Mayachin Shrine [1]。出处：[2]。
+  发音提示：Mayachin —；Shrine /ʃraɪn/ [1]
+
+  游戏画面：Mayachin Shrine [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Mayachin Shrine — A Fixed Device.
 
-  Game text reference: [3]
+  Pronunciation source: [1]
 
   Game text reference: [4]
 
+  Game text reference: [5]
+
   --- References ---
-  [1] Mayachin Shrine · 图片 | https://img.gamewith.jp/img/fe675e5b94c9258d1397a2a2f7a6f0ee.png
-  [2] Mayachin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39033
-  [3] TotKText — Mayachin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0004; version: 1.2.1
-  [4] TotKText — A Fixed Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2004; version: 1.2.1
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Mayachin Shrine · 图片 | https://img.gamewith.jp/img/fe675e5b94c9258d1397a2a2f7a6f0ee.png
+  [3] Mayachin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39033
+  [4] TotKText — Mayachin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0004; version: 1.2.1
+  [5] TotKText — A Fixed Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2004; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: mayachin-shrine-zelda.mp3

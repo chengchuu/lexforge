@@ -11,12 +11,17 @@ code_example: |-
   </style>
   <section class="sample"><p>Inside a resizable panel</p></section>
 notes: |-
+  发音提示：container —；query /ˈkwɪri/ [1]
+
   尺寸查询使用符合条件的容器。典型用途是根据组件可用空间改变其布局。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] MDN — CSS container queries | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries
+  [1] Collins Dictionary — query; query in American English | https://www.collinsdictionary.com/dictionary/english/query | (accent: US; accessed 2026-11-18).
+  [2] MDN — CSS container queries | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

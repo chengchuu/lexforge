@@ -5,21 +5,27 @@ part_of_speech: "noun"
 meaning: "火之神殿；《王国之泪》中的地点或设施。"
 example: "Check which floor you need to reach before taking a mine cart through the Fire Temple."
 notes: |-
+  发音提示：Fire /faɪr/ [1]；Temple /ˈtɛmpəl/ [2]
+
   火之神殿里先看目标在第几层，再挑矿车轨道。到不了目标时，检查沿线的轨道转向开关。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Fire Temple.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[3]
+  Game text reference: [4]
+
+  配图来源：[5]
 
   --- References ---
-  [1] Fire Temple Walkthrough（Zelda Dungeon Wiki） | https://zeldadungeon.net/wiki/Walkthrough%3AFire_Temple_%28Tears_of_the_Kingdom%29
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0007.json | key: LargeDungeonFire; version: 1.2.1.
-  [3] Wiki-dragon《王国之泪》火之神殿截图 | https://www.wiki-dragon.com/solutions/index.php?url_jeu=the-legend-of-zelda-tears-of-the-kingdom
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/fire | Collins Dictionary — fire; fire in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/temple | Collins Dictionary — temple; temple in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] Fire Temple Walkthrough（Zelda Dungeon Wiki） | https://zeldadungeon.net/wiki/Walkthrough%3AFire_Temple_%28Tears_of_the_Kingdom%29
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0007.json | key: LargeDungeonFire; version: 1.2.1.
+  [5] Wiki-dragon《王国之泪》火之神殿截图 | https://www.wiki-dragon.com/solutions/index.php?url_jeu=the-legend-of-zelda-tears-of-the-kingdom
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:
