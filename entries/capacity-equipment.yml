@@ -1,6 +1,7 @@
 id: capacity-equipment
 language: en
 word: "capacity"
+pronunciation: "/kəˈpæs.ə.t̬i/"
 part_of_speech: "noun"
 meaning: "容量；能容纳的数量或上限。"
 context: "装备格子和精力容量。"
@@ -11,6 +12,11 @@ notes: |-
   Increasing stamina capacity makes exploration easier.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: capacity.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — capacity | https://dictionary.cambridge.org/us/pronunciation/english/capacity | US, accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: capacity-equipment.mp3

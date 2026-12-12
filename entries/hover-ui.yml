@@ -1,12 +1,18 @@
 id: hover-ui
 language: en
 word: "hover"
+pronunciation: "/ˈhʌ.vɚ/"
 part_of_speech: "verb"
 meaning: "将指针悬停在界面元素上"
 context: "在地图上将光标移到图标上，查看详情。"
 example: "Hover over the icon to see what the dispenser offers."
 notes: |-
   Source: Prompt/20261203-lexforge-collect.md. Source form: hover.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — hover | https://dictionary.cambridge.org/us/pronunciation/english/hover | US, accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 1
 audio: hover-ui.mp3

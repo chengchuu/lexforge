@@ -1,12 +1,18 @@
 id: bypass-travel
 language: en
 word: "bypass"
+pronunciation: "/ˈbaɪ.pæs/"
 part_of_speech: "verb"
 meaning: "绕过；从障碍物或地点旁边通过"
 context: "旅行时绕开无法通过的路段。"
 example: "We bypassed the broken bridge."
 notes: |-
   Source: Prompt/20261203-lexforge-collect.md. Source form: bypass.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — bypass | https://dictionary.cambridge.org/us/pronunciation/english/bypass | US, accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 2
 audio: bypass-travel.mp3

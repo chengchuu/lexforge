@@ -1,6 +1,7 @@
 id: "heart-health-game"
 language: "en"
 word: "heart"
+pronunciation: "/hɑːrt/"
 part_of_speech: "noun"
 meaning: "心形生命值单位；以红心显示的角色生命值"
 example: "The meal restores several hearts."
@@ -10,8 +11,11 @@ notes: |-
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Goddess Statue（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Goddess_Statue
+  [2] Cambridge Dictionary — heart | https://dictionary.cambridge.org/us/pronunciation/english/heart | US, accessed 2026-12-12
 related_entries:
   - stamina-general
 added_on: "2026-11-30"

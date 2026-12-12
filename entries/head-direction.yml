@@ -1,12 +1,18 @@
 id: head-direction
 language: en
 word: "head"
+pronunciation: "/hed/"
 part_of_speech: "verb"
 meaning: "朝某个方向前进"
 context: "描述接下来的行进方向。"
 example: "Head north toward the tower."
 notes: |-
   Source: Prompt/20261203-lexforge-collect.md. Source form: head.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — head | https://dictionary.cambridge.org/us/pronunciation/english/head | US, headword head; accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 1
 audio: head-direction.mp3

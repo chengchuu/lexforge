@@ -1,11 +1,17 @@
 id: drop-loot
 language: en
 word: "drop"
+pronunciation: "/drɑːp/"
 part_of_speech: "noun"
 meaning: "掉落物；游戏中击败敌人后获得的物品"
 example: "A horn is a useful drop from this enemy."
 notes: |-
   Source: Prompt/20261203-lexforge-collect.md. Source form: drop.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — drop | https://dictionary.cambridge.org/us/pronunciation/english/drop | US, accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 1
 audio: drop-loot.mp3

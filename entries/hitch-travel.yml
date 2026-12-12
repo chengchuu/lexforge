@@ -1,11 +1,17 @@
 id: hitch-travel
 language: en
 word: "hitch"
+pronunciation: "/hɪtʃ/"
 part_of_speech: "verb"
 meaning: "拴住；连接牵引装置。"
 example: "Hitch the wagon to the horse."
 notes: |-
   Source: lexforge/20261208-lexforge-collect.md. Source form: hitch.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — hitch | https://dictionary.cambridge.org/us/pronunciation/english/hitch | US, accessed 2026-12-12
 added_on: "2026-12-08"
 learning_priority: 1
 audio: hitch-travel.mp3

@@ -1,0 +1,4 @@
+archives/** linguist-detectable=false
+entries/** linguist-detectable=false
+guides/** linguist-detectable=false
+media/** linguist-detectable=false

@@ -1,6 +1,7 @@
 id: "mine-extract"
 language: "en"
 word: "mine"
+pronunciation: "/maɪn/"
 part_of_speech: "verb"
 meaning: "采矿，从地下开采矿石等资源。"
 example: "Workers used to mine copper here."
@@ -12,9 +13,12 @@ notes: |-
 
   Dictionary source: [2]
 
+  Pronunciation source: [3]
+
   --- References ---
   [1] How to Reach and Solve All Four Shrines in TotK’s Great Sky Island（Inverse） | https://www.inverse.com/gaming/totk-tutorial-area-guide
   [2] Collins《mine》 | https://www.collinsdictionary.com/dictionary/english/mine
+  [3] Cambridge Dictionary — mine | https://dictionary.cambridge.org/us/pronunciation/english/mine | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: mine-extract.mp3

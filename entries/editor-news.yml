@@ -1,6 +1,7 @@
 id: "editor-news"
 language: "en"
 word: "editor"
+pronunciation: "/ˈed.ɪ.t̬ɚ/"
 part_of_speech: "noun"
 meaning: "编辑；负责审阅、修改或安排出版内容的人"
 example: "The editor assigned the story to a reporter."
@@ -10,8 +11,11 @@ notes: |-
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Potential Princess Sightings!（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Potential_Princess_Sightings!
+  [2] Cambridge Dictionary — editor | https://dictionary.cambridge.org/us/pronunciation/english/editor | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: editor-news.mp3

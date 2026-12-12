@@ -1,6 +1,7 @@
 id: "damaged-general"
 language: "en"
 word: "damaged"
+pronunciation: "/ˈdæm.ɪdʒd/"
 part_of_speech: "adjective"
 meaning: "受损的；已受破坏或磨损的"
 example: "Set the damaged shield aside for now."
@@ -10,8 +11,11 @@ notes: |-
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.7.
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Rock Octorok（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Rock_Octorok
+  [2] Cambridge Dictionary — damaged | https://dictionary.cambridge.org/us/pronunciation/english/damaged | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: damaged-general.mp3

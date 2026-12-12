@@ -1,11 +1,17 @@
 id: glow-equipment
 language: en
 word: "glow"
+pronunciation: "/ɡloʊ/"
 part_of_speech: "verb"
 meaning: "发光；光亮。"
 example: "The plants glow in the dark."
 notes: |-
   Source: lexforge/20261208-lexforge-collect.md. Source form: glow.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — glow | https://dictionary.cambridge.org/us/pronunciation/english/glow | US, accessed 2026-12-12
 added_on: "2026-12-08"
 learning_priority: 2
 audio: glow-equipment.mp3

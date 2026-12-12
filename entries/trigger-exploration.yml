@@ -1,6 +1,7 @@
 id: trigger-exploration
 language: en
 word: "trigger"
+pronunciation: "/ˈtrɪɡ.ɚ/"
 part_of_speech: "verb"
 meaning: "触发；使任务或事件开始。"
 context: "任务未因 NPC 对话而开始。"
@@ -11,6 +12,11 @@ notes: |-
   Talking to Josha didn't trigger the quest.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: trigger.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — trigger | https://dictionary.cambridge.org/us/pronunciation/english/trigger | US, accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: trigger-exploration.mp3

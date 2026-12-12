@@ -1,6 +1,7 @@
 id: pin-navigation
 language: en
 word: "pin"
+pronunciation: "/pɪn/"
 part_of_speech: "noun"
 meaning: "图钉；导航标记"
 example: "Place a pin near the cave entrance."
@@ -14,9 +15,12 @@ notes: |-
 
   配图：Delapouite 的 position marker 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
 
+  Pronunciation source: [3]
+
   --- References ---
   [1] position marker · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/position-marker.svg
   [2] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [3] Cambridge Dictionary — pin | https://dictionary.cambridge.org/us/pronunciation/english/pin | US, accessed 2026-12-12
 image: pin-navigation.png
 added_on: "2026-12-03"
 learning_priority: 1

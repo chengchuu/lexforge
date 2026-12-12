@@ -1,6 +1,7 @@
 id: read-communication
 language: en
 word: "read"
+pronunciation: "/riːd/"
 part_of_speech: "verb"
 meaning: "阅读；读取文字。"
 example: "I read the latest report this morning."
@@ -12,6 +13,11 @@ notes: |-
   Source: Prompt/20261209-lexforge-collect.md. Source form: reading.
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: read.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — read | https://dictionary.cambridge.org/us/pronunciation/english/read | US, present verb and noun; accessed 2026-12-12
 added_on: "2026-12-08"
 learning_priority: 1
 audio: read-communication.mp3

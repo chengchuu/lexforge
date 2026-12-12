@@ -1,6 +1,7 @@
 id: deposit-terrain
 language: en
 word: "deposit"
+pronunciation: "/dɪˈpɑː.zɪt/"
 part_of_speech: "noun"
 meaning: "矿床；自然聚集在地下的矿物。"
 context: "ore deposit 中的名词含义。"
@@ -9,6 +10,11 @@ notes: |-
   Break the ore deposit to collect minerals.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: deposit.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — deposit | https://dictionary.cambridge.org/us/pronunciation/english/deposit | US, accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: deposit-terrain.mp3

@@ -1,6 +1,7 @@
 id: "pray-general"
 language: "en"
 word: "pray"
+pronunciation: "/preɪ/"
 part_of_speech: "verb"
 meaning: "祈祷；向神灵祈求或表达敬意"
 example: "Pray at the statue to offer the blessings."
@@ -10,8 +11,11 @@ notes: |-
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Goddess Statue（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Goddess_Statue
+  [2] Cambridge Dictionary — pray | https://dictionary.cambridge.org/us/pronunciation/english/pray | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: pray-general.mp3

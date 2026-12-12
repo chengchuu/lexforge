@@ -1,6 +1,7 @@
 id: "verify-general"
 language: "en"
 word: "verify"
+pronunciation: "/ˈver.ə.faɪ/"
 part_of_speech: "verb"
 meaning: "核实，确认信息是否真实或结果是否正确。"
 example: "Verify the address before you send the package."
@@ -9,8 +10,11 @@ notes: |-
 
   Dictionary source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Collins《verify》 | https://www.collinsdictionary.com/dictionary/english/verify
+  [2] Cambridge Dictionary — verify | https://dictionary.cambridge.org/us/pronunciation/english/verify | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: verify-general.mp3

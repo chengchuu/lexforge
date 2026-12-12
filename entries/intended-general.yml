@@ -1,6 +1,7 @@
 id: intended-general
 language: en
 word: "intended"
+pronunciation: "/ɪnˈten.dɪd/"
 part_of_speech: "adjective"
 meaning: "预期的；原本设计的。"
 context: "游戏设计者预设的解谜方式。"
@@ -13,6 +14,11 @@ notes: |-
   You don't have to follow the intended solution.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: intended.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — intended | https://dictionary.cambridge.org/us/pronunciation/english/intended | US, accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: intended-general.mp3

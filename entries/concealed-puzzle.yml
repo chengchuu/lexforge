@@ -1,11 +1,17 @@
 id: concealed-puzzle
 language: en
 word: "concealed"
+pronunciation: "/kənˈsiːld/"
 part_of_speech: "adjective"
 meaning: "隐藏的"
 example: "The entrance is concealed behind ice."
 notes: |-
   Source: Prompt/20261203-lexforge-collect.md. Source form: concealed.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — concealed | https://dictionary.cambridge.org/us/pronunciation/english/concealed | US, accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 2
 audio: concealed-puzzle.mp3

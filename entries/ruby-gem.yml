@@ -1,6 +1,7 @@
 id: ruby-gem
 language: en
 word: "ruby"
+pronunciation: "/ˈruː.bi/"
 part_of_speech: "noun"
 meaning: "红宝石。"
 example: "The merchant showed me a ruby."
@@ -8,6 +9,11 @@ notes: |-
   复数是 rubies。Rupees 指卢比，此处是游戏货币单位；rubies 指多颗红宝石。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: ruby.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — ruby | https://dictionary.cambridge.org/us/pronunciation/english/ruby | US, accessed 2026-12-12
 added_on: "2026-12-08"
 learning_priority: 2
 audio: ruby-gem.mp3

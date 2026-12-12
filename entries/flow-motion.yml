@@ -1,11 +1,17 @@
 id: flow-motion
 language: en
 word: "flow"
+pronunciation: "/floʊ/"
 part_of_speech: "verb"
 meaning: "流动；持续地移动。"
 example: "The lava keeps flowing."
 notes: |-
   Source: lexforge/20261208-lexforge-collect.md. Source form: flow.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — flow | https://dictionary.cambridge.org/us/pronunciation/english/flow | US, accessed 2026-12-12
 added_on: "2026-12-08"
 learning_priority: 1
 audio: flow-motion.mp3

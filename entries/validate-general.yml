@@ -1,6 +1,7 @@
 id: "validate-general"
 language: "en"
 word: "validate"
+pronunciation: "/ˈvæl.ə.deɪt/"
 part_of_speech: "verb"
 meaning: "确认是否有效，或检验是否符合规定的条件。"
 example: "Validate the input before saving it."
@@ -9,8 +10,11 @@ notes: |-
 
   Dictionary source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Collins《validate》 | https://www.collinsdictionary.com/dictionary/english/validate
+  [2] Cambridge Dictionary — validate | https://dictionary.cambridge.org/us/pronunciation/english/validate | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: validate-general.mp3

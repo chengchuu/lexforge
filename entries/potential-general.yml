@@ -1,6 +1,7 @@
 id: "potential-general"
 language: "en"
 word: "potential"
+pronunciation: "/poʊˈten.ʃəl/"
 part_of_speech: "adjective"
 meaning: "潜在的；有可能发生或成立的"
 example: "The reporter followed up on a potential sighting."
@@ -10,8 +11,11 @@ notes: |-
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.6.
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Potential Princess Sightings!（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Potential_Princess_Sightings!
+  [2] Cambridge Dictionary — potential | https://dictionary.cambridge.org/us/pronunciation/english/potential | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: potential-general.mp3

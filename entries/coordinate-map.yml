@@ -1,6 +1,7 @@
 id: "coordinate-map"
 language: "en"
 word: "coordinate"
+pronunciation: "/koʊˈɔːr.dən.ət/"
 part_of_speech: "noun"
 meaning: "坐标；用于确定位置的数值"
 example: "The first coordinate shows the east–west position."
@@ -10,8 +11,11 @@ notes: |-
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.5.
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Kiuyoyou Shrine（QuestFern） | https://questfern.com/totk/shrines/kiuyoyou-shrine/
+  [2] Cambridge Dictionary — coordinate | https://dictionary.cambridge.org/us/pronunciation/english/coordinate | US, noun; accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: coordinate-map.mp3

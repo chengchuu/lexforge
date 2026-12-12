@@ -1,6 +1,7 @@
 id: have-to-communication
 language: en
 word: "have to"
+pronunciation: "/ˈhæf.tu/"
 part_of_speech: "verb"
 meaning: "不得不；必须。"
 context: "表示客观需要做的事。"
@@ -9,6 +10,11 @@ notes: |-
   have to 表示需要做或必须做。Will I have to start over? 是在问会不会不得不重来。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: have to.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — have to | https://dictionary.cambridge.org/us/pronunciation/english/have-to | US, accessed 2026-12-12
 added_on: "2026-12-09"
 learning_priority: 1
 audio: have-to-communication.mp3

@@ -1,12 +1,18 @@
 id: attribute-general
 language: en
 word: "attribute"
+pronunciation: "/ˈæt.rɪ.bjuːt/"
 part_of_speech: "noun"
 meaning: "（人物或装备的）属性；特征。"
 context: "生命值和精力属于角色属性。"
 example: "Which attribute should I upgrade first?"
 notes: |-
   Source: Prompt/20261205-lexforge-collect.md. Source form: attribute.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — attribute | https://dictionary.cambridge.org/us/pronunciation/english/attribute | US, noun; accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: attribute-general.mp3

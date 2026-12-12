@@ -1,6 +1,7 @@
 id: "maintain-general"
 language: "en"
 word: "maintain"
+pronunciation: "/meɪnˈteɪn/"
 part_of_speech: "verb"
 meaning: "维护，使某物持续运作或维持良好状态。"
 example: "We maintain the software as it evolves."
@@ -9,8 +10,11 @@ notes: |-
 
   Dictionary source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Collins《maintain》 | https://www.collinsdictionary.com/dictionary/english/maintain
+  [2] Cambridge Dictionary — maintain | https://dictionary.cambridge.org/us/pronunciation/english/maintain | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: maintain-general.mp3

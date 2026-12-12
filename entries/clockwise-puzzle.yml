@@ -1,6 +1,7 @@
 id: clockwise-puzzle
 language: en
 word: "clockwise"
+pronunciation: "/ˈklɑːk.waɪz/"
 part_of_speech: "adverb"
 meaning: "顺时针地。"
 context: "旋转机械装置。"
@@ -10,9 +11,12 @@ notes: |-
 
   配图：Delapouite 的 clockwise rotation 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
 
+  Pronunciation source: [3]
+
   --- References ---
   [1] clockwise rotation — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/clockwise-rotation.svg
   [2] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [3] Cambridge Dictionary — clockwise | https://dictionary.cambridge.org/us/pronunciation/english/clockwise | US, accessed 2026-12-12
 image: clockwise-puzzle.png
 added_on: "2026-12-05"
 learning_priority: 1

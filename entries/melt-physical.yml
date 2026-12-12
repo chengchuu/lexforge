@@ -1,6 +1,7 @@
 id: "melt-physical"
 language: "en"
 word: "melt"
+pronunciation: "/melt/"
 part_of_speech: "verb"
 meaning: "融化；使固体受热变成液体"
 example: "Heat will melt the ice."
@@ -10,8 +11,11 @@ notes: |-
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.3.
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Kiuyoyou Shrine（QuestFern） | https://questfern.com/totk/shrines/kiuyoyou-shrine/
+  [2] Cambridge Dictionary — melt | https://dictionary.cambridge.org/us/pronunciation/english/melt | US, accessed 2026-12-12
 added_on: "2026-11-30"
 learning_priority: 1
 audio: melt-physical.mp3

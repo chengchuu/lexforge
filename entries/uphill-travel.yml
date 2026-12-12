@@ -1,11 +1,17 @@
 id: uphill-travel
 language: en
 word: "uphill"
+pronunciation: "/ˌʌpˈhɪl/"
 part_of_speech: "adverb"
 meaning: "上坡；向山上。"
 example: "Follow the road uphill."
 notes: |-
   Source: lexforge/20261208-lexforge-collect.md. Source form: uphill.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — uphill | https://dictionary.cambridge.org/us/pronunciation/english/uphill | US, accessed 2026-12-12
 added_on: "2026-12-08"
 learning_priority: 1
 audio: uphill-travel.mp3

@@ -1,12 +1,18 @@
 id: linear-puzzle
 language: en
 word: "linear"
+pronunciation: "/ˈlɪn.i.ɚ/"
 part_of_speech: "adjective"
 meaning: "直线的；沿直线运动的。"
 context: "第一关直线推动机关。"
 example: "The cart follows a linear path."
 notes: |-
   Source: Prompt/20261205-lexforge-collect.md. Source form: linear.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — linear | https://dictionary.cambridge.org/us/pronunciation/english/linear | US, accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: linear-puzzle.mp3

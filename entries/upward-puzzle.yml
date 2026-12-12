@@ -1,11 +1,17 @@
 id: upward-puzzle
 language: en
 word: "upward"
+pronunciation: "/ˈʌp.wɚd/"
 part_of_speech: "adverb"
 meaning: "向上的；向上"
 example: "The current pushes upward."
 notes: |-
   Source: Prompt/20261203-lexforge-collect.md. Source form: upward.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — upward | https://dictionary.cambridge.org/us/pronunciation/english/upward | US, accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 1
 audio: upward-puzzle.mp3

@@ -1,6 +1,7 @@
 id: jam-recovery
 language: en
 word: "jam"
+pronunciation: "/dʒæm/"
 part_of_speech: "verb"
 meaning: "卡住；使机械装置无法运转。"
 example: "Loose debris can jam the mechanism."
@@ -8,6 +9,11 @@ notes: |-
   the door is jammed 表示门卡住了；jammed 可作为形容词描述当前状态。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: jam.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — jam | https://dictionary.cambridge.org/us/pronunciation/english/jam | US, headword jam; accessed 2026-12-12
 added_on: "2026-12-08"
 learning_priority: 1
 audio: jam-recovery.mp3
