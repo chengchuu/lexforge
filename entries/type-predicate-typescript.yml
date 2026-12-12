@@ -8,7 +8,7 @@ code_example: |-
   function isText(value: unknown): value is string {
     return typeof value === "string";
   }
-  const values: unknown[] = [1, "go", false];
+  const values: unknown[] = [ 1, "go", false ];
   console.log(values.filter(isText).map(text => text.toUpperCase()));
 notes: |-
   Source: [1]

@@ -6,7 +6,7 @@ meaning: "类型形参，在泛型定义中代表待确定的类型"
 example: "The type parameter connects the element type to the result."
 code_example: |-
   type Pair<T> = [T, T]; // T is the type parameter.
-  const point: Pair<number> = [2, 5];
+  const point: Pair<number> = [ 2, 5 ];
   console.log(point.join(","));
 notes: |-
   Source: [1]

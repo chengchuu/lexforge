@@ -26,6 +26,7 @@ Read the applicable guides before editing.
 | Collect vocabulary, backfill pronunciation, generate audio, or enrich memory aids in batches | [Maintenance prompts](guides/MAINTENANCE.prompt.md) and the relevant topic's `*_VOCABULARY_IMPORT_PLAN.md`, when present |
 | Set collection dates, priorities, prerequisites, or standalone topic tags | [Learning order](guides/LEARNING_ORDER.md) |
 | Add or verify HTML, CSS, Bootstrap, or React snippets | [Frontend code example lab](guides/FRONTEND_CODE_EXAMPLE_LAB.md) |
+| Write or restyle a JavaScript or TypeScript code example | [Code example style](guides/CODE_EXAMPLE_STYLE.md) |
 | Add or verify NGINX location and routing examples | [NGINX location lab](guides/NGINX_LOCATION_LAB.md) |
 | Change card fields, templates, CSS, or imports | [README](README.md#set-up-anki-once) and [Anki migration guide](guides/ANKI_MIGRATION_GUIDE.md) |
 | Prepare images or recordings | [Images](README.md#images) or [Audio](README.md#audio) |
@@ -54,7 +55,7 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 - Verify local sources before citing them. Use the immediate parent and filename, as in `Source: Prompt/20261104-lexforge.md.` Keep absolute checkout paths and line numbers out of Notes because the exporter carries this text into Anki. Verify renamed sources against their history, record a Git revision for sources verified only in history, and report unresolved references.
 - Put learning prose first in Notes. For Tears of the Kingdom entries, lead with gameplay and keep each `玩法来源` citation beside its paragraph. Put each `Source:` provenance group, including any associated source example or source form, after that prose. After the last group, place `Pronunciation source`, `配图来源` or `配图`, and `Game text reference` or `Game text source`, preserving their existing order. With no `Source:` line, that metadata ends the Notes body, before `--- References ---` when a reference block exists. Keep claim-specific citations beside their claims and number them by first appearance. See [Notes references](guides/ENTRY_SCHEMA.md#notes-references).
 - Add `related_entries` only for human-approved pairs. Present both stable IDs, the words and meanings, rationale, and confusion risks for review. Keep mnemonic rewrites under their own approval. Associations display in both directions and do not affect learning order.
-- Put runnable snippets in `code_example` when they demonstrate the concept. Use a literal YAML block (`|-`) for multiline code, without Markdown fences. Keep prose examples separate for Read Aloud.
+- Put runnable snippets in `code_example` when they demonstrate the concept. Use a literal YAML block (`|-`) for multiline code, without Markdown fences. Keep prose examples separate for Read Aloud. Format JavaScript and TypeScript snippets with the [code example style](guides/CODE_EXAMPLE_STYLE.md).
 
 ### Pronunciation
 

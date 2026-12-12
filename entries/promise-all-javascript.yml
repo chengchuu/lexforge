@@ -8,9 +8,9 @@ code_example: |-
   // Save as main.mjs and run: node main.mjs
   const slow = new Promise(resolve => setTimeout(() => resolve("first"), 20));
   const fast = Promise.resolve("second");
-  console.log(await Promise.all([slow, fast])); // [ 'first', 'second' ]
+  console.log(await Promise.all([ slow, fast ])); // [ 'first', 'second' ]
   try {
-    await Promise.all([Promise.resolve("ok"), Promise.reject(new Error("failed"))]);
+    await Promise.all([ Promise.resolve("ok"), Promise.reject(new Error("failed")) ]);
   } catch (error) {
     console.log(error.message); // failed
   }

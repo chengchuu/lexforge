@@ -8,7 +8,7 @@ code_example: |-
   function lengthOf<T extends { length: number }>(value: T) {
     return value.length;
   }
-  console.log(lengthOf("go"), lengthOf([10, 20, 30])); // 2 3
+  console.log(lengthOf("go"), lengthOf([ 10, 20, 30 ])); // 2 3
   // lengthOf(42) would fail the constraint.
 notes: |-
   Source: [1]

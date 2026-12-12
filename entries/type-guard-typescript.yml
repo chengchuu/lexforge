@@ -9,7 +9,7 @@ code_example: |-
     if (Array.isArray(value)) return value.length;
     return value.trim().length;
   }
-  console.log(size(["a", "b"]), size(" go ")); // 2 2
+  console.log(size([ "a", "b" ]), size(" go ")); // 2 2
 notes: |-
   Source: [1]
 

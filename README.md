@@ -41,7 +41,7 @@ Use the [Maintenance prompts guide](guides/MAINTENANCE.prompt.md) to add vocabul
 
 ### Entry schema
 
-Use the [Entry schema guide](guides/ENTRY_SCHEMA.md) for field definitions and validation rules. It covers required and optional fields, language tags, memory aids, related entries, and source formatting.
+Use the [Entry schema guide](guides/ENTRY_SCHEMA.md) for field definitions and validation rules. It covers required and optional fields, language tags, memory aids, related entries, and source formatting. JavaScript and TypeScript snippet layout is in the [code example style guide](guides/CODE_EXAMPLE_STYLE.md).
 
 ## Learning order
 

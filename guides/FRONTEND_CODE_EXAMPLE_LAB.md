@@ -1,6 +1,6 @@
 # Frontend code example lab
 
-Use this lab to run the HTML, CSS, React, and Bootstrap snippets from LexForge cards. Run one card at a time in a scratch directory. You need a browser and Python 3. The React and Bootstrap sections also use Node.js and npm.
+Use this lab to run the HTML, CSS, React, and Bootstrap snippets from LexForge cards. Run one card at a time in a scratch directory. You need a browser and Python 3. The React and Bootstrap sections also use Node.js and npm. JavaScript and TypeScript card snippets follow the [code example style](CODE_EXAMPLE_STYLE.md). The setup files in this lab are runners, not card snippets.
 
 ## HTML and CSS
 

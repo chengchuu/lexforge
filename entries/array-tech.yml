@@ -6,7 +6,7 @@ part_of_speech: noun
 meaning: "数组；按索引组织元素的集合。"
 example: "The array contains the generated records."
 code_example: |-
-  const names = ["Ada", "Grace"];
+  const names = [ "Ada", "Grace" ];
   names.push("Lin");
   console.log(names[0], names.length); // Ada 3
 notes: |-

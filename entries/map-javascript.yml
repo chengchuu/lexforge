@@ -6,8 +6,8 @@ part_of_speech: noun
 meaning: "JavaScript Map，用 has 判断键是否存在"
 example: "Map.has tells a stored undefined apart from a missing key."
 code_example: |-
-  const seats = new Map([["A1", undefined]]);
-  for (const seat of ["A1", "B2"]) {
+  const seats = new Map([ [ "A1", undefined ] ]);
+  for (const seat of [ "A1", "B2" ]) {
     console.log(seat, seats.get(seat), seats.has(seat));
   }
   // A1 undefined true

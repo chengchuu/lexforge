@@ -9,7 +9,7 @@ code_example: |-
     return value => value > limit;
   }
   const aboveTen = greaterThan(10);
-  console.log([5, 11, 20].filter(aboveTen)); // [ 11, 20 ]
+  console.log([ 5, 11, 20 ].filter(aboveTen)); // [ 11, 20 ]
 notes: |-
   函数可作为普通值传递，因此可以把变化的行为交给参数。map 接收转换函数；工厂函数可以返回带闭包的函数。高阶函数不必异步执行，也不一定创建闭包。
 
