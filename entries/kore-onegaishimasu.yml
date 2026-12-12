@@ -22,6 +22,7 @@ added_on: "2026-12-12"
 learning_priority: 1
 prerequisites:
   - kore
+audio: kore-onegaishimasu.mp3
 tags:
   - phrase
   - restaurant
