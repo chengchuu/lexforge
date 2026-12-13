@@ -1,6 +1,7 @@
 id: pick-utility-type-typescript
 language: en
 word: "Pick"
+pronunciation: "/pɪk/"
 part_of_speech: noun
 meaning: "从类型中保留指定属性的工具类型"
 example: "Use Pick to keep only the id and name fields."
@@ -12,8 +13,11 @@ code_example: |-
 notes: |-
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
+  [2] Cambridge Dictionary — pick | https://dictionary.cambridge.org/pronunciation/english/pick | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

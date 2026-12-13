@@ -1,6 +1,7 @@
 id: codex-ai
 language: en
 word: "Codex"
+pronunciation: "/ˈkoʊ.deks/"
 part_of_speech: proper noun
 meaning: "OpenAI 的 AI 编程智能体。"
 context: "用于理解代码、处理开发任务，并通过运行框架调用工具推进工作。"
@@ -12,9 +13,12 @@ notes: |-
   来源：[1]
   词义参考：[2]
 
+  Pronunciation source: [3]
+
   --- References ---
   [1] OpenAI Developers《Codex as a platform: build on the open agent harness》 | https://developers.openai.com/blog/codex-as-a-platform
   [2] Merriam-Webster《codex》 | https://www.merriam-webster.com/dictionary/codex
+  [3] Cambridge Dictionary — codex | https://dictionary.cambridge.org/pronunciation/english/codex | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-01"
 learning_priority: 2
 prerequisites:

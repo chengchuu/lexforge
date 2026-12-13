@@ -6,7 +6,7 @@ meaning: "增量成本；额外成本。"
 context: "扩充下一个装备格所需资源。"
 example: "What is the incremental cost of another slot?"
 notes: |-
-  发音提示：incremental /ˌɪŋ.krəˈmen.t̬əl/ [1]；cost —
+  发音提示：incremental /ˌɪŋ.krəˈmen.t̬əl/ [1]；cost /kɑːst/ [2]
 
   工程语境：Consider the incremental cost of adding another service.
 
@@ -16,10 +16,11 @@ notes: |-
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: incremental cost.
 
-  Pronunciation source: [1]
+  Pronunciation source: [1] [2]
 
   --- References ---
   [1] Cambridge Dictionary — incremental | https://dictionary.cambridge.org/dictionary/english/incremental | US; accessed 2026-12-05
+  [2] Cambridge Dictionary — cost | https://dictionary.cambridge.org/dictionary/english/cost | US, accessed 2026-12-10
 added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:

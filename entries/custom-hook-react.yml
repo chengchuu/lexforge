@@ -20,15 +20,16 @@ code_example: |-
     </>;
   }
 notes: |-
-  发音提示：custom /ˈkʌs.təm/ [1]；Hook —
+  发音提示：custom /ˈkʌs.təm/ [1]；Hook /hʊk/ [2]
 
-  Source: [2]
+  Source: [3]
 
-  Pronunciation source: [1]
+  Pronunciation source: [1] [2]
 
   --- References ---
   [1] Cambridge Dictionary — custom | https://dictionary.cambridge.org/dictionary/english/custom | US, accessed 2026-12-08
-  [2] React docs — React Reference Overview | https://react.dev/reference/react
+  [2] Cambridge Dictionary — hook (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/hook
+  [3] React docs — React Reference Overview | https://react.dev/reference/react
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

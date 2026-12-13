@@ -1,6 +1,7 @@
 id: npc-exploration
 language: en
 word: "NPC"
+pronunciation: "/ˌen.piːˈsiː/"
 part_of_speech: "noun"
 meaning: "非玩家角色；由游戏控制的角色（non-player character）。"
 context: "指引玩家寻找 Robbie 的角色。"
@@ -13,6 +14,11 @@ notes: |-
   A non-player character gives you a clue.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: NPC.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — NPC | https://dictionary.cambridge.org/pronunciation/english/npc | US, accessed 2026-12-13
 added_on: "2026-12-05"
 learning_priority: 1
 audio: npc-exploration.mp3

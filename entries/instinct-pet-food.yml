@@ -1,6 +1,7 @@
 id: instinct-pet-food
 language: en
 word: "Instinct"
+pronunciation: "/ˈɪn.stɪŋkt/"
 part_of_speech: proper noun
 meaning: "天然百利；销售猫粮和狗粮的宠物食品品牌。"
 example: "The pet store stocks Instinct cat food."
@@ -9,8 +10,11 @@ notes: |-
 
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Instinct Pet Food — International | https://www.instinctpetfood.com/pages/international
+  [2] Cambridge Dictionary — instinct | https://dictionary.cambridge.org/pronunciation/english/instinct | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:

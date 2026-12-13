@@ -9,15 +9,16 @@ code_example: |-
   <h2 id="hours">Opening hours</h2>
   <p>Open 9 a.m. to 5 p.m.</p>
 notes: |-
-  发音提示：fragment /ˈfræɡ.mənt/ [1]；identifier —
+  发音提示：fragment /ˈfræɡ.mənt/ [1]；identifier /aɪˈdentɪfaɪər/ [2]
 
-  Source: [2]
+  Source: [3]
 
-  Pronunciation source: [1]
+  Pronunciation source: [1] [2]
 
   --- References ---
   [1] Cambridge Dictionary — fragment (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/fragment
-  [2] WHATWG HTML — Links | https://html.spec.whatwg.org/multipage/links.html
+  [2] Oxford Advanced Learner’s Dictionary — identifier | https://www.oxfordlearnersdictionaries.com/definition/english/identifier | US, accessed 2026-12-13
+  [3] WHATWG HTML — Links | https://html.spec.whatwg.org/multipage/links.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

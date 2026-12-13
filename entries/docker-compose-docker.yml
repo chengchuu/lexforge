@@ -13,12 +13,18 @@ code_example: |-
     cache:
       image: redis:alpine
 notes: |-
+  发音提示：Docker /ˈdɑː.kɚ/ [1]；Compose /kəmˈpoʊz/ [2]
+
   保存为 compose.yaml 并执行 docker compose up。此示例将网站发布到本机自动分配的端口，可用 docker compose port web 80 查询。按 Ctrl+C 停止，再运行 docker compose down。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Docker Docs — Docker Compose Quickstart | https://docs.docker.com/compose/gettingstarted/
+  [1] Cambridge Dictionary — docker | https://dictionary.cambridge.org/pronunciation/english/docker | US, accessed 2026-12-13, English headword reading
+  [2] Cambridge Dictionary — compose | https://dictionary.cambridge.org/pronunciation/english/compose | US, accessed 2026-12-13
+  [3] Docker Docs — Docker Compose Quickstart | https://docs.docker.com/compose/gettingstarted/
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

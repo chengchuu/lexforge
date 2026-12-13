@@ -16,12 +16,19 @@ code_example: |-
     return <TicketQuantity quantity={quantity} onAdd={() => setQuantity(n => n + 1)} />;
   }
 notes: |-
+  发音提示：one-way /ˌwʌnˈweɪ/ [1]；data /ˈdeɪ.t̬ə/ [2]；flow /floʊ/ [3]
+
   以父组件向子组件传递 props 为例，子组件通过事件通知上层，而不是直接重写输入。Vue 中对象或数组的嵌套引用仍可被修改，应明确所有权。单向数据流不意味着界面不能更新状态。
 
-  Source: Interviews/AprilSkill.md. Verified reference: Vue: Props: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: Vue: Props: [4]
+
+  Pronunciation source: [1] [2] [3]
 
   --- References ---
-  [1] Verified reference: Vue: Props | https://vuejs.org/guide/components/props.html
+  [1] Cambridge Dictionary — one-way | https://dictionary.cambridge.org/pronunciation/english/one-way | US, accessed 2026-12-13
+  [2] Cambridge Dictionary — data | https://dictionary.cambridge.org/pronunciation/english/data | US, accessed 2026-12-13
+  [3] Cambridge Dictionary — flow | https://dictionary.cambridge.org/pronunciation/english/flow | US, accessed 2026-12-13
+  [4] Verified reference: Vue: Props | https://vuejs.org/guide/components/props.html
 related_entries:
   - two-way-binding-frontend
 added_on: "2026-10-31"

@@ -1,6 +1,7 @@
 id: react-library
 language: en
 word: "React"
+pronunciation: "/riˈækt/"
 part_of_speech: noun
 meaning: "用于构建用户界面的 JavaScript 库"
 example: "The team uses React to build the dashboard."
@@ -16,8 +17,11 @@ notes: |-
 
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] React docs — Quick Start | https://react.dev/learn
+  [2] Cambridge Dictionary — react | https://dictionary.cambridge.org/pronunciation/english/react | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-19"
 learning_priority: 1
 audio: react-library.mp3

@@ -26,12 +26,18 @@ code_example: |-
     });
   </script>
 notes: |-
+  发音提示：validation /ˌvæl.əˈdeɪ.ʃən/ [1]；feedback /ˈfiːd.bæk/ [2]
+
   应用验证样式时，同时确保反馈能被辅助技术获取。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Bootstrap 5.3 documentation — validation | https://getbootstrap.com/docs/5.3/forms/validation/
+  [1] Cambridge Dictionary — validation | https://dictionary.cambridge.org/pronunciation/english/validation | US, accessed 2026-12-13
+  [2] Cambridge Dictionary — feedback | https://dictionary.cambridge.org/pronunciation/english/feedback | US, accessed 2026-12-13
+  [3] Bootstrap 5.3 documentation — validation | https://getbootstrap.com/docs/5.3/forms/validation/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

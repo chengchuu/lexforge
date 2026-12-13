@@ -17,15 +17,16 @@ code_example: |-
     return <Currency.Provider value="JPY"><PriceLabel /></Currency.Provider>;
   }
 notes: |-
-  发音提示：context —；provider /prəˈvaɪdər/ [1]
+  发音提示：context /ˈkɑːn.tekst/ [1]；provider /prəˈvaɪdər/ [2]
 
-  Source: [2]
+  Source: [3]
 
-  Pronunciation source: [1]
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/provider | Collins Dictionary — provider; provider in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
-  [2] React docs — Managing State | https://react.dev/learn/managing-state
+  [1] Cambridge Dictionary — context | https://dictionary.cambridge.org/pronunciation/english/context | US, accessed 2026-12-13
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/provider | Collins Dictionary — provider; provider in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-19).
+  [3] React docs — Managing State | https://react.dev/learn/managing-state
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

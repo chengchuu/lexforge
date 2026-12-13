@@ -1,6 +1,7 @@
 id: bootstrap-framework
 language: en
 word: "Bootstrap"
+pronunciation: "/ˈbuːt.stræp/"
 part_of_speech: noun
 meaning: "Bootstrap，提供响应式布局、工具类和界面组件的前端框架"
 example: "Bootstrap provides styles for the page layout and controls."
@@ -9,8 +10,11 @@ code_example: |-
 notes: |-
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Bootstrap 5.3 documentation — introduction | https://getbootstrap.com/docs/5.3/getting-started/introduction/
+  [2] Cambridge Dictionary — bootstrap | https://dictionary.cambridge.org/pronunciation/english/bootstrap | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-19"
 learning_priority: 1
 audio: bootstrap-framework.mp3

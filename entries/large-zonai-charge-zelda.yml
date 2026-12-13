@@ -6,15 +6,21 @@ meaning: "大的左纳乌能源"
 context: "祝福神庙宝箱及兑换讨论"
 example: "Keep the Large Zonai Charge for later."
 notes: |-
-  游戏画面：Large Zonai Charge [1]。
+  发音提示：Large /lɑːrdʒ/ [1]；Zonai —；Charge /tʃɑːrdʒ/ [2]
+
+  游戏画面：Large Zonai Charge [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Large Zonai Charge.
 
-  Game text reference: [2]
+  Game text reference: [4]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Large Zonai Charge · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Large_Zonai_Charge_Model.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_131_Name; version: 1.2.1.
+  [1] Cambridge Dictionary — large | https://dictionary.cambridge.org/pronunciation/english/large | US, accessed 2026-12-13
+  [2] Cambridge Dictionary — charge | https://dictionary.cambridge.org/us/dictionary/english/charge | (US, accessed 2026-11-20).
+  [3] Large Zonai Charge · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Large_Zonai_Charge_Model.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_131_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

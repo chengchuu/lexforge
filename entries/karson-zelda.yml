@@ -1,6 +1,7 @@
 id: karson-zelda
 language: en
 word: "Karson"
+pronunciation: "/ˈkɑɹ.sən/"
 part_of_speech: "proper noun"
 meaning: "桂达；负责建筑修复的 NPC。"
 example: "Look for Karson before you continue."
@@ -11,10 +12,13 @@ notes: |-
 
   Game text reference: [3]
 
+  Pronunciation source: [4]
+
   --- References ---
   [1] Karson · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/89/TotK_Karson_Model.png/143px-TotK_Karson_Model.png
   [2] Karson（Zelda Wiki） | https://zeldawiki.wiki/wiki/Karson
   [3] TotKText — Karson | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0002.json | key: Npc_HatenoVillage030_Name; version: 1.2.1
+  [4] Behind the Name — Karson | https://www.behindthename.com/name/karson | US, accessed 2026-12-13, English name reading
 added_on: "2026-12-05"
 learning_priority: 3
 audio: karson-zelda.mp3

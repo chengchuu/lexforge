@@ -13,12 +13,18 @@ code_example: |-
   </style>
   <div class="sample"><div class="panel"><span class="child">99 inside layer 1</span></div><div class="cover">Layer 2</div></div>
 notes: |-
+  发音提示：stacking /ˈstækɪŋ/ [1]；context /ˈkɑːn.tekst/ [2]
+
   不同的层叠上下文各自排序。局部 z-index 无法直接跨上下文比较。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] MDN — CSS layout | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
+  [1] Youdao Dictionary — stacking | https://dict.youdao.com/result?lang=en&word=stacking | US, accessed 2026-12-13
+  [2] Cambridge Dictionary — context | https://dictionary.cambridge.org/pronunciation/english/context | US, accessed 2026-12-13
+  [3] MDN — CSS layout | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

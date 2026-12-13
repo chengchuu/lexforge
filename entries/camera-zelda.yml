@@ -1,6 +1,7 @@
 id: camera-zelda
 language: en
 word: "Camera"
+pronunciation: "/ˈkæm.rə/"
 part_of_speech: "proper noun"
 meaning: "照相机；用于拍照的功能。"
 example: "Use the Camera to photograph the statue."
@@ -13,10 +14,13 @@ notes: |-
 
   Game text reference: [3]
 
+  Pronunciation source: [4]
+
   --- References ---
   [1] Camera · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/e/e7/TotK_Camera_Icon.png
   [2] Camera（Zelda Wiki） | https://zeldawiki.wiki/wiki/Camera
   [3] TotKText — Camera | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_Camera_Name; version: 1.2.1
+  [4] Cambridge Dictionary — camera | https://dictionary.cambridge.org/pronunciation/english/camera | US, accessed 2026-12-13
 added_on: "2026-12-05"
 learning_priority: 2
 audio: camera-zelda.mp3

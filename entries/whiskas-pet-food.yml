@@ -1,14 +1,18 @@
 id: whiskas-pet-food
 language: en
 word: "Whiskas"
+pronunciation: "/ˈhwɪs.kəz/"
 part_of_speech: proper noun
 meaning: "伟嘉；销售猫粮的品牌。"
 example: "I saw Whiskas cat food at the supermarket."
 notes: |-
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] 玛氏中国 — 宠物护理 | https://www.mars.com/zh-cn/our-brands/petcare
+  [2] Cambridge Dictionary — Whiskas | https://dictionary.cambridge.org/pronunciation/english/whiskas | US, accessed 2026-12-13, optional h shown in italics in the source
 added_on: "2026-11-20"
 learning_priority: 3
 audio: whiskas-pet-food.mp3

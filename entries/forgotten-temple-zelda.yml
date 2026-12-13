@@ -5,26 +5,27 @@ part_of_speech: "noun"
 meaning: "忘却神殿；《王国之泪》中的地点或设施。"
 example: "Check the map on the floor of the Forgotten Temple for clues to other geoglyphs."
 notes: |-
-  发音提示：Forgotten —；Temple /ˈtɛmpəl/ [1]
+  发音提示：Forgotten /fɚˈɡɑː.tən/ [1]；Temple /ˈtɛmpəl/ [2]
 
   沿英帕的地上画任务抵达忘却神殿后，可以观察深处地面的地图。它能提示其他地上画的位置。
-  玩法来源：[2]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Forgotten Temple.
 
-  Pronunciation source: [1]
+  Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
-  配图来源：[4]
+  配图来源：[5]
 
   --- References ---
-  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/temple | Collins Dictionary — temple; temple in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] The Dragon’s Tears Walkthrough（PowerPyx） | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-dragons-tears-walkthrough/
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0007.json | key: KingValley; version: 1.2.1.
-  [4] Thonky《王国之泪》忘却神殿截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/forgotten-temple
+  [1] Cambridge Dictionary — forgotten | https://dictionary.cambridge.org/us/pronunciation/english/forgotten | US, accessed 2026-12-12
+  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/temple | Collins Dictionary — temple; temple in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [3] The Dragon’s Tears Walkthrough（PowerPyx） | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-dragons-tears-walkthrough/
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0007.json | key: KingValley; version: 1.2.1.
+  [5] Thonky《王国之泪》忘却神殿截图 | https://www.thonky.com/zelda-tears-of-the-kingdom/forgotten-temple
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

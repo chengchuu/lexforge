@@ -1,6 +1,7 @@
 id: docker-platform
 language: en
 word: "Docker"
+pronunciation: "/ˈdɑː.kɚ/"
 part_of_speech: proper noun
 meaning: "用于构建、分发和运行容器的工具与平台。"
 example: "We use Docker to run the same app on different machines."
@@ -11,8 +12,11 @@ notes: |-
 
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Docker Docs — Docker overview | https://docs.docker.com/get-started/docker-overview/
+  [2] Cambridge Dictionary — docker | https://dictionary.cambridge.org/pronunciation/english/docker | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-20"
 learning_priority: 1
 audio: docker-platform.mp3

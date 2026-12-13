@@ -1,6 +1,7 @@
 id: gemini-ai
 language: en
 word: "Gemini"
+pronunciation: "/ˈdʒem.ə.naɪ/"
 part_of_speech: proper noun
 meaning: "Google 的多模态 AI 模型系列名称。"
 context: "可用于编程和多模态推理；模型名称与具体助手、API 或命令行工具需要区分。"
@@ -12,9 +13,12 @@ notes: |-
   来源：[1]
   词义参考：[2]
 
+  Pronunciation source: [3]
+
   --- References ---
   [1] Google AI for Developers《Gemini API》 | https://ai.google.dev/gemini-api/docs
   [2] Merriam-Webster《Gemini》 | https://www.merriam-webster.com/dictionary/Gemini
+  [3] Cambridge Dictionary — Gemini | https://dictionary.cambridge.org/pronunciation/english/gemini | US, accessed 2026-12-13, English name reading
 added_on: "2026-11-01"
 learning_priority: 2
 audio: gemini-ai.mp3

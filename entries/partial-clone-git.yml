@@ -5,9 +5,17 @@ part_of_speech: "noun phrase"
 meaning: "部分克隆；最初只获取部分 Git 对象，并按需要补取其余对象的克隆方式。"
 example: "A partial clone may fetch missing objects during inspection."
 notes: |-
+  发音提示：partial /ˈpɑːr.ʃəl/ [1]；clone /kloʊn/ [2]
+
   本地历史读取可能触发对象下载；原报告的网络限制不代表本机当前限制。
 
   Source: reports/typescript-20261030.md. Source form: partial clone. Historical source: server Git revision 47d01e69.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — partial | https://dictionary.cambridge.org/pronunciation/english/partial | US, accessed 2026-12-13
+  [2] Cambridge Dictionary — clone | https://dictionary.cambridge.org/pronunciation/english/clone | US, accessed 2026-12-13
 added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:

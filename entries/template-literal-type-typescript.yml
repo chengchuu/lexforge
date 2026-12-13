@@ -10,15 +10,17 @@ code_example: |-
   const event: ChangeEvent = "emailChanged";
   console.log(event);
 notes: |-
-  发音提示：template —；literal —；type /taɪp/ [1]
+  发音提示：template /ˈtem.plət/ [1]；literal /ˈlɪt̬.ɚ.əl/ [2]；type /taɪp/ [3]
 
-  Source: [2]
+  Source: [4]
 
-  Pronunciation source: [1]
+  Pronunciation source: [1] [2] [3]
 
   --- References ---
-  [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
-  [2] TypeScript Handbook — Template Literal Types | https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html
+  [1] Cambridge Dictionary — template | https://dictionary.cambridge.org/pronunciation/english/template | US, accessed 2026-12-13
+  [2] Cambridge Dictionary — literal | https://dictionary.cambridge.org/pronunciation/english/literal | US, accessed 2026-12-13
+  [3] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+  [4] TypeScript Handbook — Template Literal Types | https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

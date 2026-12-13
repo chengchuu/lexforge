@@ -19,7 +19,9 @@ Use separate IDs and descriptive filenames for distinct meanings, such as `commi
 
 For useful compounds, reuse matching component entries and add missing components only when they are independent learning targets within the approved scope. Keep the whole term's distinct meaning and use selective prerequisites to introduce components first.
 
-When a new multiword English entry has no sourced reading for the whole expression and a cited component reading can be reused, add a component-reading hint in Notes and leave `pronunciation` empty. Follow [Partial pronunciation hints](PARTIAL_PRONUNCIATION_NOTES_PLAN.md#collection-scan).
+For [English pronunciation](ENTRY_SCHEMA.md#pronunciation), search the collection and dictionaries in lowercase first. Retry the original spelling if needed. Keep the displayed spelling and reuse a cited reading only after checking the word form, sense, part of speech, and pronunciation in context.
+
+When a new multiword English entry has no sourced reading for the whole expression and a component reading can be verified from a cited entry or directly from a dictionary, add a component-reading hint in Notes and leave `pronunciation` empty. Follow [Partial pronunciation hints](PARTIAL_PRONUNCIATION_NOTES_PLAN.md#collection-scan).
 
 When a name has limited context, verify recognizable components before proposing a split. Preserve the name's ID, spelling, and recording. Use Notes to explain how components fit together and keep any unverified naming origin, identity, or business scope uncertain. Leave ambiguous kanji and unknown initials unresolved.
 

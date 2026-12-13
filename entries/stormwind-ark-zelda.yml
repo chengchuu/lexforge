@@ -6,15 +6,20 @@ meaning: "天鸟船"
 context: "Wind Temple 的船体"
 example: "I found a hatch on the underside of the Stormwind Ark."
 notes: |-
-  游戏画面：Stormwind Ark [1]。
+  发音提示：Stormwind —；Ark /ɑːrk/ [1]
+
+  游戏画面：Stormwind Ark [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Stormwind Ark.
 
-  Game text reference: [2]
+  Game text reference: [3]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Stormwind Ark · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Wind_Temple_Model.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json | key: RitoDungeon; version: 1.2.1.
+  [1] Cambridge Dictionary — ark | https://dictionary.cambridge.org/us/pronunciation/english/ark | US, headword ark; accessed 2026-12-12
+  [2] Stormwind Ark · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Wind_Temple_Model.png
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json | key: RitoDungeon; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

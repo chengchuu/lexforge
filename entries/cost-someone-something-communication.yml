@@ -5,7 +5,16 @@ part_of_speech: "phrase"
 meaning: "花费某人某物。"
 example: "The upgrade cost me one Korok Seed."
 notes: |-
+  发音提示：cost /kɑːst/ [1]；someone /ˈsʌm.wʌn/ [2]；something /ˈsʌm.θɪŋ/ [3]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: cost someone something.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Cambridge Dictionary — cost | https://dictionary.cambridge.org/dictionary/english/cost | US, accessed 2026-12-10
+  [2] Cambridge Dictionary — someone | https://dictionary.cambridge.org/pronunciation/english/someone | US, accessed 2026-12-13
+  [3] Cambridge Dictionary — something | https://dictionary.cambridge.org/pronunciation/english/something | US, accessed 2026-12-13
 added_on: "2026-12-05"
 learning_priority: 1
 audio: cost-someone-something-communication.mp3

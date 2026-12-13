@@ -1,6 +1,7 @@
 id: omit-utility-type-typescript
 language: en
 word: "Omit"
+pronunciation: "/oʊˈmɪt/"
 part_of_speech: noun
 meaning: "从类型中移除指定属性的工具类型"
 example: "Use Omit to remove the internal field from the public type."
@@ -14,8 +15,11 @@ notes: |-
 
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
+  [2] Cambridge Dictionary — omit | https://dictionary.cambridge.org/pronunciation/english/omit | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

@@ -1,6 +1,7 @@
 id: partial-utility-type-typescript
 language: en
 word: "Partial"
+pronunciation: "/ˈpɑːr.ʃəl/"
 part_of_speech: noun
 meaning: "将类型的所有属性变为可选的工具类型"
 example: "Use Partial when a patch may omit any field."
@@ -12,8 +13,11 @@ code_example: |-
 notes: |-
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
+  [2] Cambridge Dictionary — partial | https://dictionary.cambridge.org/pronunciation/english/partial | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

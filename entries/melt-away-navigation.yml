@@ -5,7 +5,15 @@ part_of_speech: "phrase"
 meaning: "逐渐融化；消失"
 example: "Wait for the ice to melt away."
 notes: |-
+  发音提示：melt /melt/ [1]；away /əˈweɪ/ [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: melt away.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — melt | https://dictionary.cambridge.org/us/pronunciation/english/melt | US, accessed 2026-12-12
+  [2] Cambridge Dictionary — away | https://dictionary.cambridge.org/pronunciation/english/away | US, accessed 2026-12-13
 added_on: "2026-12-03"
 learning_priority: 1
 audio: melt-away-navigation.mp3

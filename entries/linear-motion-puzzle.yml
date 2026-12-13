@@ -6,7 +6,15 @@ meaning: "直线运动。"
 context: "石块沿轨道移动。"
 example: "The rocket produces linear motion."
 notes: |-
+  发音提示：linear /ˈlɪn.i.ɚ/ [1]；motion /ˈmoʊ.ʃən/ [2]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: linear motion.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — linear | https://dictionary.cambridge.org/us/pronunciation/english/linear | US, accessed 2026-12-12
+  [2] Cambridge Dictionary — motion | https://dictionary.cambridge.org/pronunciation/english/motion | US, accessed 2026-12-13
 added_on: "2026-12-05"
 learning_priority: 2
 prerequisites:

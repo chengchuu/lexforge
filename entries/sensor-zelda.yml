@@ -1,6 +1,7 @@
 id: sensor-zelda
 language: en
 word: "Sensor"
+pronunciation: "/ˈsen.sɚ/"
 part_of_speech: "proper noun"
 meaning: "神庙感应器；探测附近神庙的功能。"
 example: "The Sensor helps me find nearby shrines."
@@ -9,8 +10,11 @@ notes: |-
 
   Game text reference: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] TotKText — Sensor | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SheikSensor_Name, version 1.2.1
+  [2] Cambridge Dictionary — sensor | https://dictionary.cambridge.org/pronunciation/english/sensor | US, accessed 2026-12-13
 added_on: "2026-12-08"
 learning_priority: 2
 prerequisites:

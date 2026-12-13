@@ -5,12 +5,18 @@ part_of_speech: noun phrase
 meaning: "后序遍历；先处理子树，再访问根节点的树遍历顺序。"
 example: "Postorder traversal visits the root after its children."
 notes: |-
+  发音提示：postorder UK /ˌpəʊstˈɔːdə/ [1]；traversal /trəˈvərs(ə)l/ [2]
+
   二叉树通常按左子树、右子树、根节点处理。空节点直接返回。递归利用调用栈保存尚未处理的父节点，深度为 h 时额外栈空间为 O(h)。可用于先汇总子节点结果再处理父节点。
 
-  Source: Interviews/AprilSkill.md. Verified reference: NIST DADS: postorder traversal: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: NIST DADS: postorder traversal: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Verified reference: NIST DADS: postorder traversal | https://xlinux.nist.gov/dads/HTML/postorderTraversal.html
+  [1] Youdao Dictionary — postorder | https://dict.youdao.com/result?lang=en&word=postorder | UK, no verified US transcription found, accessed 2026-12-13
+  [2] Youdao Dictionary — traversal | https://dict.youdao.com/result?lang=en&word=traversal | US, accessed 2026-12-13
+  [3] Verified reference: NIST DADS: postorder traversal | https://xlinux.nist.gov/dads/HTML/postorderTraversal.html
 added_on: "2026-10-31"
 learning_priority: 2
 prerequisites:

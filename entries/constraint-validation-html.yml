@@ -10,15 +10,16 @@ code_example: |-
     <button>Reserve</button>
   </form>
 notes: |-
-  发音提示：constraint /kənˈstreɪnt/ [1]；validation —
+  发音提示：constraint /kənˈstreɪnt/ [1]；validation /ˌvæl.əˈdeɪ.ʃən/ [2]
 
-  Source: [2]
+  Source: [3]
 
-  Pronunciation source: [1]
+  Pronunciation source: [1] [2]
 
   --- References ---
   [1] Cambridge Dictionary — constraint | https://dictionary.cambridge.org/dictionary/english/constraint | US; accessed 2026-12-05
-  [2] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
+  [2] Cambridge Dictionary — validation | https://dictionary.cambridge.org/pronunciation/english/validation | US, accessed 2026-12-13
+  [3] WHATWG HTML — Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

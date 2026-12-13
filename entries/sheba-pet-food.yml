@@ -1,14 +1,18 @@
 id: sheba-pet-food
 language: en
 word: "Sheba"
+pronunciation: "/ˈʃiː.bə/"
 part_of_speech: proper noun
 meaning: "希宝；销售猫咪湿粮的品牌。"
 example: "He added a pack of Sheba wet cat food to his cart."
 notes: |-
   Source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] 玛氏中国 — 宠物护理 | https://www.mars.com/zh-cn/our-brands/petcare
+  [2] Cambridge Dictionary — Sheba | https://dictionary.cambridge.org/pronunciation/english/sheba | US, accessed 2026-12-13, English name reading
 added_on: "2026-11-20"
 learning_priority: 3
 audio: sheba-pet-food.mp3

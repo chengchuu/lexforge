@@ -5,7 +5,15 @@ part_of_speech: "verb phrase"
 meaning: "朗读；把书面文字读出声"
 example: "Could you read this sentence aloud?"
 notes: |-
+  发音提示：read /riːd/ [1]；aloud /əˈlaʊd/ [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: read aloud.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — read | https://dictionary.cambridge.org/us/pronunciation/english/read | US, present verb and noun; accessed 2026-12-12
+  [2] Cambridge Dictionary — aloud | https://dictionary.cambridge.org/pronunciation/english/aloud | US, accessed 2026-12-13
 added_on: "2026-12-03"
 learning_priority: 1
 audio: read-aloud-general.mp3

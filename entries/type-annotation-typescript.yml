@@ -11,15 +11,16 @@ code_example: |-
   }
   console.log(delay(retries)); // 300
 notes: |-
-  发音提示：type /taɪp/ [1]；annotation —
+  发音提示：type /taɪp/ [1]；annotation /ˌæn.əˈteɪ.ʃən/ [2]
 
-  Source: [2]
+  Source: [3]
 
-  Pronunciation source: [1]
+  Pronunciation source: [1] [2]
 
   --- References ---
   [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
-  [2] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  [2] Cambridge Dictionary — annotation | https://dictionary.cambridge.org/pronunciation/english/annotation | US, accessed 2026-12-13
+  [3] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

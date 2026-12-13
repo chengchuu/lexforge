@@ -12,10 +12,16 @@ code_example: |-
   </style>
   <div class="sample"><p>First block</p><p>Second block</p></div>
 notes: |-
-  Source: [1]
+  发音提示：margin /ˈmɑːr.dʒɪn/ [1]；collapsing /kəˈlæpsɪŋ/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] W3C — CSS Box Model Module Level 4 | https://www.w3.org/TR/css-box-4/
+  [1] Cambridge Dictionary — margin | https://dictionary.cambridge.org/pronunciation/english/margin | US, accessed 2026-12-13
+  [2] Youdao Dictionary — collapsing | https://dict.youdao.com/result?lang=en&word=collapsing | US, accessed 2026-12-13
+  [3] W3C — CSS Box Model Module Level 4 | https://www.w3.org/TR/css-box-4/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:
