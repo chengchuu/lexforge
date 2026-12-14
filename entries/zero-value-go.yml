@@ -23,10 +23,16 @@ code_example: |-
       // 0 false "" true
   }
 notes: |-
-  Source: [1]
+  发音提示：zero /ˈzɪroʊ/ [1]；value /ˈvæljuː/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Go specification — Variables | https://go.dev/ref/spec#Variables
+  [1] 有道词典 — zero | https://dict.youdao.com/result?lang=en&word=zero | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — value | https://dict.youdao.com/result?lang=en&word=value | 美式英语，查阅于 2026-12-14
+  [3] Go specification — Variables | https://go.dev/ref/spec#Variables
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

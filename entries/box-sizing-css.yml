@@ -15,12 +15,17 @@ code_example: |-
   </style>
   <div class="sample">Sample</div>
 notes: |-
+  发音提示：box /bɑːks/ [1]
+
   content-box 按内容盒计算宽高。border-box 将内边距和边框计入指定宽高，但不计入外边距。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [1] Cambridge Dictionary — box | https://dictionary.cambridge.org/dictionary/english/box | 美式英语，查阅于 2026-12-14
+  [2] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

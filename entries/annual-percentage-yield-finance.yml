@@ -5,13 +5,20 @@ part_of_speech: "noun"
 meaning: "年化收益率；考虑利息及复利频率后表示的年度收益比例。"
 example: "Compare the annual percentage yields."
 notes: |-
+  发音提示：annual /ˈæn.ju.əl/ [1]；percentage /pərˈsentɪdʒ/ [2]；yield /jiːld/ [3]
+
   APY 是全称缩写，不等于某天收到的利息，也不是对未来收益的保证。不保留截图宣传数字为有效利率。
-  Reference: [1]
+  Reference: [4]
 
   Source: 用户提供的 Moomoo 界面截图，2026-11-06，S6；原标签: APY。
 
+  Pronunciation source: [1] [2] [3]
+
   --- References ---
-  [1] CFPB — Annual Percentage Yield Calculation | https://www.consumerfinance.gov/rules-policy/regulations/1030/a/
+  [1] Cambridge Dictionary — annual | https://dictionary.cambridge.org/dictionary/english/annual | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — percentage | https://dict.youdao.com/result?lang=en&word=percentage | 美式英语，查阅于 2026-12-14
+  [3] 有道词典 — yield | https://dict.youdao.com/result?lang=en&word=yield | 美式英语，查阅于 2026-12-14
+  [4] CFPB — Annual Percentage Yield Calculation | https://www.consumerfinance.gov/rules-policy/regulations/1030/a/
 added_on: "2026-11-06"
 learning_priority: 3
 prerequisites:

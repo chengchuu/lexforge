@@ -5,7 +5,15 @@ part_of_speech: "adverbial phrase"
 meaning: "不一定"
 example: "A quest marker does not necessarily show the destination."
 notes: |-
+  发音提示：not /nɑːt/ [1]；necessarily /ˌnesəˈserəli/ [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: not necessarily.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] 有道词典 — not | https://dict.youdao.com/result?lang=en&word=not | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — necessarily | https://dict.youdao.com/result?lang=en&word=necessarily | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: not-necessarily-communication.mp3

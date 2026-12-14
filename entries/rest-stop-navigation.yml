@@ -5,7 +5,15 @@ part_of_speech: "noun phrase"
 meaning: "旅途中可停下来休息的地点"
 example: "We found a rest stop halfway up."
 notes: |-
+  发音提示：rest /rest/ [1]；stop /stɑːp/ [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: rest stop.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] 有道词典 — rest | https://dict.youdao.com/result?lang=en&word=rest | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — stop | https://dict.youdao.com/result?lang=en&word=stop | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: rest-stop-navigation.mp3

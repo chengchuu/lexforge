@@ -6,15 +6,21 @@ meaning: "精力蚱蜢"
 context: "在制作精力药时辨认所需的虫类。"
 example: "Use a Restless Cricket in an elixir."
 notes: |-
-  游戏画面：Restless Cricket [1]。
+  发音提示：Restless /ˈrestləs/ [1]；Cricket /ˈkrɪk.ɪt/ [2]
+
+  游戏画面：Restless Cricket [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Restless Cricket.
 
-  Game text reference: [2]
+  Game text reference: [4]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Restless Cricket · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Restless_Cricket_Model.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0000.json | key: Animal_Insect_H_Name; version: 1.2.1.
+  [1] 有道词典 — restless | https://dict.youdao.com/result?lang=en&word=restless | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — cricket | https://dictionary.cambridge.org/dictionary/english/cricket | 美式英语，查阅于 2026-12-14
+  [3] Restless Cricket · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Restless_Cricket_Model.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0000.json | key: Animal_Insect_H_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: restless-cricket-zelda.mp3

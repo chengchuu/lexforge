@@ -5,7 +5,15 @@ part_of_speech: "noun phrase"
 meaning: "爆炸影响半径"
 example: "In the game, Link stood outside the blast radius."
 notes: |-
+  发音提示：blast /blæst/ [1]；radius /ˈreɪdiəs/ [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: blast radius.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — blast | https://dictionary.cambridge.org/dictionary/english/blast | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — radius | https://dict.youdao.com/result?lang=en&word=radius | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 2
 audio: blast-radius-equipment.mp3

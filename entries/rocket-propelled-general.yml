@@ -5,13 +5,19 @@ part_of_speech: "adjective"
 meaning: "火箭推进的"
 example: "The rocket-propelled device rose rapidly."
 notes: |-
+  发音提示：组成词 rocket /ˈrɑː.kɪt/ [1]；propelled 的原形 propel /pɹəˈpɛl/ [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: rocket-propelled.
 
-  配图：Delapouite 的 rocket thruster 示意图 [1]，由 SVG 转为 PNG。许可：CC BY 3.0 [2]。
+  Pronunciation source: [1] [2]
+
+  配图：Delapouite 的 rocket thruster 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] rocket thruster · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/rocket-thruster.svg
-  [2] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Cambridge Dictionary — rocket | https://dictionary.cambridge.org/dictionary/english/rocket | 美式英语，查阅于 2026-12-14
+  [2] Wiktionary — propel | https://en.wiktionary.org/wiki/propel#English | General American、英式 RP 和加拿大英语均列此读法，查阅于 2026-12-14
+  [3] rocket thruster · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/rocket-thruster.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: rocket-propelled-general.png
 added_on: "2026-12-03"
 learning_priority: 2

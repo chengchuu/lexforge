@@ -21,10 +21,16 @@ code_example: |-
     </tr>
   </table>
 notes: |-
-  Source: [1]
+  发音提示：data /ˈdeɪ.t̬ə/ [1]；table /ˈteɪbl/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] W3C WAI — Tables Tutorial | https://www.w3.org/WAI/tutorials/tables/
+  [1] Cambridge Dictionary — data | https://dictionary.cambridge.org/dictionary/english/data | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — table | https://dict.youdao.com/result?lang=en&word=table | 美式英语，查阅于 2026-12-14
+  [3] W3C WAI — Tables Tutorial | https://www.w3.org/WAI/tutorials/tables/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

@@ -5,21 +5,26 @@ part_of_speech: "noun"
 meaning: "人物名录；《王国之泪》中的界面类别或功能名称。"
 example: "Open Character Profiles to read about a character you met."
 notes: |-
+  发音提示：Profiles 的单数 profile /ˈproʊˌfaɪl/ [1]
+
   想回看主线人物资料时，从普尔亚平板打开 Character Profiles，再选名单中的人物。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Character Profiles.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
-  配图来源：[3]
+  配图来源：[4]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Character Profiles（Thonky） | https://www.thonky.com/zelda-tears-of-the-kingdom/character-profiles
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: CharaDirectory; version: 1.2.1.
-  [3] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Character_Profiles
+  [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/profile | Collins Dictionary — profile; profile in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] Character Profiles（Thonky） | https://www.thonky.com/zelda-tears-of-the-kingdom/character-profiles
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0000.json | key: CharaDirectory; version: 1.2.1.
+  [4] zeldawiki.wiki《王国之泪》游戏画面 | https://zeldawiki.wiki/wiki/Character_Profiles
 added_on: "2026-11-04"
 learning_priority: 1
 prerequisites:

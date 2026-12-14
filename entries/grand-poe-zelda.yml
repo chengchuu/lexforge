@@ -5,12 +5,17 @@ part_of_speech: "proper noun"
 meaning: "特大魄；巨型 Poe。"
 example: "I found a Grand Poe in the Depths."
 notes: |-
+  发音提示：Grand /ɡrænd/ [1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Grand Poe.
 
-  Game text reference: [1]
+  Game text reference: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TotKText — Grand Poe | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: MinusRupee_02_Name, version 1.2.1
+  [1] Cambridge Dictionary — grand | https://dictionary.cambridge.org/dictionary/english/grand | 美式英语，查阅于 2026-12-14
+  [2] TotKText — Grand Poe | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: MinusRupee_02_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 prerequisites:

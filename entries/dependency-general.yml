@@ -5,7 +5,14 @@ part_of_speech: "noun"
 meaning: "依赖关系；某件事需要另一项条件或工作才能进行。"
 example: "Access to the next stage depends on resolving this dependency."
 notes: |-
+  发音提示：dependency /dɪˈpen.dən.si/ [1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: dependency.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — dependency (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/dependency
 added_on: "2026-12-05"
 learning_priority: 1
 audio: dependency-general.mp3

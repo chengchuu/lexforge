@@ -5,9 +5,16 @@ part_of_speech: "noun"
 meaning: "投影。"
 example: "The projection must match the opening."
 notes: |-
+  发音提示：projection /pɹəˈd͡ʒɛkʃən/ [1]
+
   三维物体转向后，在同一平面上的投影轮廓可能改变。先比较轮廓，再判断能否穿过开口。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: projection.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — projection | https://en.wiktionary.org/wiki/projection#English | 词条未标注口音，查阅于 2026-12-14
 added_on: "2026-12-05"
 learning_priority: 1
 audio: projection-general.mp3

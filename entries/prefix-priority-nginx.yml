@@ -9,13 +9,19 @@ code_example: |-
       return 200 "priority prefix\n";
   }
 notes: |-
+  发音提示：符号 ^ 的英文名称 caret /ˈkærət/ [1]；符号 ~ 的英文名称 tilde /ˈtɪldə/ [2]。这里只标两个字符各自的读音
+
   /match/guarded/item.json 在本实验中由受保护前缀处理。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] NGINX documentation — location | https://nginx.org/en/docs/http/ngx_http_core_module.html#location
+  [1] Oxford Advanced Learner’s Dictionary — caret | https://www.oxfordlearnersdictionaries.com/us/definition/english/caret | 美式英语，查阅于 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — tilde | https://www.oxfordlearnersdictionaries.com/us/definition/english/tilde | 美式英语，查阅于 2026-12-14
+  [3] NGINX documentation — location | https://nginx.org/en/docs/http/ngx_http_core_module.html#location
 added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:

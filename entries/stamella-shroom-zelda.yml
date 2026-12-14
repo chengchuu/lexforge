@@ -6,15 +6,20 @@ meaning: "精力蘑菇"
 context: "精力恢复料理食材"
 example: "Cook a Stamella Shroom to restore stamina."
 notes: |-
-  游戏画面：Stamella Shroom [1]。
+  发音提示：Shroom /ʃɹuːm/ [1]
+
+  游戏画面：Stamella Shroom [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Stamella Shroom.
 
-  Game text reference: [2]
+  Game text reference: [3]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Stamella Shroom · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Stamella_Shroom_Model.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0005.json | key: Item_Mushroom_A_Name; version: 1.2.1.
+  [1] Wiktionary — shroom | https://en.wiktionary.org/wiki/shroom#English | 蘑菇义，词条未标注口音，查阅于 2026-12-14
+  [2] Stamella Shroom · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Stamella_Shroom_Model.png
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0005.json | key: Item_Mushroom_A_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: stamella-shroom-zelda.mp3

@@ -6,7 +6,14 @@ meaning: "标头；HTTP 请求或响应中传递附加信息的字段"
 context: "在 HTTP 语境中辨认 header。"
 example: "The Content-Type header identifies the format of the response."
 notes: |-
+  发音提示：header /ˈhed.ɚ/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: header.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — header | https://dictionary.cambridge.org/dictionary/english/header | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: header-general.mp3

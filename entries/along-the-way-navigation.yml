@@ -5,9 +5,16 @@ part_of_speech: "adverbial phrase"
 meaning: "沿途；顺路"
 example: "I'll complete it along the way."
 notes: |-
+  发音提示：along /əˈlɑːŋ/ [1]
+
   先沿主线前进，顺路激活神庙或鸟望台；需要专程绕路的探索可以留到以后。这里的 along the way 表示沿途或顺路；by the way 用来引出另一件事。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: along the way.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — along | https://dictionary.cambridge.org/dictionary/english/along | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: along-the-way-navigation.mp3

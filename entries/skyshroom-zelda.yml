@@ -5,21 +5,27 @@ part_of_speech: "noun"
 meaning: "天空蘑菇；《王国之泪》中的材料名称。"
 example: "Cook a Skyshroom with a Hylian Tomato to make a stew."
 notes: |-
+  发音提示：组成词 sky（天空） /skaɪ/ [1]；组成词 shroom /ʃɹuːm/ [2]
+
   手上只有天空蘑菇（Skyshroom）和海拉鲁番茄（Hylian Tomato）时，可以一起下锅做 Tomato Mushroom Stew。
-  玩法来源：[1]
+  玩法来源：[3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Skyshroom.
 
-  Game text reference: [2]
+  Pronunciation source: [1] [2]
 
-  配图来源：[3]
+  Game text reference: [4]
+
+  配图来源：[5]
 
   --- References ---
-  [1] Tomato Mushroom Stew（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tomato_Mushroom_Stew
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Mushroom_P_Name; version: 1.2.1.
-  [3] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_Mushroom_P
+  [1] Cambridge Dictionary — sky | https://dictionary.cambridge.org/dictionary/english/sky | 美式英语，查阅于 2026-12-14
+  [2] Wiktionary — shroom | https://en.wiktionary.org/wiki/shroom#English | 词条未标注口音，查阅于 2026-12-14
+  [3] Tomato Mushroom Stew（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Tomato_Mushroom_Stew
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Mushroom_P_Name; version: 1.2.1.
+  [5] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/materials/Item_Mushroom_P
 added_on: "2026-11-04"
 learning_priority: 2
 prerequisites:

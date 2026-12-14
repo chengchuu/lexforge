@@ -5,9 +5,16 @@ part_of_speech: "phrase"
 meaning: "反复或持续做某事。"
 example: "The app keeps crashing."
 notes: |-
+  发音提示：keep doing something /kiːp ˈduːɪŋ ˈsʌmθɪŋ/ [1]
+
   keep 后面用动词的 -ing 形式，如 The lava keeps flowing。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: keep doing something.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] 有道词典 — keep doing something | https://dict.youdao.com/result?lang=en&word=keep%20doing%20something | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-08"
 learning_priority: 1
 audio: keep-doing-something-communication.mp3

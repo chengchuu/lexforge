@@ -5,12 +5,18 @@ part_of_speech: noun phrase
 meaning: "跨源资源共享；服务器通过响应头授权浏览器进行跨源读取。"
 example: "Configure cross-origin resource sharing for the API."
 notes: |-
+  发音提示：resource /ˈriːsɔːrs/ [1]；sharing /ˈʃerɪŋ/ [2]
+
   简称 CORS。服务器声明允许的源、方法和请求头；浏览器执行检查。带凭据的请求需要相应配置，允许源不能使用通配符 *。CORS 不是身份验证，也不阻止非浏览器客户端访问服务器。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: CORS: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: CORS: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Verified reference: MDN: CORS | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS
+  [1] 有道词典 — resource | https://dict.youdao.com/result?lang=en&word=resource | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — sharing | https://dict.youdao.com/result?lang=en&word=sharing | 美式英语，查阅于 2026-12-14
+  [3] Verified reference: MDN: CORS | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS
 related_entries:
   - same-origin-policy-web
 added_on: "2026-10-31"

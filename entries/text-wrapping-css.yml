@@ -16,10 +16,15 @@ code_example: |-
     ReservationReferenceA17B82
   </p>
 notes: |-
-  Source: [1]
+  发音提示：text wrapping /tekst ˈræpɪŋ/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [1] 有道词典 — text wrapping | https://dict.youdao.com/result?lang=en&word=text%20wrapping | 美式英语，查阅于 2026-12-14
+  [2] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

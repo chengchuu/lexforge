@@ -5,17 +5,22 @@ part_of_speech: "noun"
 meaning: "容器；器皿"
 example: "Pour the liquid into a clean vessel."
 notes: |-
+  发音提示：vessel /ˈvesl/ [1]
+
   在女神像那里看到 Stamina Vessel 时，用 vessel 的容器义来记物品名。这项兑换提高精力上限。
-  玩法来源：[1]
+  玩法来源：[2]
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.8.
 
-  配图：Delapouite 的 amphora 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 amphora 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Goddess Statue（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Goddess_Statue
-  [2] amphora · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/amphora.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] 有道词典 — vessel | https://dict.youdao.com/result?lang=en&word=vessel | 美式英语，查阅于 2026-12-14
+  [2] Goddess Statue（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Goddess_Statue
+  [3] amphora · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/amphora.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: vessel-container.png
 added_on: "2026-11-30"
 learning_priority: 2

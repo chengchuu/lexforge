@@ -5,11 +5,18 @@ part_of_speech: "noun phrase"
 meaning: "机械连杆；传动连接"
 example: "The mechanical linkage transfers motion from one gear to the next."
 notes: |-
+  发音提示：mechanical linkage /məˈkænɪkl ˈlɪŋkɪdʒ/ [1]
+
   齿轮或转轴可以传递转动，带动另一侧的机关。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: mechanical linkage.
 
   配图：LexForge 原创助记示意图。橙色连杆的两端分别铰接在两个齿轮的偏心销上。一个齿轮转动时，连杆带动另一个齿轮转动。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] 有道词典 — mechanical linkage | https://dict.youdao.com/result?lang=en&word=mechanical%20linkage | 美式英语，查阅于 2026-12-14
 image: mechanical-linkage-puzzle.png
 added_on: "2026-12-03"
 learning_priority: 3

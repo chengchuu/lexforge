@@ -5,16 +5,22 @@ part_of_speech: "proper noun"
 meaning: "伊亚斯斯之根；位于地底的破魔之根。"
 example: "I found Robbie near Iayusus Lightroot."
 notes: |-
-  游戏画面：Iayusus Lightroot [1]。出处：[2]。
+  发音提示：Iayusus —；Lightroot 的组成词 light（光） /laɪt/ [1]；Lightroot 的组成词 root（根） /ruːt/ [2]
+
+  游戏画面：Iayusus Lightroot [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Iayusus Lightroot.
 
-  Game text reference: [3]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [5]
 
   --- References ---
-  [1] Iayusus Lightroot · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/89/TotK_Iayusus_Lightroot.png/320px-TotK_Iayusus_Lightroot.png
-  [2] Iayusus Lightroot（Zelda Wiki） | https://zeldawiki.wiki/wiki/Iayusus_Lightroot
-  [3] TotKText — Iayusus Lightroot | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0002.json | key: CheckPoint048; version: 1.2.1
+  [1] Cambridge Dictionary — light | https://dictionary.cambridge.org/dictionary/english/light | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — root | https://dictionary.cambridge.org/dictionary/english/root | 美式英语，查阅于 2026-12-14
+  [3] Iayusus Lightroot · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/89/TotK_Iayusus_Lightroot.png/320px-TotK_Iayusus_Lightroot.png
+  [4] Iayusus Lightroot（Zelda Wiki） | https://zeldawiki.wiki/wiki/Iayusus_Lightroot
+  [5] TotKText — Iayusus Lightroot | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0002.json | key: CheckPoint048; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: iayusus-lightroot-zelda.mp3

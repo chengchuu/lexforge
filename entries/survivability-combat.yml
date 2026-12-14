@@ -5,8 +5,10 @@ part_of_speech: "noun"
 meaning: "生存能力；在伤害或危险中存活的能力"
 example: "Better armor can improve survivability."
 notes: |-
+  发音提示：survivability /ˌsərvaɪvəˈbɪləti/ [1]
+
   装备不足时，先避开暂时打不过的敌人。随着探索推进，可找大精灵强化合适的防具，提高承受攻击的能力。
-  玩法来源：[1]
+  玩法来源：[2]
 
   这次空战中，玩家考虑先避开龙卷风，再寻找反击机会，以提高 survivability。
 
@@ -14,8 +16,11 @@ notes: |-
 
   Source: Prompt/20261203-lexforge-collect.md.
 
+  Pronunciation source: [1]
+
   --- References ---
-  [1] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [1] 有道词典 — survivability | https://dict.youdao.com/result?lang=en&word=survivability | 美式英语，查阅于 2026-12-14
+  [2] 任天堂《王国之泪》入门指南 | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
 added_on: "2026-11-30"
 learning_priority: 2
 audio: survivability-combat.mp3

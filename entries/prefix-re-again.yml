@@ -5,16 +5,21 @@ part_of_speech: "prefix"
 meaning: "表示再次、重新做某事的前缀。"
 example: "Please retry the operation."
 notes: |-
+  发音提示：前缀 re- UK /riː-/（带次重音）或 /rɪ-/（非重读） [1]
+
   停止使用左纳乌装置后，可以观察能源槽恢复的过程。用 recharge 记 re- 表示再做一次，recharge 就是重新充电。
-  玩法来源：[1]
+  玩法来源：[2]
 
   常见组合有 retry（重试）、reuse（重复利用）、recharge（重新充电）和 reattach（重新连接）。
 
-  Dictionary source: [2]
+  Dictionary source: [3]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TotK Battery Upgrades: Energy Wells, Costs and Max（QuestFern） | https://questfern.com/totk/guides/battery-upgrades/
-  [2] Collins《re-》 | https://www.collinsdictionary.com/dictionary/english/re
+  [1] English Pronunciation in Use Advanced — Unit 14 | https://namdu.uz/media/Books/pdf/2024/10/31/NamDU-ARM-13995-English_Pronunciation_in_USE_Advanced.pdf#page=35 | 英式英语，按词中重音区分，查阅于 2026-12-14
+  [2] TotK Battery Upgrades: Energy Wells, Costs and Max（QuestFern） | https://questfern.com/totk/guides/battery-upgrades/
+  [3] Collins《re-》 | https://www.collinsdictionary.com/dictionary/english/re
 added_on: "2026-11-30"
 learning_priority: 1
 audio: prefix-re-again.mp3

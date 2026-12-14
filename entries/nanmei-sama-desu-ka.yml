@@ -1,17 +1,21 @@
 id: nanmei-sama-desu-ka
 language: ja
 word: "何名様ですか"
+pronunciation: "なんめいさまですか"
 part_of_speech: phrase
 meaning: "How many people?"
 context: "Staff ask how many people are with you. Say 一人です or 二人です. Do not say 一名様です."
 example: "何名様ですか。"
 notes: |-
-  This plan has no dictionary reading for the whole line, so pronunciation is empty. The line comes from a lesson article, not a dictionary entry.
+  The MEXT learning material gives the kana for the full question.
 
   Usage source: [1]
 
+  Pronunciation source: [2]
+
   --- References ---
   [1] Native Camp — 餐厅点餐流程 | https://ja.nativecamp.net/zh-tw/blog/20261013_konbini_restaurant_order_japanese/ | 进门时店员问「何名様ですか」; accessed 2026-12-01
+  [2] 文部科学省 — 何名様ですか？ | https://www.nihongo-ews.mext.go.jp/contents_files/download/?cfid=551&content_id=960#page=64 | 查阅于 2026-12-14
 related_entries:
   - futari
   - hitori

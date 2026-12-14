@@ -6,20 +6,26 @@ meaning: "庚珂亲手做的料理；利特村的支线任务"
 context: "玩家打算回利特村时顺路完成。"
 example: "I'll complete Genli's Home Cooking later."
 notes: |-
+  发音提示：Home /hoʊm/ [1]；Cooking /ˈkʊk.ɪŋ/ [2]
+
   对话进度例句：I caught a Staminoka Bass and completed Genli’s Home Cooking.
 
   Genli 是角色名，quest 指任务。对话中玩家计划返回利特村时再交鱼。
 
-  游戏画面：Genli's Home Cooking [1]。
+  游戏画面：Genli's Home Cooking [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Genli's Home Cooking.
   Source: Prompt/20261205-lexforge-collect.md.
 
-  Game text reference: [2]
+  Game text reference: [4]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Genli's Home Cooking · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Genli%27s_Home_Cooking.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Genkos_Kitchen/0000.json | key: Name; version: 1.2.1.
+  [1] Cambridge Dictionary — home | https://dictionary.cambridge.org/dictionary/english/home | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — cooking | https://dictionary.cambridge.org/dictionary/english/cooking | 美式英语，查阅于 2026-12-14
+  [3] Genli's Home Cooking · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Genli%27s_Home_Cooking.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Genkos_Kitchen/0000.json | key: Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

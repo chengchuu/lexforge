@@ -6,7 +6,14 @@ meaning: "战斗准备程度。"
 context: "进入新区域前补充装备和料理。"
 example: "Better armor improves combat readiness."
 notes: |-
+  发音提示：readiness /ˈredinəs/ [1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: combat readiness.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] 有道词典 — readiness | https://dict.youdao.com/result?lang=en&word=readiness | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-05"
 learning_priority: 2
 audio: combat-readiness-equipment.mp3

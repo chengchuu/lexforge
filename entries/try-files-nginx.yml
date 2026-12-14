@@ -9,13 +9,18 @@ code_example: |-
       try_files $uri =404;
   }
 notes: |-
+  发音提示：files /faɪlz/ [1]
+
   请求 /files/present.txt 时返回文件。文件缺失时，=404 直接指定状态码。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] NGINX documentation — try_files | https://nginx.org/en/docs/http/ngx_http_core_module.html#try_files
+  [1] Wiktionary — files | https://en.wiktionary.org/wiki/files#English | 复数形式，词条未标注口音，查阅于 2026-12-14
+  [2] NGINX documentation — try_files | https://nginx.org/en/docs/http/ngx_http_core_module.html#try_files
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

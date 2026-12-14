@@ -5,18 +5,23 @@ part_of_speech: "phrase"
 meaning: "暴击"
 example: "The first arrow scored a critical hit."
 notes: |-
+  发音提示：critical hit /ˈkrɪtɪkl hɪt/ [1]
+
   试着用箭瞄准普通西诺克斯的独眼。这个位置比随便射身体更值得瞄准，命中还能制造停顿。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: critical hit.
 
-  配图来源：[2]
+  配图来源：[3]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Hinox · Tears of the Kingdom（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Hinox#Tears_of_the_Kingdom
-  [2] gamerch.com《王国之泪》游戏截图，以神庙射击训练瞄准头部弱点的画面联想暴击 | https://gamerch.com/totk/764560
+  [1] 有道词典 — critical hit | https://dict.youdao.com/result?lang=en&word=critical%20hit | 美式英语，查阅于 2026-12-14
+  [2] Hinox · Tears of the Kingdom（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Hinox#Tears_of_the_Kingdom
+  [3] gamerch.com《王国之泪》游戏截图，以神庙射击训练瞄准头部弱点的画面联想暴击 | https://gamerch.com/totk/764560
 word_formation: "critical 修饰 hit (命中、打击)；整体是暴击这一术语，不能从构成说明推出具体伤害倍率。"
 added_on: "2026-11-04"
 learning_priority: 1

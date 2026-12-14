@@ -5,22 +5,29 @@ part_of_speech: "noun"
 meaning: "向阳草；《王国之泪》中的材料名称。"
 example: "Cook a Sundelion to make a meal with Gloom Recovery."
 notes: |-
+  发音提示：名称联想词 sun（太阳） /sʌn/ [1]；名称联想词 dandelion（蒲公英） /ˈdæn.də.laɪ.ən/ [2]；名称联想参考 [3]
+
   烹饪：把向阳草（Sundelion）单独放进点燃的锅里，可做 Sunny Fried Wild Greens。在地底被瘴气（Gloom）损坏心之容器时，吃这道菜可修复受损的心之容器。
-  玩法来源：[1]
-  配方来源：[2]
+  玩法来源：[4]
+  配方来源：[5]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Sundelion.
 
-  Game text reference: [3]
+  Pronunciation source: [1] [2]
 
-  配图来源：[1]
+  Game text reference: [6]
+
+  配图来源：[4]
 
   --- References ---
-  [1] Kiranico 的游戏物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_R | Sundelion 游戏物品说明（Kiranico）
-  [2] Sunny Fried Wild Greens（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Sunny_Fried_Wild_Greens
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json | key: Item_PlantGet_R_Name; version: 1.2.1.
+  [1] Cambridge Dictionary — sun | https://dictionary.cambridge.org/dictionary/english/sun | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — dandelion | https://dictionary.cambridge.org/dictionary/english/dandelion | 美式英语，查阅于 2026-12-14
+  [3] Zelda Wiki — Sundelion · Nomenclature | https://zeldawiki.wiki/wiki/Sundelion#Nomenclature | 社区名称分析，查阅于 2026-12-14
+  [4] Kiranico 的游戏物品图标 | https://zelda.kiranico.com/totk/data/materials/Item_PlantGet_R | Sundelion 游戏物品说明（Kiranico）
+  [5] Sunny Fried Wild Greens（Zelda Dungeon Wiki） | https://www.zeldadungeon.net/wiki/Sunny_Fried_Wild_Greens
+  [6] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json | key: Item_PlantGet_R_Name; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 2
 audio: sundelion-zelda.mp3

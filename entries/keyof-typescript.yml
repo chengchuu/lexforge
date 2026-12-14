@@ -21,10 +21,15 @@ code_example: |-
   // Only "title" or "pages" is a valid key for
   // this object type.
 notes: |-
-  Source: [1]
+  发音提示：组成词 key（属性键） /kiː/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TypeScript Handbook — Keyof Type Operator | https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
+  [1] Cambridge Dictionary — key | https://dictionary.cambridge.org/dictionary/english/key | 美式英语，查阅于 2026-12-14
+  [2] TypeScript Handbook — Keyof Type Operator | https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

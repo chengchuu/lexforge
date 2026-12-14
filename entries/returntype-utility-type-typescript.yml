@@ -14,10 +14,16 @@ code_example: |-
   };
   console.log(result.count);
 notes: |-
-  Source: [1]
+  发音提示：组成词 return /rɪˈtɝːn/ [1]；组成词 type /taɪp/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
+  [1] Cambridge Dictionary — return | https://dictionary.cambridge.org/dictionary/english/return | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — type | https://dictionary.cambridge.org/dictionary/english/type | 美式英语，查阅于 2026-12-14
+  [3] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

@@ -22,12 +22,18 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
+  发音提示：reduced /rɪˈduːst/ [1]；motion /ˈmoʊʃn/ [2]
+
   使用 prefers-reduced-motion 媒体特征尊重系统偏好，减少非必要动画。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] MDN — prefers-reduced-motion | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+  [1] 有道词典 — reduced | https://dict.youdao.com/result?lang=en&word=reduced | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — motion | https://dict.youdao.com/result?lang=en&word=motion | 美式英语，查阅于 2026-12-14
+  [3] MDN — prefers-reduced-motion | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

@@ -10,10 +10,16 @@ code_example: |-
     <li>Turn on the computer.</li>
   </ol>
 notes: |-
-  Source: [1]
+  发音提示：ordered /ˈɔːrdərd/ [1]；list /lɪst/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] MDN — Structuring content with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+  [1] 有道词典 — ordered | https://dict.youdao.com/result?lang=en&word=ordered | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — list | https://dict.youdao.com/result?lang=en&word=list | 美式英语，查阅于 2026-12-14
+  [3] MDN — Structuring content with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

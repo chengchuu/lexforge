@@ -5,12 +5,18 @@ part_of_speech: noun phrase
 meaning: "垃圾回收；自动回收不再可达的对象所占内存。"
 example: "An unused reference can delay garbage collection."
 notes: |-
+  发音提示：garbage /ˈɡɑːr.bɪdʒ/ [1]；collection /kəˈlek.ʃən/ [2]
+
   标记清除从根开始追踪可达对象，再回收不可达部分。循环引用本身不阻止基于可达性的回收。仍被缓存、监听器或闭包引用的对象可能继续存活。回收时机由运行时决定。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: Memory management: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: Memory management: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Verified reference: MDN: Memory management | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management
+  [1] Cambridge Dictionary — garbage | https://dictionary.cambridge.org/dictionary/english/garbage | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — collection | https://dictionary.cambridge.org/dictionary/english/collection | 美式英语，查阅于 2026-12-14
+  [3] Verified reference: MDN: Memory management | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management
 added_on: "2026-10-31"
 learning_priority: 2
 prerequisites:

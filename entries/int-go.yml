@@ -18,10 +18,15 @@ code_example: |-
       // -3 and 32 or 64.
   }
 notes: |-
-  Source: [1]
+  发音提示：完整形式 integer（整数） /ˈɪn.tə.dʒɚ/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Go specification — Types | https://go.dev/ref/spec#Types
+  [1] Cambridge Dictionary — integer | https://dictionary.cambridge.org/dictionary/english/integer | 美式英语，查阅于 2026-12-14
+  [2] Go specification — Types | https://go.dev/ref/spec#Types
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

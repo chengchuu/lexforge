@@ -5,9 +5,16 @@ part_of_speech: "adverb"
 meaning: "向下游；顺流方向。"
 example: "Let the platform drift downstream."
 notes: |-
+  发音提示：downstream /ˌdaʊnˈstriːm/ [1]
+
   downstream 在工作场景也能指依赖上游产出的服务或流程。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: downstream.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — downstream | https://dictionary.cambridge.org/dictionary/english/downstream | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-08"
 learning_priority: 1
 audio: downstream-motion.mp3

@@ -25,12 +25,17 @@ code_example: |-
     );
   }
 notes: |-
+  发音提示：完整形式 reference（引用） /ˈɹɛf.(ə.)ɹəns/ [1]
+
   useRef 返回的对象可通过 current 保存值。修改 current 本身不会触发重新渲染。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] React docs — Escape Hatches | https://react.dev/learn/escape-hatches
+  [1] Wiktionary — reference | https://en.wiktionary.org/wiki/reference#English | General American、英式 RP 和加拿大英语均列此读法，查阅于 2026-12-14
+  [2] React docs — Escape Hatches | https://react.dev/learn/escape-hatches
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

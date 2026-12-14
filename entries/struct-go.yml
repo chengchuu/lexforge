@@ -21,10 +21,15 @@ code_example: |-
       // Ada true
   }
 notes: |-
-  Source: [1]
+  发音提示：完整形式 structure（结构） /ˈstrʌk.tʃɚ/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Go specification — Types | https://go.dev/ref/spec#Types
+  [1] Cambridge Dictionary — structure | https://dictionary.cambridge.org/dictionary/english/structure | 美式英语，查阅于 2026-12-14
+  [2] Go specification — Types | https://go.dev/ref/spec#Types
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

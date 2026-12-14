@@ -5,20 +5,25 @@ part_of_speech: "noun"
 meaning: "八爪怪；《王国之泪》中的怪物或首领名称。"
 example: "The Octorok surfaced and spat a rock at my shield."
 notes: |-
+  发音提示：复数 Octoroks /ˈɒktəˌɹoks/ [1]
+
   应对：以水八爪怪（Water Octorok）为例，它浮出水面吐石头时，可以用盾把石头反弹回去。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Octorok.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
-  配图来源：[1]
+  配图来源：[2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Kiranico《王国之泪》图鉴，图为 Water Octorok | https://zelda.kiranico.com/totk/data/enemies/Enemy_Octarock | Water Octorok 游戏图鉴（Kiranico）
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/AttachmentCommonName/0000.json | key: Octarock_Adjective; version: 1.2.1.
+  [1] Zelda Wiki — SnorlaxMonster’s pronunciation guide | https://zeldawiki.wiki/wiki/User:SnorlaxMonster/Pronunciation#The_Legend_of_Zelda_series_games | 社区转写，页面引文 62，查阅于 2026-12-14
+  [2] Kiranico《王国之泪》图鉴，图为 Water Octorok | https://zelda.kiranico.com/totk/data/enemies/Enemy_Octarock | Water Octorok 游戏图鉴（Kiranico）
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/AttachmentCommonName/0000.json | key: Octarock_Adjective; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 3
 audio: octorok-zelda.mp3

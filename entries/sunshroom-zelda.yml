@@ -5,13 +5,19 @@ part_of_speech: "noun"
 meaning: "暖暖蘑菇；可用于制作耐寒料理的蘑菇"
 example: "Save the Sunshrooms for a cold area."
 notes: |-
+  发音提示：组成词 sun（太阳） /sʌn/ [1]；组成词 shroom /ʃɹuːm/ [2]
+
   料理中加入这种蘑菇可获得耐寒效果。
-  玩法来源：[1]
+  玩法来源：[3]
 
   Source: User-supplied TOTK gameplay conversation collection (2026-11-29), §3.11.
 
+  Pronunciation source: [1] [2]
+
   --- References ---
-  [1] Sunshroom（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/materials/Item_Mushroom_C
+  [1] Cambridge Dictionary — sun | https://dictionary.cambridge.org/dictionary/english/sun | 美式英语，查阅于 2026-12-14
+  [2] Wiktionary — shroom | https://en.wiktionary.org/wiki/shroom#English | 词条未标注口音，查阅于 2026-12-14
+  [3] Sunshroom（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/materials/Item_Mushroom_C
 added_on: "2026-11-30"
 learning_priority: 3
 audio: sunshroom-zelda.mp3

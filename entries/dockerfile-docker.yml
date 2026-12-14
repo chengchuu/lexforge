@@ -9,12 +9,17 @@ code_example: |-
   WORKDIR /app
   CMD ["echo", "Hello from Docker"]
 notes: |-
+  发音提示：组成词 file（文件） /faɪl/ [1]
+
   在空目录中保存为 Dockerfile，然后运行 docker build -t lexforge-docker-demo . 和 docker run --rm lexforge-docker-demo。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Docker Docs — Dockerfile overview | https://docs.docker.com/build/concepts/dockerfile/
+  [1] Cambridge Dictionary — file | https://dictionary.cambridge.org/dictionary/english/file | 美式英语，查阅于 2026-12-14
+  [2] Docker Docs — Dockerfile overview | https://docs.docker.com/build/concepts/dockerfile/
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

@@ -5,6 +5,8 @@ part_of_speech: "noun"
 meaning: "现在完成时；用于表达过去发生且与现在有关的动作或经历。"
 example: "I’ve reached the shrine, but I haven’t solved the puzzle yet."
 notes: |-
+  发音提示：perfect /ˈpɜːrfɪkt/ [1]
+
   复习自己的原句可以分两步：先修正影响语法或意思的部分，再练习自然的说法。例如 I have open the door → I have opened the door.
 
   进度练习（EC-04，原始转写）：I have open the door and I activated the Skyville tower
@@ -28,6 +30,11 @@ notes: |-
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Present Perfect for Gameplay Progress.
   Source: lexforge/20261208-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] 有道词典 — perfect | https://dict.youdao.com/result?lang=en&word=perfect | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-05"
 learning_priority: 1
 audio: present-perfect-communication.mp3

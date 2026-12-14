@@ -5,9 +5,16 @@ part_of_speech: "phrase"
 meaning: "将 A 加入 B"
 example: "Add the quest to my list."
 notes: |-
+  发音提示：add /æd/ [1]
+
   add the quest to my to-do list 表示把任务加到待办清单。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: add A to B.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — add | https://dictionary.cambridge.org/dictionary/english/add | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: add-a-to-b-navigation.mp3

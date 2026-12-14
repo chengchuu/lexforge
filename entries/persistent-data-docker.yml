@@ -17,12 +17,18 @@ code_example: |-
       alpine:3.22 cat /data/message.txt
   )
 notes: |-
+  发音提示：persistent /pərˈsɪstənt/ [1]；data /ˈdeɪ.t̬ə/ [2]
+
   第一个容器写入卷后被删除。第二个容器挂载同一个卷，仍可读取数据。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Docker Docs — Volumes | https://docs.docker.com/engine/storage/volumes/
+  [1] 有道词典 — persistent | https://dict.youdao.com/result?lang=en&word=persistent | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — data | https://dictionary.cambridge.org/dictionary/english/data | 美式英语，查阅于 2026-12-14
+  [3] Docker Docs — Volumes | https://docs.docker.com/engine/storage/volumes/
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

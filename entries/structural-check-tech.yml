@@ -5,9 +5,17 @@ part_of_speech: "noun phrase"
 meaning: "结构检查；此处指按约定比较值及其嵌套结构、报告差异的检查。"
 example: "The structural check should report unequal strings."
 notes: |-
+  发音提示：structural /ˈstrʌktʃərəl/ [1]；check /tʃek/ [2]
+
   限定为源文比较器的语境；不是 TypeScript 结构类型兼容规则，也不承诺所有结构检查都采用同一种相等算法。
 
   Source: react/react-38302-compiler.md. Source form: structural checks.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] 有道词典 — structural | https://dict.youdao.com/result?lang=en&word=structural | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — check | https://dictionary.cambridge.org/dictionary/english/check | 美式英语，查阅于 2026-12-14
 added_on: "2026-11-03"
 learning_priority: 3
 audio: structural-check-tech.mp3

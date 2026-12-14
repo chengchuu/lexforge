@@ -1,14 +1,18 @@
 id: ng-desu
 language: ja
 word: "NGです"
+pronunciation: "エヌジーです"
 part_of_speech: phrase
 meaning: "That is not allowed."
 context: "In the room, when she says a request is against the shop rules. Stop."
 example: "NGです。"
 notes: |-
-  You hear this as a refusal. Stop. It means the same thing as ダメです. It is a different word, so it has its own card. Lookups for NG, エヌジー, and ＮＧ found no Kotobank entry on 2026-12-01. This draft leaves pronunciation out. Do not add a reading at implementation unless a later lookup finds one.
+  You hear this as a refusal. Stop. It means the same thing as ダメです. It is a different word, so it has its own card. Lookups for NG, エヌジー, and ＮＧ found no Kotobank entry on 2026-12-01. The Shogakukan dictionary lists the reading エヌジー for N.G.
 
-  No reading source.
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] 小学館『プログレッシブ和英中辞典』— エヌジー | https://kotobank.jp/jeword/N.G. | 查阅于 2026-12-14
 added_on: "2026-12-02"
 learning_priority: 2
 tags:

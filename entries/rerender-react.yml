@@ -32,10 +32,15 @@ code_example: |-
     );
   }
 notes: |-
-  Source: [1]
+  发音提示：组成词 render（渲染） /ˈren.dɚ/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] React docs — Render and Commit | https://react.dev/learn/render-and-commit
+  [1] Cambridge Dictionary — render | https://dictionary.cambridge.org/dictionary/english/render | 美式英语，查阅于 2026-12-14
+  [2] React docs — Render and Commit | https://react.dev/learn/render-and-commit
 word_formation: "re-（再次）+ render（渲染）。re-render 是再次运行渲染以计算界面输出。"
 added_on: "2026-11-19"
 learning_priority: 1

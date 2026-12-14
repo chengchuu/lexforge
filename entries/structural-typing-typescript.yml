@@ -18,10 +18,16 @@ code_example: |-
   const point: Point = fromElsewhere;
   console.log(point.x, point.y);
 notes: |-
-  Source: [1]
+  发音提示：structural /ˈstrʌktʃərəl/ [1]；typing /ˈtaɪpɪŋ/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] TypeScript Handbook — Type Compatibility | https://www.typescriptlang.org/docs/handbook/type-compatibility.html
+  [1] 有道词典 — structural | https://dict.youdao.com/result?lang=en&word=structural | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — typing | https://dict.youdao.com/result?lang=en&word=typing | 美式英语，查阅于 2026-12-14
+  [3] TypeScript Handbook — Type Compatibility | https://www.typescriptlang.org/docs/handbook/type-compatibility.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

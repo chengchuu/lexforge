@@ -14,12 +14,18 @@ code_example: |-
   console.log(await loadLabel());
   // READY
 notes: |-
+  发音提示：async /əˈsɪŋk/ [1]；await /əˈweɪt/ [2]
+
   async 函数总是返回 Promise。await 暂停当前异步函数的后续执行，不阻塞整个 JavaScript 线程。连续 await 可能串行等待；独立操作可先启动再聚合等待。用 try/catch 处理等待产生的拒绝。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: async function: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: async function: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Verified reference: MDN: async function | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+  [1] 有道词典 — async | https://dict.youdao.com/result?lang=en&word=async | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — await | https://dictionary.cambridge.org/dictionary/english/await | 美式英语，查阅于 2026-12-14
+  [3] Verified reference: MDN: async function | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
 related_entries:
   - promise-javascript
 added_on: "2026-10-31"

@@ -5,7 +5,14 @@ part_of_speech: "noun"
 meaning: "施法者"
 example: "The spellcaster attacks from a distance."
 notes: |-
+  发音提示：组成词 spell（咒语） /spel/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: spellcaster.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — spell | https://dictionary.cambridge.org/dictionary/english/spell | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

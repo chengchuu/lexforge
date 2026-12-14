@@ -26,12 +26,18 @@ code_example: |-
     );
   }
 notes: |-
+  发音提示：Rules 的单数 rule /ruːl/ [1]；Hooks 的单数 hook /hʊk/ [2]
+
   普通 Hook 应在组件或自定义 Hook 的顶层调用。React 的 use API 具有官方文档单独描述的例外。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] React docs — Rules of React | https://react.dev/reference/rules
+  [1] Cambridge Dictionary — rule | https://dictionary.cambridge.org/us/dictionary/english/rule | US /ruːl/; accessed 2026-12-03
+  [2] Cambridge Dictionary — hook (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/hook
+  [3] React docs — Rules of React | https://react.dev/reference/rules
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

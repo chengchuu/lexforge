@@ -5,20 +5,25 @@ part_of_speech: "noun"
 meaning: "长袍魔法师；《王国之泪》中的怪物或首领名称。"
 example: "The Fire Wizzrobe threw a fireball at Link."
 notes: |-
+  发音提示：组成词 robe（长袍） /roʊb/ [1]
+
   以 Fire Wizzrobe 为例，火球和召来的火属性怪物都要留意。击败它后，周围被它抬高的气温会恢复。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Wizzrobe.
 
-  Game text reference: [2]
+  Pronunciation source: [1]
 
-  配图来源：[1]
+  Game text reference: [3]
+
+  配图来源：[2]
 
   --- References ---
-  [1] Kiranico《王国之泪》海拉鲁图鉴，图为 Fire Wizzrobe | https://zelda.kiranico.com/totk/data/enemies/Enemy_Wizzrobe_Fire
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Wizzrobe_Ice_Name; version: 1.2.1.
+  [1] Cambridge Dictionary — robe | https://dictionary.cambridge.org/dictionary/english/robe | 美式英语，查阅于 2026-12-14
+  [2] Kiranico《王国之泪》海拉鲁图鉴，图为 Fire Wizzrobe | https://zelda.kiranico.com/totk/data/enemies/Enemy_Wizzrobe_Fire
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Wizzrobe_Ice_Name; version: 1.2.1.
 added_on: "2026-11-04"
 learning_priority: 3
 audio: wizzrobe-zelda.mp3

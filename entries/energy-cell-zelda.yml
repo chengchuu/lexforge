@@ -5,23 +5,29 @@ part_of_speech: noun
 meaning: 电池；为使用中的左纳乌装置供能的随身道具
 example: My Energy Cell ran low while the fan was running.
 notes: |-
+  发音提示：Energy /ˈen.ɚ.dʒi/ [1]；Cell /sel/ [2]
+
   装置用于长时间行驶时，先留意电池容量。电量经常不够，就去收集能源结晶扩充随身电池。
-  玩法来源：[1]
-  玩法来源：[2]
+  玩法来源：[3]
+  玩法来源：[4]
 
   来源释义：能量电池。游戏简体中文用「电池」。
 
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Game text reference: [3]
+  Game text reference: [5]
 
-  配图来源：[4]
+  配图来源：[6]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
-  [2] Energy Well（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/key_items/Obj_EnergyUtuwa_A_01
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_Battery_Get_Name; version: 1.2.1.
-  [4] Zelda Dungeon Wiki《王国之泪》随身电池图标，图为三格容量 | https://www.zeldadungeon.net/wiki/File:Energy_Cell_%28Capacity_03%29_-_TotK_icon.png
+  [1] Cambridge Dictionary — energy | https://dictionary.cambridge.org/dictionary/english/energy | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — cell | https://dictionary.cambridge.org/dictionary/english/cell | 美式英语，查阅于 2026-12-14
+  [3] 任天堂 · 地表探险技巧 | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [4] Energy Well（Kiranico 游戏内说明） | https://zelda.kiranico.com/totk/data/key_items/Obj_EnergyUtuwa_A_01
+  [5] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_Battery_Get_Name; version: 1.2.1.
+  [6] Zelda Dungeon Wiki《王国之泪》随身电池图标，图为三格容量 | https://www.zeldadungeon.net/wiki/File:Energy_Cell_%28Capacity_03%29_-_TotK_icon.png
 related_entries:
   - energy-well-zelda
 added_on: "2026-11-20"

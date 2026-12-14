@@ -25,12 +25,17 @@ code_example: |-
       // compile.
   }
 notes: |-
+  发音提示：comparable /ˈkɑːm.pɚ.ə.bəl/ [1]
+
   比较接口值时还要考虑其动态值。满足 comparable 约束并不保证对所有可能的动态值进行比较都不会引发 panic。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Go specification — Interface types | https://go.dev/ref/spec#Interface_types
+  [1] Cambridge Dictionary — comparable | https://dictionary.cambridge.org/dictionary/english/comparable | 美式英语，查阅于 2026-12-14
+  [2] Go specification — Interface types | https://go.dev/ref/spec#Interface_types
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

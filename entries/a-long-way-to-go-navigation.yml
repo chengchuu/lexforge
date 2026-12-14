@@ -5,7 +5,15 @@ part_of_speech: "phrase"
 meaning: "还有很长的路"
 example: "We still have a long way to go."
 notes: |-
+  发音提示：long /lɔːŋ/ [1]；go /ɡoʊ/ [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: a long way to go.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] 有道词典 — long | https://dict.youdao.com/result?lang=en&word=long | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — go | https://dictionary.cambridge.org/dictionary/english/go | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: a-long-way-to-go-navigation.mp3

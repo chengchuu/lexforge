@@ -31,10 +31,16 @@ code_example: |-
       })
   }
 notes: |-
-  Source: [1]
+  发音提示：fuzz /fʌz/ [1]；testing /ˈtestɪŋ/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Go Fuzzing | https://go.dev/doc/security/fuzz/
+  [1] Cambridge Dictionary — fuzz | https://dictionary.cambridge.org/dictionary/english/fuzz | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — testing | https://dict.youdao.com/result?lang=en&word=testing | 美式英语，查阅于 2026-12-14
+  [3] Go Fuzzing | https://go.dev/doc/security/fuzz/
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

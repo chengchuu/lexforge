@@ -5,12 +5,17 @@ part_of_speech: "suffix"
 meaning: "后缀，构成形容词，常表示能被做或适合做。"
 example: "Keep the code simple and maintainable."
 notes: |-
+  发音提示：后缀 -able /əbəl/ [1]
+
   maintainable（易维护的）、actionable（可据以采取行动的）、withdrawable（可提取的）。独立形容词 able 表示有能力的。
 
-  Dictionary source: [1]
+  Dictionary source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Collins《-able》 | https://www.collinsdictionary.com/dictionary/english/able
+  [1] Wiktionary — -able | https://en.wiktionary.org/wiki/-able#English | Western，查阅于 2026-12-14
+  [2] Collins《-able》 | https://www.collinsdictionary.com/dictionary/english/able
 added_on: "2026-11-30"
 learning_priority: 1
 audio: suffix-able-capacity.mp3

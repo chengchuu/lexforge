@@ -14,12 +14,17 @@ code_example: |-
   console.log(value);
   // 7
 notes: |-
+  发音提示：hoisting /ˈhɔɪstɪŋ/ [1]
+
   提升是描述声明行为的术语，不表示引擎真的移动源码。函数声明通常可以在声明前调用；var 绑定先初始化为 undefined。let、const 和 class 也影响整个作用域，但初始化前受暂时性死区限制。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: Hoisting: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: Hoisting: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Verified reference: MDN: Hoisting | https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+  [1] 有道词典 — hoisting | https://dict.youdao.com/result?lang=en&word=hoisting | 美式英语，查阅于 2026-12-14
+  [2] Verified reference: MDN: Hoisting | https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
 related_entries:
   - temporal-dead-zone-javascript
 added_on: "2026-10-31"

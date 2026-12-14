@@ -5,12 +5,17 @@ part_of_speech: "combining form"
 meaning: "构词成分，表示多个或涉及多个。"
 example: "Some characters require a multibyte encoding."
 notes: |-
+  发音提示：前缀 multi- /ˈmʌl.ti/ 或 /ˈmʌl.taɪ/ [1]
+
   multiline（多行的）、multibyte（多字节的）、multilingual（多语言的）。这些词用它提示数量。
 
-  Dictionary source: [1]
+  Dictionary source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Collins《multi-》 | https://www.collinsdictionary.com/dictionary/english/multi
+  [1] Wiktionary — multi- | https://en.wiktionary.org/wiki/multi-#English | General American，查阅于 2026-12-14
+  [2] Collins《multi-》 | https://www.collinsdictionary.com/dictionary/english/multi
 added_on: "2026-11-30"
 learning_priority: 1
 audio: prefix-multi-many.mp3

@@ -5,7 +5,15 @@ part_of_speech: "phrase"
 meaning: "拍摄某物的照片。"
 example: "I've taken a picture of the statue."
 notes: |-
+  发音提示：take /teɪk/ [1]；picture /ˈpɪktʃər/ [2]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: take a picture of something.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] 有道词典 — take | https://dict.youdao.com/result?lang=en&word=take | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — picture | https://dict.youdao.com/result?lang=en&word=picture | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-05"
 learning_priority: 1
 audio: take-a-picture-of-communication.mp3

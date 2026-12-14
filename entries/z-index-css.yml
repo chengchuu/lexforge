@@ -28,10 +28,16 @@ code_example: |-
     <span class="back">Back</span>
   </div>
 notes: |-
-  Source: [1]
+  发音提示：字母 z（美式读法） /ziː/ [1]；组成词 index（索引） /ˈɪn.deks/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+  [1] Cambridge Dictionary — z | https://dictionary.cambridge.org/dictionary/english/z | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — index | https://dictionary.cambridge.org/dictionary/english/index | 美式英语，查阅于 2026-12-14
+  [3] MDN — CSS reference | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

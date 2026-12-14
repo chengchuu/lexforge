@@ -5,7 +5,14 @@ part_of_speech: "noun"
 meaning: "小型 Boss；次级首领"
 example: "I marked the miniboss for later."
 notes: |-
+  发音提示：组成词 boss（游戏首领） /bɑːs/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: miniboss.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — boss | https://dictionary.cambridge.org/dictionary/english/boss | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 3
 audio: miniboss-general.mp3

@@ -17,12 +17,18 @@ code_example: |-
     <a href="#hours">Hours</a>
   </nav>
 notes: |-
+  发音提示：全称 flexible box layout 中的 flexible /ˈflɛk.sə.bəl/ [1]；全称 flexible box layout 中的 box /bɑːks/ [2]
+
   flex-direction 定义主轴，交叉轴与主轴垂直，不总是水平或垂直中的固定一个。grow、shrink 与 basis 共同影响尺寸。允许换行不意味着各行共享二维网格轨道。
 
-  Source: Interviews/AprilSkill.md. Verified reference: MDN: Basic concepts of flexbox: [1]
+  Source: Interviews/AprilSkill.md. Verified reference: MDN: Basic concepts of flexbox: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Verified reference: MDN: Basic concepts of flexbox | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts
+  [1] Wiktionary — flexible | https://en.wiktionary.org/wiki/flexible#English | 美国、加拿大及英式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — box | https://dictionary.cambridge.org/dictionary/english/box | 美式英语，查阅于 2026-12-14
+  [3] Verified reference: MDN: Basic concepts of flexbox | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts
 related_entries:
   - grid-layout-css
 added_on: "2026-10-31"

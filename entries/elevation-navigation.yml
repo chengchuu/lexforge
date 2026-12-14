@@ -5,9 +5,16 @@ part_of_speech: "noun"
 meaning: "海拔；高度"
 example: "The cave is at a lower elevation."
 notes: |-
+  发音提示：elevation /ˌel.əˈveɪ.ʃən/ [1]
+
   寻找洞口时，平面位置一致也可能隔着一层山体，还要比较高度。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: elevation.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — elevation | https://dictionary.cambridge.org/dictionary/english/elevation | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 2
 audio: elevation-navigation.mp3

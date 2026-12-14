@@ -24,10 +24,15 @@ code_example: |-
     </ul>
   </div>
 notes: |-
-  Source: [1]
+  发音提示：dropdown /drɑːpˈdaʊn/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Bootstrap 5.3 documentation — dropdowns | https://getbootstrap.com/docs/5.3/components/dropdowns/
+  [1] 有道词典 — dropdown | https://dict.youdao.com/result?lang=en&word=dropdown | 美式英语，查阅于 2026-12-14
+  [2] Bootstrap 5.3 documentation — dropdowns | https://getbootstrap.com/docs/5.3/components/dropdowns/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

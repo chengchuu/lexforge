@@ -5,9 +5,18 @@ part_of_speech: "phrase"
 meaning: "等我完成 X，我就会做 Y。"
 example: "Once I’ve finished the review, I’ll merge the pull request."
 notes: |-
+  发音提示：once /wʌns/ [1]；I’ve /aɪv/ [2]；I’ll /aɪl/ [3]
+
   once 引导时间从句。I’ve finished 表示该动作先完成，主句 I’ll merge 表示后续计划。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: once I’ve done X, I’ll do Y.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] 有道词典 — once | https://dict.youdao.com/result?lang=en&word=once | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — i've | https://dictionary.cambridge.org/dictionary/english/i-ve | 美式英语，查阅于 2026-12-14
+  [3] Cambridge Dictionary — i'll | https://dictionary.cambridge.org/dictionary/english/i-ll | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-08"
 learning_priority: 1
 audio: once-i-ve-done-x-i-ll-do-y-communication.mp3

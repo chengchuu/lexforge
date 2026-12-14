@@ -16,14 +16,20 @@ code_example: |-
   // The declaration describes the type. The
   // assignment creates the runtime value.
 notes: |-
+  发音提示：global /ˈɡloʊ.bəl/ [1]；augmentation /ˌɑːɡ.menˈteɪ.ʃən/ [2]
+
   扩充类型声明不会自动创建相应运行时行为。
 
-  Reference: [1]
+  Reference: [3]
 
   Source: reports/typescript-20261028.md. Source form: global augmentations.
 
+  Pronunciation source: [1] [2]
+
   --- References ---
-  [1] TypeScript Handbook: Declaration Merging | https://www.typescriptlang.org/docs/handbook/declaration-merging.html
+  [1] Cambridge Dictionary — global | https://dictionary.cambridge.org/dictionary/english/global | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — augmentation | https://dictionary.cambridge.org/dictionary/english/augmentation | 美式英语，查阅于 2026-12-14
+  [3] TypeScript Handbook: Declaration Merging | https://www.typescriptlang.org/docs/handbook/declaration-merging.html
 added_on: "2026-11-03"
 learning_priority: 3
 prerequisites:

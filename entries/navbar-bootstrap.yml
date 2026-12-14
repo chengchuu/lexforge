@@ -19,10 +19,16 @@ code_example: |-
     </div>
   </nav>
 notes: |-
-  Source: [1]
+  发音提示：全称 navigation bar 中的 navigation /nævɪˈɡeɪʃən/ [1]；全称 navigation bar 中的 bar（栏） /bɑːr/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Bootstrap 5.3 documentation — navbar | https://getbootstrap.com/docs/5.3/components/navbar/
+  [1] Wiktionary — navigation | https://en.wiktionary.org/wiki/navigation#English | 词条未标注口音，查阅于 2026-12-14
+  [2] Cambridge Dictionary — bar | https://dictionary.cambridge.org/dictionary/english/bar | 美式英语，查阅于 2026-12-14
+  [3] Bootstrap 5.3 documentation — navbar | https://getbootstrap.com/docs/5.3/components/navbar/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

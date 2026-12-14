@@ -23,6 +23,8 @@ For [English pronunciation](ENTRY_SCHEMA.md#pronunciation), search the collectio
 
 When a new multiword English entry has no sourced reading for the whole expression and a component reading can be verified from a cited entry or directly from a dictionary, add a component-reading hint in Notes and leave `pronunciation` empty. Follow [Partial pronunciation hints](PARTIAL_PRONUNCIATION_NOTES_PLAN.md#collection-scan).
 
+If the new English entry's displayed form has no verified reading, check whether a related form offers a useful pronunciation hint. For example, for `quests` cite `quest` and label it `单数 quest`. Use the same approach for an inflected form's base form, an abbreviation's confirmed expansion, or a name's recognizable component. Open Notes with `发音提示：`, name the exact form each IPA transcription belongs to, and cite its source using the [Notes reference format](ENTRY_SCHEMA.md#notes-references). Preserve the source's accent label where applicable. Leave `pronunciation` empty until the displayed form itself is verified. Omit the hint if no useful reading can be verified.
+
 When a name has limited context, verify recognizable components before proposing a split. Preserve the name's ID, spelling, and recording. Use Notes to explain how components fit together and keep any unverified naming origin, identity, or business scope uncertain. Leave ambiguous kanji and unknown initials unresolved.
 
 When consolidating a supplied list, record how each source item maps to a retained entry or preserved example. Follow the approved scope when deleting entries or changing IDs or recordings.

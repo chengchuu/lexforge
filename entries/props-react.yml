@@ -22,12 +22,17 @@ code_example: |-
     );
   }
 notes: |-
+  发音提示：props /prɑːps/ [1]
+
   props 是 properties 的简称。组件应把收到的 props 当作只读输入。
 
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] React docs — Quick Start | https://react.dev/learn
+  [1] 有道词典 — props | https://dict.youdao.com/result?lang=en&word=props | 美式英语，查阅于 2026-12-14
+  [2] React docs — Quick Start | https://react.dev/learn
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

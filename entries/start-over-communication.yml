@@ -6,9 +6,16 @@ meaning: "重新开始。"
 context: "从头再做一遍，不是从中断的地方继续。"
 example: "Will I have to start over?"
 notes: |-
+  发音提示：start /stɑːrt/ [1]
+
   start over 表示前面的步骤可能要重来。resume 是从中断处继续。暂停游戏本身也不会保存进度。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: start over.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — start | https://dictionary.cambridge.org/dictionary/english/start | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-09"
 learning_priority: 1
 audio: start-over-communication.mp3

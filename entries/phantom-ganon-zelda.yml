@@ -5,21 +5,26 @@ part_of_speech: "noun"
 meaning: "幻影加侬；本作中加侬多夫的幻影敌人。"
 example: "Phantom Ganon appears after you defeat the hands beneath the Great Deku Tree."
 notes: |-
+  发音提示：Phantom /ˈfæntəm/ [1]
+
   在德库树长老体内的战斗里，击败瘴气之手后，还要处理出现的幻影加侬。先确认下一阶段目标再离开。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Phantom Ganon.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
-  配图来源：[3]
+  配图来源：[4]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TotK Korok Forest: Getting Past the Fog and Saving the Deku Tree（QuestFern） | https://questfern.com/totk/guides/korok-forest/
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_PhantomGanon_Name; version: 1.2.1.
-  [3] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_PhantomGanon
+  [1] 有道词典 — phantom | https://dict.youdao.com/result?lang=en&word=phantom | 美式英语，查阅于 2026-12-14
+  [2] TotK Korok Forest: Getting Past the Fog and Saving the Deku Tree（QuestFern） | https://questfern.com/totk/guides/korok-forest/
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_PhantomGanon_Name; version: 1.2.1.
+  [4] Kiranico《王国之泪》海拉鲁图鉴 | https://zelda.kiranico.com/totk/data/enemies/Enemy_PhantomGanon
 added_on: "2026-11-04"
 learning_priority: 2
 audio: phantom-ganon-zelda.mp3

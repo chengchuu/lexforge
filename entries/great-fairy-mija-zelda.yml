@@ -4,12 +4,18 @@ word: "Great Fairy Mija"
 part_of_speech: "proper noun"
 meaning: "大妖精弥佳。"
 notes: |-
+  发音提示：Great /ɡreɪt/ [1]；Fairy /ˈfer.i/ [2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Great Fairy Mija.
 
-  Game text reference: [1]
+  Game text reference: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] TotKText — Great Fairy Mija | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_DressFairy_01_Name, version 1.2.1
+  [1] Cambridge Dictionary — great | https://dictionary.cambridge.org/dictionary/english/great | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — fairy | https://dictionary.cambridge.org/dictionary/english/fairy | 美式英语，查阅于 2026-12-14
+  [3] TotKText — Great Fairy Mija | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_DressFairy_01_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: great-fairy-mija-zelda.mp3

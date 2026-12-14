@@ -6,7 +6,14 @@ meaning: "半空中"
 context: "描述物体已经离地、还未落地的位置。"
 example: "I opened the paraglider in midair."
 notes: |-
+  发音提示：midair /mɪdˈer/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: midair.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] 有道词典 — midair | https://dict.youdao.com/result?lang=en&word=midair | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 2
 audio: midair-puzzle.mp3

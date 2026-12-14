@@ -15,12 +15,18 @@ code_example: |-
     );
   }
 notes: |-
+  发音提示：相关技术名 JavaScript /ˈdʒɑː.və.skɹɪpt/ [1]；相关技术缩写 XML /ˌeks.emˈel/ [2]
+
   JSX 是语法扩展。React 是使用 JSX 的常见库。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] React docs — Quick Start | https://react.dev/learn
+  [1] Wiktionary — JavaScript | https://en.wiktionary.org/wiki/JavaScript#English | 词条未标注口音，查阅于 2026-12-14
+  [2] Cambridge Dictionary — XML | https://dictionary.cambridge.org/dictionary/english/xml | 美式英语，查阅于 2026-12-14
+  [3] React docs — Quick Start | https://react.dev/learn
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

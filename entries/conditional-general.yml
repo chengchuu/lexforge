@@ -5,9 +5,16 @@ part_of_speech: "adjective"
 meaning: "有条件的。"
 example: "Access is conditional on completing the earlier task."
 notes: |-
+  发音提示：conditional /kənˈdɪʃ.ən.əl/ [1]
+
   Autobuild is not a required condition for this route.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: conditional.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — conditional | https://dictionary.cambridge.org/dictionary/english/conditional | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-05"
 learning_priority: 1
 audio: conditional-general.mp3

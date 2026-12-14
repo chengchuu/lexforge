@@ -12,10 +12,15 @@ code_example: |-
     </p>
   </details>
 notes: |-
-  Source: [1]
+  发音提示：interactive /ˌɪn.t̬ɚˈræk.tɪv/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Content models | https://html.spec.whatwg.org/multipage/dom.html#content-models
+  [1] Cambridge Dictionary — interactive | https://dictionary.cambridge.org/pronunciation/english/interactive | US, accessed 2026-12-13
+  [2] WHATWG HTML — Content models | https://html.spec.whatwg.org/multipage/dom.html#content-models
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

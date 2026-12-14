@@ -23,10 +23,16 @@ code_example: |-
       // hello
   }
 notes: |-
-  Source: [1]
+  发音提示：implicit /ɪmˈplɪs.ɪt/ [1]；implementation /ˌɪm.plə.menˈteɪ.ʃən/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Go specification — Interface types | https://go.dev/ref/spec#Interface_types
+  [1] Cambridge Dictionary — implicit | https://dictionary.cambridge.org/dictionary/english/implicit | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — implementation | https://dictionary.cambridge.org/dictionary/english/implementation | 美式英语，查阅于 2026-12-14
+  [3] Go specification — Interface types | https://go.dev/ref/spec#Interface_types
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

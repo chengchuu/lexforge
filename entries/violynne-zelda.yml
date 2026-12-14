@@ -4,12 +4,18 @@ word: "Violynne"
 part_of_speech: "proper noun"
 meaning: "碧欧兰；音乐团体相关角色。"
 notes: |-
+  发音提示：名称联想词 violin（小提琴） /ˌvaɪəˈlɪn/ [1]；名称联想参考 [2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Violynne.
 
-  Game text reference: [1]
+  Pronunciation source: [1]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] TotKText — Violynne | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0004.json | key: Npc_Orchestra_W_00_Name, version 1.2.1
+  [1] Oxford Advanced Learner’s Dictionary — violin | https://www.oxfordlearnersdictionaries.com/us/definition/english/violin | 美式英语，查阅于 2026-12-14
+  [2] Zelda Wiki — Violynne · Nomenclature | https://zeldawiki.wiki/wiki/Violynne#Nomenclature | 社区名称分析，查阅于 2026-12-14
+  [3] TotKText — Violynne | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0004.json | key: Npc_Orchestra_W_00_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: violynne-zelda.mp3

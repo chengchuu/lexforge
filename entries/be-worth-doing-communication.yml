@@ -5,6 +5,8 @@ part_of_speech: "phrase"
 meaning: "值得做。"
 example: "Is this quest worth doing?"
 notes: |-
+  发音提示：doing /ˈduː.ɪŋ/ [1]
+
   表示值得做时，worth 后面接动名词，不说 worth to do。Is it worth doing? 是这一句的基本形式。
 
   The chest isn't worth the effort.
@@ -14,6 +16,11 @@ notes: |-
   Source: Prompt/20261209-lexforge-collect.md. Source form: be worth doing.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: be worth doing.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — doing | https://dictionary.cambridge.org/dictionary/english/doing | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-05"
 learning_priority: 1
 audio: be-worth-doing-communication.mp3

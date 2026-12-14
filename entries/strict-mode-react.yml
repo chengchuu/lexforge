@@ -24,10 +24,16 @@ code_example: |-
     );
   }
 notes: |-
-  Source: [1]
+  发音提示：Strict /strɪkt/ [1]；Mode /moʊd/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] React docs — StrictMode | https://react.dev/reference/react/StrictMode
+  [1] 有道词典 — strict | https://dict.youdao.com/result?lang=en&word=strict | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — mode | https://dict.youdao.com/result?lang=en&word=mode | 美式英语，查阅于 2026-12-14
+  [3] React docs — StrictMode | https://react.dev/reference/react/StrictMode
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

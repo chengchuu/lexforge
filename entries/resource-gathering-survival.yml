@@ -6,9 +6,17 @@ meaning: "资源采集。"
 context: "资源点规划。"
 example: "Mark this location for resource gathering."
 notes: |-
+  发音提示：resource /ˈriːsɔːrs/ [1]；gathering /ˈɡæð.ɚ.ɪŋ/ [2]
+
   Use the shrine to gather resources.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: resource gathering.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] 有道词典 — resource | https://dict.youdao.com/result?lang=en&word=resource | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — gathering | https://dictionary.cambridge.org/dictionary/english/gathering | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-05"
 learning_priority: 1
 audio: resource-gathering-survival.mp3

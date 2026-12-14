@@ -5,12 +5,17 @@ part_of_speech: "prefix"
 meaning: "否定前缀，表示不具备某种性质或尚未处于某种状态。"
 example: "The new file is still untracked."
 notes: |-
+  发音提示：否定前缀 un- /ʌn/ [1]
+
   untracked（未被跟踪的）、unstaged（未暂存的）、uninitialized（未初始化的）、unordered（无序的）。unlock 中的解除义已有另一张 un- 卡。
 
-  Dictionary source: [1]
+  Dictionary source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Collins《un-》 | https://www.collinsdictionary.com/dictionary/english/un
+  [1] Wiktionary — un- | https://en.wiktionary.org/wiki/un-#English | General American、英式 RP 与加拿大英语均列此读法，查阅于 2026-12-14
+  [2] Collins《un-》 | https://www.collinsdictionary.com/dictionary/english/un
 added_on: "2026-11-30"
 learning_priority: 1
 audio: prefix-un-negative.mp3

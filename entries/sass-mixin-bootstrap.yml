@@ -20,10 +20,15 @@ code_example: |-
     }
   }
 notes: |-
-  Source: [1]
+  发音提示：Sass /sæs/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Bootstrap 5.3 documentation — sass | https://getbootstrap.com/docs/5.3/customize/sass/
+  [1] 有道词典 — sass | https://dict.youdao.com/result?lang=en&word=sass | 美式英语，查阅于 2026-12-14
+  [2] Bootstrap 5.3 documentation — sass | https://getbootstrap.com/docs/5.3/customize/sass/
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

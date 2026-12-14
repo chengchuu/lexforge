@@ -5,23 +5,28 @@ part_of_speech: "noun"
 meaning: "西诺克斯；《王国之泪》中的怪物或首领名称。"
 example: "We spotted a sleeping Hinox with weapons hanging from its neck."
 notes: |-
+  发音提示：Hinox /ˈhiːnɒks/ [1]
+
   应对：遇到睡着的西诺克斯，如果只想拿装备，可以尝试悄悄取走它挂在脖子上的武器。
-  玩法来源：[1]
+  玩法来源：[2]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
-  日文名称参考：[2]
+  日文名称参考：[3]
 
   Source: Prompt/20261104-lexforge.md. Source form: Hinox.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
-  配图来源：[1]
+  配图来源：[2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Giant_Junior | Hinox 游戏图鉴（Kiranico）
-  [2] Wikipedia — Universe of The Legend of Zelda (Notes) | https://en.wikipedia.org/wiki/Universe_of_The_Legend_of_Zelda#Notes | 核对内容: Hinox 与「ヒノックス」的名称对应; 查阅日期: 2026-11-18。
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0002.json | key: Enemy_Giant_Junior_Name; version: 1.2.1.
+  [1] Zelda Wiki — SnorlaxMonster’s pronunciation guide | https://zeldawiki.wiki/wiki/User:SnorlaxMonster/Pronunciation#The_Legend_of_Zelda_series_games | 社区转写，页面引文 52，查阅于 2026-12-14
+  [2] Kiranico《王国之泪》条目图 | https://zelda.kiranico.com/totk/data/enemies/Enemy_Giant_Junior | Hinox 游戏图鉴（Kiranico）
+  [3] Wikipedia — Universe of The Legend of Zelda (Notes) | https://en.wikipedia.org/wiki/Universe_of_The_Legend_of_Zelda#Notes | 核对内容: Hinox 与「ヒノックス」的名称对应; 查阅日期: 2026-11-18。
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0002.json | key: Enemy_Giant_Junior_Name; version: 1.2.1.
 mnemonic: "日文名称联想：Hinox 对应「ヒノックス」。仅用于识别和联想，不代表英文发音或词源。"
 added_on: "2026-11-04"
 learning_priority: 3

@@ -21,10 +21,15 @@ code_example: |-
   const user: User = { name: "Ada" };
   console.log(user.name);
 notes: |-
-  Source: [1]
+  发音提示：import（名词） /ˈɪm.pɔɹt/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TypeScript Handbook — Modules | https://www.typescriptlang.org/docs/handbook/2/modules.html
+  [1] Wiktionary — import | https://en.wiktionary.org/wiki/import#English | General American，名词读法，查阅于 2026-12-14
+  [2] TypeScript Handbook — Modules | https://www.typescriptlang.org/docs/handbook/2/modules.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

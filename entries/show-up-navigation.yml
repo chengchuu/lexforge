@@ -5,9 +5,16 @@ part_of_speech: "phrase"
 meaning: "出现；到场"
 example: "Several people showed up afterward."
 notes: |-
+  发音提示：show /ʃoʊ/ [1]
+
   人出现可以用 show up；事件发生可以用 happen。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: show up.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] 有道词典 — show | https://dict.youdao.com/result?lang=en&word=show | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: show-up-navigation.mp3

@@ -16,12 +16,18 @@ code_example: |-
     docker exec "$cid" uname -s
   )
 notes: |-
+  发音提示：detached /dɪˈtætʃt/ [1]；mode /moʊd/ [2]
+
   --detach 返回容器 ID。随后查看日志并在容器内运行命令，最后停止容器。
 
-  Source: [1]
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] Docker Docs — docker container run | https://docs.docker.com/reference/cli/docker/container/run/
+  [1] Cambridge Dictionary — detached | https://dictionary.cambridge.org/dictionary/english/detached | 美式英语，查阅于 2026-12-14
+  [2] 有道词典 — mode | https://dict.youdao.com/result?lang=en&word=mode | 美式英语，查阅于 2026-12-14
+  [3] Docker Docs — docker container run | https://docs.docker.com/reference/cli/docker/container/run/
 added_on: "2026-11-20"
 learning_priority: 2
 prerequisites:

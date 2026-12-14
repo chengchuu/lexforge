@@ -15,15 +15,22 @@ code_example: |-
       .append(item);
   </script>
 notes: |-
+  发音提示：全称 Document Object Model 中的 Document（名词） /ˈdɑː.kjə.mənt/ [1]；全称 Document Object Model 中的 Object（名词） /ˈɑːb.dʒekt/ [2]；全称 Document Object Model 中的 Model /ˈmɑ.dl̩/ [3]
+
   DOM 是解析后的树及其接口。源码中的标记与最终 DOM 树可能不同。
 
-  Source: [1]
+  Source: [4]
 
-  Source: [2]
+  Source: [5]
+
+  Pronunciation source: [1] [2] [3]
 
   --- References ---
-  [1] WHATWG HTML — Parsing HTML documents | https://html.spec.whatwg.org/multipage/parsing.html
-  [2] WHATWG DOM Standard | https://dom.spec.whatwg.org/
+  [1] Cambridge Dictionary — Document | https://dictionary.cambridge.org/dictionary/english/document | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — Object | https://dictionary.cambridge.org/dictionary/english/object | 美式英语，查阅于 2026-12-14
+  [3] Wiktionary — model | https://en.wiktionary.org/wiki/model#English | General American、加拿大大西洋地区，查阅于 2026-12-14
+  [4] WHATWG HTML — Parsing HTML documents | https://html.spec.whatwg.org/multipage/parsing.html
+  [5] WHATWG DOM Standard | https://dom.spec.whatwg.org/
 added_on: "2026-11-19"
 learning_priority: 1
 prerequisites:

@@ -5,7 +5,14 @@ part_of_speech: "adjective"
 meaning: "可堆叠的"
 example: "These blocks are stackable."
 notes: |-
+  发音提示：stackable /ˈstæk.ə.bəl/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: stackable.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — stackable | https://dictionary.cambridge.org/dictionary/english/stackable | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 2
 audio: stackable-puzzle.mp3

@@ -9,13 +9,18 @@ code_example: |-
       try_files $uri /fallback.html;
   }
 notes: |-
+  发音提示：internal /ɪnˈtɝː.nəl/ [1]
+
   访问 /fallback/missing.txt 时重新选择 /fallback.html 的精确位置，并返回 HTTP 200 和该位置设置的响应头。
 
   Lab: guides/NGINX_LOCATION_LAB.md.
-  Source: [1]
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] NGINX documentation — try_files | https://nginx.org/en/docs/http/ngx_http_core_module.html#try_files
+  [1] Cambridge Dictionary — internal | https://dictionary.cambridge.org/dictionary/english/internal | 美式英语，查阅于 2026-12-14
+  [2] NGINX documentation — try_files | https://nginx.org/en/docs/http/ngx_http_core_module.html#try_files
 added_on: "2026-11-20"
 learning_priority: 3
 prerequisites:

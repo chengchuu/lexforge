@@ -13,10 +13,15 @@ code_example: |-
     srcdoc="<p>Preview content</p>"
   ></iframe>
 notes: |-
-  Source: [1]
+  发音提示：lazy /ˈleɪzi/ [1]
+
+  Source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] WHATWG HTML — Embedded content | https://html.spec.whatwg.org/multipage/embedded-content.html
+  [1] 有道词典 — lazy | https://dict.youdao.com/result?lang=en&word=lazy | 美式英语，查阅于 2026-12-14
+  [2] WHATWG HTML — Embedded content | https://html.spec.whatwg.org/multipage/embedded-content.html
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "今天到此为止"
 example: "Let's call it a day."
 notes: |-
+  发音提示：day /deɪ/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: call it a day.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — day | https://dictionary.cambridge.org/dictionary/english/day | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: call-it-a-day-navigation.mp3

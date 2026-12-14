@@ -5,7 +5,15 @@ part_of_speech: "noun phrase"
 meaning: "家常烹饪；家常菜"
 example: "I enjoy home cooking."
 notes: |-
+  发音提示：home /hoʊm/ [1]；cooking /ˈkʊk.ɪŋ/ [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: home cooking.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — home | https://dictionary.cambridge.org/dictionary/english/home | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — cooking | https://dictionary.cambridge.org/dictionary/english/cooking | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: home-cooking-survival.mp3

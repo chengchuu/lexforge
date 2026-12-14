@@ -10,10 +10,16 @@ code_example: |-
   </style>
   <p class="sample">Sample</p>
 notes: |-
-  Source: [1]
+  发音提示：前缀 pseudo- /suː.doʊ-/ [1]；组成词 element /ˈel.ə.mənt/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
 
   --- References ---
-  [1] W3C — Selectors Level 4 | https://www.w3.org/TR/selectors-4/
+  [1] Cambridge Dictionary — pseudo- | https://dictionary.cambridge.org/dictionary/english/pseudo- | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — element | https://dictionary.cambridge.org/dictionary/english/element | 美式英语，查阅于 2026-12-14
+  [3] W3C — Selectors Level 4 | https://www.w3.org/TR/selectors-4/
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

@@ -5,12 +5,18 @@ part_of_speech: "proper noun"
 meaning: "飞机；使用风扇推进的飞行装置。"
 example: "Find Fanplane in your Autobuild designs."
 notes: |-
+  发音提示：组成词 fan（风扇） /fæn/ [1]；组成词 plane（飞机） /pleɪn/ [2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Fanplane.
 
-  Game text reference: [1]
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
 
   --- References ---
-  [1] TotKText — Fanplane | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/AutoBuilderDraft/0000.json | key: Obj_AutoBuilderDraft_00_Name, version 1.2.1
+  [1] Cambridge Dictionary — fan | https://dictionary.cambridge.org/dictionary/english/fan | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — plane | https://dictionary.cambridge.org/dictionary/english/plane | 美式英语，查阅于 2026-12-14
+  [3] TotKText — Fanplane | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/AutoBuilderDraft/0000.json | key: Obj_AutoBuilderDraft_00_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: fanplane-zelda.mp3

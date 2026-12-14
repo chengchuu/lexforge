@@ -5,20 +5,25 @@ part_of_speech: "noun"
 meaning: "希卡族；《王国之泪》中的族群或组织。"
 example: "Impa is a member of the Sheikah."
 notes: |-
+  发音提示：Sheikah /ˈʃiːkɑː/ [1]
+
   做地上画调查时，可以在新玛丽塔驿站附近找到英帕。人物名录中的 Hylian (Sheikah) 包含族名 Sheikah，可借英帕的场景记住它。
-  玩法来源：[1] [2]
+  玩法来源：[2] [3]
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Sheikah.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  配图来源：[2]
+  配图来源：[3]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/CharaDirectory_00/0000.json | key: Race_Sheikah; version: 1.2.1.
-  [2] thonky.com《王国之泪》游戏截图，以希卡族的英帕为例 | https://www.thonky.com/zelda-tears-of-the-kingdom/impa-and-the-geoglyphs
+  [1] Zelda Wiki — SnorlaxMonster’s pronunciation guide | https://zeldawiki.wiki/wiki/User:SnorlaxMonster/Pronunciation#The_Legend_of_Zelda_series_games | 社区转写，页面引文 71，查阅于 2026-12-14
+  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/CharaDirectory_00/0000.json | key: Race_Sheikah; version: 1.2.1.
+  [3] thonky.com《王国之泪》游戏截图，以希卡族的英帕为例 | https://www.thonky.com/zelda-tears-of-the-kingdom/impa-and-the-geoglyphs
 added_on: "2026-11-04"
 learning_priority: 2
 audio: sheikah-zelda.mp3

@@ -5,12 +5,17 @@ part_of_speech: "prefix"
 meaning: "前缀，表示在某个时间或步骤之前。"
 example: "The prefilter removes debris before the water reaches the main filter."
 notes: |-
+  发音提示：前缀 pre- /pɹɛ/、/pɹi/ 或 /pɹɪ/ [1]
+
   pre-existing（先前已存在）、pre-market（盘前）、prefilter（预先过滤或预筛选器）。关注动作发生的先后。
 
-  Dictionary source: [1]
+  Dictionary source: [2]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Collins《pre-》 | https://www.collinsdictionary.com/dictionary/english/pre
+  [1] Wiktionary — pre- | https://en.wiktionary.org/wiki/pre-#English | 美式英语，词条列出多个形式，查阅于 2026-12-14
+  [2] Collins《pre-》 | https://www.collinsdictionary.com/dictionary/english/pre
 added_on: "2026-11-30"
 learning_priority: 1
 audio: prefix-pre-before.mp3

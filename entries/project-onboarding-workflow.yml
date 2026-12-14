@@ -4,10 +4,17 @@ word: "project onboarding"
 part_of_speech: noun phrase
 meaning: "项目熟悉过程；建立对业务、代码与交付流程的工作认识。"
 example: "Project onboarding starts with a working local environment."
-notes: |
+notes: |-
+  发音提示：project（名词） /ˈpɹɑˌd͡ʒɛkt/ [1]
+
   先了解目标、关键用户与业务边界，再运行项目并核对文档。梳理入口、依赖、测试、发布流程和主要风险。用一个可验证的小任务检验理解，记录环境差异与待确认事项。不要仅靠阅读全部源码来判断已经熟悉项目。
 
   Source: Interviews/AprilSkill.md. Practical workflow summary from the supplied interview notes; not a claimed universal standard.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — project | https://en.wiktionary.org/wiki/project#English | General American，名词读法，查阅于 2026-12-14
 added_on: "2026-10-31"
 learning_priority: 1
 audio: project-onboarding-workflow.mp3

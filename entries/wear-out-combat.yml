@@ -5,7 +5,14 @@ part_of_speech: "phrase"
 meaning: "磨损；用坏"
 example: "The shield will wear out eventually."
 notes: |-
+  发音提示：wear /wer/ [1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: wear out.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] 有道词典 — wear | https://dict.youdao.com/result?lang=en&word=wear | 美式英语，查阅于 2026-12-14
 added_on: "2026-12-03"
 learning_priority: 1
 audio: wear-out-combat.mp3
