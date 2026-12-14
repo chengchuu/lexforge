@@ -7,12 +7,16 @@ meaning: "摩擦力；摩擦。"
 context: "车轮和轨道的接触。"
 example: "Friction allows the wheel to transfer force."
 notes: |-
+  左纳乌台车的轮子摩擦小，但车本身不会主动前进。装上风扇，螺旋桨吹出的风就能推动车辆。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: friction.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — friction | https://dictionary.cambridge.org/dictionary/english/friction | US; accessed 2026-12-05
+  [1] TotK Zonai Devices: All 27 and All 30 Device Dispensers | https://questfern.com/totk/guides/zonai-devices/
+  [2] Cambridge Dictionary — friction | https://dictionary.cambridge.org/dictionary/english/friction | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: friction-puzzle.mp3

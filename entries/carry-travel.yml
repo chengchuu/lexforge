@@ -6,12 +6,20 @@ part_of_speech: "verb"
 meaning: "携带；搬运；承载。"
 example: "Carry a Korok to its friend."
 notes: |-
+  帮完伯库林后，可以交出克洛格的果实，选择增加武器、弓或盾的携带栏位。
+  玩法来源：[1]
+
+  I carried the Rock Roast back to the restaurant. carry 强调搬运过程，deliver 强调送到。
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: carry.
 
-  Pronunciation source: [1]
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: carry.
+
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — carry | https://dictionary.cambridge.org/dictionary/english/carry | US, accessed 2026-12-08
+  [1] More tips for your The Legend of Zelda: Tears of the Kingdom adventures! · News · Nintendo UK | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Cambridge Dictionary — carry | https://dictionary.cambridge.org/dictionary/english/carry | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: carry-travel.mp3

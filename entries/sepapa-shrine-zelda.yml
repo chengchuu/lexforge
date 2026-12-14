@@ -7,16 +7,20 @@ example: "Look for Sepapa Shrine on the map."
 notes: |-
   发音提示：Sepapa —；Shrine /ʃraɪn/ [1]
 
+  在世帕帕神庙搭木筏过水，回程用倒转乾坤让木筏原路返回。途中点燃火把，再点亮门边两座灯台。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Sepapa Shrine — Backtrack.
 
   Pronunciation source: [1]
 
-  Game text reference: [2] [3]
+  Game text reference: [3] [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] TotKText — Sepapa Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0046, version 1.2.1
-  [3] TotKText — Backtrack | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2046, version 1.2.1
+  [2] Zelda Dungeon Wiki · Sepapa Shrine | https://www.zeldadungeon.net/wiki/Sepapa_Shrine
+  [3] TotKText — Sepapa Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0046, version 1.2.1
+  [4] TotKText — Backtrack | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2046, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: sepapa-shrine-zelda.mp3

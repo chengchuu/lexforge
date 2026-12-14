@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "隔间；舱室"
 example: "Enter the lower compartment."
 notes: |-
+  从船侧滑到船底，找下方独立的小舱室。进入后让丘栗吹动里面的涡轮，就能解开一把锁。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: compartment.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — compartment | https://www.oxfordlearnersdictionaries.com/definition/english/compartment | accent: US; accessed 2026-12-05.
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — compartment | https://www.oxfordlearnersdictionaries.com/definition/english/compartment | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: compartment-puzzle.mp3

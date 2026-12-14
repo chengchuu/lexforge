@@ -7,6 +7,9 @@ meaning: "可供选择的另一种方案。"
 context: "使用火箭替代传统解谜方法。"
 example: "Is there an alternative to taking the aerial route?"
 notes: |-
+  从海布拉山高处可以滑翔到茨茨齐齐雪原鸟望台。若从山下走，可以用木板接长悬着的断桥。
+  玩法来源：[1]
+
   工程语境：An alternative solution would avoid the extra dependency.
 
   I used an alternative solution.
@@ -15,10 +18,11 @@ notes: |-
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: alternative.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — alternative | https://dictionary.cambridge.org/dictionary/english/alternative | US; accessed 2026-12-05
+  [1] PowerPyx · TotK - All Skyview Tower Locations | https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-skyview-tower-locations/
+  [2] Cambridge Dictionary — alternative | https://dictionary.cambridge.org/dictionary/english/alternative | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: alternative-general.mp3

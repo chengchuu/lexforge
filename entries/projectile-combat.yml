@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "投射物"
 example: "Take cover from incoming projectiles."
 notes: |-
+  在欧亚米欧神庙摘下树上的火焰果，投向高台上的魔像。第一次命中后，第二轮要瞄准移动中的目标。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: projectile.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — projectile | https://www.oxfordlearnersdictionaries.com/definition/english/projectile_1 | accent: US; accessed 2026-12-05.
+  [1] PowerPyx · TotK - Yamiyo Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yamiyo-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — projectile | https://www.oxfordlearnersdictionaries.com/definition/english/projectile_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: projectile-combat.mp3

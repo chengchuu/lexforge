@@ -1,0 +1,26 @@
+id: "another-general"
+language: "en"
+word: "another"
+pronunciation: "/əˈnʌðər/"
+part_of_speech: "determiner"
+meaning: "又一个；再一个。"
+example: "I need another Rock Roast."
+notes: |-
+  完成 Rock Roast or Dust 后，Cooke 还愿意继续收岩石烤肉。
+  玩法来源：[1]
+
+  another 后可直接接单数可数名词，如 another log。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: another.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Rock Roast or Dust · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/MeatRock
+  [2] Oxford Advanced Learner’s Dictionary — another determiner | https://www.oxfordlearnersdictionaries.com/definition/english/another | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

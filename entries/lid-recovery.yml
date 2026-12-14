@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "盖子。"
 example: "Put the lid back on the pot."
 notes: |-
+  捡到的锅盖也会出现在盾牌栏里。看它的盾防御力，数值是 1，比生锈的盾低。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: lid.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — lid | https://dictionary.cambridge.org/dictionary/english/lid | US, accessed 2026-12-08
+  [1] TotK Shields: Guard and Durability of All 33 — QuestFern | https://questfern.com/totk/weapons/shields/
+  [2] Cambridge Dictionary — lid | https://dictionary.cambridge.org/dictionary/english/lid | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 2
 audio: lid-recovery.mp3

@@ -7,16 +7,20 @@ meaning: "齿轮；通过轮齿啮合传递运动的零件"
 context: "风之神殿的传动机关。"
 example: "Connect the two gears."
 notes: |-
+  在风之神殿地下一层，把冰柱横接在两组齿轮之间。转动的一端会带动原本静止的另一端，打开闸门。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: gear.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：DarkZaitzev 的 big gear 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：DarkZaitzev 的 big gear 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — gear | https://www.oxfordlearnersdictionaries.com/definition/english/gear_1 | accent: US; accessed 2026-12-05.
-  [2] big gear · DarkZaitzev（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/darkzaitzev/big-gear.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — gear | https://www.oxfordlearnersdictionaries.com/definition/english/gear_1 | accent: US; accessed 2026-12-05.
+  [3] big gear · DarkZaitzev（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/darkzaitzev/big-gear.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: gear-mechanism.png
 added_on: "2026-12-03"
 learning_priority: 1

@@ -7,12 +7,16 @@ meaning: "持续进行中的。"
 context: "长期支线任务的状态。"
 example: "This is an ongoing investigation."
 notes: |-
+  忘了任务进行到哪一步时，按减号打开菜单，再切换到冒险日志，先读当前任务的提示。仍然卡住再按任务名查攻略。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: ongoing.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — ongoing | https://dictionary.cambridge.org/dictionary/english/ongoing | US; accessed 2026-12-05
+  [1] General Tips for Playing The Legend of Zelda: Tears of the Kingdom · Nintendo Support | https://en-americas-support.nintendo.com/app/answers/detail/a_id/62057
+  [2] Cambridge Dictionary — ongoing | https://dictionary.cambridge.org/dictionary/english/ongoing | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: ongoing-general.mp3

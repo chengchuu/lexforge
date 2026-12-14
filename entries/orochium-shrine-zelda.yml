@@ -7,22 +7,26 @@ example: "Look for Orochium Shrine on the map."
 notes: |-
   发音提示：Orochium —；Shrine /ʃraɪn/ [1]
 
-  游戏画面：Orochium Shrine [2]。出处：[3]。
+  在欧罗奇乌姆神庙通过第二组门、清掉魔像后，故意碰这里的激光，让地板打开。落到下层后再避开光束去拿小钥匙。
+  玩法来源：[2]
+
+  游戏画面：Orochium Shrine [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Orochium Shrine — Courage to Fall.
 
   Pronunciation source: [1]
 
-  Game text reference: [4]
-
   Game text reference: [5]
+
+  Game text reference: [6]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Orochium Shrine · 图片 | https://img.gamewith.jp/img/f762f68c60d6a3a8922bf059957aef5b.png
-  [3] Orochium Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39038
-  [4] TotKText — Orochium Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0019; version: 1.2.1
-  [5] TotKText — Courage to Fall | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2019; version: 1.2.1
+  [2] PowerPyx · TotK - Orochium Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-orochium-shrine-walkthrough/
+  [3] Orochium Shrine · 图片 | https://img.gamewith.jp/img/f762f68c60d6a3a8922bf059957aef5b.png
+  [4] Orochium Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39038
+  [5] TotKText — Orochium Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0019; version: 1.2.1
+  [6] TotKText — Courage to Fall | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2019; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: orochium-shrine-zelda.mp3

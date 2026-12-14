@@ -8,19 +8,23 @@ example: "Fuse a rocket to a Rusty Shield."
 notes: |-
   发音提示：Rusty /ˈrʌsti/ [1]；Shield /ʃild/ [2]
 
-  游戏画面：Rusty Shield [3]。
+  在物品栏比较锅盖和生锈的盾，前者的盾防御力为 1，后者为 3。这个数字表示防御力，不能当成剩余耐久。
+  玩法来源：[3]
+
+  游戏画面：Rusty Shield [4]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Rusty Shield.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/rusty | Collins Dictionary — rusty; rusty in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shield | Collins Dictionary — shield; shield in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] Rusty Shield · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rusty_Shield_Model.png
-  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0008.json | key: Weapon_Shield_021_Name; version: 1.2.1.
+  [3] TotK Shields: Guard and Durability of All 33 — QuestFern | https://questfern.com/totk/weapons/shields/
+  [4] Rusty Shield · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rusty_Shield_Model.png
+  [5] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0008.json | key: Weapon_Shield_021_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

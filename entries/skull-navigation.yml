@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "头骨；骷髅"
 example: "I marked the cave with a skull on my map."
 notes: |-
+  夜里遇到骷髅波克布林，骨架散开时还要留意头骨。头骨完好，它就能重新拼起来继续战斗。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: skull.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — skull | https://www.oxfordlearnersdictionaries.com/definition/english/skull | accent: US; accessed 2026-12-05.
+  [1] Zelda Dungeon Wiki · Stalkoblin | https://zeldadungeon.net/wiki/Stalkoblin
+  [2] Oxford Advanced Learner’s Dictionary — skull | https://www.oxfordlearnersdictionaries.com/definition/english/skull | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: skull-navigation.mp3

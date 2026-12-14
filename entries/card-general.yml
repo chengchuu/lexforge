@@ -7,18 +7,22 @@ meaning: "卡片。"
 context: "手里的卡片，或用来付款的卡。不是页面上的卡片容器。"
 example: "I paid by card."
 notes: |-
+  在驿站登记马匹后，点数会记在 Pony Points Card 上。想领奖要去柜台旁查账本。
+  玩法来源：[1]
+
   card 的结尾是 d，cart 的结尾是 t。清浊辅音也会影响前面元音的长短。不要把 cart 理解成 car 加 card。页面组件那个 card 是另一个义项。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: card.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 id card 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 id card 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — card | https://dictionary.cambridge.org/dictionary/english/card | US, accessed 2026-12-10
-  [2] id card · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/id-card.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Zelda Dungeon Wiki · Pony Point | https://www.zeldadungeon.net/wiki/Pony_Point
+  [2] Cambridge Dictionary — card | https://dictionary.cambridge.org/dictionary/english/card | US, accessed 2026-12-10
+  [3] id card · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/id-card.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 related_entries:
   - cart-engineering
 image: card-general.png

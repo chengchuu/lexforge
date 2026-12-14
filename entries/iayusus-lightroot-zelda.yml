@@ -7,20 +7,24 @@ example: "I found Robbie near Iayusus Lightroot."
 notes: |-
   发音提示：Iayusus —；Lightroot 的组成词 light（光） /laɪt/ [1]；Lightroot 的组成词 root（根） /ruːt/ [2]
 
-  游戏画面：Iayusus Lightroot [3]。出处：[4]。
+  接下乔舒亚的地底调查后，传送到伊亚斯斯之根，沿附近雕像面朝的方向去找下一尊。
+  玩法来源：[3]
+
+  游戏画面：Iayusus Lightroot [4]。出处：[5]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Iayusus Lightroot.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [5]
+  Game text reference: [6]
 
   --- References ---
   [1] Cambridge Dictionary — light | https://dictionary.cambridge.org/dictionary/english/light | 美式英语，查阅于 2026-12-14
   [2] Cambridge Dictionary — root | https://dictionary.cambridge.org/dictionary/english/root | 美式英语，查阅于 2026-12-14
-  [3] Iayusus Lightroot · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/89/TotK_Iayusus_Lightroot.png/320px-TotK_Iayusus_Lightroot.png
-  [4] Iayusus Lightroot（Zelda Wiki） | https://zeldawiki.wiki/wiki/Iayusus_Lightroot
-  [5] TotKText — Iayusus Lightroot | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0002.json | key: CheckPoint048; version: 1.2.1
+  [3] TotK · A Mystery In The Depths Walkthrough Guide - GameWith | https://gamewith.net/zelda-totk/article/show/39063
+  [4] Iayusus Lightroot · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/89/TotK_Iayusus_Lightroot.png/320px-TotK_Iayusus_Lightroot.png
+  [5] Iayusus Lightroot（Zelda Wiki） | https://zeldawiki.wiki/wiki/Iayusus_Lightroot
+  [6] TotKText — Iayusus Lightroot | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0002.json | key: CheckPoint048; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: iayusus-lightroot-zelda.mp3

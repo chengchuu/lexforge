@@ -1,0 +1,27 @@
+id: "gamble"
+language: "en"
+word: "gamble"
+pronunciation: "/ˈɡæmbl/"
+part_of_speech: "noun"
+meaning: "结果难料的一次冒险；碰运气的事。"
+context: "交出一批燧石，事先不知道能不能拿到奖励。"
+example: "So it's basically a gamble."
+notes: |-
+  交给 Gomo 的燧石里要有成熟的燧石才有报酬。交之前，先想想能否承担这次落空的损失。
+  玩法来源：[1]
+
+  a gamble 强调把希望押在不确定的结果上。动词也是 gamble，过去式 gambled，现在分词 gambling。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: gamble.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Cash In on Ripened Flint · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/FullyRipenedFlintstones
+  [2] Oxford Advanced Learner’s Dictionary — gamble noun | https://www.oxfordlearnersdictionaries.com/definition/english/gamble_2 | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

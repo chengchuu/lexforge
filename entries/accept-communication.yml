@@ -7,14 +7,18 @@ meaning: "接受。"
 context: "同意收下或答应。"
 example: "I accepted the quest."
 notes: |-
+  在鼓隆城东北出口和轨道旁的委托人交谈，接下送他去总部的任务，再请他上车。
+  玩法来源：[1]
+
   accept a quest 表示答应做这个任务。receive 只表示收到。get a quest 更口语，表示得到任务。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: accept.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — accept | https://dictionary.cambridge.org/dictionary/english/accept | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — accept | https://dictionary.cambridge.org/dictionary/english/accept | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: accept-communication.mp3

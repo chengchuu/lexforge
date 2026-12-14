@@ -6,18 +6,22 @@ part_of_speech: "noun"
 meaning: "舞台；供表演者演出的台面。"
 example: "The conductor stepped onto the stage."
 notes: |-
+  在森林驿站外的舞台找米洛央和碧欧兰，了解他们的马车乌玛纳利号为什么坏了。接下报社调查后再来交谈，就能接到修车送乐手的委托。
+  玩法来源：[1]
+
   stage 也是“阶段”或“关卡”，可说 I’m at the last stage。stanza 指诗节。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: stage.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 theater curtains 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 theater curtains 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — stage | https://dictionary.cambridge.org/dictionary/english/stage | US, accessed 2026-12-08
-  [2] theater curtains · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/theater-curtains.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Zelda Dungeon Wiki · Violynne | https://www.zeldadungeon.net/wiki/Violynne
+  [2] Cambridge Dictionary — stage | https://dictionary.cambridge.org/dictionary/english/stage | US, accessed 2026-12-08
+  [3] theater curtains · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/theater-curtains.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: stage-communication.png
 added_on: "2026-12-08"
 learning_priority: 1

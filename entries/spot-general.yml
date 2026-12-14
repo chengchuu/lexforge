@@ -7,18 +7,22 @@ meaning: "发现。"
 context: "突然看见。也可以作名词，表示地点。"
 example: "I've spotted a shrine."
 notes: |-
+  在高处寻找神庙时，发现目标就按下右摇杆打开望远镜，按 A 放置图钉，地图上也会显示。
+  玩法来源：[1]
+
   I've spotted a shrine 表示我发现了一座神庙。spot 作名词时可以表示一个地点。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: spot.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 binoculars 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 binoculars 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — spot | https://dictionary.cambridge.org/dictionary/english/spot | US, accessed 2026-12-10
-  [2] binoculars · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/binoculars.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] More tips for your The Legend of Zelda: Tears of the Kingdom adventures! · News · Nintendo UK | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Cambridge Dictionary — spot | https://dictionary.cambridge.org/dictionary/english/spot | US, accessed 2026-12-10
+  [3] binoculars · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/binoculars.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: spot-general.png
 added_on: "2026-12-09"
 learning_priority: 1

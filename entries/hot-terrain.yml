@@ -1,0 +1,26 @@
+id: "hot-terrain"
+language: "en"
+word: "hot"
+pronunciation: "/hɑːt/"
+part_of_speech: "adjective"
+meaning: "热的；温度高的。"
+example: "It's really hot in here."
+notes: |-
+  进 West Restaurant Cave 前先穿好耐火装备，避免在高温区起火。
+  玩法来源：[1]
+
+  身在洞内用 in here。说气温高用 hot，说挑战难用 hard。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: hot.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom Meat for Meat Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-meat-for-meat-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — hot adjective | https://www.oxfordlearnersdictionaries.com/definition/english/hot | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - terrain

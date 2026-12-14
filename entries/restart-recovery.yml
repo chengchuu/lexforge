@@ -7,14 +7,18 @@ meaning: "重新启动。"
 context: "把软件、游戏或过程重新打开或重来。"
 example: "Restart the game after it closes."
 notes: |-
+  登山矿车的风扇耗尽电量停转后，等电量回满再敲一下风扇，就能重新启动。
+  玩法来源：[1]
+
   restart 常指重新启动。start over 强调内容从头再做。resume 是从中断处继续。同一页里，名词 restart 的美国英语读音是 /ˈriːˌstɑːrt/。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: restart.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — restart | https://dictionary.cambridge.org/dictionary/english/restart | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — restart | https://dictionary.cambridge.org/dictionary/english/restart | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: restart-recovery.mp3

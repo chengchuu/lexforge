@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "方舟"
 example: "The ark floated above the clouds."
 notes: |-
+  降落在天鸟船后先调查甲板上的终端，查看五把锁。让丘栗吹动五处涡轮，再调查终端打开中央舱口。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: ark.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — ark | https://dictionary.cambridge.org/us/pronunciation/english/ark | US, headword ark; accessed 2026-12-12
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Cambridge Dictionary — ark | https://dictionary.cambridge.org/us/pronunciation/english/ark | US, headword ark; accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 2
 audio: ark-general.mp3

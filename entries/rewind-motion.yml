@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "倒回；回退。"
 example: "Rewind the object's motion."
 notes: |-
+  在火之神殿让阿沅撞碎天花板上的红岩，站上掉下来的方块，对它使用倒转乾坤就能升到五层。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: rewind.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — rewind | https://dictionary.cambridge.org/dictionary/english/rewind | US, accessed 2026-12-08
+  [1] Fire Temple Walkthrough: Route, 5 Gongs, Chests (TotK) | https://questfern.com/totk/guides/fire-temple-walkthrough/
+  [2] Cambridge Dictionary — rewind | https://dictionary.cambridge.org/dictionary/english/rewind | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: rewind-motion.mp3

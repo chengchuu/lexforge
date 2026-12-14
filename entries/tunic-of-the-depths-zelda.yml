@@ -7,16 +7,20 @@ example: "I plan to get the Tunic of the Depths."
 notes: |-
   发音提示：Tunic /ˈtunɪk/ [1]；of —；the —；Depths UK /dɛpθs/ [2]
 
+  找到第二座魔人像后，交易列表会增加暗黑服，可用 150 个魄兑换。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Tunic of the Depths.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/tunic | Collins Dictionary — tunic; tunic in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] Collins Dictionary — depths; depths in British English | https://www.collinsdictionary.com/dictionary/english/depths | (accent: UK; accessed 2026-11-18).
-  [3] TotKText — Tunic of the Depths | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0007.json | key: Armor_1141_Upper_Name, version 1.2.1
+  [3] TotK Bargainer Statues: All 7 Locations, Poe Prices and Rewards | https://questfern.com/totk/guides/bargainer-statues/
+  [4] TotKText — Tunic of the Depths | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0007.json | key: Armor_1141_Upper_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: tunic-of-the-depths-zelda.mp3

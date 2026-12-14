@@ -6,12 +6,16 @@ part_of_speech: "adjective"
 meaning: "反复出现的；周期性的。"
 example: "This is a recurring resource requirement."
 notes: |-
+  血月出现后，先前打败的怪物会复活。再次经过清理过的营地时，先观察有没有敌人重新出现。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: recurring.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — recurring | https://dictionary.cambridge.org/dictionary/english/recurring | US; accessed 2026-12-05
+  [1] Blood Moon - Zelda Wiki | https://zeldawiki.wiki/wiki/Blood_Moon
+  [2] Cambridge Dictionary — recurring | https://dictionary.cambridge.org/dictionary/english/recurring | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: recurring-general.mp3

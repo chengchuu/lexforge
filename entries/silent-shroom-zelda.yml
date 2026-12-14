@@ -1,0 +1,27 @@
+id: "silent-shroom-zelda"
+language: "en"
+word: "Silent Shroom"
+part_of_speech: "noun phrase"
+meaning: "游戏中可用于潜行料理的蘑菇。"
+example: "I collected a Silent Shroom."
+notes: |-
+  发音提示：Silent /ˈsaɪlənt/ [1]；Shroom —
+
+  想悄悄接近目标时，可用 Silent Shroom 做潜行料理，降低移动时的声响。
+  玩法来源：[2]
+
+  在食材名里，Shroom 指蘑菇。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: Silent Shroom.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — silent adjective | https://www.oxfordlearnersdictionaries.com/definition/english/silent | US, accessed 2026-12-14
+  [2] Silent Shroom in TOTK: Effect, Price and Where to Find | https://ragequit.gg/zelda/totk/materials/silent-shroom/
+added_on: "2026-12-14"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - food

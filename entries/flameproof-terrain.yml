@@ -7,12 +7,16 @@ meaning: "耐火的；防火的。"
 context: "防止角色受到高温引燃影响。"
 example: "Flameproof equipment is useful in dangerous environments."
 notes: |-
+  把耐火蜥蜴和怪物素材一起煮成防火药，进火山高温区前喝下。它提供的是 Flame Guard，不能当成完全免疫火焰的效果。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: flameproof.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — flameproof | https://dictionary.cambridge.org/dictionary/english/flameproof | US; accessed 2026-12-05
+  [1] Zelda Dungeon Wiki · Tears of the Kingdom Elixirs | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Elixirs
+  [2] Cambridge Dictionary — flameproof | https://dictionary.cambridge.org/dictionary/english/flameproof | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 2
 audio: flameproof-terrain.mp3

@@ -1,0 +1,22 @@
+id: "provide-communication"
+language: "en"
+word: "provide"
+pronunciation: "/prəˈvaɪd/"
+part_of_speech: "verb"
+meaning: "提供；供给。"
+example: "How much flint should I provide?"
+notes: |-
+  provide someone with something 和 provide something for someone 都可表示给某人提供某物。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: provide.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — provide verb | https://www.oxfordlearnersdictionaries.com/definition/english/provide | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

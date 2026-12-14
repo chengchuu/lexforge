@@ -7,16 +7,20 @@ example: "I stopped to trade with a Forge Construct."
 notes: |-
   发音提示：Forge /fɔrdʒ/ [1]；Construct /ˈkɑnˌstrʌkt/ [2]
 
+  在地底找制炼魔像，交出 3 个左纳尼乌姆换 1 个普通能源结晶。凑齐 100 个结晶可扩充一格电池。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Forge Construct.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   Pronunciation source: [1] [2]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/forge | Collins Dictionary — forge; forge in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/construct | Collins Dictionary — Construct; construct in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18; ordinary English noun pronunciation, not a verified game-voice transcription).
-  [3] TotKText — Forge Construct | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0006.json | key: Npc_Zonau_Golem_Servant_FirstIsland_21_Name, version 1.2.1
+  [3] TotK Battery Upgrades: Energy Wells, Costs and Max | https://questfern.com/totk/guides/battery-upgrades/
+  [4] TotKText — Forge Construct | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0006.json | key: Npc_Zonau_Golem_Servant_FirstIsland_21_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: forge-construct-zelda.mp3

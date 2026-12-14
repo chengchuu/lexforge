@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "上升；升高。"
 example: "The platform rises into the air."
 notes: |-
+  火之神殿里，从天花板掉下的方块可以倒转。趁它上升时搭它去五层。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: rise.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — rise | https://dictionary.cambridge.org/dictionary/english/rise | US, accessed 2026-12-08
+  [1] Fire Temple Walkthrough: Route, 5 Gongs, Chests (TotK) | https://questfern.com/totk/guides/fire-temple-walkthrough/
+  [2] Cambridge Dictionary — rise | https://dictionary.cambridge.org/dictionary/english/rise | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: rise-motion.mp3

@@ -6,15 +6,19 @@ meaning: "寻找！魔犹伊的遗失物；游戏中的任务名称。"
 notes: |-
   发音提示：Gems 的单数 gem /dʒɛm/ [1]
 
+  在鲁皮湖洞口附近找气球车，和吉尔顿、柯尔天交谈，就能接到寻找遗失物的任务。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: The Hunt for Bubbul Gems!.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Collins English Dictionary — gem (American English) | https://www.collinsdictionary.com/dictionary/english/gem | accent: US; accessed 2026-11-29.
-  [2] TotKText — The Hunt for Bubbul Gems! | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_NushiShop_Tutorial/0000.json | key: Name, version 1.2.1
+  [2] Koltin Locations and Bubbul Gem Rewards · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-koltin-locations-and-bubbul-gem-rewards
+  [3] TotKText — The Hunt for Bubbul Gems! | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_NushiShop_Tutorial/0000.json | key: Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: the-hunt-for-bubbul-gems-zelda.mp3

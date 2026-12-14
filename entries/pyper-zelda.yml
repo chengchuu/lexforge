@@ -7,16 +7,20 @@ example: "Pyper plays the flute."
 notes: |-
   发音提示：名称联想词 piper（吹笛人） /ˈpaɪpər/ [1]；名称联想参考 [2]
 
+  帮菲伊收集十只静静萤火虫，再在夜里带女孩去见他，就能看到发光的树。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Pyper.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — piper | https://www.oxfordlearnersdictionaries.com/us/definition/english/piper | 美式英语，查阅于 2026-12-14
   [2] Zelda Wiki — Pyper · Nomenclature | https://zeldawiki.wiki/wiki/Pyper#Nomenclature | 社区名称分析，查阅于 2026-12-14
-  [3] TotKText — Pyper | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0004.json | key: Npc_Orchestra_BT_F_Name, version 1.2.1
+  [3] PowerPyx · TotK - The Flute Player's Plan Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-flute-players-plan-walkthrough/
+  [4] TotKText — Pyper | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0004.json | key: Npc_Orchestra_BT_F_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: pyper-zelda.mp3

@@ -8,19 +8,23 @@ example: "Explore the West Hebra Sky Archipelago."
 notes: |-
   发音提示：West —；Hebra —；Sky /skaɪ/ [1]；Archipelago /ˌɑrkəˈpɛləˌɡoʊ/ [2]
 
-  游戏画面：West Hebra Sky Archipelago [3]。
+  在西海布拉天空诸岛的伊乔欧神庙，拿到右边魔像掉落的喷火盾，在门口冰块前举盾，让火焰融开通路。
+  玩法来源：[3]
+
+  游戏画面：West Hebra Sky Archipelago [4]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: West Hebra Sky Archipelago.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/sky | Collins Dictionary — sky; sky in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/archipelago | Collins Dictionary — archipelago; archipelago in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] West Hebra Sky Archipelago · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_West_Hebra_Sky_Archipelago.png
-  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: SkyIslands_Hebra04; version: 1.2.1.
+  [3] PowerPyx · TotK - Ijo-o Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-ijo-o-shrine-walkthrough/
+  [4] West Hebra Sky Archipelago · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_West_Hebra_Sky_Archipelago.png
+  [5] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: SkyIslands_Hebra04; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

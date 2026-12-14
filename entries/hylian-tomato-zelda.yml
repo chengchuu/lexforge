@@ -1,0 +1,27 @@
+id: "hylian-tomato-zelda"
+language: "en"
+word: "Hylian Tomato"
+part_of_speech: "noun phrase"
+meaning: "海拉鲁番茄；游戏中的食材。"
+example: "I found a Hylian Tomato."
+notes: |-
+  发音提示：Hylian —；Tomato /təˈmeɪtəʊ/ [1]
+
+  把海拉鲁番茄、塔邦挞小麦和哈特诺奶酪一起下锅，可以做出番茄披萨。
+  玩法来源：[2]
+
+  tomato 是中心词，Hylian 限定是哪一种番茄。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: Hylian Tomato.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — tomato noun | https://www.oxfordlearnersdictionaries.com/definition/english/tomato | US, accessed 2026-12-14
+  [2] 〖ティアキン〗トマトピザの効果とレシピ〖ゼルダの伝説 ティアーズオブザキングダム〗 – 攻略大百科 | https://gamepedia.jp/zelda-totk/items/4814
+added_on: "2026-12-14"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - food

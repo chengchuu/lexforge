@@ -1,0 +1,24 @@
+id: "give-up-communication"
+language: "en"
+word: "give up"
+part_of_speech: "phrasal verb"
+meaning: "放弃；不再尝试。"
+example: "I'm giving up for now."
+notes: |-
+  发音提示：give /ɡɪv/ [1]；up /ʌp/ [2]
+
+  give up on the puzzle 指放弃继续解题。加上 for now，给以后再试留余地。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: give up.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — give verb | https://www.oxfordlearnersdictionaries.com/definition/english/give | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — up adverb | https://www.oxfordlearnersdictionaries.com/definition/english/up | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - communication

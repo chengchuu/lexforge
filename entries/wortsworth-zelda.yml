@@ -5,16 +5,20 @@ part_of_speech: "proper noun"
 meaning: "里德乌；古代石碑研究人员。"
 example: "Speak to Wortsworth during the investigation."
 notes: |-
-  游戏画面：Wortsworth [1]。出处：[2]。
+  若在监视堡垒接过调查却找不到里德乌，去卡卡利科村的左纳乌调查队据点找他，把碑文照片逐张给他看。
+  玩法来源：[1]
+
+  游戏画面：Wortsworth [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Wortsworth.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
-  [1] Wortsworth · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/7a/TotK_Wortsworth_Model.png/138px-TotK_Wortsworth_Model.png
-  [2] Wortsworth（Zelda Wiki） | https://zeldawiki.wiki/wiki/Wortsworth
-  [3] TotKText — Wortsworth | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0000.json | key: Npc_AncientAssistant005_Name; version: 1.2.1
+  [1] PowerPyx · TotK Messages from an Ancient Era Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-messages-from-an-ancient-era-walkthrough/
+  [2] Wortsworth · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/7a/TotK_Wortsworth_Model.png/138px-TotK_Wortsworth_Model.png
+  [3] Wortsworth（Zelda Wiki） | https://zeldawiki.wiki/wiki/Wortsworth
+  [4] TotKText — Wortsworth | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0000.json | key: Npc_AncientAssistant005_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: wortsworth-zelda.mp3

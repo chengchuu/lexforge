@@ -7,14 +7,18 @@ meaning: "完成；结束。"
 context: "把事情做完。"
 example: "I finished the shrine."
 notes: |-
+  要完成风之神殿的开锁步骤，吹动第五处涡轮后还得回甲板操作终端，舱口才会打开。
+  玩法来源：[1]
+
   finish 和 complete 都可以表示做完。finish 更日常。过去式和过去分词是 finished。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: finish.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — finish | https://dictionary.cambridge.org/dictionary/english/finish | US, accessed 2026-12-10
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Cambridge Dictionary — finish | https://dictionary.cambridge.org/dictionary/english/finish | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: finish-communication.mp3

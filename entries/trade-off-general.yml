@@ -6,14 +6,18 @@ part_of_speech: "noun"
 meaning: "权衡；取舍。"
 example: "Every upgrade involves a trade-off."
 notes: |-
+  如果组合素材很珍贵，可以权衡拆分费用与素材价值。直接销毁会失去素材，去一始村付费拆分则能保住它。
+  玩法来源：[1]
+
   工程语境：There's a trade-off between latency and consistency.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: trade-off.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — trade-off | https://dictionary.cambridge.org/dictionary/english/trade-off | US; accessed 2026-12-05
+  [1] More tips for your The Legend of Zelda: Tears of the Kingdom adventures! · News · Nintendo UK | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Cambridge Dictionary — trade-off | https://dictionary.cambridge.org/dictionary/english/trade-off | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: trade-off-general.mp3

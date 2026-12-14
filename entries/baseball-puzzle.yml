@@ -7,12 +7,16 @@ meaning: "棒球。"
 context: "Mayachin Shrine 的解谜类比。"
 example: "This puzzle works like baseball."
 notes: |-
+  马亚奇诺乌神庙的机关像打棒球。把长杆装到转轴上，等滚球靠近再敲开关，让杆挥动把球打向靶子。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: baseball.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — baseball | https://dictionary.cambridge.org/dictionary/english/baseball | US; accessed 2026-12-05
+  [1] PowerPyx · TotK - Mayachin Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mayachin-shrine-walkthrough/
+  [2] Cambridge Dictionary — baseball | https://dictionary.cambridge.org/dictionary/english/baseball | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: baseball-puzzle.mp3

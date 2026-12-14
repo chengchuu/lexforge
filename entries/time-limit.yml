@@ -1,0 +1,26 @@
+id: "time-limit"
+language: "en"
+word: "time limit"
+pronunciation: "/ˈtaɪm lɪmɪt/"
+part_of_speech: "noun"
+meaning: "时限；时间限制。"
+example: "Finish the task within the time limit."
+notes: |-
+  第二项挑战也有时限。用究极手把三根原木连起来，可以一次送到。
+  玩法来源：[1]
+
+  within the time limit 表示在规定时间内。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: time limit.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - The All-Clucking Cucco Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-all-clucking-cucco-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — time limit noun | https://www.oxfordlearnersdictionaries.com/definition/english/time-limit | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

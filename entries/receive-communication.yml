@@ -7,14 +7,18 @@ meaning: "收到。"
 context: "接到送来的东西。不一定表示答应。"
 example: "I received a reward."
 notes: |-
+  到驿站柜台右侧调查账本，点数足够时选择领奖，还能查下一个奖励差多少点。
+  玩法来源：[1]
+
   receive 是收到。accept 是接受或答应。游戏里更常说 accept a quest 或 get a quest，receive a quest 往往没那么自然。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: receive.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — receive | https://dictionary.cambridge.org/dictionary/english/receive | US, accessed 2026-12-10
+  [1] TotK · All Pony Points Rewards - What Are Pony Points? · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-all-pony-points-rewards-what-are-pony-points
+  [2] Cambridge Dictionary — receive | https://dictionary.cambridge.org/dictionary/english/receive | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: receive-communication.mp3

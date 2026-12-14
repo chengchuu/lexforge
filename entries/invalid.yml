@@ -1,0 +1,27 @@
+id: "invalid"
+language: "en"
+word: "invalid"
+pronunciation: "/ɪnˈvælɪd/"
+part_of_speech: "adjective"
+meaning: "无效的；不符合要求的。"
+context: "尝试没有满足试炼的要求。"
+example: "This attempt is invalid."
+notes: |-
+  在 Sinatanika Shrine，等敌人没发现你时从背后靠近，出现提示再完成指定动作。
+  玩法来源：[1]
+
+  invalid 表示不符合判定条件。failed 只说明没成功。例句是练习句。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: invalid.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - Sinatanika Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-sinatanika-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — invalid adjective | https://www.oxfordlearnersdictionaries.com/definition/english/invalid | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -7,22 +7,26 @@ example: "Look for Mayachin Shrine on the map."
 notes: |-
   发音提示：Mayachin —；Shrine /ʃraɪn/ [1]
 
-  游戏画面：Mayachin Shrine [2]。出处：[3]。
+  在马亚奇诺乌神庙，把长杆装在旋转机关上当球棒。击打水晶开关让杆转半圈，把滚球打向靶子。没打中就再敲一次复位。
+  玩法来源：[2]
+
+  游戏画面：Mayachin Shrine [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Mayachin Shrine — A Fixed Device.
 
   Pronunciation source: [1]
 
-  Game text reference: [4]
-
   Game text reference: [5]
+
+  Game text reference: [6]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Mayachin Shrine · 图片 | https://img.gamewith.jp/img/fe675e5b94c9258d1397a2a2f7a6f0ee.png
-  [3] Mayachin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39033
-  [4] TotKText — Mayachin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0004; version: 1.2.1
-  [5] TotKText — A Fixed Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2004; version: 1.2.1
+  [2] PowerPyx · TotK - Mayachin Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mayachin-shrine-walkthrough/
+  [3] Mayachin Shrine · 图片 | https://img.gamewith.jp/img/fe675e5b94c9258d1397a2a2f7a6f0ee.png
+  [4] Mayachin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39033
+  [5] TotKText — Mayachin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0004; version: 1.2.1
+  [6] TotKText — A Fixed Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2004; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: mayachin-shrine-zelda.mp3

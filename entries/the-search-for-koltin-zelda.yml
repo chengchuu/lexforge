@@ -6,15 +6,19 @@ meaning: "柯尔天的下落；游戏中的任务名称。"
 notes: |-
   发音提示：Search /sɜːrtʃ/ [1]
 
+  完成第一次交换后，可以去一始村找吉尔顿打听弟弟的行踪。夜里再找柯尔天的气球摊。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: The Search for Koltin.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] 有道词典 — search | https://dict.youdao.com/result?lang=en&word=search | 美式英语，查阅于 2026-12-14
-  [2] TotKText — The Search for Koltin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_NushiShop_Challenge00/0000.json | key: Name, version 1.2.1
+  [2] Koltin Locations and Bubbul Gem Rewards · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-koltin-locations-and-bubbul-gem-rewards
+  [3] TotKText — The Search for Koltin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_NushiShop_Challenge00/0000.json | key: Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: the-search-for-koltin-zelda.mp3

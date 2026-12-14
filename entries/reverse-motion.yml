@@ -6,16 +6,20 @@ part_of_speech: "verb"
 meaning: "反转；逆向运行。"
 example: "Reverse the movement of the platform."
 notes: |-
+  在火之神殿坐到轨道尽头，可以用究极手把矿车掉转方向，再沿原路返回。
+  玩法来源：[1]
+
   让物体沿原路反向移动和停止流动是两种操作。可以 reverse the platform’s movement，同时让水流继续。
 
   reverse 改变方向，rewind 回到较早的位置或时刻。Recall 是游戏能力名。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: reverse.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — reverse | https://dictionary.cambridge.org/dictionary/english/reverse | US, accessed 2026-12-08
+  [1] Fire Temple Walkthrough: Route, 5 Gongs, Chests (TotK) | https://questfern.com/totk/guides/fire-temple-walkthrough/
+  [2] Cambridge Dictionary — reverse | https://dictionary.cambridge.org/dictionary/english/reverse | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: reverse-motion.mp3

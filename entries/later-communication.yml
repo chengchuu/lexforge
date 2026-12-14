@@ -1,0 +1,22 @@
+id: "later-communication"
+language: "en"
+word: "later"
+pronunciation: "/ˈleɪtər/"
+part_of_speech: "adverb"
+meaning: "稍后；以后。"
+example: "I'll come back later."
+notes: |-
+  back 前要有合适的动词。I'll be back later. 也能表示稍后回来。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: later.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — later adverb | https://www.oxfordlearnersdictionaries.com/definition/english/later | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

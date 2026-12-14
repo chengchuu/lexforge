@@ -6,16 +6,20 @@ meaning: "圆号乐手的脱逃剧；游戏中的任务名称。"
 notes: |-
   发音提示：The —；Hornist's —；Dramatic /drəˈmæt̬.ɪk/ [1]；Escape /ɪˈskeɪp/ [2]
 
+  余福尔连人带车困在坑里。给车顶装上带火源的热气球，车尾装风扇，请他上车后一起升出坑。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: The Hornist's Dramatic Escape.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] Cambridge Dictionary — dramatic | https://dictionary.cambridge.org/dictionary/english/dramatic | US, accessed 2026-12-08
   [2] Cambridge Dictionary — escape | https://dictionary.cambridge.org/dictionary/english/escape | US, accessed 2026-12-08
-  [3] TotKText — The Hornist's Dramatic Escape | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Orchestra04/0000.json | key: Name, version 1.2.1
+  [3] PowerPyx · TotK The Hornist's Dramatic Escape Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-hornists-dramatic-escape-walkthrough/
+  [4] TotKText — The Hornist's Dramatic Escape | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Orchestra04/0000.json | key: Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: the-hornist-s-dramatic-escape-zelda.mp3

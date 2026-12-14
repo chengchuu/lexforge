@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "桶"
 example: "There is a barrel near the wall."
 notes: |-
+  桥上的刺球滚向爆炸桶时，先跳到下一层避开连锁爆炸，等路面安全了再上去。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: barrel.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 barrel 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 barrel 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — barrel | https://www.oxfordlearnersdictionaries.com/definition/english/barrel_1 | accent: US; accessed 2026-12-05.
-  [2] barrel · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/barrel.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK - All Skyview Tower Locations | https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-skyview-tower-locations/
+  [2] Oxford Advanced Learner’s Dictionary — barrel | https://www.oxfordlearnersdictionaries.com/definition/english/barrel_1 | accent: US; accessed 2026-12-05.
+  [3] barrel · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/barrel.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: barrel-equipment.png
 added_on: "2026-12-03"
 learning_priority: 1

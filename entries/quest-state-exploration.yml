@@ -8,6 +8,9 @@ example: "The quest state hasn't changed."
 notes: |-
   发音提示：quest /kwɛst/ [1]；state /steɪt/ [2]
 
+  获得蓝图能力后，先用究极手修好第一辆车，再用蓝图修第二辆。修好第二辆才会触发接下来的对话和战斗。
+  玩法来源：[3]
+
   任务是否已接取与地图上是否已有传送点是两种状态。检查冒险日志可以确认任务进度。
 
   The map marker hasn't turned blue.
@@ -21,6 +24,7 @@ notes: |-
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/quest | Collins Dictionary — quest; quest in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] Cambridge Dictionary — state (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/state
+  [3] PowerPyx · TotK A Mystery in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-a-mystery-in-the-depths-walkthrough/
 added_on: "2026-12-05"
 learning_priority: 2
 audio: quest-state-exploration.mp3

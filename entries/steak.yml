@@ -1,0 +1,26 @@
+id: "steak"
+language: "en"
+word: "steak"
+pronunciation: "/steɪk/"
+part_of_speech: "noun"
+meaning: "肉排；尤指牛排。"
+example: "I ordered a steak."
+notes: |-
+  把岩石烤肉交给 Cooke，可以得到一道名为 Seared Gourmet Steak 的料理。
+  玩法来源：[1]
+
+  meat 泛指肉。说两份肉排可以用 two steaks。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: steak.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Rock Roast or Dust · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/MeatRock
+  [2] Oxford Advanced Learner’s Dictionary — steak noun | https://www.oxfordlearnersdictionaries.com/definition/english/steak | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - food

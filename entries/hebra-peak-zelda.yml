@@ -8,18 +8,22 @@ example: "Continue toward Hebra Peak."
 notes: |-
   发音提示：Hebra —；Peak /piːk/ [1]
 
-  游戏画面：Hebra Peak [2]。
+  拿回丘栗的弓后，朝新标记爬上海布拉山山顶，再借丘栗的风滑向更高的浮空平台。
+  玩法来源：[2]
+
+  游戏画面：Hebra Peak [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Hebra Peak.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — peak | https://www.oxfordlearnersdictionaries.com/definition/english/peak_1 | accent: US; accessed 2026-12-05.
-  [2] Hebra Peak · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Hebra_Peak.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: HeburaPeak; version: 1.2.1.
+  [2] PowerPyx · TotK - Tulin of Rito Village Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tulin-of-rito-village-walkthrough/
+  [3] Hebra Peak · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Hebra_Peak.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: HeburaPeak; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

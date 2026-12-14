@@ -7,6 +7,9 @@ example: "I'm running low on Bomb Flowers."
 notes: |-
   发音提示：run /rʌn/ [1]；low /loʊ/ [2]
 
+  箭快用完时，检查附近的木箱。打碎后有机会捡到成捆的箭，不必每次都回商店。
+  玩法来源：[3]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: run low on.
 
   Pronunciation source: [1] [2]
@@ -14,6 +17,7 @@ notes: |-
   --- References ---
   [1] 有道词典 — run | https://dict.youdao.com/result?lang=en&word=run | 美式英语，查阅于 2026-12-14
   [2] 有道词典 — low | https://dict.youdao.com/result?lang=en&word=low | 美式英语，查阅于 2026-12-14
+  [3] TotK Arrow Farming: Cheapest Shops, Depths Iron Boxes, Lynels | https://questfern.com/totk/guides/arrow-farming/
 added_on: "2026-12-03"
 learning_priority: 1
 audio: run-low-on-combat.mp3

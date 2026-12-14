@@ -1,0 +1,22 @@
+id: "anything-communication"
+language: "en"
+word: "anything"
+pronunciation: "/ˈeniθɪŋ/"
+part_of_speech: "pronoun"
+meaning: "任何东西；否定句中表示什么也没有。"
+example: "He didn't give me anything."
+notes: |-
+  He gave me nothing. 也表示他什么都没给我。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: anything.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — anything pronoun | https://www.oxfordlearnersdictionaries.com/definition/english/anything | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

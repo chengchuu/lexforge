@@ -1,0 +1,22 @@
+id: "actually"
+language: "en"
+word: "actually"
+pronunciation: "/ˈæktʃuəli/"
+part_of_speech: "adverb"
+meaning: "其实；实际上。"
+example: "Actually, I don't have enough topaz yet."
+notes: |-
+  说明实际情况时可放在句首。Actually, I don't have enough data yet.
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: actually.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — actually adverb | https://www.oxfordlearnersdictionaries.com/definition/english/actually | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

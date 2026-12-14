@@ -7,6 +7,9 @@ example: "The weapon has a passive ability."
 notes: |-
   发音提示：passive /ˈpæsɪv/ [1]；ability /əˈbɪl.ə.t̬i/ [2]
 
+  橡胶紧身服的防电效果在穿着时生效，不用另外按键发动。受到电击时能减轻伤害。
+  玩法来源：[3]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: passive ability.
 
   Pronunciation source: [1] [2]
@@ -14,6 +17,7 @@ notes: |-
   --- References ---
   [1] 有道词典 — passive | https://dict.youdao.com/result?lang=en&word=passive | 美式英语，查阅于 2026-12-14
   [2] Cambridge Dictionary — ability | https://dictionary.cambridge.org/dictionary/english/ability | 美式英语，查阅于 2026-12-14
+  [3] TotK · Rubber Armor - Upgrade & How To Get - GameWith | https://gamewith.net/zelda-totk/article/show/40438
 added_on: "2026-12-03"
 learning_priority: 2
 audio: passive-ability-equipment.mp3

@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "谜语"
 example: "The riddle mentions three hidden springs."
 notes: |-
+  解读秘密温泉的宝藏线索时，在地图上找出 Sturnida、Goflam’s 和 Sherfin’s 三处温泉，再去三者之间找洞口。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: riddle.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — riddle | https://www.oxfordlearnersdictionaries.com/definition/english/riddle_1 | accent: US; accessed 2026-12-05.
+  [1] PowerPyx · TotK Treasure of the Secret Springs Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-treasure-of-the-secret-springs-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — riddle | https://www.oxfordlearnersdictionaries.com/definition/english/riddle_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: riddle-puzzle.mp3

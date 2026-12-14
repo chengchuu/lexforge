@@ -1,0 +1,26 @@
+id: "fail-general"
+language: "en"
+word: "fail"
+pronunciation: "/feɪl/"
+part_of_speech: "verb"
+meaning: "失败；未能做到。"
+example: "I failed again."
+notes: |-
+  第一项挑战没能在时限内登上驿站屋顶，可以再试。
+  玩法来源：[1]
+
+  I keep failing. 表示反复失败。fail to finish 表示未能完成。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: fail.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - The All-Clucking Cucco Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-all-clucking-cucco-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — fail verb | https://www.oxfordlearnersdictionaries.com/definition/english/fail | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

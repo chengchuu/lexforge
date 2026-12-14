@@ -7,15 +7,19 @@ example: "I kept the Large Zonaite for later."
 notes: |-
   发音提示：Large /lɑːrdʒ/ [1]
 
+  找制炼魔像交出 3 个大的左纳尼乌姆，可以换到 1 枚能源大结晶，折合 20 枚普通结晶。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Large Zonaite.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — large | https://dictionary.cambridge.org/pronunciation/english/large | US, accessed 2026-12-13
-  [2] TotKText — Large Zonaite | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json | key: Item_Ore_M_Name, version 1.2.1
+  [2] TotK Battery Upgrades: Energy Wells, Costs and Max | https://questfern.com/totk/guides/battery-upgrades/
+  [3] TotKText — Large Zonaite | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json | key: Item_Ore_M_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: large-zonaite-zelda.mp3

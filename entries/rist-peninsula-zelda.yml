@@ -7,19 +7,23 @@ example: "Rist Peninsula is associated with the final tear."
 notes: |-
   发音提示：Peninsula /pəˈnɪnsələ/ [1]
 
-  游戏画面：Rist Peninsula [2]。出处：[3]。
+  找齐地上图画中的龙之泪后，再到马秋兹半岛调查最后落下的那滴泪，就能看到第十七段回忆。
+  玩法来源：[2]
+
+  游戏画面：Rist Peninsula [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Rist Peninsula.
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] 有道词典 — peninsula | https://dict.youdao.com/result?lang=en&word=peninsula | 美式英语，查阅于 2026-12-14
-  [2] Rist Peninsula · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/ef/TotK_Rist_Peninsula.png/320px-TotK_Rist_Peninsula.png
-  [3] Rist Peninsula（Zelda Wiki） | https://zeldawiki.wiki/wiki/Rist_Peninsula
-  [4] TotKText — Rist Peninsula | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: MacusePeninsula; version: 1.2.1
+  [2] Zelda Dungeon Wiki · Rist Peninsula | https://www.zeldadungeon.net/wiki/Rist_Peninsula
+  [3] Rist Peninsula · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/ef/TotK_Rist_Peninsula.png/320px-TotK_Rist_Peninsula.png
+  [4] Rist Peninsula（Zelda Wiki） | https://zeldawiki.wiki/wiki/Rist_Peninsula
+  [5] TotKText — Rist Peninsula | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0008.json | key: MacusePeninsula; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: rist-peninsula-zelda.mp3

@@ -7,17 +7,21 @@ example: "The rocket-propelled device rose rapidly."
 notes: |-
   发音提示：组成词 rocket /ˈrɑː.kɪt/ [1]；propelled 的原形 propel /pɹəˈpɛl/ [2]
 
+  在欧修扎恩乌神庙，把长原木接到墙上的滑块，再装上火箭。启动后滑块会带着原木冲向靶子。
+  玩法来源：[3]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: rocket-propelled.
 
   Pronunciation source: [1] [2]
 
-  配图：Delapouite 的 rocket thruster 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
+  配图：Delapouite 的 rocket thruster 示意图 [4]，由 SVG 转为 PNG。许可：CC BY 3.0 [5]。
 
   --- References ---
   [1] Cambridge Dictionary — rocket | https://dictionary.cambridge.org/dictionary/english/rocket | 美式英语，查阅于 2026-12-14
   [2] Wiktionary — propel | https://en.wiktionary.org/wiki/propel#English | General American、英式 RP 和加拿大英语均列此读法，查阅于 2026-12-14
-  [3] rocket thruster · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/rocket-thruster.svg
-  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [3] PowerPyx · TotK - Oshozan-u Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-oshozan-u-shrine-walkthrough/
+  [4] rocket thruster · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/rocket-thruster.svg
+  [5] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: rocket-propelled-general.png
 added_on: "2026-12-03"
 learning_priority: 2

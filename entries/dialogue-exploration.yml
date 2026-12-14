@@ -7,12 +7,16 @@ meaning: "对话。"
 context: "与 Purah、Josha 和 Robbie 交流。"
 example: "The dialogue ended without starting another quest."
 notes: |-
+  取回丘栗的弓、听完同伴的对话后，地图上会出现新的目标点。朝海布拉山山顶上方的标记走。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: dialogue.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — dialogue | https://dictionary.cambridge.org/dictionary/english/dialogue | US; accessed 2026-12-05
+  [1] PowerPyx · TotK - Tulin of Rito Village Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tulin-of-rito-village-walkthrough/
+  [2] Cambridge Dictionary — dialogue | https://dictionary.cambridge.org/dictionary/english/dialogue | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: dialogue-exploration.mp3

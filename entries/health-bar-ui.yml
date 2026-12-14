@@ -1,0 +1,24 @@
+id: "health-bar-ui"
+language: "en"
+word: "health bar"
+part_of_speech: "noun phrase"
+meaning: "显示生命值的长条；血条。"
+example: "The monster's health bar is almost empty."
+notes: |-
+  发音提示：health /helθ/ [1]；bar /bɑːr/ [2]
+
+  health 是数值，health bar 是显示它的图形。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: health bar.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — health noun | https://www.oxfordlearnersdictionaries.com/definition/english/health | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — bar noun | https://www.oxfordlearnersdictionaries.com/definition/english/bar | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - ui

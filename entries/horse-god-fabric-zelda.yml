@@ -7,15 +7,19 @@ example: "I selected the Horse-God Fabric for my paraglider."
 notes: |-
   发音提示：Horse-God —；Fabric /ˈfæb.rɪk/ [1]
 
+  驿站点数累计达到 5 点，调查柜台上的账本即可领取马神大人的布料。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Horse-God Fabric.
 
   Pronunciation source: [1]
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   --- References ---
   [1] Cambridge Dictionary — fabric | https://dictionary.cambridge.org/dictionary/english/fabric | US, accessed 2026-12-08
-  [2] TotKText — Horse-God Fabric | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SubstituteCloth_09_Name, version 1.2.1
+  [2] TotK · All Pony Points Rewards - What Are Pony Points? · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-all-pony-points-rewards-what-are-pony-points
+  [3] TotKText — Horse-God Fabric | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SubstituteCloth_09_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: horse-god-fabric-zelda.mp3

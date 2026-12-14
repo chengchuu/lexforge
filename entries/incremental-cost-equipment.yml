@@ -8,6 +8,9 @@ example: "What is the incremental cost of another slot?"
 notes: |-
   发音提示：incremental /ˌɪŋ.krəˈmen.t̬əl/ [1]；cost /kɑːst/ [2]
 
+  同一类袋子头三次扩充分别要 1、2、3 颗克洛格的果实。第三次单独要付 3 颗，前三次合计花 6 颗。
+  玩法来源：[3]
+
   工程语境：Consider the incremental cost of adding another service.
 
   只看再开一格所需的成本，用 incremental cost；把历次扩容成本加起来，用 cumulative cost。不同装备栏应分别比较。
@@ -21,6 +24,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — incremental | https://dictionary.cambridge.org/dictionary/english/incremental | US; accessed 2026-12-05
   [2] Cambridge Dictionary — cost | https://dictionary.cambridge.org/dictionary/english/cost | US, accessed 2026-12-10
+  [3] TotK Inventory Expansion: Hestu Locations and Korok Seed Costs | https://questfern.com/totk/guides/inventory-expansion/
 added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:

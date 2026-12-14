@@ -1,0 +1,26 @@
+id: "health-survival"
+language: "en"
+word: "health"
+pronunciation: "/helθ/"
+part_of_speech: "noun"
+meaning: "健康状况；游戏中的生命值。"
+example: "The enemy has low health."
+notes: |-
+  穿上带 Rupee Padding 效果的防具，受击时可以损失卢比来抵扣生命值损失。
+  玩法来源：[1]
+
+  说游戏角色还剩多少血用 health。blood 指血液。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: health.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Mystic Set - Zelda Dungeon Wiki, a The Legend of Zelda wiki | https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Mystic_Set
+  [2] Oxford Advanced Learner’s Dictionary — health noun | https://www.oxfordlearnersdictionaries.com/definition/english/health | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - survival

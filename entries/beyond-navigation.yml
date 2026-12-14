@@ -1,0 +1,26 @@
+id: "beyond-navigation"
+language: "en"
+word: "beyond"
+pronunciation: "/bɪˈjɑːnd/"
+part_of_speech: "preposition"
+meaning: "在……的更远处；越过。"
+example: "The cave is beyond the tracks."
+notes: |-
+  沿轨道向西走到尽头，再向北看就能找到 West Restaurant Cave。
+  玩法来源：[1]
+
+  beyond 强调相对位置，walk past 强调经过。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: beyond.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom Meat for Meat Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-meat-for-meat-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — beyond preposition | https://www.oxfordlearnersdictionaries.com/definition/english/beyond | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

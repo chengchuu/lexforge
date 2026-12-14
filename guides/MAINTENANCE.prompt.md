@@ -4,7 +4,9 @@ Copy the prompt that fits the task and replace each placeholder, including its a
 
 When a prompt cites a web source in Notes, follow the [numbered reference format](ENTRY_SCHEMA.md#notes-references). Put the citation, source record, and evidence details in the proposal. Keep ordinary prose above the reference block and reuse the number for an existing URL.
 
-- [Zelda gameplay checks](#zelda-gameplay-checks)
+<!-- omit from toc -->
+## Table of Contents
+
 - [Collect Vocabulary and Corrections from Recent Chats](#collect-vocabulary-and-corrections-from-recent-chats)
 - [Add vocabulary](#add-vocabulary)
 - [Collect vocabulary from sources](#collect-vocabulary-from-sources)
@@ -22,6 +24,7 @@ When a prompt cites a web source in Notes, follow the [numbered reference format
 | [Enrich memory aids](#enrich-memory-aids) | Review etymology, formation, mnemonics, and associations | Propose in chat and apply only approved changes |
 | [Collect Zelda images](#collect-zelda-images) | Propose images for Tears of the Kingdom cards | Propose in chat and apply only approved changes |
 
+<!-- omit from toc -->
 ## Zelda gameplay checks
 
 Apply this review to every Tears of the Kingdom import, including individual additions. Check each distinct new, updated, or reused ID in scope, including components and entries shared with other topics. Read the intended meaning, example, and full Notes before deciding.

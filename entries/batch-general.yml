@@ -6,14 +6,18 @@ part_of_speech: "noun"
 meaning: "一批；一起处理的一组事物"
 example: "Process one batch at a time."
 notes: |-
+  在材料栏选择手持，一次最多拿五份食材，放进下方有火的锅里煮成一份料理。
+  玩法来源：[1]
+
   一次处理一批物品可以用 batch 表达。不同装置和烹饪操作的产出规则要分别判断。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: batch.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — batch | https://www.oxfordlearnersdictionaries.com/definition/english/batch_1 | accent: US; accessed 2026-12-05.
+  [1] TotK · Best Recipes - How To Cook, Full Recipe List · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-best-recipes-how-to-cook-full-recipe-list
+  [2] Oxford Advanced Learner’s Dictionary — batch | https://www.oxfordlearnersdictionaries.com/definition/english/batch_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: batch-general.mp3

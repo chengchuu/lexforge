@@ -7,6 +7,9 @@ meaning: "非玩家角色；由游戏控制的角色（non-player character）�
 context: "指引玩家寻找 Robbie 的角色。"
 example: "The NPC pointed me toward the next location."
 notes: |-
+  找丘栗时，沿山路寻找洞口的大篝火。进洞向里面的人打听，就能知道丘栗往洞穴深处去了。
+  玩法来源：[1]
+
   NPC 是 non-player character 的缩写。语音转写出现 AMPC 时，要结合对话对象核对。
 
   The NPC pointed me in a direction.
@@ -15,10 +18,11 @@ notes: |-
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: NPC.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — NPC | https://dictionary.cambridge.org/pronunciation/english/npc | US, accessed 2026-12-13
+  [1] PowerPyx · TotK - Tulin of Rito Village Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tulin-of-rito-village-walkthrough/
+  [2] Cambridge Dictionary — NPC | https://dictionary.cambridge.org/pronunciation/english/npc | US, accessed 2026-12-13
 added_on: "2026-12-05"
 learning_priority: 1
 audio: npc-exploration.mp3

@@ -1,0 +1,26 @@
+id: "appear-general"
+language: "en"
+word: "appear"
+pronunciation: "/əˈpɪr/"
+part_of_speech: "verb"
+meaning: "出现；显现。"
+example: "A monster appeared."
+notes: |-
+  在 Sinatanika Shrine，悄悄靠近敌人背后时，留意屏幕上出现的动作提示。
+  玩法来源：[1]
+
+  出现用 appear，消失用 disappear。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: appear.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - Sinatanika Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-sinatanika-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — appear verb | https://www.oxfordlearnersdictionaries.com/definition/english/appear | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

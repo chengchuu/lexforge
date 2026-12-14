@@ -1,0 +1,22 @@
+id: "bubblegum-daily"
+language: "en"
+word: "bubblegum"
+pronunciation: "/ˈbʌblɡʌm/"
+part_of_speech: "noun"
+meaning: "泡泡糖。"
+example: "The child is chewing bubble gum."
+notes: |-
+  也写作 bubble gum。洞窟里捡到的游戏物品写作 Bubbul Gem。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: bubble gum.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — bubblegum noun | https://www.oxfordlearnersdictionaries.com/definition/english/bubblegum | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - daily

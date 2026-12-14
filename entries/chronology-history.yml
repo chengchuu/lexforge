@@ -7,14 +7,18 @@ meaning: "年代顺序；事件时间顺序。"
 context: "梳理完整故事发展。"
 example: "The chronology helps explain the storyline."
 notes: |-
+  想按故事时间顺序看龙之泪，先在忘却神殿深处记下墙上十一幅图的排列，再对照地面地图逐个找。探索时发现的顺序可能不同。
+  玩法来源：[1]
+
   发现记忆的先后顺序与故事中事件发生的先后顺序可能不同。chronology 指事件本身的时间次序。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: chronology.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — chronology | https://dictionary.cambridge.org/dictionary/english/chronology | US; accessed 2026-12-05
+  [1] The Dragon’s Tears and the Master Sword · ZeldaCollection | https://zeldacollection.de/en/walkthroughs/tears-of-the-kingdom/the-dragons-tears-and-the-master-sword/
+  [2] Cambridge Dictionary — chronology | https://dictionary.cambridge.org/dictionary/english/chronology | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: chronology-history.mp3

@@ -7,16 +7,20 @@ meaning: "抓地力；接触面之间可用来驱动或防止打滑的摩擦作�
 context: "Small Wheel 驱动悬挂平台。"
 example: "The wheel needs sufficient traction."
 notes: |-
+  在斯斯亚伊神庙末段，把轮子安在悬挂平台上方的弧形架内，重新架到轨道上。轮面接触轨道后，启动轮子就能带动平台。
+  玩法来源：[1]
+
   轮子可以原地空转。轮面与轨道之间有足够的摩擦，驱动力才能通过接触面传递。
 
   The wheel generates traction against the rail.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: traction.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — traction | https://dictionary.cambridge.org/dictionary/english/traction | US; accessed 2026-12-05
+  [1] PowerPyx · TotK - Susuyai Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-susuyai-shrine-walkthrough/
+  [2] Cambridge Dictionary — traction | https://dictionary.cambridge.org/dictionary/english/traction | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:

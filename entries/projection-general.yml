@@ -7,6 +7,9 @@ example: "The projection must match the opening."
 notes: |-
   发音提示：projection /pɹəˈd͡ʒɛkʃən/ [1]
 
+  在 Jiosin Shrine，先从墙洞正面看方块的投影。把它转到与洞口的 X 形重合，就能把它送到另一边。
+  玩法来源：[2]
+
   三维物体转向后，在同一平面上的投影轮廓可能改变。先比较轮廓，再判断能否穿过开口。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: projection.
@@ -15,6 +18,7 @@ notes: |-
 
   --- References ---
   [1] Wiktionary — projection | https://en.wiktionary.org/wiki/projection#English | 词条未标注口音，查阅于 2026-12-14
+  [2] Jiosin Shrine Location and Solution (TotK) — QuestFern | https://questfern.com/totk/shrines/jiosin-shrine/
 added_on: "2026-12-05"
 learning_priority: 1
 audio: projection-general.mp3

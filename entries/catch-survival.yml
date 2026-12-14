@@ -7,6 +7,9 @@ meaning: "捕捉；捕获。"
 context: "捕捉支线所需的鱼。"
 example: "I caught a Staminoka Bass."
 notes: |-
+  在利特村和报社之间的小岛池塘里捉一条精力鲈鱼，就能交给庚珂完成委托。池塘还结冰时先推进主线。
+  玩法来源：[1]
+
   catch → caught → caught。用 catch a fish 表示捕鱼；collect items 表示收集物品。
 
   I caught a fish for the side quest.
@@ -14,14 +17,15 @@ notes: |-
   Source: Prompt/20261205-lexforge-collect.md. Source form: catch.
   Source: lexforge/20261208-lexforge-collect.md.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 fishing 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 fishing 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — catch | https://dictionary.cambridge.org/dictionary/english/catch | US; accessed 2026-12-05
-  [2] fishing — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/fishing.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK Genli's Home Cooking Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-genlis-home-cooking-walkthrough/
+  [2] Cambridge Dictionary — catch | https://dictionary.cambridge.org/dictionary/english/catch | US; accessed 2026-12-05
+  [3] fishing — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/fishing.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: catch-survival.png
 added_on: "2026-12-05"
 learning_priority: 1

@@ -1,0 +1,29 @@
+id: "pay-off-produce-results"
+language: "en"
+word: "pay off"
+part_of_speech: "phrasal verb"
+meaning: "取得成效；得到回报。"
+context: "回顾投入精力或材料后有没有得到预期的结果。"
+example: "My gamble didn't pay off this time."
+notes: |-
+  发音提示：pay /peɪ/ [1]；off /ɔːf/ [2]
+
+  如果 Gomo 找到成熟的燧石，就会付 1,000 卢比。这时可以说 My gamble paid off.
+  玩法来源：[3]
+
+  用投入或努力作主语。The extra effort paid off. 另一个用法 pay off a loan 表示还清贷款。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: pay off.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — pay verb | https://www.oxfordlearnersdictionaries.com/definition/english/pay | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — off adverb | https://www.oxfordlearnersdictionaries.com/definition/english/off | US, accessed 2026-12-14
+  [3] Cash In on Ripened Flint · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/FullyRipenedFlintstones
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

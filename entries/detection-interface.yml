@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "检测；探测。"
 example: "The system uses a sensor for motion detection."
 notes: |-
+  解锁 Sensor + 后，在地图上按 Y，选择从图鉴指定目标。要找的对象须已登记在图鉴中。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: detection.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — detection | https://dictionary.cambridge.org/dictionary/english/detection | US, accessed 2026-12-08
+  [1] TotK · Sensor + - How To Unlock & Uses - GameWith | https://gamewith.net/zelda-totk/article/show/39210
+  [2] Cambridge Dictionary — detection | https://dictionary.cambridge.org/dictionary/english/detection | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 prerequisites:

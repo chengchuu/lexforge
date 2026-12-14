@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "持续时间"
 example: "The effect has a limited duration."
 notes: |-
+  做好料理后查料理笔记里的效果时间。临时御寒能维持多久，要看持续时间这一项。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: duration.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — duration | https://www.oxfordlearnersdictionaries.com/definition/english/duration | accent: US; accessed 2026-12-05.
+  [1] TotK · How To Cook Guide - Cooking Pot - GameWith | https://gamewith.net/zelda-totk/article/show/38906
+  [2] Oxford Advanced Learner’s Dictionary — duration | https://www.oxfordlearnersdictionaries.com/definition/english/duration | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: duration-equipment.mp3

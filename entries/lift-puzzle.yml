@@ -1,0 +1,27 @@
+id: "lift-puzzle"
+language: "en"
+word: "lift"
+pronunciation: "/lɪft/"
+part_of_speech: "verb"
+meaning: "提起；抬起。"
+context: "把水里的宝箱提到岸上。"
+example: "Lift the chest out of the water."
+notes: |-
+  在 Mogawak Shrine 右侧水里找宝箱，用究极手把它提到岸上。
+  玩法来源：[1]
+
+  lift something out of the water 强调向上提离水面。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: lift.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Mogawak Shrine - Zelda Dungeon Wiki, a The Legend of Zelda wiki | https://www.zeldadungeon.net/wiki/Mogawak_Shrine
+  [2] Oxford Advanced Learner’s Dictionary — lift verb | https://www.oxfordlearnersdictionaries.com/definition/english/lift | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - puzzle

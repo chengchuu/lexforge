@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "誓言；盟约"
 example: "He made a vow to help."
 notes: |-
+  在重要物品栏选中贤者的盟约，可以召唤对应的分身。想让分身离开时，再选同一件物品并选择 Dismiss。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: vow.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — vow | https://www.oxfordlearnersdictionaries.com/definition/english/vow_2 | accent: US; accessed 2026-12-05.
+  [1] How to Turn off Sages TOTK, Disable Sage Abilities | https://www.gosunoob.com/zelda-tears-of-the-kindom/how-turn-off-sages-disable-sage-abilities/
+  [2] Oxford Advanced Learner’s Dictionary — vow | https://www.oxfordlearnersdictionaries.com/definition/english/vow_2 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: vow-general.mp3

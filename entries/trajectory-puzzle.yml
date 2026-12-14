@@ -6,6 +6,9 @@ part_of_speech: "noun"
 meaning: "轨迹；弹道"
 example: "Adjust the launch trajectory."
 notes: |-
+  在雷恩伊杰神庙，把板子斜架在缺口前，再敲黄色柱子放球。调整坡面，让球飞越缺口落进对面球槽。
+  玩法来源：[1]
+
   momentum 描述物体的运动量；trajectory 描述物体经过的路径。比较两次发射时可以分别观察移动状态和落点。
 
   观察弹射后的运动轨迹，再调整下一次的出发方向。
@@ -13,10 +16,11 @@ notes: |-
   Source: Prompt/20261203-lexforge-collect.md. Source form: trajectory.
   Source: lexforge/20261208-lexforge-collect.md.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — trajectory | https://www.oxfordlearnersdictionaries.com/definition/english/trajectory | accent: US; accessed 2026-12-05.
+  [1] Zelda Dungeon Wiki · Ren-iz Shrine | https://zeldadungeon.net/wiki/Ren-iz_Shrine
+  [2] Oxford Advanced Learner’s Dictionary — trajectory | https://www.oxfordlearnersdictionaries.com/definition/english/trajectory | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: trajectory-puzzle.mp3

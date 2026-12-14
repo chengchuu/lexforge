@@ -6,17 +6,25 @@ part_of_speech: "noun"
 meaning: "图章；用图形标出的印记"
 example: "Use a skull stamp for dangerous enemies."
 notes: |-
+  看见想稍后再去的地方，可以直接在地图上盖图章。即使图钉用完也能这样记下位置。
+  玩法来源：[1]
+
   地图上的图章叫 stamp。stamper 可以指盖章的人或工具。
   要说明用的是游戏地图图章，说 I added a stamp to the map。还不确定标记类型时，先说 I marked it on the map。
+
+  I marked the merchant's location with a stamp. 说明用什么标记时用 with。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: stamp.
 
   Source: game-zelda-num/20261212-lexforge-collect.md. Source form: stamp.
 
-  Pronunciation source: [1]
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: stamp.
+
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — stamp | https://www.oxfordlearnersdictionaries.com/definition/english/stamp_1 | accent: US; accessed 2026-12-05.
+  [1] More tips for your The Legend of Zelda: Tears of the Kingdom adventures! · News · Nintendo UK | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Oxford Advanced Learner’s Dictionary — stamp | https://www.oxfordlearnersdictionaries.com/definition/english/stamp_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: stamp-navigation.mp3

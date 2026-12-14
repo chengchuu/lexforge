@@ -7,18 +7,22 @@ meaning: "驾驶。"
 context: "操纵车辆。过去式 drove，过去分词 driven。"
 example: "I drove the cart."
 notes: |-
+  在平原外围的驿站找回吹笛手后，补好大轮车，载着乐团沿破损的路上坡去见西莎。
+  玩法来源：[1]
+
   drive 强调自己操控车辆。ride 强调骑乘或乘坐。I drove the cart 表示我驾驶了这辆车。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: drive.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 steering wheel 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 steering wheel 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — drive | https://dictionary.cambridge.org/dictionary/english/drive | US, accessed 2026-12-10
-  [2] steering wheel · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/steering-wheel.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] All Great Fairy Locations and Unlock Quests · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-all-great-fairy-locations-and-unlock-quests
+  [2] Cambridge Dictionary — drive | https://dictionary.cambridge.org/dictionary/english/drive | US, accessed 2026-12-10
+  [3] steering wheel · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/steering-wheel.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: drive-general.png
 added_on: "2026-12-09"
 learning_priority: 1

@@ -1,0 +1,28 @@
+id: "metal-block-puzzle"
+language: "en"
+word: "metal block"
+part_of_speech: "noun phrase"
+meaning: "金属块；金属方块。"
+example: "Move the two metal blocks."
+notes: |-
+  发音提示：metal /ˈmetl/ [1]；block /blɑːk/ [2]
+
+  在 Jochi-iu Shrine，把第一块放在发光的端子上，第二块紧挨着放，让电流传到另一端。
+  玩法来源：[3]
+
+  说两块时只把 block 变成 blocks。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: metal block.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — metal noun | https://www.oxfordlearnersdictionaries.com/definition/english/metal | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — block noun | https://www.oxfordlearnersdictionaries.com/definition/english/block | US, accessed 2026-12-14
+  [3] Jochi-iu Shrine - The Legend of Zelda: Tears of the Kingdom Guide | https://www.thonky.com/zelda-tears-of-the-kingdom/jochi-iu-shrine
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

@@ -7,12 +7,16 @@ meaning: "按时间顺序排列的。"
 context: "按剧情发生时间理解回忆。"
 example: "The journal lists the events in chronological order."
 notes: |-
+  想按故事时间顺序看龙之泪，先在忘却神殿深处记下墙上十一幅图的排列，再对照地面地图逐个找。探索时发现的顺序可能不同。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: chronological.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — chronological | https://dictionary.cambridge.org/dictionary/english/chronological | US; accessed 2026-12-05
+  [1] The Dragon’s Tears and the Master Sword · ZeldaCollection | https://zeldacollection.de/en/walkthroughs/tears-of-the-kingdom/the-dragons-tears-and-the-master-sword/
+  [2] Cambridge Dictionary — chronological | https://dictionary.cambridge.org/dictionary/english/chronological | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: chronological-history.mp3

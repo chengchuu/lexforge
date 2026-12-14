@@ -7,15 +7,19 @@ example: "I’ll return to Yunobo of Goron City after this detour."
 notes: |-
   发音提示：City /ˈsɪt̬.i/ [1]
 
+  到鼓隆城和长老交谈后，从东北出口沿矿车轨道去找阿沅，推进这段主线。
+  玩法来源：[2]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: Yunobo of Goron City.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — city | https://dictionary.cambridge.org/dictionary/english/city | 美式英语，查阅于 2026-12-14
-  [2] TotKText — Yunobo of Goron City | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_SageOfFire/0000.json | key: Name; version: 1.2.1
+  [2] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [3] TotKText — Yunobo of Goron City | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_SageOfFire/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: yunobo-of-goron-city-zelda.mp3

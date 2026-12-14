@@ -4,8 +4,14 @@ word: "Amber"
 pronunciation: "/ˈæm.bɚ/"
 part_of_speech: "proper noun"
 meaning: "琥珀；琥珀。"
+example: "I've collected enough amber."
 notes: |-
+  打碎黑色矿床后，留意地上的闪光物。可能捡到琥珀、红宝石或燧石。
+  玩法来源：[1]
+
   amber 是琥珀。ember 是余烬，不是同一种材料。2026-12-09 那一批没有确认琥珀是否已经卖出。2026-12-12 的收集里，你说 I sold all my amber. I don't have any left。这里只记下这句话，没有商店、价格或数量。
+
+  十块琥珀可以说 ten pieces of amber。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: Amber.
 
@@ -13,13 +19,16 @@ notes: |-
 
   Source: game-zelda-num/20261212-lexforge-collect.md. Source form: Amber.
 
-  Game text reference: [1]
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: amber.
 
-  Pronunciation source: [2]
+  Game text reference: [2]
+
+  Pronunciation source: [3]
 
   --- References ---
-  [1] TotKText — Amber | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Attachment/0001.json | key: Item_Ore_F_Adjective, version 1.2.1
-  [2] Cambridge Dictionary — amber | https://dictionary.cambridge.org/pronunciation/english/amber | US, accessed 2026-12-13
+  [1] TotK · Ore Deposit - How To Mine Black Rocks Guide - GameWith | https://gamewith.net/zelda-totk/article/show/38917
+  [2] TotKText — Amber | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Attachment/0001.json | key: Item_Ore_F_Adjective, version 1.2.1
+  [3] Cambridge Dictionary — amber | https://dictionary.cambridge.org/pronunciation/english/amber | US, accessed 2026-12-13
 added_on: "2026-12-08"
 learning_priority: 2
 audio: amber-zelda.mp3

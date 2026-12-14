@@ -7,12 +7,16 @@ example: "The save file contains the current game state."
 notes: |-
   发音提示：save /seɪv/ [1]；file —
 
+  游戏会陆续覆盖较早的自动存档。想保留当前进度时，按加号进入系统菜单，选择手动保存。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: save file.
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — save | https://dictionary.cambridge.org/us/dictionary/english/save | (US, accessed 2026-11-20).
+  [2] TotK · How To Save Guide - Can You Stop Autosave? - GameWith | https://gamewith.net/zelda-totk/article/show/38883
 added_on: "2026-12-08"
 learning_priority: 1
 audio: save-file-recovery.mp3

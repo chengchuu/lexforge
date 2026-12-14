@@ -1,0 +1,26 @@
+id: "within-general"
+language: "en"
+word: "within"
+pronunciation: "/wɪˈðɪn/"
+part_of_speech: "preposition"
+meaning: "在……时间内；不超过。"
+example: "Finish it within five minutes."
+notes: |-
+  把三根原木送到咕咕鸡面前时要赶在倒计时结束前。
+  玩法来源：[1]
+
+  例句中的五分钟只是练习用的时长。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: within.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - The All-Clucking Cucco Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-all-clucking-cucco-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — within preposition | https://www.oxfordlearnersdictionaries.com/definition/english/within | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

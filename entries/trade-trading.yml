@@ -1,0 +1,27 @@
+id: "trade-trading"
+language: "en"
+word: "trade"
+pronunciation: "/treɪd/"
+part_of_speech: "noun"
+meaning: "一笔交易；物品交换。"
+context: "用材料和商人交换物品或报酬。"
+example: "That's an unfair trade."
+notes: |-
+  在 Amber Dealer 中，攒够十块琥珀再找 Ramella，她会出高价收购。
+  玩法来源：[1]
+
+  make a fair trade 表示进行一笔公平的交易。a good deal 更强调划算。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: trade.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Amber Dealer · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/totk/data/quests/AmberCollector
+  [2] Oxford Advanced Learner’s Dictionary — trade noun | https://www.oxfordlearnersdictionaries.com/definition/english/trade | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - trading

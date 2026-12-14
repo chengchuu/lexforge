@@ -7,20 +7,24 @@ example: "Look for Jerrin before you continue."
 notes: |-
   发音提示：名称联想词 tangerine（橘子） /ˈtændʒəriːn/ [1]；名称联想参考 [2]
 
-  游戏画面：Jerrin [3]。出处：[4]。
+  在监视堡垒的避难壕听洁琳说起怪声后，从墙上开口进入通道，找到发声的雕像再回来报告。
+  玩法来源：[3]
+
+  游戏画面：Jerrin [4]。出处：[5]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Jerrin.
 
   Pronunciation source: [1]
 
-  Game text reference: [5]
+  Game text reference: [6]
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — tangerine | https://www.oxfordlearnersdictionaries.com/us/definition/english/tangerine | 美式英语，查阅于 2026-12-14
   [2] Zelda Wiki — Jerrin · Nomenclature | https://zeldawiki.wiki/wiki/Jerrin#Nomenclature | 社区名称分析，查阅于 2026-12-14
-  [3] Jerrin · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d0/TotK_Jerrin_Model.png/164px-TotK_Jerrin_Model.png
-  [4] Jerrin（Zelda Wiki） | https://zeldawiki.wiki/wiki/Jerrin
-  [5] TotKText — Jerrin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0000.json | key: Npc_AncientAssistant004_Name; version: 1.2.1
+  [3] PowerPyx · TotK - Who Goes There? Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-who-goes-there-walkthrough/
+  [4] Jerrin · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d0/TotK_Jerrin_Model.png/164px-TotK_Jerrin_Model.png
+  [5] Jerrin（Zelda Wiki） | https://zeldawiki.wiki/wiki/Jerrin
+  [6] TotKText — Jerrin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0000.json | key: Npc_AncientAssistant004_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: jerrin-zelda.mp3

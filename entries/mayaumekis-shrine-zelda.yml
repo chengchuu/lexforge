@@ -8,18 +8,22 @@ example: "I reached Mayaumekis Shrine on the climb."
 notes: |-
   发音提示：Mayaumekis —；Shrine /ʃraɪn/ [1]
 
-  游戏画面：Mayaumekis Shrine [2]。
+  在通往天空的岛链上跳到飞船的帆上，借反弹升高，再开伞滑向 Mayaumekis Shrine，激活传送点。
+  玩法来源：[2]
+
+  游戏画面：Mayaumekis Shrine [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Mayaumekis Shrine.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Mayaumekis Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Mayaumekis_Shrine.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0043; version: 1.2.1.
+  [2] PowerPyx · TotK - Tulin of Rito Village Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tulin-of-rito-village-walkthrough/
+  [3] Mayaumekis Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Mayaumekis_Shrine.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0043; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

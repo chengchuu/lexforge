@@ -8,18 +8,22 @@ example: "I stopped at Kahatanaum Shrine before entering the storm."
 notes: |-
   发音提示：Kahatanaum —；Shrine /ʃraɪn/ [1]
 
-  游戏画面：Kahatanaum Shrine [2]。
+  在 Kahatanaum Shrine 里沿直路就能到终点，途中可以开一个宝箱。出门前记得检查御寒准备。
+  玩法来源：[2]
+
+  游戏画面：Kahatanaum Shrine [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Kahatanaum Shrine.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Kahatanaum Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Kahatanaum_Shrine.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0105; version: 1.2.1.
+  [2] PowerPyx · TotK - Tulin of Rito Village Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tulin-of-rito-village-walkthrough/
+  [3] Kahatanaum Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Kahatanaum_Shrine.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0105; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

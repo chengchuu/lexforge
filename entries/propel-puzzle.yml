@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "推进；推动"
 example: "The device propels Link upward."
 notes: |-
+  在艾可奇乌神庙先踩按钮让方块沿轨道直线弹出。等它回来，站上去用倒转乾坤，就能搭到对面。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: propel.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — propel | https://www.oxfordlearnersdictionaries.com/definition/english/propel | accent: US; accessed 2026-12-05.
+  [1] PowerPyx · TotK - Ekochiu Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-ekochiu-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — propel | https://www.oxfordlearnersdictionaries.com/definition/english/propel | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: propel-puzzle.mp3

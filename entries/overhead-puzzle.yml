@@ -6,12 +6,16 @@ part_of_speech: "adverb"
 meaning: "在头顶上方"
 example: "A platform hung overhead."
 notes: |-
+  在风之神殿地下一层的塌顶房间，抬头找仍然完整的天花板，在它下方用通天术就能到上层。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: overhead.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — overhead | https://www.oxfordlearnersdictionaries.com/definition/english/overhead_1 | accent: US; accessed 2026-12-05.
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — overhead | https://www.oxfordlearnersdictionaries.com/definition/english/overhead_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: overhead-puzzle.mp3

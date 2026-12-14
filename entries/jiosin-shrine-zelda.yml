@@ -7,22 +7,26 @@ example: "Look for Jiosin Shrine on the map."
 notes: |-
   发音提示：Jiosin —；Shrine /ʃraɪn/ [1]
 
-  游戏画面：Jiosin Shrine [2]。出处：[3]。
+  在吉欧希尼欧神庙先看墙洞的轮廓，再旋转方块，让它从正面看呈相同的形状。穿过墙洞后还可以把它铺成桥。
+  玩法来源：[2]
+
+  游戏画面：Jiosin Shrine [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Jiosin Shrine — Shape Rotation.
 
   Pronunciation source: [1]
 
-  Game text reference: [4]
-
   Game text reference: [5]
+
+  Game text reference: [6]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Jiosin Shrine · 图片 | https://img.gamewith.jp/img/9a8baece41e7db9932463faf3eccae39.png
-  [3] Jiosin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39010
-  [4] TotKText — Jiosin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0142; version: 1.2.1
-  [5] TotKText — Shape Rotation | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2142; version: 1.2.1
+  [2] Jiosin Shrine Location and Solution (TotK) — QuestFern | https://questfern.com/totk/shrines/jiosin-shrine/
+  [3] Jiosin Shrine · 图片 | https://img.gamewith.jp/img/9a8baece41e7db9932463faf3eccae39.png
+  [4] Jiosin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39010
+  [5] TotKText — Jiosin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 0142; version: 1.2.1
+  [6] TotKText — Shape Rotation | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2142; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: jiosin-shrine-zelda.mp3

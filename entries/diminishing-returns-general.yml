@@ -7,14 +7,18 @@ meaning: "收益递减；继续投入时，每增加一份投入所带来的额�
 context: "讨论长期属性升级的收益。"
 example: "Further upgrades may offer diminishing returns."
 notes: |-
+  同一类袋子每次只多一格，头三次却分别要 1、2、3 颗果实。手头果实有限时，先比较不同袋子下一格的价格。
+  玩法来源：[1]
+
   如果继续增加同样的投入，每次获得的额外好处却变小，就出现了收益递减。这个判断关注额外收益。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: diminishing returns.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — diminishing returns | https://dictionary.cambridge.org/dictionary/english/diminishing-returns | US; accessed 2026-12-05
+  [1] TotK Inventory Expansion: Hestu Locations and Korok Seed Costs | https://questfern.com/totk/guides/inventory-expansion/
+  [2] Cambridge Dictionary — diminishing returns | https://dictionary.cambridge.org/dictionary/english/diminishing-returns | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: diminishing-returns-general.mp3

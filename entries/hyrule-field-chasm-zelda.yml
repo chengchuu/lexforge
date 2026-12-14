@@ -7,19 +7,23 @@ example: "Look for Hyrule Field Chasm on the map."
 notes: |-
   发音提示：Hyrule —；Field —；Chasm /ˈkæzəm/ [1]
 
-  游戏画面：Hyrule Field Chasm [2]。出处：[3]。
+  从监视堡垒往南找到红色深穴。跳下去后在落地前打开滑翔帆，避免直接摔到地上。
+  玩法来源：[2]
+
+  游戏画面：Hyrule Field Chasm [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Hyrule Field Chasm.
 
   Pronunciation source: [1]
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/chasm | Collins Dictionary — chasm; chasm in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Hyrule Field Chasm · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/39/TotK_Hyrule_Field_Chasm.png/320px-TotK_Hyrule_Field_Chasm.png
-  [3] Hyrule Field Chasm（Zelda Wiki） | https://zeldawiki.wiki/wiki/Hyrule_Field_Chasm
-  [4] TotKText — Hyrule Field Chasm | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0003.json | key: DeepHole_HyrulePlains; version: 1.2.1
+  [2] PowerPyx · TotK - Camera Work in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-camera-work-in-the-depths-walkthrough/
+  [3] Hyrule Field Chasm · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/39/TotK_Hyrule_Field_Chasm.png/320px-TotK_Hyrule_Field_Chasm.png
+  [4] Hyrule Field Chasm（Zelda Wiki） | https://zeldawiki.wiki/wiki/Hyrule_Field_Chasm
+  [5] TotKText — Hyrule Field Chasm | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0003.json | key: DeepHole_HyrulePlains; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: hyrule-field-chasm-zelda.mp3

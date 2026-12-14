@@ -7,15 +7,19 @@ example: "Use Sensor + to look for a target from the compendium."
 notes: |-
   发音提示：Sensor /ˈsen.sɚ/ [1]；+ —
 
+  解锁 Sensor + 后，在地图上按 Y，选择从图鉴指定目标。要找的对象须已登记在图鉴中。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Sensor +.
 
   Pronunciation source: [1]
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   --- References ---
   [1] Cambridge Dictionary — sensor | https://dictionary.cambridge.org/dictionary/english/sensor | US, accessed 2026-12-08
-  [2] TotKText — Sensor + | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SheikSensorLv2_Name, version 1.2.1
+  [2] TotK · Sensor + - How To Unlock & Uses - GameWith | https://gamewith.net/zelda-totk/article/show/39210
+  [3] TotKText — Sensor + | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SheikSensorLv2_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: sensor-plus-zelda.mp3

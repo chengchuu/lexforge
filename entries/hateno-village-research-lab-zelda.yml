@@ -6,15 +6,19 @@ meaning: "哈特诺村的研究所；游戏中的任务名称。"
 notes: |-
   发音提示：Hateno —；Village /ˈvɪlɪdʒ/ [1]；Research —；Lab —
 
+  在阿卡莱研究所一楼右侧的宝箱里取出传送标记器原型，带回哈特诺村研究所交给洛贝利安装。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Hateno Village Research Lab.
 
   Pronunciation source: [1]
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/village | Collins Dictionary — village; village in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] TotKText — Hateno Village Research Lab | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_FindWithSensors/0000.json | key: Name, version 1.2.1
+  [2] TotK · How To Create Fast Travel Points, How To Use Travel Medallions · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-how-to-create-fast-travel-points-how-to-use-travel-medallions
+  [3] TotKText — Hateno Village Research Lab | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_FindWithSensors/0000.json | key: Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: hateno-village-research-lab-zelda.mp3

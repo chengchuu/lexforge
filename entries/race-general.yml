@@ -1,0 +1,26 @@
+id: "race-general"
+language: "en"
+word: "race"
+pronunciation: "/reɪs/"
+part_of_speech: "verb"
+meaning: "竞速；争分夺秒。"
+example: "I was racing against the clock."
+notes: |-
+  在咕咕鸡的试炼中，第一项要在倒计时结束前爬上驿站屋顶。
+  玩法来源：[1]
+
+  race against the clock 表示和时间赛跑，不需要另一个参赛者。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: race.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - The All-Clucking Cucco Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-all-clucking-cucco-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — race verb | https://www.oxfordlearnersdictionaries.com/definition/english/race_2 | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

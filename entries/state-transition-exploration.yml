@@ -8,6 +8,9 @@ example: "Completing an objective can cause a state transition."
 notes: |-
   发音提示：state /steɪt/ [1]；transition /trænˈzɪʃ.ən/ [2]
 
+  给第二辆车用蓝图补上车轮，会触发对话并进入战斗。修车成功就是这段任务从解谜转入战斗的条件。
+  玩法来源：[3]
+
   工程语境：Every state transition should be deterministic.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: state transition.
@@ -17,6 +20,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — state (US, accessed 2026-11-19) | https://dictionary.cambridge.org/us/pronunciation/english/state
   [2] Cambridge Dictionary — transition | https://dictionary.cambridge.org/pronunciation/english/transition | US, accessed 2026-12-13
+  [3] PowerPyx · TotK A Mystery in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-a-mystery-in-the-depths-walkthrough/
 added_on: "2026-12-05"
 learning_priority: 1
 audio: state-transition-exploration.mp3

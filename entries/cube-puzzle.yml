@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "立方体"
 example: "Rotate the cube to fit the gap."
 notes: |-
+  在艾可奇乌神庙先踩按钮让方块沿轨道直线弹出。等它回来，站上去用倒转乾坤，就能搭到对面。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: cube.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 cube 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 cube 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — cube | https://www.oxfordlearnersdictionaries.com/definition/english/cube_1 | accent: US; accessed 2026-12-05.
-  [2] cube · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/cube.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK - Ekochiu Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-ekochiu-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — cube | https://www.oxfordlearnersdictionaries.com/definition/english/cube_1 | accent: US; accessed 2026-12-05.
+  [3] cube · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/cube.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: cube-puzzle.png
 added_on: "2026-12-03"
 learning_priority: 1

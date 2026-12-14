@@ -1,0 +1,22 @@
+id: "unfair"
+language: "en"
+word: "unfair"
+pronunciation: "/ˌʌnˈfer/"
+part_of_speech: "adjective"
+meaning: "不公平的；不公正的。"
+example: "That's an unfair trade."
+notes: |-
+  unfair 以元音开头，所以说 an unfair trade。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: unfair.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — unfair adjective | https://www.oxfordlearnersdictionaries.com/definition/english/unfair | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

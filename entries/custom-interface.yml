@@ -6,12 +6,16 @@ part_of_speech: "adjective"
 meaning: "自定义的；定制的。"
 example: "Create a custom fast-travel point."
 notes: |-
+  解锁传送标记器后，在想回访的地方从重要物品栏放下它，就能设一个自选的传送点。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: custom.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — custom | https://dictionary.cambridge.org/dictionary/english/custom | US, accessed 2026-12-08
+  [1] TotK · How To Create Fast Travel Points, How To Use Travel Medallions · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-how-to-create-fast-travel-points-how-to-use-travel-medallions
+  [2] Cambridge Dictionary — custom | https://dictionary.cambridge.org/dictionary/english/custom | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: custom-interface.mp3

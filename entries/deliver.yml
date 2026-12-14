@@ -1,0 +1,26 @@
+id: "deliver"
+language: "en"
+word: "deliver"
+pronunciation: "/dɪˈlɪvər/"
+part_of_speech: "verb"
+meaning: "运送到；交付。"
+example: "I delivered the logs."
+notes: |-
+  用究极手把三根原木连在一起，赶在时限内送到咕咕鸡面前。
+  玩法来源：[1]
+
+  carry 侧重搬运过程，deliver 侧重送到目的地。deliver the logs to someone 指把原木送到某人手里。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: deliver.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - The All-Clucking Cucco Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-all-clucking-cucco-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — deliver verb | https://www.oxfordlearnersdictionaries.com/definition/english/deliver | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - travel

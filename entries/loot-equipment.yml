@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "战利品；搜集到的物资"
 example: "Collect the loot after the fight."
 notes: |-
+  打败蓝色莫力布林后，捡起它掉落的犄角。在材料栏查看这件素材，余料建造攻击力为 13。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: loot.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — loot | https://www.oxfordlearnersdictionaries.com/definition/english/loot_2 | accent: US; accessed 2026-12-05.
+  [1] Blue Moblin Horn - Zelda Wiki | https://www.zeldawiki.wiki/wiki/Blue_Moblin_Pulverizer
+  [2] Oxford Advanced Learner’s Dictionary — loot | https://www.oxfordlearnersdictionaries.com/definition/english/loot_2 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: loot-equipment.mp3

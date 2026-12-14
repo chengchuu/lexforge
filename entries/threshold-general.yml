@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "阈值；门槛。"
 example: "Reach the required reward threshold."
 notes: |-
+  累计 3 点可领牵引挽具，累计 5 点可领马神大人的布料。查账本就能知道离下一档还差多少。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: threshold.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — threshold | https://dictionary.cambridge.org/dictionary/english/threshold | US, accessed 2026-12-08
+  [1] TotK · All Pony Points Rewards - What Are Pony Points? · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-all-pony-points-rewards-what-are-pony-points
+  [2] Cambridge Dictionary — threshold | https://dictionary.cambridge.org/dictionary/english/threshold | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: threshold-general.mp3

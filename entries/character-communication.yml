@@ -1,0 +1,26 @@
+id: "character-communication"
+language: "en"
+word: "character"
+pronunciation: "/ˈkærəktər/"
+part_of_speech: "noun"
+meaning: "故事或游戏中的角色；人物。"
+example: "The character gave me a reward."
+notes: |-
+  在 Bedrock Bistro 交岩石烤肉时，看清对话对象。Rock Roast or Dust 要找的是厨师 Cooke。
+  玩法来源：[1]
+
+  记不住名字时，可先用 a character 引出人物，再用 the character 指刚提到的那位。NPC 特指非玩家角色。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: character.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Rock Roast or Dust · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/MeatRock
+  [2] Oxford Advanced Learner’s Dictionary — character noun | https://www.oxfordlearnersdictionaries.com/definition/english/character | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

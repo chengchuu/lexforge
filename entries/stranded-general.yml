@@ -7,18 +7,22 @@ meaning: "滞留；无法离开。"
 context: "因为没有交通或其他办法而走不了。"
 example: "The miner is stranded."
 notes: |-
+  余福尔连人带车困在坑里。给车顶装上带火源的热气球，车尾装风扇，请他上车后一起升出坑。
+  玩法来源：[1]
+
   stranded 强调缺少离开的办法，例如停在机场走不了。trapped 强调被物理障碍困住。abandoned 是被丢下或不再使用。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: stranded.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 island 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 island 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — stranded | https://dictionary.cambridge.org/dictionary/english/stranded | US, accessed 2026-12-10
-  [2] island · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/island.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK The Hornist's Dramatic Escape Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-hornists-dramatic-escape-walkthrough/
+  [2] Cambridge Dictionary — stranded | https://dictionary.cambridge.org/dictionary/english/stranded | US, accessed 2026-12-10
+  [3] island · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/island.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 related_entries:
   - trapped-general
 image: stranded-general.png

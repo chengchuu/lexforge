@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "住宿；住宿设施。"
 example: "Pay for accommodation."
 notes: |-
+  到驿站付费住一晚可以得到一点。若用住宿券免费过夜，这次住宿就不加点。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: accommodation.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 bed 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 bed 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — accommodation | https://dictionary.cambridge.org/dictionary/english/accommodation | US, accessed 2026-12-08
-  [2] bed · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/bed.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] TotK · All Pony Points Rewards - What Are Pony Points? · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-all-pony-points-rewards-what-are-pony-points
+  [2] Cambridge Dictionary — accommodation | https://dictionary.cambridge.org/dictionary/english/accommodation | US, accessed 2026-12-08
+  [3] bed · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/bed.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: accommodation-rewards.png
 added_on: "2026-12-08"
 learning_priority: 1

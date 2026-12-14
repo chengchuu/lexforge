@@ -7,18 +7,22 @@ meaning: "卡邦达；扶举招牌的角色"
 context: "出洞后遇到的可选解谜"
 example: "Addison needs help with a sign."
 notes: |-
-  游戏画面：Addison [1]。
+  用附近的建材撑住卡邦达手里的招牌，再请他松手。牌子不倒就能领奖，倒了还可以调整支撑再试。
+  玩法来源：[1]
+
+  游戏画面：Addison [2]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Addison.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
-  Pronunciation source: [3]
+  Pronunciation source: [4]
 
   --- References ---
-  [1] Addison · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Addison_Model.png
-  [2] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_CraftSignboard001_Name; version: 1.2.1.
-  [3] Cambridge Dictionary — Addison | https://dictionary.cambridge.org/pronunciation/english/addison | US, accessed 2026-12-13, English name reading
+  [1] TotK · Hudson Signs - Locations & How To Support - GameWith | https://gamewith.net/zelda-totk/article/show/39417
+  [2] Addison · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Addison_Model.png
+  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_CraftSignboard001_Name; version: 1.2.1.
+  [4] Cambridge Dictionary — Addison | https://dictionary.cambridge.org/pronunciation/english/addison | US, accessed 2026-12-13, English name reading
 added_on: "2026-12-03"
 learning_priority: 3
 audio: addison-zelda.mp3

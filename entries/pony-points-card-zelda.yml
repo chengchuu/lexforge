@@ -7,9 +7,12 @@ example: "Check your Pony Points Card."
 notes: |-
   发音提示：Pony /ˈpoʊ.ni/ [1]；Points /pɔɪnts/ [2]；Card /kɑːrd/ [3]
 
+  去新驿站拜访或登记马匹时，所得点数会累积到驿站点数卡上。领奖要查的是柜台旁的账本。
+  玩法来源：[4]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Pony Points Card.
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   Pronunciation source: [1] [2] [3]
 
@@ -17,7 +20,8 @@ notes: |-
   [1] Cambridge Dictionary — pony | https://dictionary.cambridge.org/pronunciation/english/pony | US, accessed 2026-12-13
   [2] Youdao Dictionary — points | https://dict.youdao.com/result?lang=en&word=points | US, accessed 2026-12-13
   [3] Cambridge Dictionary — card | https://dictionary.cambridge.org/dictionary/english/card | US, accessed 2026-12-10
-  [4] TotKText — Pony Points Card | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_StableHostlePointCard_Name, version 1.2.1
+  [4] Zelda Dungeon Wiki · Pony Point | https://www.zeldadungeon.net/wiki/Pony_Point
+  [5] TotKText — Pony Points Card | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_StableHostlePointCard_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: pony-points-card-zelda.mp3

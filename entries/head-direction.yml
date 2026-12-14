@@ -7,12 +7,16 @@ meaning: "朝某个方向前进"
 context: "描述接下来的行进方向。"
 example: "Head north toward the tower."
 notes: |-
+  从洞中最后一处营火旁的人身后出洞，往北上山，找山顶那棵孤零零的雪松，就能遇到丘栗。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: head.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — head | https://dictionary.cambridge.org/us/pronunciation/english/head | US, headword head; accessed 2026-12-12
+  [1] PowerPyx · TotK - Tulin of Rito Village Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tulin-of-rito-village-walkthrough/
+  [2] Cambridge Dictionary — head | https://dictionary.cambridge.org/us/pronunciation/english/head | US, headword head; accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 1
 audio: head-direction.mp3

@@ -1,0 +1,23 @@
+id: "tiring"
+language: "en"
+word: "tiring"
+pronunciation: "/ˈtaɪərɪŋ/"
+part_of_speech: "adjective"
+meaning: "累人的；令人疲倦的。"
+context: "评价徒步搬运这件事。"
+example: "Carrying it back on foot will be tiring."
+notes: |-
+  The trip was tiring, so I was tired. 前半句说旅程累人，后半句说我感到累。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: tiring.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — tiring adjective | https://www.oxfordlearnersdictionaries.com/definition/english/tiring | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

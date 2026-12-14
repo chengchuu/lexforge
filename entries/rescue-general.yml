@@ -7,18 +7,22 @@ meaning: "营救。"
 context: "把无法离开的人救出来。"
 example: "We need to rescue him."
 notes: |-
+  余福尔连人带车困在坑里。给车顶装上带火源的热气球，车尾装风扇，请他上车后一起升出坑。
+  玩法来源：[1]
+
   rescue 是把人救出来。它也可以作名词，表示一次救援。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: rescue.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 life buoy 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 life buoy 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — rescue | https://dictionary.cambridge.org/dictionary/english/rescue | US, accessed 2026-12-10
-  [2] life buoy · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/life-buoy.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK The Hornist's Dramatic Escape Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-hornists-dramatic-escape-walkthrough/
+  [2] Cambridge Dictionary — rescue | https://dictionary.cambridge.org/dictionary/english/rescue | US, accessed 2026-12-10
+  [3] life buoy · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/life-buoy.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: rescue-general.png
 added_on: "2026-12-09"
 learning_priority: 1

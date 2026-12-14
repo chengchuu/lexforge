@@ -7,14 +7,18 @@ meaning: "楼层。"
 context: "建筑物里的一层。报位置用 on。floor switch 是地面开关，不是楼层。"
 example: "I'm on the fourth floor."
 notes: |-
+  火之神殿有两面锣都在一层。找最后那座封闭塔里的锣时，除了楼层还要看房间。
+  玩法来源：[1]
+
   five floors 是一共五层。the fifth floor 是第五层。four 对 fourth 也一样：four locks 是四把锁，the fourth lock 是第四把锁。
 
   Source: game-zelda-num/20261212-lexforge-collect.md. Source form: floor.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — floor | https://dictionary.cambridge.org/us/pronunciation/english/floor | US, accessed 2026-12-12
+  [1] Fire Temple Walkthrough: Route, 5 Gongs, Chests (TotK) | https://questfern.com/totk/guides/fire-temple-walkthrough/
+  [2] Cambridge Dictionary — floor | https://dictionary.cambridge.org/us/pronunciation/english/floor | US, accessed 2026-12-12
 added_on: "2026-12-12"
 learning_priority: 2
 audio: floor-architecture.mp3

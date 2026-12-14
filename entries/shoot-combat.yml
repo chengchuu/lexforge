@@ -1,0 +1,22 @@
+id: "shoot-combat"
+language: "en"
+word: "shoot"
+pronunciation: "/ʃuːt/"
+part_of_speech: "verb"
+meaning: "射击；发射。"
+example: "The archer shot at the target."
+notes: |-
+  过去式和过去分词都是 shot。shot at 只说明朝目标射击，未说明是否命中。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: shoot.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — shoot verb | https://www.oxfordlearnersdictionaries.com/definition/english/shoot | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - combat

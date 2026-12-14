@@ -8,18 +8,22 @@ example: "I used a fire arrow against the Ice Wizzrobe."
 notes: |-
   发音提示：Ice /aɪs/ [1]
 
-  游戏画面：Ice Wizzrobe [2]。
+  在寒冷地区的遗迹听到空中传来脚步声，抬头找冰雪长袍魔法师。用火属性命中它就能一击击败。
+  玩法来源：[2]
+
+  游戏画面：Ice Wizzrobe [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Ice Wizzrobe.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Wiktionary — ice | https://en.wiktionary.org/wiki/ice#English | 美式英语与英式 RP 均列此读法，查阅于 2026-12-14
-  [2] Ice Wizzrobe · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Ice_Wizzrobe_Model.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Wizzrobe_Ice_Name; version: 1.2.1.
+  [2] Zelda Dungeon Wiki · Ice Wizzrobe | https://zeldadungeon.net/wiki/Ice_Wizzrobe
+  [3] Ice Wizzrobe · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Ice_Wizzrobe_Model.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | key: Enemy_Wizzrobe_Ice_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

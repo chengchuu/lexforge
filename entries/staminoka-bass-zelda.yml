@@ -8,18 +8,22 @@ example: "I need one Staminoka Bass for Genli."
 notes: |-
   发音提示：Staminoka —；Bass /bæs/ [1]
 
-  游戏画面：Staminoka Bass [2]。
+  在利特村和白诘报社之间的小岛上找池塘，捉一条精力鲈鱼交给庚珂。如果水面结冰，先推进当地的主线。
+  玩法来源：[2]
+
+  游戏画面：Staminoka Bass [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Staminoka Bass.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/bass | Collins Dictionary — bass; bass in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Staminoka Bass · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Staminoka_Bass_Model.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0005.json | key: Item_FishGet_L_Name; version: 1.2.1.
+  [2] PowerPyx · TotK Genli's Home Cooking Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-genlis-home-cooking-walkthrough/
+  [3] Staminoka Bass · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Staminoka_Bass_Model.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0005.json | key: Item_FishGet_L_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

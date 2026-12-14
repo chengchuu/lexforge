@@ -7,20 +7,24 @@ example: "I’d like to use the Zonai Survey Team Fabric on my paraglider."
 notes: |-
   发音提示：Zonai —；Survey /sərˈveɪ/ [1]；Team —；Fabric /ˈfæb.rɪk/ [2]
 
-  游戏画面：Zonai Survey Team Fabric [3]。出处：[4]。
+  拍下十二块古代石碑，给里德乌看完全部照片，就能领到左纳乌调查队的布料。
+  玩法来源：[3]
+
+  游戏画面：Zonai Survey Team Fabric [4]。出处：[5]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Zonai Survey Team Fabric.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [5]
+  Game text reference: [6]
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — survey | https://www.oxfordlearnersdictionaries.com/definition/english/survey_2 | accent: US; accessed 2026-12-05.
   [2] Cambridge Dictionary — fabric | https://dictionary.cambridge.org/dictionary/english/fabric | US, accessed 2026-12-08
-  [3] Zonai Survey Team Fabric · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/8/8b/TotK_Zonai_Survey_Team_Fabric_Icon.png
-  [4] Zonai Survey Team Fabric（Zelda Wiki） | https://zeldawiki.wiki/wiki/Zonai_Survey_Team_Fabric
-  [5] TotKText — Zonai Survey Team Fabric | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SubstituteCloth_08_Name; version: 1.2.1
+  [3] TotK · All Paraglider Fabrics - Full List, Locations, How To Change · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-all-paraglider-fabrics-full-list-locations-how-to-change
+  [4] Zonai Survey Team Fabric · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/8/8b/TotK_Zonai_Survey_Team_Fabric_Icon.png
+  [5] Zonai Survey Team Fabric（Zelda Wiki） | https://zeldawiki.wiki/wiki/Zonai_Survey_Team_Fabric
+  [6] TotKText — Zonai Survey Team Fabric | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SubstituteCloth_08_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: zonai-survey-team-fabric-zelda.mp3

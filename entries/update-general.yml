@@ -7,14 +7,18 @@ meaning: "更新。"
 context: "使信息或状态变成新的。"
 example: "The quest did not update."
 notes: |-
+  鼓隆城的宝石商 Ramella 要一次收十块琥珀。凑齐再交给她，任务日志就会从收购邀约变成交易完成的记录。
+  玩法来源：[1]
+
   The quest did not update 表示任务状态没有变化。同一页里，名词 update 的美国英语读音是 /ˈʌp.deɪt/。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: update.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — update | https://dictionary.cambridge.org/dictionary/english/update | US, accessed 2026-12-10
+  [1] Amber Dealer · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/totk/data/quests/AmberCollector
+  [2] Cambridge Dictionary — update | https://dictionary.cambridge.org/dictionary/english/update | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: update-general.mp3

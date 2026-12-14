@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "遇见；遭遇"
 example: "I encountered a powerful enemy."
 notes: |-
+  遇到全身结冰的岩石巨人时，先用火属性化冰，就能暂时让它停下来。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: encounter.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — encounter | https://www.oxfordlearnersdictionaries.com/definition/english/encounter_1 | accent: US; accessed 2026-12-05.
+  [1] Zelda Dungeon Wiki · Frost Talus | https://www.zeldadungeon.net/wiki/Frost_Talus
+  [2] Oxford Advanced Learner’s Dictionary — encounter | https://www.oxfordlearnersdictionaries.com/definition/english/encounter_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: encounter-general.mp3

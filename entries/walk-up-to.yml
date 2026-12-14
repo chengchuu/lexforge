@@ -1,0 +1,30 @@
+id: "walk-up-to"
+language: "en"
+word: "walk up to"
+part_of_speech: "verb phrase"
+meaning: "走近；走到……跟前。"
+context: "走到对方跟前，准备开口交谈。"
+example: "I walked up to the character."
+notes: |-
+  发音提示：walk /wɔːk/ [1]；up /ʌp/ [2]；to /tə/ [3]
+
+  和 Penn 谈完后，上山走到咕咕鸡跟前，和它交谈开始试炼。
+  玩法来源：[4]
+
+  walk toward 只说明方向。walk up to 通常表示已经走到近前。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: walk up to.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — walk verb | https://www.oxfordlearnersdictionaries.com/definition/english/walk | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — up adverb | https://www.oxfordlearnersdictionaries.com/definition/english/up | US, accessed 2026-12-14
+  [3] Oxford Advanced Learner’s Dictionary — to preposition | https://www.oxfordlearnersdictionaries.com/definition/english/to | US, accessed 2026-12-14
+  [4] Zelda Tears of the Kingdom - The All-Clucking Cucco Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-all-clucking-cucco-walkthrough/
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - communication

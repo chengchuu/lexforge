@@ -1,0 +1,27 @@
+id: "return-travel"
+language: "en"
+word: "return"
+pronunciation: "/rɪˈtɜːrn/"
+part_of_speech: "verb"
+meaning: "返回；回到。"
+context: "取到材料后回到出发地点。"
+example: "Return to the restaurant."
+notes: |-
+  取到岩石烤肉后出洞，沿左侧轨道返回餐厅找 Mezer。
+  玩法来源：[1]
+
+  return to the cave 和 go back to the cave 都表示回到洞里。说回去时不用 return back。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: return.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom Meat for Meat Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-meat-for-meat-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — return verb | https://www.oxfordlearnersdictionaries.com/definition/english/return | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - travel

@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "小动物（口语）"
 example: "Catch a critter for an elixir."
 notes: |-
+  把静静萤火虫和怪物素材一起煮成潜行药，喝下后能暂时提升潜行效果。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: critter.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — critter | https://www.oxfordlearnersdictionaries.com/definition/english/critter | accent: US; accessed 2026-12-05.
+  [1] TotK · Best Recipes - How To Cook, Full Recipe List · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-best-recipes-how-to-cook-full-recipe-list
+  [2] Oxford Advanced Learner’s Dictionary — critter | https://www.oxfordlearnersdictionaries.com/definition/english/critter | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: critter-equipment.mp3

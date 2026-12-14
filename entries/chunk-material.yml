@@ -1,0 +1,22 @@
+id: "chunk-material"
+language: "en"
+word: "chunk"
+pronunciation: "/tʃʌŋk/"
+part_of_speech: "noun"
+meaning: "厚块；大块。"
+example: "I found a large chunk of rock."
+notes: |-
+  a chunk of rock 比 a piece of rock 更强调体积或厚度。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: chunk.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — chunk noun | https://www.oxfordlearnersdictionaries.com/definition/english/chunk | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material

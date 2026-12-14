@@ -1,0 +1,26 @@
+id: "offer-trading"
+language: "en"
+word: "offer"
+pronunciation: "/ˈɔːfər/"
+part_of_speech: "verb"
+meaning: "开价；主动提出给予。"
+example: "She offered me 1,000 rupees for the gems."
+notes: |-
+  先确认 Ramella 这次要哪种宝石。她点名要黄玉时，十块可以卖 1,000 卢比。
+  玩法来源：[1]
+
+  offer someone an amount for something 表示为某物向某人开价。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: offer.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TotK Gem Farming: Diamonds, Rubies, Sapphires and Topaz | https://questfern.com/totk/guides/gem-farming/
+  [2] Oxford Advanced Learner’s Dictionary — offer verb | https://www.oxfordlearnersdictionaries.com/definition/english/offer | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - trading

@@ -1,0 +1,23 @@
+id: "promise-communication"
+language: "en"
+word: "promise"
+pronunciation: "/ˈprɑːmɪs/"
+part_of_speech: "verb"
+meaning: "答应；承诺。"
+context: "说话者答应稍后回来。"
+example: "I promised to come back later."
+notes: |-
+  promise to do something 强调答应去做某事，guarantee a result 强调保证结果。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: promise.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — promise verb | https://www.oxfordlearnersdictionaries.com/definition/english/promise | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

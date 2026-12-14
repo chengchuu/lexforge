@@ -1,0 +1,22 @@
+id: "realize-general"
+language: "en"
+word: "realize"
+pronunciation: "/ˈriːəlaɪz/"
+part_of_speech: "verb"
+meaning: "意识到；察觉到。"
+example: "I realized I needed another log."
+notes: |-
+  I realized 后面直接接句子，说明当时明白了什么。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: realize.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — realize verb | https://www.oxfordlearnersdictionaries.com/definition/english/realize | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -8,18 +8,22 @@ example: "Glide across Lake Totori."
 notes: |-
   发音提示：Lake /leɪk/ [1]；Totori —
 
-  游戏画面：Lake Totori [2]。
+  利利特特湖上的桥断了，可以往桥边燃烧的营火里丢海拉鲁松果，借上升气流滑到对岸。火熄了就先重新点燃。
+  玩法来源：[2]
+
+  游戏画面：Lake Totori [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Lake Totori.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/lake | Collins Dictionary — lake; lake in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Lake Totori · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Lake_Totori.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: RiritotoLake; version: 1.2.1.
+  [2] Tulin of Rito Village · ZeldaCollection | https://zeldacollection.de/en/walkthroughs/tears-of-the-kingdom/tulin-of-rito-village/
+  [3] Lake Totori · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Lake_Totori.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0010.json | key: RiritotoLake; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: lake-totori-zelda.mp3

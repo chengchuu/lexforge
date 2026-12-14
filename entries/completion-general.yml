@@ -7,14 +7,18 @@ meaning: "完成；完成状态。"
 context: "区分神庙通关和完整收集。"
 example: "Chest collection is not required for shrine completion."
 notes: |-
+  把监视堡垒南口马厩屋顶缺的那块木板补好，等桂达完工后，就能在这里寄马。
+  玩法来源：[1]
+
   I don't aim for full completion.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: completion.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — completion | https://dictionary.cambridge.org/dictionary/english/completion | US; accessed 2026-12-05
+  [1] PowerPyx · TotK - The Incomplete Stable Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-incomplete-stable-walkthrough/
+  [2] Cambridge Dictionary — completion | https://dictionary.cambridge.org/dictionary/english/completion | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: completion-general.mp3

@@ -7,16 +7,20 @@ example: "Use Hero’s Path Mode to retrace your route."
 notes: |-
   发音提示：Path /pæθ/ [1]；Mode /moʊd/ [2]
 
+  完成哈特诺村研究所任务后，找洛贝利询问足迹模式。收集至少十五座神庙的数据后就能解锁，在地图上回看走过的路线。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Hero's Path Mode.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   Pronunciation source: [1] [2]
 
   --- References ---
   [1] 有道词典 — path | https://dict.youdao.com/result?lang=en&word=path | 美式英语，查阅于 2026-12-14
   [2] 有道词典 — mode | https://dict.youdao.com/result?lang=en&word=mode | 美式英语，查阅于 2026-12-14
-  [3] TotKText — Hero's Path Mode | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/AppMenuOverlay_00/0000.json | key: 1019, version 1.2.1
+  [3] Zelda Dungeon Wiki · Presenting: Hero's Path Mode! | https://zeldadungeon.net/wiki/Presenting%3A_Hero%27s_Path_Mode%21
+  [4] TotKText — Hero's Path Mode | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LayoutMsg/AppMenuOverlay_00/0000.json | key: 1019, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: hero-s-path-mode-zelda.mp3

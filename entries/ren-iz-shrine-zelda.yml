@@ -7,16 +7,20 @@ example: "Look for Ren-iz Shrine on the map."
 notes: |-
   发音提示：Ren-iz —；Shrine /ʃraɪn/ [1]
 
+  在雷恩伊杰神庙，把板子斜架在缺口前，再敲黄色柱子放球。调整坡面，让球飞越缺口落进对面球槽。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Ren-iz Shrine — Jump the Gaps.
 
   Pronunciation source: [1]
 
-  Game text reference: [2] [3]
+  Game text reference: [3] [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] TotKText — Ren-iz Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0006, version 1.2.1
-  [3] TotKText — Jump the Gaps | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2006, version 1.2.1
+  [2] Zelda Dungeon Wiki · Ren-iz Shrine | https://zeldadungeon.net/wiki/Ren-iz_Shrine
+  [3] TotKText — Ren-iz Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0006, version 1.2.1
+  [4] TotKText — Jump the Gaps | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2006, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: ren-iz-shrine-zelda.mp3

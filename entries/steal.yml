@@ -1,0 +1,27 @@
+id: "steal"
+language: "en"
+word: "steal"
+pronunciation: "/stiːl/"
+part_of_speech: "verb"
+meaning: "偷走；盗取。"
+context: "描述终端失窃的经过。"
+example: "Someone stole the terminal."
+notes: |-
+  在 Ulri Mountain Skyview Tower 找不到终端时，抬头查看绕塔飞行的怪物。终端就在它手里。
+  玩法来源：[1]
+
+  steal、stole、stolen 分别是原形、过去式和过去分词。被动说法是 The terminal was stolen.
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: steal.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - All Skyview Tower Locations | https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-skyview-tower-locations/
+  [2] Oxford Advanced Learner’s Dictionary — steal verb | https://www.oxfordlearnersdictionaries.com/definition/english/steal | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

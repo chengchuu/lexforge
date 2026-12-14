@@ -1,0 +1,30 @@
+id: "walk-over-to"
+language: "en"
+word: "walk over to"
+part_of_speech: "verb phrase"
+meaning: "朝某人或某处走过去。"
+context: "准备从现在的位置走到对方那里。"
+example: "I'm going to walk over to him."
+notes: |-
+  发音提示：walk /wɔːk/ [1]；over /ˈəʊvər/ [2]；to /tə/ [3]
+
+  接下报社调查后，到 South Akkala Stable 找 Penn 交谈，就能开始 The All-Clucking Cucco。
+  玩法来源：[4]
+
+  over 强调从这边走到另一边。介词 to 后用 him。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: walk over to.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — walk verb | https://www.oxfordlearnersdictionaries.com/definition/english/walk | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — over adverb | https://www.oxfordlearnersdictionaries.com/definition/english/over_2 | US, accessed 2026-12-14
+  [3] Oxford Advanced Learner’s Dictionary — to preposition | https://www.oxfordlearnersdictionaries.com/definition/english/to | US, accessed 2026-12-14
+  [4] Zelda Tears of the Kingdom - The All-Clucking Cucco Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-all-clucking-cucco-walkthrough/
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - communication

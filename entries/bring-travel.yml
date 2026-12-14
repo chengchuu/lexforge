@@ -1,0 +1,26 @@
+id: "bring-travel"
+language: "en"
+word: "bring"
+pronunciation: "/brɪŋ/"
+part_of_speech: "verb"
+meaning: "带来；带到某人那里。"
+example: "I brought it back to him."
+notes: |-
+  在 Rock Roast or Dust 中，把岩石烤肉带给 Cooke，他会回赠肉排。
+  玩法来源：[1]
+
+  bring 的过去式是 brought。bring it back to him 从接收者的角度描述送回。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: bring.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Rock Roast or Dust · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/MeatRock
+  [2] Oxford Advanced Learner’s Dictionary — bring verb | https://www.oxfordlearnersdictionaries.com/definition/english/bring | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - travel

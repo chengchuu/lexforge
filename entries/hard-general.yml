@@ -1,0 +1,22 @@
+id: "hard-general"
+language: "en"
+word: "hard"
+pronunciation: "/hɑːrd/"
+part_of_speech: "adjective"
+meaning: "困难的；难做的。"
+example: "This challenge is hard."
+notes: |-
+  It's hard to finish in time. 表示很难按时完成。形容材料时 hard 还可指坚硬。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: hard.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — hard adjective | https://www.oxfordlearnersdictionaries.com/definition/english/hard | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

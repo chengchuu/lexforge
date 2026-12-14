@@ -8,18 +8,22 @@ example: "I found a hatch on the underside of the Stormwind Ark."
 notes: |-
   发音提示：Stormwind —；Ark /ɑːrk/ [1]
 
-  游戏画面：Stormwind Ark [2]。
+  降落在天鸟船后先调查甲板上的终端，查看五把锁。让丘栗吹动五处涡轮，再调查终端打开中央舱口。
+  玩法来源：[2]
+
+  游戏画面：Stormwind Ark [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Stormwind Ark.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — ark | https://dictionary.cambridge.org/us/pronunciation/english/ark | US, headword ark; accessed 2026-12-12
-  [2] Stormwind Ark · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Wind_Temple_Model.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json | key: RitoDungeon; version: 1.2.1.
+  [2] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [3] Stormwind Ark · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Wind_Temple_Model.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json | key: RitoDungeon; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "奖励；回报。"
 example: "Receive a quest reward."
 notes: |-
+  累计 3 点可领牵引挽具，累计 5 点可领马神大人的布料。查账本就能知道离下一档还差多少。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: reward.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — reward | https://dictionary.cambridge.org/dictionary/english/reward | US, accessed 2026-12-08
+  [1] TotK · All Pony Points Rewards - What Are Pony Points? · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-all-pony-points-rewards-what-are-pony-points
+  [2] Cambridge Dictionary — reward | https://dictionary.cambridge.org/dictionary/english/reward | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: reward-trading.mp3

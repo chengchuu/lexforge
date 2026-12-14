@@ -8,19 +8,23 @@ example: "I passed through Hebra South Summit Cave on the way up."
 notes: |-
   发音提示：Hebra —；South —；Summit /ˈsʌmɪt/ [1]；Cave /keɪv/ [2]
 
-  游戏画面：Hebra South Summit Cave [3]。
+  从海布拉登山口小屋外爬上崖壁，沿山路找大篝火，就能找到海布拉山南岳的洞窟入口。
+  玩法来源：[3]
+
+  游戏画面：Hebra South Summit Cave [4]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Hebra South Summit Cave.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/summit | Collins Dictionary — summit; summit in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cave | Collins Dictionary — cave; cave in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] Hebra South Summit Cave · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Hebra_South_Summit_Cave.png
-  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_Hebra_0030; version: 1.2.1.
+  [3] Zelda Dungeon Wiki · Walkthrough:Rito Village (Tears of the Kingdom) | https://zeldadungeon.net/wiki/Walkthrough%3ARito_Village_%28Tears_of_the_Kingdom%29
+  [4] Hebra South Summit Cave · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Hebra_South_Summit_Cave.png
+  [5] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_Hebra_0030; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: hebra-south-summit-cave-zelda.mp3

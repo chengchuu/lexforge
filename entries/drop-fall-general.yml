@@ -6,17 +6,25 @@ part_of_speech: verb
 meaning: 掉落；使落下
 example: Don't drop the connector onto the floor.
 notes: |-
+  在 Ulri Mountain Skyview Tower，找到怪物掉下的终端后，用究极手把它放回塔内原位，让维修工修复。
+  玩法来源：[1]
+
   这里强调物体落下；在物品菜单中，drop 也可以表示丢弃物品。
 
   I've dropped the HDMI cable. 我不小心把 HDMI 线掉到了地上。
   I've lost the HDMI cable. 我找不到 HDMI 线了。
 
+  The enemy dropped a weapon. 这里说物品掉落。名词 a drop 则可以指掉落物。
+
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
 
-  Pronunciation source: [1]
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: drop.
+
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — drop | https://dictionary.cambridge.org/us/dictionary/english/drop | (US, accessed 2026-11-20).
+  [1] Zelda Tears of the Kingdom - All Skyview Tower Locations | https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-skyview-tower-locations/
+  [2] Cambridge Dictionary — drop | https://dictionary.cambridge.org/us/dictionary/english/drop | (US, accessed 2026-11-20).
 mnemonic: "用法助记：手滑掉了接头，用 drop 描述落下。主动丢下物品，用 drop 描述丢弃。说 the connection drops 时，drop 以连接为主语，意思是掉线。"
 related_entries:
   - drop-connection

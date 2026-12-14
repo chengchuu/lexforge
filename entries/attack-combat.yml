@@ -7,6 +7,9 @@ meaning: "攻击。"
 context: "向对手出手。"
 example: "I attacked him."
 notes: |-
+  戴面具的阿沅发动滚动攻击时，朝侧方移动，让他从身边滚过，撞墙后就会短暂晕眩。
+  玩法来源：[1]
+
   attack 是一次攻击或发动攻击。fight 是整场战斗。过去式和过去分词是 attacked。
   He attacked me once, and I died。once 这里是打了一下，不是 once I've done X。
 
@@ -14,10 +17,11 @@ notes: |-
 
   Source: game-zelda-num/20261212-lexforge-collect.md. Source form: attack.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — attack | https://dictionary.cambridge.org/dictionary/english/attack | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — attack | https://dictionary.cambridge.org/dictionary/english/attack | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: attack-combat.mp3

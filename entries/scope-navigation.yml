@@ -7,16 +7,20 @@ meaning: "观察远处目标用的望远镜"
 context: "从高处观察地形，标记远处的地点。"
 example: "Look through the scope to mark the tower."
 notes: |-
+  按下右摇杆打开望远镜，对准远处地点按 A 放图钉，再打开地图就能找到同一标记。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: scope.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 telescope 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 telescope 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — scope | https://www.oxfordlearnersdictionaries.com/definition/english/scope_1 | accent: US; accessed 2026-12-05.
-  [2] telescope · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/telescope.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] More tips for your The Legend of Zelda: Tears of the Kingdom adventures! · News · Nintendo UK | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Oxford Advanced Learner’s Dictionary — scope | https://www.oxfordlearnersdictionaries.com/definition/english/scope_1 | accent: US; accessed 2026-12-05.
+  [3] telescope · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/telescope.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: scope-navigation.png
 added_on: "2026-12-03"
 learning_priority: 1

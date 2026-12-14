@@ -7,12 +7,16 @@ example: "The spellcaster attacks from a distance."
 notes: |-
   发音提示：组成词 spell（咒语） /spel/ [1]
 
+  在寒冷地区的遗迹听到头顶有脚步声，抬头找施放寒气的冰雪长袍魔法师。被寒气击中会暂时无法移动。
+  玩法来源：[2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: spellcaster.
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — spell | https://dictionary.cambridge.org/dictionary/english/spell | 美式英语，查阅于 2026-12-14
+  [2] Zelda Dungeon Wiki · Ice Wizzrobe | https://zeldadungeon.net/wiki/Ice_Wizzrobe
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

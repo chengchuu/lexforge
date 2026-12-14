@@ -1,0 +1,26 @@
+id: "piece-general"
+language: "en"
+word: "piece"
+pronunciation: "/piːs/"
+part_of_speech: "noun"
+meaning: "块；片；件。"
+example: "I gave him twenty pieces of flint."
+notes: |-
+  交琥珀前先看数量。Amber Dealer 要求一次交十块，即 ten pieces of amber。
+  玩法来源：[1]
+
+  a piece of flint 是一块燧石。多块时把 piece 变成 pieces，材料名保持不变。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: piece.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Amber Dealer · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/totk/data/quests/AmberCollector
+  [2] Oxford Advanced Learner’s Dictionary — piece noun | https://www.oxfordlearnersdictionaries.com/definition/english/piece | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

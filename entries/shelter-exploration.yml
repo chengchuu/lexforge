@@ -7,14 +7,18 @@ meaning: "避难所；庇护处。"
 context: "Lookout Landing 的 Emergency Shelter。"
 example: "The shelter contains a hidden passage."
 notes: |-
+  监视堡垒广场下方的避难壕里有人听见怪声。顺着她们看的方向进入墙洞，就能调查声音的来处。
+  玩法来源：[1]
+
   Return to the emergency shelter.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: shelter.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — shelter | https://dictionary.cambridge.org/dictionary/english/shelter | US; accessed 2026-12-05
+  [1] PowerPyx · TotK - Who Goes There? Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-who-goes-there-walkthrough/
+  [2] Cambridge Dictionary — shelter | https://dictionary.cambridge.org/dictionary/english/shelter | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: shelter-exploration.mp3

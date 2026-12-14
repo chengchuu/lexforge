@@ -1,0 +1,26 @@
+id: "challenge-general"
+language: "en"
+word: "challenge"
+pronunciation: "/ˈtʃælɪndʒ/"
+part_of_speech: "noun"
+meaning: "挑战；有难度的任务。"
+example: "I failed the first challenge."
+notes: |-
+  在 The All-Clucking Cucco 的第一项挑战中，要在时限内登上驿站屋顶。
+  玩法来源：[1]
+
+  同一项 challenge 可以有多次尝试。强调与其他人比赛时才用 competition。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: challenge.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom - The All-Clucking Cucco Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-all-clucking-cucco-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — challenge noun | https://www.oxfordlearnersdictionaries.com/definition/english/challenge | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general

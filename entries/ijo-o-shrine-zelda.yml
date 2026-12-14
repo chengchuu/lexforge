@@ -8,20 +8,24 @@ example: "I came across Ijo-o Shrine."
 notes: |-
   发音提示：Ijo-o —；Shrine /ʃraɪn/ [1]
 
+  在西海布拉天空诸岛的伊乔欧神庙，拿到右边魔像掉落的喷火盾，在门口冰块前举盾，让火焰融开通路。
+  玩法来源：[2]
+
   Ijo-o 的首字母是大写 I。
 
-  游戏画面：Ijo-o Shrine [2]。
+  游戏画面：Ijo-o Shrine [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Ijo-o Shrine.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Ijo-o Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Ijo-o_Shrine.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0038; version: 1.2.1.
+  [2] PowerPyx · TotK - Ijo-o Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-ijo-o-shrine-walkthrough/
+  [3] Ijo-o Shrine · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Ijo-o_Shrine.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0038; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

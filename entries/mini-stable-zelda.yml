@@ -7,19 +7,23 @@ example: "The Mini Stable needs a roof repair."
 notes: |-
   发音提示：Mini —；Stable /ˈsteɪbəl/ [1]
 
-  游戏画面：Mini Stable [2]。出处：[3]。
+  在监视堡垒南口接下修马厩的委托，用究极手转动地上的木板，嵌进屋顶缺口。修好后就能寄马。
+  玩法来源：[2]
+
+  游戏画面：Mini Stable [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Mini Stable.
 
   Pronunciation source: [1]
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stable | Collins Dictionary — stable; stable in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Mini Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/35/TotK_Mini_Stable.png/320px-TotK_Mini_Stable.png
-  [3] Mini Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/Mini_Stable
-  [4] TotKText — Mini Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: HorseStableBranchOffice_BaseCamp; version: 1.2.1
+  [2] PowerPyx · TotK - The Incomplete Stable Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-incomplete-stable-walkthrough/
+  [3] Mini Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/35/TotK_Mini_Stable.png/320px-TotK_Mini_Stable.png
+  [4] Mini Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/Mini_Stable
+  [5] TotKText — Mini Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0006.json | key: HorseStableBranchOffice_BaseCamp; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: mini-stable-zelda.mp3

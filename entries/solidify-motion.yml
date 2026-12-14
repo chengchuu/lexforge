@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "凝固；固化。"
 example: "Water causes the lava to solidify in the puzzle."
 notes: |-
+  用水龙头往火之神殿的熔岩上喷水，熔岩会凝固成能踩上去的石板。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: solidify.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — solidify | https://dictionary.cambridge.org/dictionary/english/solidify | US, accessed 2026-12-08
+  [1] Fire Temple Walkthrough: Route, 5 Gongs, Chests (TotK) | https://questfern.com/totk/guides/fire-temple-walkthrough/
+  [2] Cambridge Dictionary — solidify | https://dictionary.cambridge.org/dictionary/english/solidify | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 2
 audio: solidify-motion.mp3

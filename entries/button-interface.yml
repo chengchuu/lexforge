@@ -7,18 +7,22 @@ meaning: "按钮。"
 context: "可以按下的控件或物理键。"
 example: "The Save button is grayed out."
 notes: |-
+  悄悄绕到野马身后，按 A 骑上去。马挣扎时连续按 L 安抚。
+  玩法来源：[1]
+
   button 是按钮。grayed out 表示它变灰，当前不能按。保存按钮变灰不等于进度已经保存。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: button.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 button finger 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 button finger 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — button | https://dictionary.cambridge.org/dictionary/english/button | US, accessed 2026-12-10
-  [2] button finger · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/button-finger.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] More tips for your The Legend of Zelda: Tears of the Kingdom adventures! · News · Nintendo UK | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Cambridge Dictionary — button | https://dictionary.cambridge.org/dictionary/english/button | US, accessed 2026-12-10
+  [3] button finger · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/button-finger.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: button-interface.png
 added_on: "2026-12-09"
 learning_priority: 1

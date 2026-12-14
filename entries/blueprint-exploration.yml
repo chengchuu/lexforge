@@ -7,12 +7,16 @@ meaning: "蓝图；设计方案。"
 context: "用于自动重建设备的概念。"
 example: "The blueprint describes the vehicle's structure."
 notes: |-
+  获得蓝图能力后，先用究极手修好第一辆车，再用蓝图修第二辆。修好第二辆才会触发接下来的对话和战斗。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: blueprint.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — blueprint | https://dictionary.cambridge.org/dictionary/english/blueprint | US; accessed 2026-12-05
+  [1] PowerPyx · TotK A Mystery in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-a-mystery-in-the-depths-walkthrough/
+  [2] Cambridge Dictionary — blueprint | https://dictionary.cambridge.org/dictionary/english/blueprint | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: blueprint-exploration.mp3

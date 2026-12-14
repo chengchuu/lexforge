@@ -1,0 +1,26 @@
+id: "risk-general"
+language: "en"
+word: "risk"
+pronunciation: "/rɪsk/"
+part_of_speech: "noun"
+meaning: "风险；发生损失的可能性。"
+example: "Is it worth the risk?"
+notes: |-
+  交燧石前先留出自己要用的部分，因为这批里未必有 Gomo 要找的成熟燧石。
+  玩法来源：[1]
+
+  risk 侧重可能的损失。Deploying without testing is a risk.
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: risk.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Cash In on Ripened Flint · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/FullyRipenedFlintstones
+  [2] Oxford Advanced Learner’s Dictionary — risk noun | https://www.oxfordlearnersdictionaries.com/definition/english/risk | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

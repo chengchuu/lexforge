@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "让同伴离开；在游戏里解除召唤"
 example: "Dismiss the avatar if necessary."
 notes: |-
+  要暂时让贤者分身离开，打开重要物品栏，选中对应的盟约，按 A 再选 Dismiss。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: dismiss.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — dismiss | https://www.oxfordlearnersdictionaries.com/definition/english/dismiss | accent: US; accessed 2026-12-05.
+  [1] How to Turn off Sages TOTK, Disable Sage Abilities | https://www.gosunoob.com/zelda-tears-of-the-kindom/how-turn-off-sages-disable-sage-abilities/
+  [2] Oxford Advanced Learner’s Dictionary — dismiss | https://www.oxfordlearnersdictionaries.com/definition/english/dismiss | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: dismiss-general.mp3

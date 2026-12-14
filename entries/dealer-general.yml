@@ -7,14 +7,18 @@ meaning: "商人；经销商。"
 context: "买卖某种货物的人。"
 example: "An amber dealer buys amber."
 notes: |-
+  鼓隆城的宝石商 Ramella 要一次收十块琥珀。凑齐再交给她，任务日志就会从收购邀约变成交易完成的记录。
+  玩法来源：[1]
+
   dealer 是做买卖的人。本轮没有确认琥珀是否已经卖出。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: dealer.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — dealer | https://dictionary.cambridge.org/dictionary/english/dealer | US, accessed 2026-12-10
+  [1] Amber Dealer · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/totk/data/quests/AmberCollector
+  [2] Cambridge Dictionary — dealer | https://dictionary.cambridge.org/dictionary/english/dealer | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: dealer-general.mp3

@@ -7,6 +7,9 @@ example: "Switch to the surface map layer."
 notes: |-
   发音提示：map /mæp/ [1]；layer /ˈleɪ.ɚ/ [2]
 
+  在地图上按方向键上、下切换天空和地表。找空岛传送点时切到天空层，再选已开启的神庙。
+  玩法来源：[3]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: map layer.
 
   Pronunciation source: [1] [2]
@@ -14,6 +17,7 @@ notes: |-
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/map | Collins Dictionary — map; map in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] Cambridge Dictionary — layer | https://dictionary.cambridge.org/pronunciation/english/layer | US, accessed 2026-12-13
+  [3] TotK · Sky Island Map - Exploration Tool - GameWith | https://gamewith.net/zelda-totk/article/show/39137
 added_on: "2026-12-03"
 learning_priority: 2
 audio: map-layer-navigation.mp3

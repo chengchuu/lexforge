@@ -1,0 +1,22 @@
+id: "whether-communication"
+language: "en"
+word: "whether"
+pronunciation: "/ˈweðər/"
+part_of_speech: "conjunction"
+meaning: "是否；是不是。"
+example: "I haven't decided whether to buy it."
+notes: |-
+  whether to buy it 后面可以加 or not。这里不用 if to buy。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: whether.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — whether conjunction | https://www.oxfordlearnersdictionaries.com/definition/english/whether | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

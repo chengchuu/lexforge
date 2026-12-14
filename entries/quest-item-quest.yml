@@ -1,0 +1,28 @@
+id: "quest-item-quest"
+language: "en"
+word: "quest item"
+part_of_speech: "noun phrase"
+meaning: "任务物品；完成任务所需的东西。"
+example: "I got the quest item."
+notes: |-
+  发音提示：quest /kwest/ [1]；item /ˈaɪtəm/ [2]
+
+  在 Rock Roast or Dust 中，要给 Cooke 的是岩石烤肉，收到的报酬才是肉排。
+  玩法来源：[3]
+
+  这里是按用途描述物品，不指特定的菜单分类。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: quest item.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — quest noun | https://www.oxfordlearnersdictionaries.com/definition/english/quest | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — item noun | https://www.oxfordlearnersdictionaries.com/definition/english/item | US, accessed 2026-12-14
+  [3] Rock Roast or Dust · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/MeatRock
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - quest

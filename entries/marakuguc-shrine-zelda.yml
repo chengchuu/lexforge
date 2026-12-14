@@ -7,22 +7,26 @@ example: "Look for Marakuguc Shrine on the map."
 notes: |-
   发音提示：Marakuguc —；Shrine /ʃraɪn/ [1]
 
-  游戏画面：Marakuguc Shrine [2]。出处：[3]。
+  在马拉克古奇神庙，用究极手拉起断桥较长的一端，和另一端接在一起，就能走到对面。
+  玩法来源：[2]
+
+  游戏画面：Marakuguc Shrine [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Marakuguc Shrine — Wheeled Wonders.
 
   Pronunciation source: [1]
 
-  Game text reference: [4]
-
   Game text reference: [5]
+
+  Game text reference: [6]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Marakuguc Shrine · 图片 | https://img.gamewith.jp/img/27b525682907b9aa77a9a2ee2ec215aa.png
-  [3] Marakuguc Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39035
-  [4] TotKText — Marakuguc Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0064; version: 1.2.1
-  [5] TotKText — Wheeled Wonders | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2064; version: 1.2.1
+  [2] PowerPyx · TotK - Marakuguc Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-marakuguc-shrine-walkthrough/
+  [3] Marakuguc Shrine · 图片 | https://img.gamewith.jp/img/27b525682907b9aa77a9a2ee2ec215aa.png
+  [4] Marakuguc Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39035
+  [5] TotKText — Marakuguc Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0064; version: 1.2.1
+  [6] TotKText — Wheeled Wonders | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0002.json | key: 2064; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: marakuguc-shrine-zelda.mp3

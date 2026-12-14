@@ -7,12 +7,16 @@ meaning: "独立的；相互独立的。"
 context: "独立计算各装备栏升级成本。"
 example: "The three upgrade costs are independent."
 notes: |-
+  武器、弓和盾的扩充价格各自计算。果实不多时，某一栏再扩一格太贵，可以先查另外两栏。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: independent.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — independent | https://dictionary.cambridge.org/dictionary/english/independent | US; accessed 2026-12-05
+  [1] TotK Inventory Expansion: Hestu Locations and Korok Seed Costs | https://questfern.com/totk/guides/inventory-expansion/
+  [2] Cambridge Dictionary — independent | https://dictionary.cambridge.org/dictionary/english/independent | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: independent-general.mp3

@@ -7,16 +7,20 @@ example: "Fuse a gemstone to a weapon."
 notes: |-
   发音提示：gemstone /ˈdʒem.stoʊn/ [1]
 
+  风之神殿地下一层有个宝箱被栏杆挡住。把冰柱接到箱子上，从缝里拉出宝箱就能拿到蓝宝石。
+  玩法来源：[2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: gemstone.
 
-  配图：Lorc 的 cut diamond 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Lorc 的 cut diamond 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — gemstone | https://dictionary.cambridge.org/dictionary/english/gemstone | 美式英语，查阅于 2026-12-14
-  [2] cut diamond · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/cut-diamond.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [2] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [3] cut diamond · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/cut-diamond.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: gemstone-equipment.png
 added_on: "2026-12-03"
 learning_priority: 2

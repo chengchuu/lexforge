@@ -8,18 +8,22 @@ example: "Put a Zonai Charge into the dispenser."
 notes: |-
   发音提示：Zonai —；Charge /tʃɑːrdʒ/ [1]
 
-  游戏画面：Zonai Charge [2]。
+  把左纳乌能源投入装置制造机可以换取装置。用过后还能从地图查看这台机器的出货种类。
+  玩法来源：[2]
+
+  游戏画面：Zonai Charge [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Zonai Charge.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — charge | https://dictionary.cambridge.org/us/dictionary/english/charge | (US, accessed 2026-11-20).
-  [2] Zonai Charge · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Zonai_Charge_Model.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_130_Name; version: 1.2.1.
+  [2] More tips for your The Legend of Zelda: Tears of the Kingdom adventures! · News · Nintendo UK | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [3] Zonai Charge · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Zonai_Charge_Model.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_130_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: zonai-charge-zelda.mp3

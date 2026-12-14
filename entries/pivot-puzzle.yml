@@ -7,14 +7,18 @@ meaning: "枢轴；支点。"
 context: "球棒和旋转机构的连接位置。"
 example: "The bat rotates around a fixed pivot."
 notes: |-
+  在马亚奇诺乌神庙，把长杆装在旋转机关上当球棒。击打水晶开关让杆转半圈，把滚球打向靶子。没打中就再敲一次复位。
+  玩法来源：[1]
+
   The force acts away from the pivot point.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: pivot.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — pivot | https://dictionary.cambridge.org/dictionary/english/pivot | US; accessed 2026-12-05
+  [1] PowerPyx · TotK - Mayachin Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mayachin-shrine-walkthrough/
+  [2] Cambridge Dictionary — pivot | https://dictionary.cambridge.org/dictionary/english/pivot | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: pivot-puzzle.mp3

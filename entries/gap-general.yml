@@ -7,14 +7,18 @@ meaning: "缺口；间隙。"
 context: "必须跨过或会掉下去的空档。不是样式表里的间距。"
 example: "There's a gap in the track."
 notes: |-
+  坐矿车从三层西南侧出发前，先找轨道中间的缺口。在车上装火箭可以帮你越过去。
+  玩法来源：[1]
+
   a gap in the track 是轨道中间的缺口。CSS 里设置项目间距的 gap 是另一个义项。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: gap.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — gap | https://dictionary.cambridge.org/dictionary/english/gap | US, accessed 2026-12-10
+  [1] Fire Temple Walkthrough: Route, 5 Gongs, Chests (TotK) | https://questfern.com/totk/guides/fire-temple-walkthrough/
+  [2] Cambridge Dictionary — gap | https://dictionary.cambridge.org/dictionary/english/gap | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: gap-general.mp3

@@ -7,6 +7,9 @@ example: "Compare Shield Guard before choosing a shield."
 notes: |-
   发音提示：Shield /ʃild/ [1]；Guard /ɡɑːrd/ [2]
 
+  在物品栏比较锅盖和生锈的盾，前者的盾防御力为 1，后者为 3。这个数字表示防御力，不能当成剩余耐久。
+  玩法来源：[3]
+
   学习时把 Shield Guard 和 durability 分开。前者是防御数值，后者与装备还能使用多久有关。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: Shield Guard.
@@ -16,6 +19,7 @@ notes: |-
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shield | Collins Dictionary — shield; shield in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] Cambridge Dictionary — guard | https://dictionary.cambridge.org/us/dictionary/english/guard | (US, accessed 2026-11-20).
+  [3] TotK Shields: Guard and Durability of All 33 — QuestFern | https://questfern.com/totk/weapons/shields/
 added_on: "2026-12-08"
 learning_priority: 2
 audio: shield-guard-equipment.mp3

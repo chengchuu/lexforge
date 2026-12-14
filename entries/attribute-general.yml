@@ -7,12 +7,16 @@ meaning: "（人物或装备的）属性；特征。"
 context: "生命值和精力属于角色属性。"
 example: "Which attribute should I upgrade first?"
 notes: |-
+  登记马匹时查看属性星级。想让马多冲刺几次，就重点比较精力那一项。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: attribute.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — attribute | https://dictionary.cambridge.org/us/pronunciation/english/attribute | US, noun; accessed 2026-12-12
+  [1] TotK Horses: All 14 Stables, Special Horses, Pony Points, Gear | https://questfern.com/totk/guides/horses/
+  [2] Cambridge Dictionary — attribute | https://dictionary.cambridge.org/us/pronunciation/english/attribute | US, noun; accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: attribute-general.mp3

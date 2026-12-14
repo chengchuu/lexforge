@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "补充；恢复"
 example: "Replenish your stamina before taking off."
 notes: |-
+  把精力蚱蜢和怪物素材一起放进锅里煮成精力药，精力消耗后喝下可以补充精力。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: replenish.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — replenish | https://www.oxfordlearnersdictionaries.com/definition/english/replenish | accent: US; accessed 2026-12-05.
+  [1] Energizing Elixir Recipe in TOTK: Ingredients and Effects | https://ragequit.gg/zelda/totk/recipes/energizing-elixir/
+  [2] Oxford Advanced Learner’s Dictionary — replenish | https://www.oxfordlearnersdictionaries.com/definition/english/replenish | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: replenish-equipment.mp3

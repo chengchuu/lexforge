@@ -7,16 +7,20 @@ example: "I earned Pony Points at the stable."
 notes: |-
   发音提示：Pony /ˈpoʊni/ [1]；Points /pɔɪnts/ [2]
 
+  首次到访驿站或登记马匹可获得点数，累计在 Pony Points Card 上，领奖则去查柜台的账本。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Pony Points.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   Pronunciation source: [1] [2]
 
   --- References ---
   [1] 有道词典 — pony | https://dict.youdao.com/result?lang=en&word=pony | 美式英语，查阅于 2026-12-14
   [2] 有道词典 — points | https://dict.youdao.com/result?lang=en&word=points | 美式英语，查阅于 2026-12-14
-  [3] TotKText — Pony Points | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0001.json | key: HorseStable_00_Name, version 1.2.1
+  [3] Zelda Dungeon Wiki · Pony Point | https://www.zeldadungeon.net/wiki/Pony_Point
+  [4] TotKText — Pony Points | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0001.json | key: HorseStable_00_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: pony-points-zelda.mp3

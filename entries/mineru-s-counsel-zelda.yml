@@ -6,15 +6,19 @@ meaning: "米涅鲁的建议；游戏中的回忆标题。"
 notes: |-
   发音提示：Mineru's —；Counsel /ˈkaʊn.səl/ [1]
 
+  调查第三处龙之泪可以看到第五段回忆 Mineru’s Counsel。回看时按回忆编号查找。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Minеру's Counsel.
 
   Pronunciation source: [1]
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   --- References ---
   [1] Cambridge Dictionary — counsel | https://dictionary.cambridge.org/dictionary/english/counsel | US, accessed 2026-12-08
-  [2] TotKText — Mineru's Counsel | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/DragonMemory/0000.json | key: Dm_ZE_0006_PreRender_Title, version 1.2.1
+  [2] PowerPyx · TotK All Memory Locations | https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-memory-locations/
+  [3] TotKText — Mineru's Counsel | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/DragonMemory/0000.json | key: Dm_ZE_0006_PreRender_Title, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: mineru-s-counsel-zelda.mp3

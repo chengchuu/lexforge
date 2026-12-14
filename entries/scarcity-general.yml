@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "稀缺性；短缺。"
 example: "Resource scarcity affects the strategy."
 notes: |-
+  武器、弓和盾的扩充价格各自计算。果实不多时，某一栏再扩一格太贵，可以先查另外两栏。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: scarcity.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — scarcity | https://dictionary.cambridge.org/dictionary/english/scarcity | US; accessed 2026-12-05
+  [1] TotK Inventory Expansion: Hestu Locations and Korok Seed Costs | https://questfern.com/totk/guides/inventory-expansion/
+  [2] Cambridge Dictionary — scarcity | https://dictionary.cambridge.org/dictionary/english/scarcity | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: scarcity-general.mp3

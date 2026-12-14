@@ -7,6 +7,9 @@ meaning: "剩下的。"
 context: "表示还剩余，不是左边。"
 example: "I have ten rupees left."
 notes: |-
+  如果只剩一颗克洛格的果实，可以用来第一次扩充弓袋。若弓袋已经扩过一次，下一格就要两颗。
+  玩法来源：[1]
+
   I have ten rupees left 表示还剩 10 卢比。左边那个 left 读音相同，但是另一个意思。
   I don't have any left 表示上文提到的东西已经一点不剩。I sold all my amber. I don't have any left。
 
@@ -14,10 +17,11 @@ notes: |-
 
   Source: game-zelda-num/20261212-lexforge-collect.md. Source form: not have any left.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — left | https://dictionary.cambridge.org/dictionary/english/left | US, accessed 2026-12-10
+  [1] TotK Inventory Expansion: Hestu Locations and Korok Seed Costs | https://questfern.com/totk/guides/inventory-expansion/
+  [2] Cambridge Dictionary — left | https://dictionary.cambridge.org/dictionary/english/left | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: left-general.mp3

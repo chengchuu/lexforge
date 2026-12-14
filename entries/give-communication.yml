@@ -7,14 +7,22 @@ meaning: "给。"
 context: "过去式 gave，过去分词 given。"
 example: "He gave me a reward."
 notes: |-
+  柯尔天要的是魔犹伊的遗失物。把第一份交给他，他就会把波克布林面罩给你。
+  玩法来源：[1]
+
   give 的过去式是 gave，过去分词是 given。He gave me a reward 表示他给了我奖励。
+
+  I gave him twenty pieces of flint. 接收者是宾语，用 him，不能用 he。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: give.
 
-  Pronunciation source: [1]
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: give.
+
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — give | https://dictionary.cambridge.org/dictionary/english/give | US, accessed 2026-12-10
+  [1] Koltin Locations and Bubbul Gem Rewards · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-koltin-locations-and-bubbul-gem-rewards
+  [2] Cambridge Dictionary — give | https://dictionary.cambridge.org/dictionary/english/give | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: give-communication.mp3

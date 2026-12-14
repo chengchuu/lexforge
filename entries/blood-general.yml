@@ -1,0 +1,22 @@
+id: "blood-general"
+language: "en"
+word: "blood"
+pronunciation: "/blʌd/"
+part_of_speech: "noun"
+meaning: "血液。"
+example: "Blood flows through the body."
+notes: |-
+  说游戏里的血条用 health bar。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: blood.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — blood noun | https://www.oxfordlearnersdictionaries.com/definition/english/blood | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

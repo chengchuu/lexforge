@@ -6,12 +6,16 @@ part_of_speech: "adjective"
 meaning: "剩余的"
 example: "Finish the remaining objectives."
 notes: |-
+  在甲板终端查看五把锁，逐个找还没启动的涡轮。全部转起来后回到终端，再调查一次打开舱口。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: remaining.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — remaining | https://www.oxfordlearnersdictionaries.com/definition/english/remaining | accent: US; accessed 2026-12-05.
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — remaining | https://www.oxfordlearnersdictionaries.com/definition/english/remaining | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: remaining-general.mp3

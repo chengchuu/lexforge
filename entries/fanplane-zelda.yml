@@ -7,16 +7,20 @@ example: "Find Fanplane in your Autobuild designs."
 notes: |-
   发音提示：组成词 fan（风扇） /fæn/ [1]；组成词 plane（飞机） /pleɪn/ [2]
 
+  在地底打败可盖大人后，和附近的魔像交谈领取设计图石板。打开蓝图列表，就能找到 Fanplane。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Fanplane.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] Cambridge Dictionary — fan | https://dictionary.cambridge.org/dictionary/english/fan | 美式英语，查阅于 2026-12-14
   [2] Cambridge Dictionary — plane | https://dictionary.cambridge.org/dictionary/english/plane | 美式英语，查阅于 2026-12-14
-  [3] TotKText — Fanplane | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/AutoBuilderDraft/0000.json | key: Obj_AutoBuilderDraft_00_Name, version 1.2.1
+  [3] PowerPyx · TotK A Mystery in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-a-mystery-in-the-depths-walkthrough/
+  [4] TotKText — Fanplane | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/AutoBuilderDraft/0000.json | key: Obj_AutoBuilderDraft_00_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: fanplane-zelda.mp3

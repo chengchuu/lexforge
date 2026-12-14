@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "插入；投入"
 example: "Insert the material into the container."
 notes: |-
+  在 Jiosin Shrine，先从墙洞正面看方块的投影。把它转到与洞口的 X 形重合，就能把它送到另一边。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: insert.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — insert | https://www.oxfordlearnersdictionaries.com/definition/english/insert_1 | accent: US; accessed 2026-12-05.
+  [1] Jiosin Shrine Location and Solution (TotK) — QuestFern | https://questfern.com/totk/shrines/jiosin-shrine/
+  [2] Oxford Advanced Learner’s Dictionary — insert | https://www.oxfordlearnersdictionaries.com/definition/english/insert_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: insert-general.mp3

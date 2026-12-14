@@ -5,12 +5,16 @@ part_of_speech: "proper noun"
 meaning: "吉尔顿；怪物研究相关角色。"
 example: "I spoke to Kilton near the pond."
 notes: |-
+  在鲁皮湖洞口附近找气球车，和吉尔顿、柯尔天交谈，就能接到寻找遗失物的任务。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Kilton.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Kilton | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0003.json | key: Npc_MamonoShop_Name, version 1.2.1
+  [1] Koltin Locations and Bubbul Gem Rewards · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-koltin-locations-and-bubbul-gem-rewards
+  [2] TotKText — Kilton | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0003.json | key: Npc_MamonoShop_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: kilton-zelda.mp3

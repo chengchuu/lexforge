@@ -1,0 +1,22 @@
+id: "strong-general"
+language: "en"
+word: "strong"
+pronunciation: "/strɔːŋ/"
+part_of_speech: "adjective"
+meaning: "强壮的；强大的。"
+example: "This monster is stronger than the others."
+notes: |-
+  比较两者用 stronger than。最高级是 strongest。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: stronger.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — strong adjective | https://www.oxfordlearnersdictionaries.com/definition/english/strong | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "朝向；方向"
 example: "Check the orientation of the block."
 notes: |-
+  在吉欧希尼欧神庙先看墙洞的轮廓，再旋转方块，让它从正面看呈相同的形状。穿过墙洞后还可以把它铺成桥。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: orientation.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — orientation | https://www.oxfordlearnersdictionaries.com/definition/english/orientation | accent: US; accessed 2026-12-05.
+  [1] Jiosin Shrine Location and Solution (TotK) — QuestFern | https://questfern.com/totk/shrines/jiosin-shrine/
+  [2] Oxford Advanced Learner’s Dictionary — orientation | https://www.oxfordlearnersdictionaries.com/definition/english/orientation | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: orientation-puzzle.mp3

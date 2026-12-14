@@ -7,18 +7,22 @@ meaning: "骑；乘坐。"
 context: "过去式 rode，过去分词 ridden。"
 example: "I can ride a horse."
 notes: |-
+  乘矿车登死亡之山时可以在半山平台停靠，也可以一路坐到轨道尽头。
+  玩法来源：[1]
+
   ride 可以是骑马，也可以是乘坐。drive 才是操控车辆。跨上马的动作可以用 mount。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: ride.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Skoll 的 mounted knight 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Skoll 的 mounted knight 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — ride | https://dictionary.cambridge.org/dictionary/english/ride | US, accessed 2026-12-10
-  [2] mounted knight · Skoll（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/skoll/mounted-knight.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — ride | https://dictionary.cambridge.org/dictionary/english/ride | US, accessed 2026-12-10
+  [3] mounted knight · Skoll（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/skoll/mounted-knight.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: ride-general.png
 added_on: "2026-12-09"
 learning_priority: 1

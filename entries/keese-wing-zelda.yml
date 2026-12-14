@@ -8,18 +8,22 @@ example: "A Keese Wing is useful for long shots."
 notes: |-
   发音提示：Keese —；Wing /wɪŋ/ [1]
 
-  游戏画面：Keese Wing [2]。
+  需要蝙蝠的翅膀时，可以夜里寻找蝙蝠群。留意发光的眼睛，打败蝙蝠后检查掉落物，未必每只都掉翅膀。
+  玩法来源：[2]
+
+  游戏画面：Keese Wing [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Keese Wing.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/wing | Collins Dictionary — wing; wing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Keese Wing · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Keese_Wing_Model.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0016.json | key: Item_Enemy_18_Name; version: 1.2.1.
+  [2] Where to farm Keese Wings in TotK (TotK) · Pro Game Guides | https://progameguides.com/zelda-tears-of-the-kingdom/where-to-farm-keese-wings-in-totk-zelda-tears-of-the-kingdom/
+  [3] Keese Wing · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Keese_Wing_Model.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0016.json | key: Item_Enemy_18_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

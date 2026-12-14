@@ -1,0 +1,26 @@
+id: "ripen-material"
+language: "en"
+word: "ripen"
+pronunciation: "/ˈraɪpən/"
+part_of_speech: "verb"
+meaning: "成熟；变熟。"
+example: "The fruit will ripen soon."
+notes: |-
+  任务 Cash In on Ripened Flint 里的 ripened 用来形容 Gomo 能尝出的特殊燧石。
+  玩法来源：[1]
+
+  ripened 是过去分词。任务名借用了果实成熟的说法，不据此推断有等待成熟的操作。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: ripened.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Cash In on Ripened Flint · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/FullyRipenedFlintstones
+  [2] Oxford Advanced Learner’s Dictionary — ripen verb | https://www.oxfordlearnersdictionaries.com/definition/english/ripen | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material

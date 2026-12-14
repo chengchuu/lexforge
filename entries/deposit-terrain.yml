@@ -7,14 +7,18 @@ meaning: "矿床；自然聚集在地下的矿物。"
 context: "ore deposit 中的名词含义。"
 example: "We discovered a mineral deposit."
 notes: |-
+  打碎黑色矿床后，留意地上的闪光物。可能捡到琥珀、红宝石或燧石。
+  玩法来源：[1]
+
   Break the ore deposit to collect minerals.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: deposit.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — deposit | https://dictionary.cambridge.org/us/pronunciation/english/deposit | US, accessed 2026-12-12
+  [1] TotK · Ore Deposit - How To Mine Black Rocks Guide - GameWith | https://gamewith.net/zelda-totk/article/show/38917
+  [2] Cambridge Dictionary — deposit | https://dictionary.cambridge.org/us/pronunciation/english/deposit | US, accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: deposit-terrain.mp3

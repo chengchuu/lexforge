@@ -7,16 +7,20 @@ meaning: "矿石。"
 context: "矿物资源及矿藏。"
 example: "The rock contains valuable ore."
 notes: |-
+  打碎黑色矿床后，留意地上的闪光物。可能捡到琥珀、红宝石或燧石。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: ore.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Faithtoken 的 ore 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Faithtoken 的 ore 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — ore | https://dictionary.cambridge.org/dictionary/english/ore | US; accessed 2026-12-05
-  [2] ore — Faithtoken（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/faithtoken/ore.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] TotK · Ore Deposit - How To Mine Black Rocks Guide - GameWith | https://gamewith.net/zelda-totk/article/show/38917
+  [2] Cambridge Dictionary — ore | https://dictionary.cambridge.org/dictionary/english/ore | US; accessed 2026-12-05
+  [3] ore — Faithtoken（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/faithtoken/ore.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: ore-terrain.png
 added_on: "2026-12-05"
 learning_priority: 1

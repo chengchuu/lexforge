@@ -1,0 +1,26 @@
+id: "wood-material"
+language: "en"
+word: "wood"
+pronunciation: "/wʊd/"
+part_of_speech: "noun"
+meaning: "木材；木料。"
+example: "I need some wood."
+notes: |-
+  需要生火时，把木柴和燧石放在一起，打出火花点燃木柴。
+  玩法来源：[1]
+
+  some wood 泛指木料。说三根原木用 three logs。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: wood.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TotK · Tips, Tricks and Life Hacks · Zelda Tears Of The Kingdom - GameWith | https://gamewith.net/zelda-totk/article/show/38927
+  [2] Oxford Advanced Learner’s Dictionary — wood noun | https://www.oxfordlearnersdictionaries.com/definition/english/wood | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - material

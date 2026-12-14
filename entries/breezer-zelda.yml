@@ -5,12 +5,16 @@ part_of_speech: "proper noun"
 meaning: "乌玛纳利号；音乐家的马车名称。"
 example: "The musicians need to move Breezer."
 notes: |-
+  森林驿站舞台上的乐手会提到出事故的马车 Breezer。修好这辆车，备好马，就能载他们去演奏。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Breezer.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Breezer | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json | key: UmanariGO, version 1.2.1
+  [1] Zelda Dungeon Wiki · Violynne | https://www.zeldadungeon.net/wiki/Violynne
+  [2] TotKText — Breezer | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Reference/0001.json | key: UmanariGO, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: breezer-zelda.mp3

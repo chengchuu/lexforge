@@ -6,16 +6,20 @@ meaning: "魔王诞生；游戏中的回忆标题。"
 notes: |-
   发音提示：Birth —；of —；the —；Demon /ˈdimən/ [1]；King /kɪŋ/ [2]
 
+  调查第八处龙之泪可以解锁第十段回忆 Birth of the Demon King。查进度时留意两套编号。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Birth of the Demon King.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/demon | Collins Dictionary — demon; demon in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/king | Collins Dictionary — king; king in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] TotKText — Birth of the Demon King | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/DragonMemory/0000.json | key: DmT_ZE_Birth_PreRender_Title, version 1.2.1
+  [3] PowerPyx · TotK All Memory Locations | https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-memory-locations/
+  [4] TotKText — Birth of the Demon King | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/DragonMemory/0000.json | key: DmT_ZE_Birth_PreRender_Title, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: birth-of-the-demon-king-zelda.mp3

@@ -6,16 +6,20 @@ part_of_speech: "verb"
 meaning: "使破碎；粉碎"
 example: "The cracked ice shattered on impact."
 notes: |-
+  从天鸟船东侧滑向地下一层，打碎堵在入口的冰柱，就能进入齿轮走廊。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: shatter.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Lorc 的 shattered glass 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Lorc 的 shattered glass 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — shatter | https://www.oxfordlearnersdictionaries.com/definition/english/shatter | accent: US; accessed 2026-12-05.
-  [2] shattered glass · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/shattered-glass.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — shatter | https://www.oxfordlearnersdictionaries.com/definition/english/shatter | accent: US; accessed 2026-12-05.
+  [3] shattered glass · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/shattered-glass.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: shatter-puzzle.png
 added_on: "2026-12-03"
 learning_priority: 2

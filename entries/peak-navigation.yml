@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "山峰；顶峰"
 example: "The peak is covered in snow."
 notes: |-
+  拿回丘栗的弓后，朝新标记爬上海布拉山山顶，再借丘栗的风滑向更高的浮空平台。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: peak.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Lorc 的 mountaintop 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Lorc 的 mountaintop 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — peak | https://www.oxfordlearnersdictionaries.com/definition/english/peak_1 | accent: US; accessed 2026-12-05.
-  [2] mountaintop · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/mountaintop.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK - Tulin of Rito Village Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tulin-of-rito-village-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — peak | https://www.oxfordlearnersdictionaries.com/definition/english/peak_1 | accent: US; accessed 2026-12-05.
+  [3] mountaintop · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/mountaintop.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: peak-navigation.png
 added_on: "2026-12-03"
 learning_priority: 1

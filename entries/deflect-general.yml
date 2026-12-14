@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "使偏转；挡开"
 example: "The shield deflected the projectile."
 notes: |-
+  在伊乔欧神庙用石板盾挡开喷来的火焰，穿过通道。下一间还能借火箭盾升空，滑到终点。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: deflect.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — deflect | https://www.oxfordlearnersdictionaries.com/definition/english/deflect | accent: US; accessed 2026-12-05.
+  [1] PowerPyx · TotK - Ijo-o Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-ijo-o-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — deflect | https://www.oxfordlearnersdictionaries.com/definition/english/deflect | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: deflect-general.mp3

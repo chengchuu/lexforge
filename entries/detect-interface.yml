@@ -6,14 +6,18 @@ part_of_speech: "verb"
 meaning: "探测；检测；发现。"
 example: "Detect changes in the system."
 notes: |-
+  解锁 Sensor + 后，在地图上按 Y，选择从图鉴指定目标。要找的对象须已登记在图鉴中。
+  玩法来源：[1]
+
   detect 指察觉到存在的信号；discover 指发现原先未知的事物；identify 指确认某物是什么。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: detect.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — detect | https://dictionary.cambridge.org/dictionary/english/detect | US, accessed 2026-12-08
+  [1] TotK · Sensor + - How To Unlock & Uses - GameWith | https://gamewith.net/zelda-totk/article/show/39210
+  [2] Cambridge Dictionary — detect | https://dictionary.cambridge.org/dictionary/english/detect | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: detect-interface.mp3

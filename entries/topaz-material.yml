@@ -1,0 +1,26 @@
+id: "topaz-material"
+language: "en"
+word: "topaz"
+pronunciation: "/ˈtəʊpæz/"
+part_of_speech: "noun"
+meaning: "黄玉；托帕石。"
+example: "Actually, I don't have enough topaz yet."
+notes: |-
+  当 Ramella 要收黄玉时，凑齐十块再卖给她，可以得到 1,000 卢比。
+  玩法来源：[1]
+
+  作为材料按块数时说 ten pieces of topaz。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: topaz.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TotK Gem Farming: Diamonds, Rubies, Sapphires and Topaz | https://questfern.com/totk/guides/gem-farming/
+  [2] Oxford Advanced Learner’s Dictionary — topaz noun | https://www.oxfordlearnersdictionaries.com/definition/english/topaz | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - material

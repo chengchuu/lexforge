@@ -7,20 +7,24 @@ example: "The Incomplete Stable is still in my Adventure Log."
 notes: |-
   发音提示：The —；Incomplete /ˌɪn.kəmˈpliːt/ [1]；Stable /ˈsteɪbəl/ [2]
 
-  游戏画面：The Incomplete Stable [3]。出处：[4]。
+  在监视堡垒南口接下修马厩的委托，用究极手转动地上的木板，嵌进屋顶缺口。修好后就能寄马。
+  玩法来源：[3]
+
+  游戏画面：The Incomplete Stable [4]。出处：[5]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: The Incomplete Stable.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [5]
+  Game text reference: [6]
 
   --- References ---
   [1] Cambridge Dictionary — incomplete | https://dictionary.cambridge.org/dictionary/english/incomplete | US; accessed 2026-12-05
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stable | Collins Dictionary — stable; stable in American English 2; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] The Incomplete Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/ce/TotK_The_Incomplete_Stable.png/320px-TotK_The_Incomplete_Stable.png
-  [4] The Incomplete Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/The_Incomplete_Stable
-  [5] TotKText — The Incomplete Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_BuildingMaterialsTutorial/0000.json | key: Name; version: 1.2.1
+  [3] PowerPyx · TotK - The Incomplete Stable Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-incomplete-stable-walkthrough/
+  [4] The Incomplete Stable · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/ce/TotK_The_Incomplete_Stable.png/320px-TotK_The_Incomplete_Stable.png
+  [5] The Incomplete Stable（Zelda Wiki） | https://zeldawiki.wiki/wiki/The_Incomplete_Stable
+  [6] TotKText — The Incomplete Stable | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_BuildingMaterialsTutorial/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: the-incomplete-stable-zelda.mp3

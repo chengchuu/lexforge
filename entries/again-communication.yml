@@ -1,0 +1,26 @@
+id: "again-communication"
+language: "en"
+word: "again"
+pronunciation: "/əˈɡen/"
+part_of_speech: "adverb"
+meaning: "再一次；又。"
+example: "I talked to him again."
+notes: |-
+  如果料理袋满了没能领到肉排，腾出空间后再和 Cooke 说一次话。
+  玩法来源：[1]
+
+  try again 表示再试一次。again and again 强调反复。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: again.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Rock Roast or Dust · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/MeatRock
+  [2] Oxford Advanced Learner’s Dictionary — again adverb | https://www.oxfordlearnersdictionaries.com/definition/english/again | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

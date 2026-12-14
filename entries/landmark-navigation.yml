@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "地标"
 example: "Use the tower as a landmark."
 notes: |-
+  从海布拉山南岳的洞窟出来，往波克布林营地北边的山顶走。夏利巴山上那棵孤树就是找丘栗的地标。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: landmark.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — landmark | https://www.oxfordlearnersdictionaries.com/definition/english/landmark | accent: US; accessed 2026-12-05.
+  [1] Zelda Dungeon Wiki · Walkthrough:Rito Village (Tears of the Kingdom) | https://zeldadungeon.net/wiki/Walkthrough%3ARito_Village_%28Tears_of_the_Kingdom%29
+  [2] Oxford Advanced Learner’s Dictionary — landmark | https://www.oxfordlearnersdictionaries.com/definition/english/landmark | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: landmark-navigation.mp3

@@ -7,16 +7,20 @@ example: "Check Messages from an Ancient Era before you photograph the next tabl
 notes: |-
   发音提示：Messages —；from —；an —；Ancient /ˈeɪntʃənt/ [1]；Era /ˈer.ə/ [2]
 
+  在监视堡垒找到刻有古代文字的石板，和里德乌交谈，再去卡卡利科村的调查队据点找他，继续解读碑文。
+  玩法来源：[3]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: Messages from an Ancient Era.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/ancient | Collins Dictionary — ancient; ancient in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] Cambridge Dictionary — era | https://dictionary.cambridge.org/dictionary/english/era | US; accessed 2026-12-05
-  [3] TotKText — Messages from an Ancient Era | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_ZonauReliefSearch/0000.json | key: Name; version: 1.2.1
+  [3] PowerPyx · TotK Messages from an Ancient Era Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-messages-from-an-ancient-era-walkthrough/
+  [4] TotKText — Messages from an Ancient Era | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_ZonauReliefSearch/0000.json | key: Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 2
 audio: messages-from-an-ancient-era-zelda.mp3

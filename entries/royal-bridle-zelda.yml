@@ -7,16 +7,20 @@ example: "I fitted my horse with the Royal Bridle."
 notes: |-
   发音提示：Royal /ˈrɔɪəl/ [1]；Bridle /ˈbraɪ.dəl/ [2]
 
+  把塞尔达的黄金马带回雪原驿站，完成支线后可同时获得王族缰绳和王族马鞍。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Royal Bridle.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/royal | Collins Dictionary — royal; royal in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
   [2] Cambridge Dictionary — bridle | https://dictionary.cambridge.org/dictionary/english/bridle | US, accessed 2026-12-08
-  [3] TotKText — Royal Bridle | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Horse/0000.json | key: GameRomHorseReins_02_Name, version 1.2.1
+  [3] TotK Horses: All 14 Stables, Special Horses, Pony Points, Gear | https://questfern.com/totk/guides/horses/
+  [4] TotKText — Royal Bridle | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Horse/0000.json | key: GameRomHorseReins_02_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: royal-bridle-zelda.mp3

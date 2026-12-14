@@ -6,21 +6,25 @@ part_of_speech: "proper noun"
 meaning: "照相机；用于拍照的功能。"
 example: "Use the Camera to photograph the statue."
 notes: |-
+  在地底与洛贝利交谈解锁照相机，把雕像拍进画面，确认保存后再回去交任务。
+  玩法来源：[1]
+
   Use the Camera to record the monster encounter.
 
-  游戏画面：Camera [1]。出处：[2]。
+  游戏画面：Camera [2]。出处：[3]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Camera.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
-  Pronunciation source: [4]
+  Pronunciation source: [5]
 
   --- References ---
-  [1] Camera · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/e/e7/TotK_Camera_Icon.png
-  [2] Camera（Zelda Wiki） | https://zeldawiki.wiki/wiki/Camera
-  [3] TotKText — Camera | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_Camera_Name; version: 1.2.1
-  [4] Cambridge Dictionary — camera | https://dictionary.cambridge.org/pronunciation/english/camera | US, accessed 2026-12-13
+  [1] PowerPyx · TotK - Camera Work in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-camera-work-in-the-depths-walkthrough/
+  [2] Camera · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/e/e7/TotK_Camera_Icon.png
+  [3] Camera（Zelda Wiki） | https://zeldawiki.wiki/wiki/Camera
+  [4] TotKText — Camera | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_Camera_Name; version: 1.2.1
+  [5] Cambridge Dictionary — camera | https://dictionary.cambridge.org/pronunciation/english/camera | US, accessed 2026-12-13
 added_on: "2026-12-05"
 learning_priority: 2
 audio: camera-zelda.mp3

@@ -1,0 +1,26 @@
+id: "worth-trading"
+language: "en"
+word: "worth"
+pronunciation: "/wɜːrθ/"
+part_of_speech: "adjective"
+meaning: "价值为；值……钱。"
+example: "How much is this gem worth?"
+notes: |-
+  比较收购价时注意单位。普通商店按颗计价，Ramella 的报价针对指定宝石的十颗总价。
+  玩法来源：[1]
+
+  表示价值时用 be worth 加金额。Is it worth buying? 则问是否值得买。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: worth.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TotK Gem Farming: Diamonds, Rubies, Sapphires and Topaz | https://questfern.com/totk/guides/gem-farming/
+  [2] Oxford Advanced Learner’s Dictionary — worth adjective | https://www.oxfordlearnersdictionaries.com/definition/english/worth | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - trading

@@ -1,0 +1,28 @@
+id: "rock-roast-zelda"
+language: "en"
+word: "Rock Roast"
+part_of_speech: "noun phrase"
+meaning: "鼓隆族食用的岩石烤肉。"
+example: "Bring back a Rock Roast."
+notes: |-
+  发音提示：Rock /rɑːk/ [1]；Roast /rəʊst/ [2]
+
+  做 Meat for Meat 时，先用水龙头冷却熔岩铺路，再用究极手把岩石烤肉移到对岸，带回餐厅找 Mezer。
+  玩法来源：[3]
+
+  在食品名里 roast 指烤制的食物。这里沿用对话中的简称。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: Rock Roast.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — rock noun | https://www.oxfordlearnersdictionaries.com/definition/english/rock | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — roast noun | https://www.oxfordlearnersdictionaries.com/definition/english/roast_2 | US, accessed 2026-12-14
+  [3] Zelda Tears of the Kingdom Meat for Meat Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-meat-for-meat-walkthrough/
+added_on: "2026-12-14"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - food

@@ -7,14 +7,18 @@ meaning: "过程。"
 context: "事情进行的过程。不是已经取得的进度。"
 example: "This process takes time."
 notes: |-
+  坐矿车登山时，风扇停下后要等电量恢复。充电过程中车可能后滑，电量恢复再启动就能继续上山。
+  玩法来源：[1]
+
   process 是过程。progress 是进展。保存游戏时要保存的是 progress，不是 process。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: process.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — process | https://dictionary.cambridge.org/dictionary/english/process | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — process | https://dictionary.cambridge.org/dictionary/english/process | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: process-general.mp3

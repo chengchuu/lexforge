@@ -7,14 +7,18 @@ meaning: "花费。"
 context: "主语是付钱或花时间的人。"
 example: "I spent 700 rupees on the armor."
 notes: |-
+  进总部旁的高温洞穴前，可以花 700 卢比买耐火石铠。这里说的是玩家花了多少钱。
+  玩法来源：[1]
+
   spend 的过去式和过去分词是 spent。人花钱用 spend。商品本身的价格用 cost，例如 The armor cost 700 rupees。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: spend.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — spend | https://dictionary.cambridge.org/dictionary/english/spend | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — spend | https://dictionary.cambridge.org/dictionary/english/spend | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: spend-general.mp3

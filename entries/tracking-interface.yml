@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "跟踪；追踪。"
 example: "Route tracking helps me retrace my steps."
 notes: |-
+  解锁足迹模式后，在地图上调出走过的路线，就能循着记录回找刚才经过的地点。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: tracking.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — tracking | https://dictionary.cambridge.org/dictionary/english/tracking | US, accessed 2026-12-08
+  [1] Zelda Dungeon Wiki · Presenting: Hero's Path Mode! | https://zeldadungeon.net/wiki/Presenting%3A_Hero%27s_Path_Mode%21
+  [2] Cambridge Dictionary — tracking | https://dictionary.cambridge.org/dictionary/english/tracking | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: tracking-interface.mp3

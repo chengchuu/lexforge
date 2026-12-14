@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "板条箱；货箱"
 example: "Break the wooden crate."
 notes: |-
+  箭快用完时，检查附近的木箱。打碎后有机会捡到成捆的箭，不必每次都回商店。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: crate.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 wooden crate 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 wooden crate 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — crate | https://www.oxfordlearnersdictionaries.com/definition/english/crate_1 | accent: US; accessed 2026-12-05.
-  [2] wooden crate · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/wooden-crate.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] TotK Arrow Farming: Cheapest Shops, Depths Iron Boxes, Lynels | https://questfern.com/totk/guides/arrow-farming/
+  [2] Oxford Advanced Learner’s Dictionary — crate | https://www.oxfordlearnersdictionaries.com/definition/english/crate_1 | accent: US; accessed 2026-12-05.
+  [3] wooden crate · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/wooden-crate.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: crate-puzzle.png
 added_on: "2026-12-03"
 learning_priority: 2

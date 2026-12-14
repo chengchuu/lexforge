@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "效力；强度"
 example: "Check the potency of the effect."
 notes: |-
+  做过一道料理后，在料理笔记里查看效果。抗寒等级告诉你能抵御多强的寒冷，持续时间告诉你能维持多久。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: potency.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — potency | https://www.oxfordlearnersdictionaries.com/definition/english/potency | accent: US; accessed 2026-12-05.
+  [1] TotK · How To Cook Guide - Cooking Pot - GameWith | https://gamewith.net/zelda-totk/article/show/38906
+  [2] Oxford Advanced Learner’s Dictionary — potency | https://www.oxfordlearnersdictionaries.com/definition/english/potency | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: potency-equipment.mp3

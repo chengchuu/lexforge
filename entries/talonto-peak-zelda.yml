@@ -8,18 +8,22 @@ example: "Head toward Talonto Peak."
 notes: |-
   发音提示：Talonto —；Peak /piːk/ [1]
 
-  游戏画面：Talonto Peak [2]。
+  从海布拉山南岳的洞窟出来，往波克布林营地北边的山顶走。夏利巴山上那棵孤树就是找丘栗的地标。
+  玩法来源：[2]
+
+  游戏画面：Talonto Peak [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Talonto Peak.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — peak | https://www.oxfordlearnersdictionaries.com/definition/english/peak_1 | accent: US; accessed 2026-12-05.
-  [2] Talonto Peak · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Talonto_Peak.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: ShariverMt; version: 1.2.1.
+  [2] Zelda Dungeon Wiki · Walkthrough:Rito Village (Tears of the Kingdom) | https://zeldadungeon.net/wiki/Walkthrough%3ARito_Village_%28Tears_of_the_Kingdom%29
+  [3] Talonto Peak · Croxodile（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Talonto_Peak.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0011.json | key: ShariverMt; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

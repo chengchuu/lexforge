@@ -7,12 +7,16 @@ meaning: "路径；通路。"
 context: "Missing Pathways。"
 example: "Find an alternative pathway."
 notes: |-
+  初始空岛遇到断桥时，可以用究极手把三根原木首尾相接，横跨断口铺出一条能走的路。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: pathway.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — pathway | https://dictionary.cambridge.org/dictionary/english/pathway | US; accessed 2026-12-05
+  [1] PowerPyx · TotK - The Closed Door Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-closed-door-walkthrough/
+  [2] Cambridge Dictionary — pathway | https://dictionary.cambridge.org/dictionary/english/pathway | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: pathway-zelda.mp3

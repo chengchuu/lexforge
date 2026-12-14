@@ -7,16 +7,20 @@ example: "I explored Pico Pond Cave."
 notes: |-
   发音提示：Pico —；Pond /pɑːnd/ [1]；Cave /keɪv/ [2]
 
+  在鲁皮湖东北侧找洞口，和吉尔顿交谈触发委托。手头没有魔犹伊的遗失物时，可以进洞找一份。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Pico Pond Cave.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] Oxford Advanced Learner’s Dictionary — pond | https://www.oxfordlearnersdictionaries.com/definition/english/pond | accent: US; accessed 2026-12-05.
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/cave | Collins Dictionary — cave; cave in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] TotKText — Pico Pond Cave | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_HyruleForest_0006, version 1.2.1
+  [3] Zelda Dungeon Wiki · Pico Pond Cave | https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_desktop&title=Pico_Pond_Cave
+  [4] TotKText — Pico Pond Cave | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0001.json | key: Cave_HyruleForest_0006, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: pico-pond-cave-zelda.mp3

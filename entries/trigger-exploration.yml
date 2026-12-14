@@ -7,16 +7,20 @@ meaning: "触发；使任务或事件开始。"
 context: "任务未因 NPC 对话而开始。"
 example: "Talking to the NPC didn't trigger the quest."
 notes: |-
+  用蓝图修好第二辆车会触发对话和战斗。战胜可盖大人后，还会触发追踪他的支线。
+  玩法来源：[1]
+
   The dialogue failed to trigger the quest.
 
   Talking to Josha didn't trigger the quest.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: trigger.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — trigger | https://dictionary.cambridge.org/us/pronunciation/english/trigger | US, accessed 2026-12-12
+  [1] PowerPyx · TotK A Mystery in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-a-mystery-in-the-depths-walkthrough/
+  [2] Cambridge Dictionary — trigger | https://dictionary.cambridge.org/us/pronunciation/english/trigger | US, accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: trigger-exploration.mp3

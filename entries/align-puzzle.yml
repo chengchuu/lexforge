@@ -6,14 +6,18 @@ part_of_speech: "verb"
 meaning: "对齐"
 example: "Align the missing piece with the gap."
 notes: |-
+  修乐团的车时，把两个轮子装正，留出乘客的位置，再告诉米洛央可以上车。
+  玩法来源：[1]
+
   先观察缺口，再旋转方块，使两者对齐。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: align.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — align | https://www.oxfordlearnersdictionaries.com/definition/english/align | accent: US; accessed 2026-12-05.
+  [1] All Great Fairy Locations and Unlock Quests · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-all-great-fairy-locations-and-unlock-quests
+  [2] Oxford Advanced Learner’s Dictionary — align | https://www.oxfordlearnersdictionaries.com/definition/english/align | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: align-puzzle.mp3

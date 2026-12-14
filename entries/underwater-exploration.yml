@@ -1,0 +1,26 @@
+id: "underwater-exploration"
+language: "en"
+word: "underwater"
+pronunciation: "/ˌʌndərˈwɔːtər/"
+part_of_speech: "adverb"
+meaning: "在水下。"
+example: "Look underwater for the chest."
+notes: |-
+  进入 Mogawak Shrine 后往右边的水下看，那里有一个宝箱。
+  玩法来源：[1]
+
+  这里修饰 look，回答往哪里看。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: underwater.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Mogawak Shrine - Zelda Dungeon Wiki, a The Legend of Zelda wiki | https://www.zeldadungeon.net/wiki/Mogawak_Shrine
+  [2] Oxford Advanced Learner’s Dictionary — underwater adverb | https://www.oxfordlearnersdictionaries.com/definition/english/underwater | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - exploration

@@ -1,0 +1,22 @@
+id: "compete-general"
+language: "en"
+word: "compete"
+pronunciation: "/kəmˈpiːt/"
+part_of_speech: "verb"
+meaning: "竞争；参加比赛。"
+example: "I'm competing against another player."
+notes: |-
+  compete against someone 表示与某人竞争。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: compete.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — compete verb | https://www.oxfordlearnersdictionaries.com/definition/english/compete | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

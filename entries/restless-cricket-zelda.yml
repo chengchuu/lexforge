@@ -8,19 +8,23 @@ example: "Use a Restless Cricket in an elixir."
 notes: |-
   发音提示：Restless /ˈrestləs/ [1]；Cricket /ˈkrɪk.ɪt/ [2]
 
-  游戏画面：Restless Cricket [3]。
+  把精力蚱蜢和怪物素材一起放进锅里煮成精力药，精力消耗后喝下可以补充精力。
+  玩法来源：[3]
+
+  游戏画面：Restless Cricket [4]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Restless Cricket.
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   Pronunciation source: [1] [2]
 
   --- References ---
   [1] 有道词典 — restless | https://dict.youdao.com/result?lang=en&word=restless | 美式英语，查阅于 2026-12-14
   [2] Cambridge Dictionary — cricket | https://dictionary.cambridge.org/dictionary/english/cricket | 美式英语，查阅于 2026-12-14
-  [3] Restless Cricket · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Restless_Cricket_Model.png
-  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0000.json | key: Animal_Insect_H_Name; version: 1.2.1.
+  [3] Energizing Elixir Recipe in TOTK: Ingredients and Effects | https://ragequit.gg/zelda/totk/recipes/energizing-elixir/
+  [4] Restless Cricket · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Restless_Cricket_Model.png
+  [5] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0000.json | key: Animal_Insect_H_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 audio: restless-cricket-zelda.mp3

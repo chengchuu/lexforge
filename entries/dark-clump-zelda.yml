@@ -7,15 +7,19 @@ example: "I saved some Dark Clump for cooking."
 notes: |-
   发音提示：Clump /klʌmp/ [1]
 
+  从地底带回一个魄，交给监视堡垒的魔人像。它会送你暗之块，并开启交易。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Dark Clump.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — clump | https://dictionary.cambridge.org/dictionary/english/clump | 美式英语，查阅于 2026-12-14
-  [2] TotKText — Dark Clump | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Material_11_Name, version 1.2.1
+  [2] TotK Bargainer Statues: All 7 Locations, Poe Prices and Rewards | https://questfern.com/totk/guides/bargainer-statues/
+  [3] TotKText — Dark Clump | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0018.json | key: Item_Material_11_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: dark-clump-zelda.mp3

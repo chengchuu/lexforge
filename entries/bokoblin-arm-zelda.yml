@@ -8,18 +8,22 @@ example: "The Bokoblin Arm breaks quickly."
 notes: |-
   发音提示：Arm /ɑɹm/ [1]
 
-  游戏画面：Bokoblin Arm [2]。
+  捡到波克布林之骨时留意它很容易损坏，基础耐久只有 5。长途探索别只留这一件。
+  玩法来源：[2]
+
+  游戏画面：Bokoblin Arm [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Bokoblin Arm.
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Wiktionary — arm | https://en.wiktionary.org/wiki/arm#English | General American，查阅于 2026-12-14
-  [2] Bokoblin Arm · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Bokoblin_Arm_Model.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0009.json | key: Weapon_Sword_019_Name; version: 1.2.1.
+  [2] Bokoblin Arm Locations, Stats and Effects｜Zelda: Tears of the Kingdom | https://www.gamertw.com/en/zelda/totk/weapon/Bokoblin-Arm
+  [3] Bokoblin Arm · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Bokoblin_Arm_Model.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0009.json | key: Weapon_Sword_019_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

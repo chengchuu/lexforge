@@ -7,18 +7,22 @@ meaning: "球棒。"
 context: "使用组装机构击打石球。"
 example: "The bat strikes the rolling ball."
 notes: |-
+  在马亚奇诺乌神庙，把长杆装在旋转机关上当球棒。击打水晶开关让杆转半圈，把滚球打向靶子。没打中就再敲一次复位。
+  玩法来源：[1]
+
   Activate the switch to swing the bat.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: bat.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 baseball bat 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 baseball bat 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — bat | https://dictionary.cambridge.org/dictionary/english/bat | US; accessed 2026-12-05
-  [2] baseball bat — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/baseball-bat.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK - Mayachin Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mayachin-shrine-walkthrough/
+  [2] Cambridge Dictionary — bat | https://dictionary.cambridge.org/dictionary/english/bat | US; accessed 2026-12-05
+  [3] baseball bat — Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/baseball-bat.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: bat-puzzle.png
 added_on: "2026-12-05"
 learning_priority: 1

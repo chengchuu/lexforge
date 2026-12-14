@@ -1,0 +1,26 @@
+id: "fireproof-terrain"
+language: "en"
+word: "fireproof"
+pronunciation: "/ˈfaɪərpruːf/"
+part_of_speech: "adjective"
+meaning: "防火的；耐火的。"
+example: "I need fireproof equipment."
+notes: |-
+  在火山地区可用 Fireproof Elixir 防止起火。药名里有 Fireproof，实际提供的效果叫 Flame Guard。
+  玩法来源：[1]
+
+  形容词可以放在名词前，如 fireproof clothing。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: fireproof.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Tears of the Kingdom Elixirs - Zelda Dungeon Wiki, a The Legend of Zelda wiki | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Elixirs
+  [2] Oxford Advanced Learner’s Dictionary — fireproof adjective | https://www.oxfordlearnersdictionaries.com/definition/english/fireproof | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - terrain

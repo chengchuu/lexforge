@@ -1,0 +1,22 @@
+id: "competition-general"
+language: "en"
+word: "competition"
+pronunciation: "/ˌkɑːmpəˈtɪʃn/"
+part_of_speech: "noun"
+meaning: "比赛；竞争。"
+example: "She entered a competition."
+notes: |-
+  enter a competition 表示报名参赛。个人限时挑战也可以只说 a challenge。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: competition.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — competition noun | https://www.oxfordlearnersdictionaries.com/definition/english/competition | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - general

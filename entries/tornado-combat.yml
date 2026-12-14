@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "龙卷风"
 example: "A tornado blocked my path."
 notes: |-
+  急冻盖拉进入第二阶段后会放出龙卷风。留意它从下方出现的时机，用丘栗的风避开攻击。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: tornado.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Lorc 的 tornado 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Lorc 的 tornado 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — tornado | https://www.oxfordlearnersdictionaries.com/definition/english/tornado | accent: US; accessed 2026-12-05.
-  [2] tornado · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/tornado.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — tornado | https://www.oxfordlearnersdictionaries.com/definition/english/tornado | accent: US; accessed 2026-12-05.
+  [3] tornado · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/tornado.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: tornado-combat.png
 added_on: "2026-12-03"
 learning_priority: 1

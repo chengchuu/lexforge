@@ -7,16 +7,20 @@ example: "The device produces an electric discharge."
 notes: |-
   发音提示：electric /ɪˈlek.trɪk/ [1]
 
+  敌人在水里时，可以把电流果投进水中使其触电。自己也要避开放电区域。
+  玩法来源：[2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: electric discharge.
 
-  配图：Lorc 的 lightning arc 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Lorc 的 lightning arc 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — electric | https://dictionary.cambridge.org/dictionary/english/electric | 美式英语，查阅于 2026-12-14
-  [2] lightning arc · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/lightning-arc.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [2] TotK · How To Throw Items & Best Throwable Items · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-how-to-throw-items-and-best-throwable-items
+  [3] lightning arc · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/lightning-arc.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: electric-discharge-combat.png
 added_on: "2026-12-03"
 learning_priority: 2

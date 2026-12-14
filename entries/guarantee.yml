@@ -1,0 +1,26 @@
+id: "guarantee"
+language: "en"
+word: "guarantee"
+pronunciation: "/ˌɡærənˈtiː/"
+part_of_speech: "noun"
+meaning: "保证；保障。"
+example: "There's no guarantee of success."
+notes: |-
+  交出普通燧石不保证拿到报酬，Gomo 要从中尝出成熟的燧石才会付款。
+  玩法来源：[1]
+
+  也可作动词。I can't guarantee success. 说结果没有保证，用 The reward isn't guaranteed.
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: guarantee.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Cash In on Ripened Flint · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/FullyRipenedFlintstones
+  [2] Oxford Advanced Learner’s Dictionary — guarantee noun | https://www.oxfordlearnersdictionaries.com/definition/english/guarantee_2 | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

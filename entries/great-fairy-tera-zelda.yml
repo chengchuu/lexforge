@@ -7,20 +7,24 @@ example: "I want to meet Great Fairy Tera."
 notes: |-
   发音提示：Great /ɡreɪt/ [1]；Fairy /ˈfer.i/ [2]
 
-  游戏画面：Great Fairy Tera [3]。出处：[4]。
+  先从森林驿站送乐团去为蒂拉演奏，开启防具强化。之后每唤醒一位大妖精就能再提升一档。
+  玩法来源：[3]
+
+  游戏画面：Great Fairy Tera [4]。出处：[5]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Great Fairy Tera.
 
-  Game text reference: [5]
+  Game text reference: [6]
 
   Pronunciation source: [1] [2]
 
   --- References ---
   [1] Cambridge Dictionary — great | https://dictionary.cambridge.org/dictionary/english/great | 美式英语，查阅于 2026-12-14
   [2] Cambridge Dictionary — fairy | https://dictionary.cambridge.org/dictionary/english/fairy | 美式英语，查阅于 2026-12-14
-  [3] Great Fairy Tera · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e6/TotK_Great_Fairy_Tera_Model.png/244px-TotK_Great_Fairy_Tera_Model.png
-  [4] Great Fairy Tera（Zelda Wiki） | https://zeldawiki.wiki/wiki/Tera
-  [5] TotKText — Great Fairy Tera | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_DressFairy_03_Name; version: 1.2.1
+  [3] All Great Fairy Locations and Unlock Quests · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-all-great-fairy-locations-and-unlock-quests
+  [4] Great Fairy Tera · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e6/TotK_Great_Fairy_Tera_Model.png/244px-TotK_Great_Fairy_Tera_Model.png
+  [5] Great Fairy Tera（Zelda Wiki） | https://zeldawiki.wiki/wiki/Tera
+  [6] TotKText — Great Fairy Tera | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0001.json | key: Npc_DressFairy_03_Name; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: great-fairy-tera-zelda.mp3

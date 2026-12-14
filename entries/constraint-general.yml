@@ -7,14 +7,18 @@ meaning: "约束条件。"
 context: "路线规划需要考虑有限资源。"
 example: "The main constraint is available stamina."
 notes: |-
+  同一类袋子每次只多一格，头三次却分别要 1、2、3 颗果实。手头果实有限时，先比较不同袋子下一格的价格。
+  玩法来源：[1]
+
   工程语境：Memory constraints affect the architecture.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: constraint.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — constraint | https://dictionary.cambridge.org/dictionary/english/constraint | US; accessed 2026-12-05
+  [1] TotK Inventory Expansion: Hestu Locations and Korok Seed Costs | https://questfern.com/totk/guides/inventory-expansion/
+  [2] Cambridge Dictionary — constraint | https://dictionary.cambridge.org/dictionary/english/constraint | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: constraint-general.mp3

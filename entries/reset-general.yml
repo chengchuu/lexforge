@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "重置"
 example: "The fight reset after I died."
 notes: |-
+  在马亚奇诺乌神庙挥杆落空后，再敲一次水晶开关就能让机关复位，等下一颗球滚来再试。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: reset.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — reset | https://www.oxfordlearnersdictionaries.com/definition/english/reset_1 | accent: US; accessed 2026-12-05.
+  [1] PowerPyx · TotK - Mayachin Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mayachin-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — reset | https://www.oxfordlearnersdictionaries.com/definition/english/reset_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: reset-general.mp3

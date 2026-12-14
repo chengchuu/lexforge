@@ -8,19 +8,23 @@ example: "Keep the Large Zonai Charge for later."
 notes: |-
   发音提示：Large /lɑːrdʒ/ [1]；Zonai —；Charge /tʃɑːrdʒ/ [2]
 
-  游戏画面：Large Zonai Charge [3]。
+  把大的左纳乌能源投入装置制造机，可以一次换出多个胶囊。具体装置从这台机器能出的种类里随机抽取。
+  玩法来源：[3]
+
+  游戏画面：Large Zonai Charge [4]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Large Zonai Charge.
 
-  Game text reference: [4]
+  Game text reference: [5]
 
   Pronunciation source: [1] [2]
 
   --- References ---
   [1] Cambridge Dictionary — large | https://dictionary.cambridge.org/pronunciation/english/large | US, accessed 2026-12-13
   [2] Cambridge Dictionary — charge | https://dictionary.cambridge.org/us/dictionary/english/charge | (US, accessed 2026-11-20).
-  [3] Large Zonai Charge · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Large_Zonai_Charge_Model.png
-  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_131_Name; version: 1.2.1.
+  [3] TotK Zonai Devices: All 27 and All 30 Device Dispensers | https://questfern.com/totk/guides/zonai-devices/
+  [4] Large Zonai Charge · Tartine（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Large_Zonai_Charge_Model.png
+  [5] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0015.json | key: Item_Enemy_131_Name; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

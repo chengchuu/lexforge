@@ -7,15 +7,19 @@ example: "A Large Poe was glowing by the path."
 notes: |-
   发音提示：Large /lɑːrdʒ/ [1]
 
+  在地底捡到大魄相当于收集了 5 个普通魄，特大魄则抵 20 个。和魔人像交易时看总数。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Large Poe.
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — large | https://dictionary.cambridge.org/pronunciation/english/large | US, accessed 2026-12-13
-  [2] TotKText — Large Poe | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: MinusRupee_01_Name, version 1.2.1
+  [2] TotK Bargainer Statues: All 7 Locations, Poe Prices and Rewards | https://questfern.com/totk/guides/bargainer-statues/
+  [3] TotKText — Large Poe | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: MinusRupee_01_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 prerequisites:

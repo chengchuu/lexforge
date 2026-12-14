@@ -7,16 +7,20 @@ example: "I collected a Sunset Firefly."
 notes: |-
   发音提示：Sunset /ˈsʌn.set/ [1]；Firefly /ˈfaɪr.flaɪ/ [2]
 
+  帮菲伊收集十只静静萤火虫，再在夜里带女孩去见他，就能看到发光的树。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Sunset Firefly.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] Cambridge Dictionary — sunset | https://dictionary.cambridge.org/dictionary/english/sunset | US, accessed 2026-12-08
   [2] Cambridge Dictionary — firefly | https://dictionary.cambridge.org/dictionary/english/firefly | US, accessed 2026-12-08
-  [3] TotKText — Sunset Firefly | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0000.json | key: Animal_Insect_E_Name, version 1.2.1
+  [3] PowerPyx · TotK - The Flute Player's Plan Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-flute-players-plan-walkthrough/
+  [4] TotKText — Sunset Firefly | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0000.json | key: Animal_Insect_E_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: sunset-firefly-zelda.mp3

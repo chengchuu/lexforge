@@ -7,14 +7,18 @@ meaning: "关键的。"
 context: "非常重要的。作名词时表示钥匙。不是 React 列表的 key。"
 example: "This is a key step."
 notes: |-
+  去火之神殿五层的关键一步是让落下的方块倒转。站在上面就能随它升高。
+  玩法来源：[1]
+
   a key step 是关键步骤。key 作名词是钥匙。React 用来匹配列表项的 key 是另一个义项。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: key.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — key | https://dictionary.cambridge.org/dictionary/english/key | US, accessed 2026-12-10
+  [1] Fire Temple Walkthrough: Route, 5 Gongs, Chests (TotK) | https://questfern.com/totk/guides/fire-temple-walkthrough/
+  [2] Cambridge Dictionary — key | https://dictionary.cambridge.org/dictionary/english/key | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: key-general.mp3

@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "开口；入口。"
 example: "The block fits through the opening."
 notes: |-
+  在监视堡垒的避难壕听洁琳说起怪声后，从墙上开口进入通道，找到发声的雕像再回来报告。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: opening.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Lorc 的 doorway 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Lorc 的 doorway 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — opening | https://dictionary.cambridge.org/dictionary/english/opening | US, accessed 2026-12-08
-  [2] doorway · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/doorway.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK - Who Goes There? Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-who-goes-there-walkthrough/
+  [2] Cambridge Dictionary — opening | https://dictionary.cambridge.org/dictionary/english/opening | US, accessed 2026-12-08
+  [3] doorway · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/doorway.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: opening-recovery.png
 added_on: "2026-12-08"
 learning_priority: 1

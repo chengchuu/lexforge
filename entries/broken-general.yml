@@ -7,18 +7,22 @@ meaning: "破损的；断的。"
 context: "已经坏掉或断开。"
 example: "The track is broken."
 notes: |-
+  火之神殿三层西南侧的铁轨断了，可以给矿车装上火箭越过断口。
+  玩法来源：[1]
+
   broken 是 break 的过去分词，也作形容词。The track is broken 表示轨道断了。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: broken.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 broken wall 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 broken wall 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — broken | https://dictionary.cambridge.org/dictionary/english/broken | US, accessed 2026-12-10
-  [2] broken wall · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/broken-wall.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Fire Temple Walkthrough: Route, 5 Gongs, Chests (TotK) | https://questfern.com/totk/guides/fire-temple-walkthrough/
+  [2] Cambridge Dictionary — broken | https://dictionary.cambridge.org/dictionary/english/broken | US, accessed 2026-12-10
+  [3] broken wall · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/broken-wall.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: broken-general.png
 added_on: "2026-12-09"
 learning_priority: 1

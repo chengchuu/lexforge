@@ -7,20 +7,24 @@ example: "I crossed North Tabantha Snowfield on foot."
 notes: |-
   发音提示：North /nɔːrθ/ [1]；Snowfield /ˈsnoʊfiːld/ [2]
 
-  游戏画面：North Tabantha Snowfield [3]。出处：[4]。
+  从雪原驿站往北，经过冰雪古栗欧克所在的区域，在北塔邦挞雪原找到黄金马。驯服后骑回驿站交任务。
+  玩法来源：[3]
+
+  游戏画面：North Tabantha Snowfield [4]。出处：[5]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: North Tabantha Snowfield.
 
-  Game text reference: [5]
+  Game text reference: [6]
 
   Pronunciation source: [1] [2]
 
   --- References ---
   [1] 有道词典 — north | https://dict.youdao.com/result?lang=en&word=north | 美式英语，查阅于 2026-12-14
   [2] 有道词典 — snowfield | https://dict.youdao.com/result?lang=en&word=snowfield | 美式英语，查阅于 2026-12-14
-  [3] North Tabantha Snowfield · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/9d/TotK_North_Tabantha_Snowfield.png/320px-TotK_North_Tabantha_Snowfield.png
-  [4] North Tabantha Snowfield（Zelda Wiki） | https://zeldawiki.wiki/wiki/North_Tabantha_Snowfield
-  [5] TotKText — North Tabantha Snowfield | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: TabantaSnow_North; version: 1.2.1
+  [3] Zelda Dungeon Wiki · Zelda's Golden Horse | https://www.zeldadungeon.net/wiki/Zelda%27s_Golden_Horse
+  [4] North Tabantha Snowfield · 图片 | https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/9d/TotK_North_Tabantha_Snowfield.png/320px-TotK_North_Tabantha_Snowfield.png
+  [5] North Tabantha Snowfield（Zelda Wiki） | https://zeldawiki.wiki/wiki/North_Tabantha_Snowfield
+  [6] TotKText — North Tabantha Snowfield | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: TabantaSnow_North; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: north-tabantha-snowfield-zelda.mp3

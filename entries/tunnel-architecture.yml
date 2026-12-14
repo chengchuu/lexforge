@@ -7,14 +7,18 @@ meaning: "隧道；地下通道。"
 context: "从一处通向另一处的地下通道。"
 example: "Walk through the tunnel."
 notes: |-
+  在监视堡垒的避难壕听洁琳说起怪声后，从墙上开口进入通道，找到发声的雕像再回来报告。
+  玩法来源：[1]
+
   cave 是最普通的洞穴。cavern 强调较大的地下空间。tunnel 强调能从一端走到另一端。日常优先用 cave，不必为了换词改说 cavern。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: tunnel.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — tunnel | https://dictionary.cambridge.org/dictionary/english/tunnel | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Who Goes There? Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-who-goes-there-walkthrough/
+  [2] Cambridge Dictionary — tunnel | https://dictionary.cambridge.org/dictionary/english/tunnel | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: tunnel-architecture.mp3

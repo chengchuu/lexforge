@@ -7,14 +7,22 @@ meaning: "在附近。"
 context: "也可以作形容词，放在名词前面。"
 example: "There's a shrine nearby."
 notes: |-
+  死亡之山轨道尽头附近有座 Sitsum Shrine。可以先去开启传送点，再回到登山路上。
+  玩法来源：[1]
+
   There's a shrine nearby 表示附近有一座神庙。a nearby shrine 把 nearby 放在名词前。
+
+  There are no mine carts nearby. 这里 nearby 作副词，前面不用 in。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: nearby.
 
-  Pronunciation source: [1]
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: nearby.
+
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — nearby | https://dictionary.cambridge.org/dictionary/english/nearby | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — nearby | https://dictionary.cambridge.org/dictionary/english/nearby | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: nearby-navigation.mp3

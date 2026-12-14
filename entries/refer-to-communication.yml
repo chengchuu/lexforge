@@ -1,0 +1,24 @@
+id: "refer-to-communication"
+language: "en"
+word: "refer to"
+part_of_speech: "verb phrase"
+meaning: "提到；指代；称……为。"
+example: "I'll refer to him as the chef."
+notes: |-
+  发音提示：refer /rɪˈfɜːr/ [1]；to /tə/ [2]
+
+  refer to A as B 表示把 A 称作 B。代词放在 to 后用宾格。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: refer to.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — refer verb | https://www.oxfordlearnersdictionaries.com/definition/english/refer | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — to preposition | https://www.oxfordlearnersdictionaries.com/definition/english/to | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - communication

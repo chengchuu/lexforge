@@ -7,12 +7,16 @@ meaning: "设计图；示意图。"
 context: "Autobuild 相关设计和建造机制。"
 example: "A schematic describes how the device is assembled."
 notes: |-
+  在地底修车后打败可盖大人，会触发追踪他的任务。和附近的魔像交谈还能拿到飞机设计图石板。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: schematic.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — schematic | https://dictionary.cambridge.org/dictionary/english/schematic | US; accessed 2026-12-05
+  [1] PowerPyx · TotK A Mystery in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-a-mystery-in-the-depths-walkthrough/
+  [2] Cambridge Dictionary — schematic | https://dictionary.cambridge.org/dictionary/english/schematic | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: schematic-exploration.mp3

@@ -7,16 +7,20 @@ example: "I received a Schema Stone."
 notes: |-
   发音提示：Schema /ˈskiː.mə/ [1]；Stone /stoʊn/ [2]
 
+  在地底修车后打败可盖大人，会触发追踪他的任务。和附近的魔像交谈还能拿到飞机设计图石板。
+  玩法来源：[3]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Schema Stone.
 
   Pronunciation source: [1] [2]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] Cambridge Dictionary — schema | https://dictionary.cambridge.org/dictionary/english/schema | US, accessed 2026-12-08
   [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/stone | Collins Dictionary — stone; stone in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] TotKText — Schema Stone | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_AutoBuilderDraft_00_Name, version 1.2.1
+  [3] PowerPyx · TotK A Mystery in the Depths Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-a-mystery-in-the-depths-walkthrough/
+  [4] TotKText — Schema Stone | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: Obj_AutoBuilderDraft_00_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: schema-stone-zelda.mp3

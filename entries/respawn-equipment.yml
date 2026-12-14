@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "（游戏角色或资源）在消失后再次出现"
 example: "Some resources respawn later."
 notes: |-
+  血月出现后，先前打败的怪物会复活。再次经过清理过的营地时，先观察有没有敌人重新出现。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: respawn.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — respawn | https://www.oxfordlearnersdictionaries.com/definition/english/respawn | accent: US; accessed 2026-12-05.
+  [1] Blood Moon - Zelda Wiki | https://zeldawiki.wiki/wiki/Blood_Moon
+  [2] Oxford Advanced Learner’s Dictionary — respawn | https://www.oxfordlearnersdictionaries.com/definition/english/respawn | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: respawn-equipment.mp3

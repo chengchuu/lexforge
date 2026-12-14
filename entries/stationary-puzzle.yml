@@ -6,12 +6,16 @@ part_of_speech: "adjective"
 meaning: "静止的；固定的"
 example: "The second gear is stationary."
 notes: |-
+  在风之神殿地下一层，把冰柱横接在两组齿轮之间。转动的一端会带动原本静止的另一端，打开闸门。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: stationary.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — stationary | https://www.oxfordlearnersdictionaries.com/definition/english/stationary | accent: US; accessed 2026-12-05.
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — stationary | https://www.oxfordlearnersdictionaries.com/definition/english/stationary | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: stationary-puzzle.mp3

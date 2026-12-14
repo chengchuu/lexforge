@@ -5,12 +5,16 @@ part_of_speech: "proper noun"
 meaning: "柯尔天；Bubbul Gem 兑换相关角色。"
 example: "I traded with Koltin."
 notes: |-
+  把第一份魔犹伊的遗失物交给柯尔天，他会回赠波克布林面罩。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Koltin.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Koltin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0003.json | key: Npc_NushiShop_Name, version 1.2.1
+  [1] Koltin Locations and Bubbul Gem Rewards · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-koltin-locations-and-bubbul-gem-rewards
+  [2] TotKText — Koltin | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/Npc/0003.json | key: Npc_NushiShop_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: koltin-zelda.mp3

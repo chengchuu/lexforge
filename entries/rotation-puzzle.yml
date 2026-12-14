@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "旋转"
 example: "Control the rotation of the mechanism."
 notes: |-
+  在风之神殿塌顶房间上方，把石板接在垂下的杆上当叶片。让丘栗吹动它，趁轴还在转时穿过门。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: rotation.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — rotation | https://www.oxfordlearnersdictionaries.com/definition/english/rotation | accent: US; accessed 2026-12-05.
+  [1] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — rotation | https://www.oxfordlearnersdictionaries.com/definition/english/rotation | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 prerequisites:

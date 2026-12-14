@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "熄灭"
 example: "The wind extinguished the flame."
 notes: |-
+  利利特特湖上的桥断了，可以往桥边燃烧的营火里丢海拉鲁松果，借上升气流滑到对岸。火熄了就先重新点燃。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: extinguish.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — extinguish | https://www.oxfordlearnersdictionaries.com/definition/english/extinguish | accent: US; accessed 2026-12-05.
+  [1] Tulin of Rito Village · ZeldaCollection | https://zeldacollection.de/en/walkthroughs/tears-of-the-kingdom/tulin-of-rito-village/
+  [2] Oxford Advanced Learner’s Dictionary — extinguish | https://www.oxfordlearnersdictionaries.com/definition/english/extinguish | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: extinguish-puzzle.mp3

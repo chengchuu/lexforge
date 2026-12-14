@@ -6,13 +6,19 @@ part_of_speech: verb
 meaning: 连接；接通
 example: Connect the cable to the monitor.
 notes: |-
+  在 Jochi-iu Shrine，用两块相邻的金属块接通两个端子，平台就会开始移动。
+  玩法来源：[1]
+
   Source: user-supplied Nintendo Switch & Zelda TOTK vocabulary list.
   Source example: I've lost the HDMI cable that connects my Switch dock to my monitor.
 
-  Pronunciation source: [1]
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: connect.
+
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — connect | https://dictionary.cambridge.org/us/dictionary/english/connect | (US, accessed 2026-11-20).
+  [1] Jochi-iu Shrine - The Legend of Zelda: Tears of the Kingdom Guide | https://www.thonky.com/zelda-tears-of-the-kingdom/jochi-iu-shrine
+  [2] Cambridge Dictionary — connect | https://dictionary.cambridge.org/us/dictionary/english/connect | (US, accessed 2026-11-20).
 added_on: "2026-11-20"
 learning_priority: 1
 audio: connect-general.mp3

@@ -7,18 +7,22 @@ meaning: "黏的。"
 context: "表面会粘住东西。不是一根杆。"
 example: "This surface is sticky."
 notes: |-
+  雨天爬湿墙容易滑落，喝黏黏药能减少打滑，但仍可能滑下来。
+  玩法来源：[1]
+
   sticky 是形容词。stick 是棍或杆，也可以作动词表示粘住。glue 是胶水。Steering Stick 是操纵杆，不是胶水，也不用 sticky 来称呼它。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: sticky.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 sticky boot 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 sticky boot 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — sticky | https://dictionary.cambridge.org/dictionary/english/sticky | US, accessed 2026-12-10
-  [2] sticky boot · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/sticky-boot.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] TotK · Best Recipes - How To Cook, Full Recipe List · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-best-recipes-how-to-cook-full-recipe-list
+  [2] Cambridge Dictionary — sticky | https://dictionary.cambridge.org/dictionary/english/sticky | US, accessed 2026-12-10
+  [3] sticky boot · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/sticky-boot.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: sticky-general.png
 added_on: "2026-12-09"
 learning_priority: 1

@@ -7,14 +7,18 @@ meaning: "石板；碑板。"
 context: "刻有古代文字的任务对象。"
 example: "I found a tablet on a sky island."
 notes: |-
+  从空中掉到监视堡垒的石板是任务线索。先和里德乌交谈，再去卡卡利科村调查队据点了解后续工作。
+  玩法来源：[1]
+
   Photograph the ancient stone tablet.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: tablet.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — tablet | https://dictionary.cambridge.org/dictionary/english/tablet | US; accessed 2026-12-05
+  [1] PowerPyx · TotK Messages from an Ancient Era Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-messages-from-an-ancient-era-walkthrough/
+  [2] Cambridge Dictionary — tablet | https://dictionary.cambridge.org/dictionary/english/tablet | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: tablet-history.mp3

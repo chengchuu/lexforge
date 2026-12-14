@@ -1,0 +1,29 @@
+id: "in-return"
+language: "en"
+word: "in return"
+part_of_speech: "phrase"
+meaning: "作为回报；作为交换。"
+context: "交出物品后，说明对方给了什么。"
+example: "I got nothing in return."
+notes: |-
+  发音提示：in /ɪn/ [1]；return /rɪˈtɜːrn/ [2]
+
+  把岩石烤肉交给餐厅的 Cooke，可以换到 Seared Gourmet Steak。
+  玩法来源：[3]
+
+  说清用什么交换时接 for。What did you get in return for the roast?
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: in return.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — in preposition | https://www.oxfordlearnersdictionaries.com/definition/english/in | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — return noun | https://www.oxfordlearnersdictionaries.com/definition/english/return_2 | US, accessed 2026-12-14
+  [3] Rock Roast or Dust · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/MeatRock
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - communication

@@ -6,12 +6,16 @@ part_of_speech: "adjective"
 meaning: "便携的"
 example: "Bring a portable cooking pot."
 notes: |-
+  在野外找不到固定的锅时，可以随地取出便携锅烹饪。做完一道料理就会消失。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: portable.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — portable | https://www.oxfordlearnersdictionaries.com/definition/english/portable_1 | accent: US; accessed 2026-12-05.
+  [1] TotK Zonai Devices: All 27 and All 30 Device Dispensers | https://questfern.com/totk/guides/zonai-devices/
+  [2] Oxford Advanced Learner’s Dictionary — portable | https://www.oxfordlearnersdictionaries.com/definition/english/portable_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: portable-survival.mp3

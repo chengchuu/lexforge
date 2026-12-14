@@ -1,0 +1,26 @@
+id: "take-travel"
+language: "en"
+word: "take"
+pronunciation: "/teɪk/"
+part_of_speech: "verb"
+meaning: "带走；拿走。"
+example: "Should I take all three?"
+notes: |-
+  在餐厅西边的洞里取到任务所需的岩石烤肉，带出洞后沿轨道回餐厅。
+  玩法来源：[1]
+
+  take 的过去式是 took。I took the fan. 只说明拿走了风扇，是否装好要另说。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: take.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom Meat for Meat Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-meat-for-meat-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — take verb | https://www.oxfordlearnersdictionaries.com/definition/english/take | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - travel

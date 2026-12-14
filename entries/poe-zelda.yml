@@ -5,12 +5,16 @@ part_of_speech: "proper noun"
 meaning: "魄；地底灵魂；特殊兑换资源。"
 example: "I collected a Poe in the Depths."
 notes: |-
+  从地底带回一个魄，交给监视堡垒的魔人像。它会送你暗之块，并开启交易。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Poe.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
   --- References ---
-  [1] TotKText — Poe | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: MinusRupee_00_Name, version 1.2.1
+  [1] TotK Bargainer Statues: All 7 Locations, Poe Prices and Rewards | https://questfern.com/totk/guides/bargainer-statues/
+  [2] TotKText — Poe | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json | key: MinusRupee_00_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: poe-zelda.mp3

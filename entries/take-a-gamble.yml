@@ -1,0 +1,29 @@
+id: "take-a-gamble"
+language: "en"
+word: "take a gamble"
+part_of_speech: "verb phrase"
+meaning: "赌一把；冒一次险。"
+example: "I decided to take a gamble."
+notes: |-
+  发音提示：take /teɪk/ [1]；a /ə/ [2]；gamble /ˈɡæmbl/ [3]
+
+  Gomo 要尝过才知道有没有成熟的燧石。决定交出一批试试时，可以说 take a gamble。
+  玩法来源：[4]
+
+  过去发生的事用 took。I took a gamble.
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: take a gamble.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — take verb | https://www.oxfordlearnersdictionaries.com/definition/english/take | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — a indefinite article | https://www.oxfordlearnersdictionaries.com/definition/english/a | US, accessed 2026-12-14
+  [3] Oxford Advanced Learner’s Dictionary — gamble noun | https://www.oxfordlearnersdictionaries.com/definition/english/gamble_2 | US, accessed 2026-12-14
+  [4] Cash In on Ripened Flint · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/FullyRipenedFlintstones
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - communication

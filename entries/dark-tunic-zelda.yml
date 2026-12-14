@@ -7,15 +7,19 @@ example: "I exchanged Poes for the Dark Tunic."
 notes: |-
   发音提示：Dark —；Tunic /ˈtunɪk/ [1]
 
+  找到第一座魔人像后，可以用 150 个魄换黑暗外衣。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Dark Tunic.
 
   Pronunciation source: [1]
 
-  Game text reference: [2]
+  Game text reference: [3]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/tunic | Collins Dictionary — tunic; tunic in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] TotKText — Dark Tunic | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0008.json | key: Armor_160_Upper_Name, version 1.2.1
+  [2] TotK Bargainer Statues: All 7 Locations, Poe Prices and Rewards | https://questfern.com/totk/guides/bargainer-statues/
+  [3] TotKText — Dark Tunic | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0008.json | key: Armor_160_Upper_Name, version 1.2.1
 added_on: "2026-12-08"
 learning_priority: 3
 audio: dark-tunic-zelda.mp3

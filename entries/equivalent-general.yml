@@ -6,16 +6,20 @@ part_of_speech: "adjective"
 meaning: "等价的；相当的。"
 example: "The two rewards are equivalent in value."
 notes: |-
+  在地底捡到大魄相当于收集了 5 个普通魄，特大魄则抵 20 个。和魔人像交易时看总数。
+  玩法来源：[1]
+
   比较等价单位时，把两种资源换算到同一单位再决定怎样交换。用 be equivalent to 表达相同的价值或数量。
 
   be equivalent to 后接具有同等价值或作用的事物。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: equivalent.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — equivalent | https://dictionary.cambridge.org/dictionary/english/equivalent | US, accessed 2026-12-08
+  [1] TotK Bargainer Statues: All 7 Locations, Poe Prices and Rewards | https://questfern.com/totk/guides/bargainer-statues/
+  [2] Cambridge Dictionary — equivalent | https://dictionary.cambridge.org/dictionary/english/equivalent | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: equivalent-general.mp3

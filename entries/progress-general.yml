@@ -7,14 +7,18 @@ meaning: "进度；进展。"
 context: "已经完成到哪一步，或取得的进展。"
 example: "Save your progress."
 notes: |-
+  游戏会陆续覆盖较早的自动存档。想保留当前进度时，按加号进入系统菜单，选择手动保存。
+  玩法来源：[1]
+
   progress 是进展或进度。process 是过程本身。Save your progress 表示保存已经推进的进度。同一页里，作动词表示取得进展时，美国英语读音是 /prəˈɡres/。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: progress.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — progress | https://dictionary.cambridge.org/dictionary/english/progress | US, accessed 2026-12-10
+  [1] TotK · How To Save Guide - Can You Stop Autosave? - GameWith | https://gamewith.net/zelda-totk/article/show/38883
+  [2] Cambridge Dictionary — progress | https://dictionary.cambridge.org/dictionary/english/progress | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: progress-general.mp3

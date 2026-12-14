@@ -7,25 +7,29 @@ example: "Look for Ekochiu Shrine on the map."
 notes: |-
   发音提示：Ekochiu —；Shrine /ʃraɪn/ [1]
 
+  在艾可奇乌神庙先踩按钮让方块沿轨道直线弹出。等它回来，站上去用倒转乾坤，就能搭到对面。
+  玩法来源：[2]
+
   抵达进度练习（本批检查点）：I’ve reached Ekochiu Shrine. reached 表示已抵达，completed 表示已完成。
 
-  游戏画面：Ekochiu Shrine [2]。出处：[3]。
+  游戏画面：Ekochiu Shrine [3]。出处：[4]。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: Ekochiu Shrine — Rise and Fall.
   Source: lexforge/20261208-lexforge-collect.md.
 
   Pronunciation source: [1]
 
-  Game text reference: [4]
-
   Game text reference: [5]
+
+  Game text reference: [6]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/shrine | Collins Dictionary — shrine; shrine in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Ekochiu Shrine · 图片 | https://img.gamewith.jp/img/95a38f9c204ec91695775c03876c1d77.png
-  [3] Ekochiu Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39034
-  [4] TotKText — Ekochiu Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0031; version: 1.2.1
-  [5] TotKText — Rise and Fall | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2031; version: 1.2.1
+  [2] PowerPyx · TotK - Ekochiu Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-ekochiu-shrine-walkthrough/
+  [3] Ekochiu Shrine · 图片 | https://img.gamewith.jp/img/95a38f9c204ec91695775c03876c1d77.png
+  [4] Ekochiu Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39034
+  [5] TotKText — Ekochiu Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0031; version: 1.2.1
+  [6] TotKText — Rise and Fall | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2031; version: 1.2.1
 added_on: "2026-12-05"
 learning_priority: 3
 audio: ekochiu-shrine-zelda.mp3

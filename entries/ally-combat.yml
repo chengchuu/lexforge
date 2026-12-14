@@ -7,14 +7,18 @@ meaning: "盟友。"
 context: "站在自己一边的人。"
 example: "Yunobo is now an ally."
 notes: |-
+  打碎阿沅的面具后，他会成为同伴。让他撞碎洞里的红岩就能继续前进。
+  玩法来源：[1]
+
   这张卡片学习名词盟友。作动词表示结盟是另一个用法。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: ally.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — ally | https://dictionary.cambridge.org/dictionary/english/ally | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — ally | https://dictionary.cambridge.org/dictionary/english/ally | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: ally-combat.mp3

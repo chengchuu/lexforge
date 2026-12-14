@@ -7,14 +7,18 @@ meaning: "备用的；多余的。"
 context: "保留盾牌制作火箭盾牌。"
 example: "Keep a spare shield for emergencies."
 notes: |-
+  敲矿床会消耗装备耐久。准备连续采矿时，可以先留一件备用装备，以免中途损坏。
+  玩法来源：[1]
+
   Keep a spare shield for exploration.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: spare.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — spare | https://dictionary.cambridge.org/dictionary/english/spare | US; accessed 2026-12-05
+  [1] TotK · Ore Deposit - How To Mine Black Rocks Guide - GameWith | https://gamewith.net/zelda-totk/article/show/38917
+  [2] Cambridge Dictionary — spare | https://dictionary.cambridge.org/dictionary/english/spare | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: spare-equipment.mp3

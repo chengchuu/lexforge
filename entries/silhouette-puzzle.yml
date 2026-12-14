@@ -7,14 +7,18 @@ meaning: "轮廓；剪影。"
 context: "判断物体是否能通过墙面缺口。"
 example: "Match the object's silhouette to the opening."
 notes: |-
+  在吉欧希尼欧神庙先看墙洞的轮廓，再旋转方块，让它从正面看呈相同的形状。穿过墙洞后还可以把它铺成桥。
+  玩法来源：[1]
+
   Match the silhouette to the opening.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: silhouette.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — silhouette | https://dictionary.cambridge.org/dictionary/english/silhouette | US; accessed 2026-12-05
+  [1] Jiosin Shrine Location and Solution (TotK) — QuestFern | https://questfern.com/totk/shrines/jiosin-shrine/
+  [2] Cambridge Dictionary — silhouette | https://dictionary.cambridge.org/dictionary/english/silhouette | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: silhouette-puzzle.mp3

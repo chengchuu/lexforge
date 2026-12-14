@@ -8,18 +8,22 @@ example: "The shrine trial is called Rauru's Blessing."
 notes: |-
   发音提示：Rauru's —；Blessing /ˈblɛsɪŋ/ [1]
 
-  游戏画面：Rauru's Blessing [2]。
+  在 Kahatanaum Shrine 看到 Rauru’s Blessing 时，沿直路打开宝箱拿到大的左纳乌能源，再调查祭坛领取祝福之光。
+  玩法来源：[2]
+
+  游戏画面：Rauru's Blessing [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Rauru's Blessing.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/blessing | Collins Dictionary — blessing; blessing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Rauru's Blessing · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rauru%27s_Blessing_Shrine_Interior.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: Ref_DungeonOfBlessingSuffix; version: 1.2.1.
+  [2] Zelda Dungeon Wiki · Kahatanaum Shrine | https://www.zeldadungeon.net/wiki/Kahatanaum_Shrine
+  [3] Rauru's Blessing · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Rauru%27s_Blessing_Shrine_Interior.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: Ref_DungeonOfBlessingSuffix; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

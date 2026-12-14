@@ -8,18 +8,22 @@ example: "Pikida Stonegrove Skyview Tower is my next destination."
 notes: |-
   发音提示：Pikida —；Stonegrove —；Skyview —；Tower /ˈtaʊər/ [1]
 
-  游戏画面：Pikida Stonegrove Skyview Tower [2]。
+  从海布拉山高处可以滑翔到茨茨齐齐雪原鸟望台。若从山下走，可以用木板接长悬着的断桥。
+  玩法来源：[2]
+
+  游戏画面：Pikida Stonegrove Skyview Tower [3]。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: Pikida Stonegrove Skyview Tower.
 
   Pronunciation source: [1]
 
-  Game text reference: [3]
+  Game text reference: [4]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/tower | Collins Dictionary — tower; tower in American English 1; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [2] Pikida Stonegrove Skyview Tower · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Pikida_Stonegrove_Skyview_Tower.png
-  [3] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Tower03; version: 1.2.1.
+  [2] PowerPyx · TotK - All Skyview Tower Locations | https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-skyview-tower-locations/
+  [3] Pikida Stonegrove Skyview Tower · Doge229（Zelda Wiki） | https://zeldawiki.wiki/wiki/File:TotK_Pikida_Stonegrove_Skyview_Tower.png
+  [4] TotKText · Game text | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Location/0012.json | key: Tower03; version: 1.2.1.
 added_on: "2026-12-03"
 learning_priority: 3
 prerequisites:

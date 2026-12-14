@@ -1,0 +1,23 @@
+id: "tired"
+language: "en"
+word: "tired"
+pronunciation: "/ˈtaɪərd/"
+part_of_speech: "adjective"
+meaning: "感到累的；疲倦的。"
+context: "说自己走回去之后的感受。"
+example: "If I walk back, I'll be very tired."
+notes: |-
+  人感到累用 I'm tired. 工作场景也可以说 I'm tired after working all day.
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: tired.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — tired adjective | https://www.oxfordlearnersdictionaries.com/definition/english/tired | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - general

@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "长笛；笛子。"
 example: "One of the musicians plays the flute."
 notes: |-
+  接下献给西莎的小夜曲后，去高原驿站北边的树上找吹笛手，和他交谈接下委托。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: flute.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 flute 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 flute 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Cambridge Dictionary — flute | https://dictionary.cambridge.org/dictionary/english/flute | US, accessed 2026-12-08
-  [2] flute · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/flute.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] PowerPyx · TotK - The Flute Player's Plan Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-the-flute-players-plan-walkthrough/
+  [2] Cambridge Dictionary — flute | https://dictionary.cambridge.org/dictionary/english/flute | US, accessed 2026-12-08
+  [3] flute · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/flute.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: flute-music.png
 added_on: "2026-12-08"
 learning_priority: 2

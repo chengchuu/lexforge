@@ -1,0 +1,26 @@
+id: "inside-navigation"
+language: "en"
+word: "inside"
+pronunciation: "/ˌɪnˈsaɪd/"
+part_of_speech: "preposition"
+meaning: "在……里面。"
+example: "There's something inside the cave."
+notes: |-
+  进 West Restaurant Cave 后往上走，台阶上方能找到用来冷却熔岩的水龙头。
+  玩法来源：[1]
+
+  inside the cave 后面有地点名词。身在洞里也可以说 It's hot in here.
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: inside.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Tears of the Kingdom Meat for Meat Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-meat-for-meat-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — inside preposition | https://www.oxfordlearnersdictionaries.com/definition/english/inside | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 1
+tags:
+  - game
+  - zelda-totk
+  - navigation

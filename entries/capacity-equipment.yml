@@ -7,16 +7,20 @@ meaning: "容量；能容纳的数量或上限。"
 context: "装备格子和精力容量。"
 example: "My inventory capacity is limited."
 notes: |-
+  在初始空岛或监视堡垒北侧的电池制造点交出 100 个能源结晶，电池容量就会永久增加一格。
+  玩法来源：[1]
+
   The two upgrades increased stamina capacity by 40%.
 
   Increasing stamina capacity makes exploration easier.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: capacity.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — capacity | https://dictionary.cambridge.org/us/pronunciation/english/capacity | US, accessed 2026-12-12
+  [1] TotK Battery Upgrades: Energy Wells, Costs and Max | https://questfern.com/totk/guides/battery-upgrades/
+  [2] Cambridge Dictionary — capacity | https://dictionary.cambridge.org/us/pronunciation/english/capacity | US, accessed 2026-12-12
 added_on: "2026-12-05"
 learning_priority: 1
 audio: capacity-equipment.mp3

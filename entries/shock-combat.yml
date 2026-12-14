@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "电击"
 example: "The shock interrupted my attack."
 notes: |-
+  敌人在水里时，可以把电流果投进水中使其触电。自己也要避开放电区域。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: shock.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — shock | https://www.oxfordlearnersdictionaries.com/definition/english/shock_1 | accent: US; accessed 2026-12-05.
+  [1] TotK · How To Throw Items & Best Throwable Items · Nintendo Life | https://www.nintendolife.com/guides/zelda-tears-of-the-kingdom-how-to-throw-items-and-best-throwable-items
+  [2] Oxford Advanced Learner’s Dictionary — shock | https://www.oxfordlearnersdictionaries.com/definition/english/shock_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: shock-combat.mp3

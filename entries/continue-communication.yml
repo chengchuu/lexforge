@@ -7,14 +7,18 @@ meaning: "继续。"
 context: "接着做，不强调刚才中断过。"
 example: "I'll continue the main quest."
 notes: |-
+  登山途中风扇停转时，等电量恢复再启动，就能继续乘矿车上山。
+  玩法来源：[1]
+
   continue 是继续。resume 更强调中断之后再继续。过去式和过去分词是 continued。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: continue.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — continue | https://dictionary.cambridge.org/dictionary/english/continue | US, accessed 2026-12-10
+  [1] PowerPyx · TotK - Yunobo of Goron City Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yunobo-of-goron-city-walkthrough/
+  [2] Cambridge Dictionary — continue | https://dictionary.cambridge.org/dictionary/english/continue | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 1
 audio: continue-communication.mp3

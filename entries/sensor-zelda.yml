@@ -6,15 +6,19 @@ part_of_speech: "proper noun"
 meaning: "神庙感应器；探测附近神庙的功能。"
 example: "The Sensor helps me find nearby shrines."
 notes: |-
+  想重新寻找神庙时，在地图上按 Y，把图鉴目标切换回神庙感应器。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: Shrine Sensor.
 
-  Game text reference: [1]
+  Game text reference: [2]
 
-  Pronunciation source: [2]
+  Pronunciation source: [3]
 
   --- References ---
-  [1] TotKText — Sensor | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SheikSensor_Name, version 1.2.1
-  [2] Cambridge Dictionary — sensor | https://dictionary.cambridge.org/pronunciation/english/sensor | US, accessed 2026-12-13
+  [1] TotK · Sensor + - How To Unlock & Uses - GameWith | https://gamewith.net/zelda-totk/article/show/39210
+  [2] TotKText — Sensor | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json | key: Obj_SheikSensor_Name, version 1.2.1
+  [3] Cambridge Dictionary — sensor | https://dictionary.cambridge.org/pronunciation/english/sensor | US, accessed 2026-12-13
 added_on: "2026-12-08"
 learning_priority: 2
 prerequisites:

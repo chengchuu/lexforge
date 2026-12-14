@@ -6,15 +6,19 @@ part_of_speech: "noun"
 meaning: "藏起来或留作备用的物品"
 example: "I keep a stash of arrows for the next fight."
 notes: |-
+  只剩一颗克洛格的果实时，看看还有哪类袋子没扩过。各类第一次扩充只要一颗，第二次要两颗。
+  玩法来源：[1]
+
   和 Hestu 讨论扩容时，weapon stash、bow stash 和 shield stash 分别指武器袋、弓袋和盾牌袋。
 
   Source: Prompt/20261203-lexforge-collect.md. Source form: stash.
   Source: Prompt/20261205-lexforge-collect.md.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — stash | https://www.oxfordlearnersdictionaries.com/definition/english/stash_2 | accent: US; accessed 2026-12-05.
+  [1] TotK Inventory Expansion: Hestu Locations and Korok Seed Costs | https://questfern.com/totk/guides/inventory-expansion/
+  [2] Oxford Advanced Learner’s Dictionary — stash | https://www.oxfordlearnersdictionaries.com/definition/english/stash_2 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: stash-equipment.mp3

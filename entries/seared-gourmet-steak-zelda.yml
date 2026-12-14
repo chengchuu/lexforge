@@ -1,0 +1,28 @@
+id: "seared-gourmet-steak-zelda"
+language: "en"
+word: "Seared Gourmet Steak"
+part_of_speech: "noun phrase"
+meaning: "游戏中的高级煎烤肉排。"
+example: "The character gave me a Seared Gourmet Steak."
+notes: |-
+  发音提示：Seared —；Gourmet /ˈɡʊrmeɪ/ [1]；Steak /steɪk/ [2]
+
+  在 Rock Roast or Dust 中交付后，如果料理袋已满，先腾出空间再和 Cooke 交谈，就能领取肉排。
+  玩法来源：[3]
+
+  seared 描述肉排表面经过高温煎烤，gourmet 说明品质。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: Seared Gourmet Steak.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — gourmet adjective | https://www.oxfordlearnersdictionaries.com/definition/english/gourmet | US, accessed 2026-12-14
+  [2] Oxford Advanced Learner’s Dictionary — steak noun | https://www.oxfordlearnersdictionaries.com/definition/english/steak | US, accessed 2026-12-14
+  [3] Rock Roast or Dust · Kiranico · The Legend of Zelda: Tears of the Kingdom | https://zelda.kiranico.com/en-GB/totk/data/quests/MeatRock
+added_on: "2026-12-14"
+learning_priority: 3
+tags:
+  - game
+  - zelda-totk
+  - food

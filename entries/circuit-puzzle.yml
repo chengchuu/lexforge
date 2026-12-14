@@ -1,0 +1,26 @@
+id: "circuit-puzzle"
+language: "en"
+word: "circuit"
+pronunciation: "/ˈsɜːrkɪt/"
+part_of_speech: "noun"
+meaning: "电路；电流通过的回路。"
+example: "Complete the electric circuit."
+notes: |-
+  在 Jochi-iu Shrine，把两块金属块相邻放在两端之间，接通电路就能让平台来回移动。
+  玩法来源：[1]
+
+  electric circuit 明确指电路，complete the circuit 表示接通电路。
+
+  Source: game-zelda-sources/20261214-lexforge-collect.md. Source form: circuit.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Jochi-iu Shrine - The Legend of Zelda: Tears of the Kingdom Guide | https://www.thonky.com/zelda-tears-of-the-kingdom/jochi-iu-shrine
+  [2] Oxford Advanced Learner’s Dictionary — circuit noun | https://www.oxfordlearnersdictionaries.com/definition/english/circuit | US, accessed 2026-12-14
+added_on: "2026-12-14"
+learning_priority: 2
+tags:
+  - game
+  - zelda-totk
+  - puzzle

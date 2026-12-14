@@ -7,6 +7,9 @@ example: "The pilot made an evasive maneuver to avoid the storm."
 notes: |-
   发音提示：evasive /ɪˈveɪ.sɪv/ [1]；maneuver /məˈnuːvər/ [2]
 
+  从风之神殿船首高处打开舱盖，避开红色光束往下落。若触发机关，可以张开滑翔帆借风返回上方重试。
+  玩法来源：[3]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: evasive maneuver.
 
   Pronunciation source: [1] [2]
@@ -14,6 +17,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — evasive | https://dictionary.cambridge.org/dictionary/english/evasive | 美式英语，查阅于 2026-12-14
   [2] 有道词典 — maneuver | https://dict.youdao.com/result?lang=en&word=maneuver | 美式英语，查阅于 2026-12-14
+  [3] Wind Temple Walkthrough: Route, 5 Turbines, Chests (TotK) | https://questfern.com/totk/guides/wind-temple-walkthrough/
 added_on: "2026-12-03"
 learning_priority: 2
 audio: evasive-maneuver-combat.mp3
