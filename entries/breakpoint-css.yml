@@ -7,10 +7,23 @@ meaning: "断点，在特定条件下切换布局或样式的阈值"
 example: "Set the breakpoint where the content needs more space."
 code_example: |-
   <style>
-    .sample { display: grid; gap: 8px; }
-    @media (min-width: 640px) { .sample { grid-template-columns: repeat(2, 1fr); } }
+    .sample {
+      display: grid;
+      gap: 8px;
+    }
+    @media (min-width: 640px) {
+      .sample {
+        grid-template-columns: repeat(
+          2,
+          1fr
+        );
+      }
+    }
   </style>
-  <div class="sample"><div>One</div><div>Two</div></div>
+  <div class="sample">
+    <div>One</div>
+    <div>Two</div>
+  </div>
 notes: |-
   Source: [1]
 

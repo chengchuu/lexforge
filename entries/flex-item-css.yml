@@ -9,7 +9,10 @@ code_example: |-
     .sample { display: flex; width: 200px; }
     .sample > div { flex: 1; }
   </style>
-  <div class="sample"><div>One</div><div>Two</div></div>
+  <div class="sample">
+    <div>One</div>
+    <div>Two</div>
+  </div>
 notes: |-
   Source: [1]
 

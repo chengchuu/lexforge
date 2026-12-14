@@ -8,7 +8,8 @@ example: "The object has a readonly property."
 code_example: |-
   const point = { x: 3 };
   point["x"] = 4;
-  console.log(point.x); // 4; x is a property key.
+  console.log(point.x);
+  // 4; x is a property key.
 notes: |-
   这里取编程含义，不取财产义项；属性与访问器机制不同。
 

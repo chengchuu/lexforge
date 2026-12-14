@@ -6,8 +6,13 @@ meaning: "以根元素字体大小为基准的 CSS 长度单位"
 example: "Set the spacing in rem to follow the root font size."
 code_example: |-
   <style>
-    html { font-size: 16px; }
-    .sample { font-size: 20px; padding: 1.5rem; }
+    html {
+      font-size: 16px;
+    }
+    .sample {
+      font-size: 20px;
+      padding: 1.5rem;
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

@@ -9,8 +9,10 @@ code_example: |-
   function label(value: object) {
     return Object.keys(value).join(", ");
   }
-  console.log(label({ x: 1, y: 2 })); // x, y
-  // label(1) would fail because a number is a primitive.
+  console.log(label({ x: 1, y: 2 }));
+  // x, y
+  // label(1) would fail because a number is a
+  // primitive.
 notes: |-
   小写 object 表示任意非原始值。{ name: string } 则描述具有特定属性的对象形状。
   Reference: [1]

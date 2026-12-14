@@ -5,7 +5,9 @@ part_of_speech: noun phrase
 meaning: "响应式容器，在指定断点前保持全宽，从该断点起使用对应的最大宽度"
 example: "Use .container-md for a responsive container that starts using max-width at the md breakpoint."
 code_example: |-
-  <div class="container-md border">Full width until the medium breakpoint</div>
+  <div class="container-md border">
+    Full width until the medium breakpoint
+  </div>
 notes: |-
   发音提示：responsive /rɪˈspɑːn.sɪv/ [1]；container /kənˈteɪ.nɚ/ [2]
 

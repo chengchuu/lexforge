@@ -5,20 +5,41 @@ part_of_speech: noun phrase
 meaning: "状态保留，React 在后续渲染中继续使用同一组件身份对应的状态"
 example: "State preservation keeps the input value when the component renders again."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   function SeatNote() {
-    const [note, setNote] = useState('');
-    return <label>Seat note <input value={note} onChange={e => setNote(e.target.value)} /></label>;
+    const [ note, setNote ] = useState("");
+    return (
+      <label>
+        Seat note{" "}
+        <input
+          value={note}
+          onChange={e =>
+            setNote(e.target.value)
+          }
+        />
+      </label>
+    );
   }
 
   export default function Demo() {
-    const [updated, setUpdated] = useState(false);
-    return <>
-      <h2>{updated ? 'Updated details' : 'Seat details'}</h2>
-      <SeatNote />
-      <button onClick={() => setUpdated(true)}>Update details</button>
-    </>;
+    const [ updated, setUpdated ] =
+      useState(false);
+    return (
+      <>
+        <h2>
+          {updated
+            ? "Updated details"
+            : "Seat details"}
+        </h2>
+        <SeatNote />
+        <button
+          onClick={() => setUpdated(true)}
+        >
+          Update details
+        </button>
+      </>
+    );
   }
 notes: |-
   发音提示：state /steɪt/ [1]；preservation —

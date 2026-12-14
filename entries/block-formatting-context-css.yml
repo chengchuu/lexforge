@@ -6,10 +6,18 @@ meaning: "块级格式化上下文；具有独立块布局规则的区域。"
 example: "Use flow-root to create a block formatting context."
 code_example: |-
   <style>
-    .sample { display: flow-root; border: 1px solid; }
-    .sample span { float: left; height: 50px; }
+    .sample {
+      display: flow-root;
+      border: 1px solid;
+    }
+    .sample span {
+      float: left;
+      height: 50px;
+    }
   </style>
-  <div class="sample"><span>Floated label</span></div>
+  <div class="sample">
+    <span>Floated label</span>
+  </div>
 notes: |-
   发音提示：block /blɑk/ [1]；formatting /ˈfɔːrmætɪŋ/ [2]；context /ˈkɑːn.tekst/ [3]
 

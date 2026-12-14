@@ -6,10 +6,21 @@ meaning: "下拉菜单，在触发时显示链接或操作列表的组件"
 example: "Open the dropdown to choose an action."
 code_example: |-
   <div class="dropdown">
-    <button type="button" class="btn btn-primary dropdown-toggle"
-            data-bs-toggle="dropdown" aria-expanded="false">Actions</button>
+    <button
+      type="button"
+      class="btn btn-primary dropdown-toggle"
+      data-bs-toggle="dropdown"
+      aria-expanded="false"
+    >Actions</button>
     <ul class="dropdown-menu">
-      <li><button type="button" class="dropdown-item">Print ticket</button></li>
+      <li>
+        <button
+          type="button"
+          class="dropdown-item"
+        >
+          Print ticket
+        </button>
+      </li>
     </ul>
   </div>
 notes: |-

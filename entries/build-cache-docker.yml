@@ -7,7 +7,8 @@ example: "If you change the base image, check which steps still benefit from the
 code_example: |-
   (
     build_demo() {
-      docker build --progress=plain - <<'DOCKERFILE'
+      docker build --progress=plain \
+        - <<'DOCKERFILE'
   FROM alpine:3.22
   RUN echo ready > /status.txt
   DOCKERFILE

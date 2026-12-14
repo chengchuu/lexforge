@@ -5,15 +5,24 @@ part_of_speech: noun phrase
 meaning: "派生状态，可由现有属性或状态计算得到的数据"
 example: "Calculate derived state from the current selection during render."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   export default function Demo() {
-    const [quantity, setQuantity] = useState(1);
+    const [ quantity, setQuantity ] =
+      useState(1);
     const total = quantity * 5;
-    return <>
-      <button onClick={() => setQuantity(quantity + 1)}>Add a ticket</button>
-      <output>Total: ${total}</output>
-    </>;
+    return (
+      <>
+        <button
+          onClick={() =>
+            setQuantity(quantity + 1)
+          }
+        >
+          Add a ticket
+        </button>
+        <output>Total: ${total}</output>
+      </>
+    );
   }
 notes: |-
   发音提示：derived —；state /steɪt/ [1]

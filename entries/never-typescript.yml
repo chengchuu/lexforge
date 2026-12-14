@@ -12,7 +12,8 @@ code_example: |-
   try {
     fail("no result");
   } catch (error) {
-    if (error instanceof Error) console.log(error.message);
+    if (error instanceof Error)
+      console.log(error.message);
   }
 notes: |-
   例如，始终抛出异常的函数可以显式标注返回类型 never。处理完可辨识联合的所有情况后，可用 never 检查剩余分支是否确实不可达。

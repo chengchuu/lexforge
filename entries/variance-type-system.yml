@@ -11,10 +11,15 @@ code_example: |-
   type Dog = Animal & { bark(): void };
   type Handler<T> = (value: T) => void;
 
-  const handleAnimal: Handler<Animal> = animal => console.log(animal.name);
-  const handleDog: Handler<Dog> = handleAnimal;
-  handleDog({ name: "Pip", bark() {} }); // Pip
-  // Handler<Dog> cannot safely replace Handler<Animal> in the reverse direction.
+  const handleAnimal: Handler<
+    Animal
+  > = animal => console.log(animal.name);
+  const handleDog: Handler<Dog> =
+    handleAnimal;
+  handleDog({ name: "Pip", bark() {} });
+  // Pip
+  // Handler<Dog> cannot safely replace
+  // Handler<Animal> in the reverse direction.
 notes: |-
   与统计学方差区分。常见方向包括协变、逆变和不变；三者的类型兼容要求不同。
 

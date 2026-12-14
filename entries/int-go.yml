@@ -14,7 +14,8 @@ code_example: |-
 
   func main() {
       var n int = -7
-      fmt.Println(n/2, strconv.IntSize) // -3 and 32 or 64.
+      fmt.Println(n/2, strconv.IntSize)
+      // -3 and 32 or 64.
   }
 notes: |-
   Source: [1]

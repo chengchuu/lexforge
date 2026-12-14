@@ -71,6 +71,7 @@ For each entry:
 - Choose Chinese or English for a self-contained meaning or a short explanation of a principle. Use plain English for an English definition. Preserve an existing meaning unless a meaning edit is requested. Add context, and a natural example in the entry's language, only when useful. Use Notes for steps, reasoning, limitations, and sources. Do not truncate useful notes. Put Chinese walkthroughs in Notes, outside Example TTS.
 - Add verified etymology or word formation only when useful. Keep historical facts separate from mnemonics, and keep source titles and URLs in Notes.
 - Propose `related_entries` with both stable IDs, words, meanings, the rationale, and confusion risks. Write only a human-approved pair. The exporter shows both directions. A mnemonic rewrite needs its own approval. An association is not a prerequisite.
+- For runnable code, follow guides/CODE_EXAMPLE_STYLE.md. Use a literal code_example block separate from Example TTS. Aim for 36 columns and review lines over 60. Put explanations above statements and expected output below. Preserve directives, strings, and behavior. When implementing edits, run the changed snippets and check the export at narrow and wide widths.
 - Reuse relevant vocabulary in the same language when it fits naturally in an example. Otherwise use a suitable example. Prefer accuracy, naturalness, and practical context over forced overlap.
 - Prefer the software-engineering sense when it matches the supplied context.
 - Set `learning_priority` to 1 for a foundation or early practical use, 2 for standard or applied vocabulary, or 3 for specialized material. Omit it to use 2. Judge the learning target, not the word length.
@@ -116,6 +117,7 @@ Reuse and group:
 Draft content:
 - Use a globally unique stable ID and a lowercase kebab-case filename. For a new entry, record `added_on` as a quoted `YYYY-MM-DD` date for when it joins the collection. Preserve an existing date.
 - For each proposed new entry, choose Chinese or English for a self-contained meaning or a concise explanation of a principle. Use plain English for an English definition. Preserve an existing meaning unless a meaning edit is requested.
+- For runnable code, follow guides/CODE_EXAMPLE_STYLE.md. Use a literal code_example block separate from Example TTS. Aim for 36 columns and review lines over 60. Put explanations above statements and expected output below. Preserve directives, strings, and behavior. When implementing edits, run the changed snippets and check the export at narrow and wide widths.
 - Add Chinese context, and an example in the entry's language, only when useful. Reuse existing vocabulary naturally. Do not force overlap.
 - Use Notes for reasoning, limitations, source wording, and provenance. Keep useful depth and avoid a duplicate clause.
 - Verify each local source against the supplied files. In entry Notes, cite `Source: parent/filename.md.` with only the immediate parent directory and filename. If an existing reference is missing or ambiguous, leave it as written and report it. Keep source wording separate from a normalized headword when that distinction matters.

@@ -18,7 +18,8 @@ code_example: |-
   func main() {
       c := counter{}
       c.Increment()
-      fmt.Println(c.n) // 1
+      fmt.Println(c.n)
+      // 1
   }
 notes: |-
   发音提示：pointer /ˈpɔɪn.t̬ɚ/ [1]；receiver /rɪˈsiː.vɚ/ [2]

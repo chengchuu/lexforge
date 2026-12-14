@@ -6,9 +6,16 @@ meaning: "主轴，弹性项目主要排列的轴"
 example: "Change flex-direction to switch the main axis."
 code_example: |-
   <style>
-    .sample { display: flex; flex-direction: row; justify-content: space-between; }
+    .sample {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+    }
   </style>
-  <div class="sample"><div>One</div><div>Two</div></div>
+  <div class="sample">
+    <div>One</div>
+    <div>Two</div>
+  </div>
 notes: |-
   Source: [1]
 

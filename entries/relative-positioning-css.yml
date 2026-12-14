@@ -6,10 +6,17 @@ meaning: "相对定位，保留在常规流中的位置，并可相对该位置�
 example: "Use relative positioning to move the label slightly without shifting other items."
 code_example: |-
   <style>
-    .sample { position: relative; left: 12px; margin: 0; }
-    p { margin: 0; }
+    .sample {
+      position: relative;
+      left: 12px;
+      margin: 0;
+    }
+    p {
+      margin: 0;
+    }
   </style>
-  <p class="sample">Offset visually</p><p>Still occupies the first row</p>
+  <p class="sample">Offset visually</p>
+  <p>Still occupies the first row</p>
 notes: |-
   Source: [1]
 

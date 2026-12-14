@@ -6,9 +6,19 @@ meaning: "减少动态效果，尊重用户降低非必要界面动画的偏好"
 example: "Use the reduced motion preference to limit large movements."
 code_example: |-
   <style>
-    .sample { animation: fade-in 600ms; }
-    @keyframes fade-in { from { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .sample { animation: none; } }
+    .sample {
+      animation: fade-in 600ms;
+    }
+    @keyframes fade-in {
+      from {
+        opacity: 0;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sample {
+        animation: none;
+      }
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

@@ -8,7 +8,10 @@ example: "The caption identifies the table as quarterly revenue."
 code_example: |-
   <table>
     <caption>Monday timetable</caption>
-    <tr><th scope="col">Train</th><th scope="col">Time</th></tr>
+    <tr>
+      <th scope="col">Train</th>
+      <th scope="col">Time</th>
+    </tr>
     <tr><td>Northbound</td><td>08:30</td></tr>
   </table>
 notes: |-

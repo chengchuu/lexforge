@@ -5,14 +5,21 @@ part_of_speech: noun phrase
 meaning: "提交阶段，React 将需要的 DOM 变更应用到页面"
 example: "React applies the DOM changes during the commit phase."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   export default function Demo() {
-    const [heading, setHeading] = useState(null);
-    return <>
-      <h2 ref={setHeading}>Departures</h2>
-      <output>{heading?.isConnected ? 'Heading is in the DOM' : 'Waiting'}</output>
-    </>;
+    const [ heading, setHeading ] =
+      useState(null);
+    return (
+      <>
+        <h2 ref={setHeading}>Departures</h2>
+        <output>
+          {heading?.isConnected
+            ? "Heading is in the DOM"
+            : "Waiting"}
+        </output>
+      </>
+    );
   }
 notes: |-
   发音提示：commit /kəˈmɪt/ [1]；phase —

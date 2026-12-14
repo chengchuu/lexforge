@@ -8,7 +8,8 @@ code_example: |-
   function sum(...values: number[]) {
     return values.reduce((a, b) => a + b, 0);
   }
-  console.log(sum(2, 3, 4)); // 9
+  console.log(sum(2, 3, 4));
+  // 9
 notes: |-
   发音提示：rest —；parameter /pəˈræmətər/ [1]
 

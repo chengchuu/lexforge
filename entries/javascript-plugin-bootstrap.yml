@@ -5,9 +5,17 @@ part_of_speech: noun phrase
 meaning: "JavaScript 插件，为组件提供交互行为的脚本模块"
 example: "Initialize the JavaScript plugin for the tooltip."
 code_example: |-
-  <button type="button" class="btn btn-outline-primary" id="hint">Hint</button>
+  <button
+    type="button"
+    class="btn btn-outline-primary"
+    id="hint"
+  >
+    Hint
+  </button>
   <script>
-    new bootstrap.Tooltip('#hint', { title: 'Check the expiry date' });
+    new bootstrap.Tooltip('#hint', {
+      title: 'Check the expiry date',
+    });
   </script>
 notes: |-
   发音提示：JavaScript —；plugin /ˈplʌɡˌɪn/ [1]

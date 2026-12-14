@@ -6,7 +6,9 @@ meaning: "镜像层；构成镜像文件系统的一组只读文件变更。"
 example: "An image can reuse the same base layers as other images."
 code_example: |-
   docker pull nginx:alpine
-  docker image inspect --format '{{json .RootFS.Layers}}' nginx:alpine
+  docker image inspect \
+    --format '{{json .RootFS.Layers}}' \
+    nginx:alpine
 notes: |-
   发音提示：image /ˈɪm.ɪdʒ/ [1]；layer —
 

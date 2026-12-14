@@ -18,7 +18,8 @@ code_example: |-
 
   func main() {
       q, r := divide(10, 3)
-      fmt.Println(q, r) // 3 1
+      fmt.Println(q, r)
+      // 3 1
   }
 notes: |-
   发音提示：named —；result /rɪˈzʌlt/ [1]；parameter /pəˈræmətər/ [2]

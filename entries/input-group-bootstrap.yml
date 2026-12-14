@@ -7,8 +7,18 @@ example: "Use an input group to add a currency symbol before the amount."
 code_example: |-
   <label for="price">Price</label>
   <div class="input-group">
-    <span class="input-group-text" id="currency">$</span>
-    <input class="form-control" id="price" aria-describedby="currency" inputmode="decimal">
+    <span
+      class="input-group-text"
+      id="currency"
+    >
+      $
+    </span>
+    <input
+      class="form-control"
+      id="price"
+      aria-describedby="currency"
+      inputmode="decimal"
+    >
   </div>
 notes: |-
   Source: [1]

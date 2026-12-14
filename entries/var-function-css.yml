@@ -6,7 +6,10 @@ meaning: "在 CSS 声明中代入自定义属性值的函数"
 example: "Use var() to read the spacing custom property."
 code_example: |-
   <style>
-    .sample { --accent: teal; border: 2px solid var(--accent); }
+    .sample {
+      --accent: teal;
+      border: 2px solid var(--accent);
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

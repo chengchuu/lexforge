@@ -16,7 +16,10 @@ code_example: |-
       defer fmt.Println("first deferred")
       defer fmt.Println("second deferred")
       fmt.Println("body")
-      // Output: body, second deferred, first deferred (one per line).
+      // Output, one per line:
+      // body
+      // second deferred
+      // first deferred
   }
 notes: |-
   安排 defer 调用时会求值函数值及实参，实际调用在外围函数退出前执行。

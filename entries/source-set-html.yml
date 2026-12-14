@@ -5,8 +5,13 @@ part_of_speech: noun phrase
 meaning: "候选图片集合，浏览器可根据条件从中选择图片资源"
 example: "The source set offers several widths through srcset."
 code_example: |-
-  <img src="/blue.svg" srcset="/blue.svg 1x, /blue-large.svg 2x"
-       width="48" height="48" alt="Blue status marker">
+  <img
+    src="/blue.svg"
+    srcset="/blue.svg 1x, /blue-large.svg 2x"
+    width="48"
+    height="48"
+    alt="Blue status marker"
+  >
 notes: |-
   Source: [1]
 

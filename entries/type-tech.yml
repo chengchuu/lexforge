@@ -9,7 +9,8 @@ code_example: |-
   const count: number = 3;
   const title: string = "Tasks";
   console.log(title + ": " + count);
-  // count.toUpperCase() would fail because count has type number.
+  // count.toUpperCase() would fail because
+  // count has type number.
 notes: |-
   mapped type 表示映射类型，return type 表示返回类型；这里的 type 均采用编程含义。
 

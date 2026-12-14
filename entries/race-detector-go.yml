@@ -26,9 +26,11 @@ code_example: |-
           }()
       }
       wg.Wait()
-      fmt.Println(count) // 2
+      fmt.Println(count)
+      // 2
       // Run: go run -race main.go
-      // This synchronized path should produce no race report.
+      // This synchronized path should produce
+      // no race report.
   }
 notes: |-
   检测器只报告实际运行时遇到的数据竞争。

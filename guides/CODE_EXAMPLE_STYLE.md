@@ -1,6 +1,6 @@
 # Code example style
 
-Use this guide when writing or restyling a JavaScript or TypeScript `code_example`. The [entry schema](ENTRY_SCHEMA.md) defines the field. The [frontend lab](FRONTEND_CODE_EXAMPLE_LAB.md) explains how to run an HTML, CSS, Bootstrap, or React card. Go, HTML, CSS, SCSS, Nginx, and shell snippets keep the layout already used by those cards.
+Use this guide when writing or restyling a `code_example` in any language. The [entry schema](ENTRY_SCHEMA.md) defines the field. The [frontend lab](FRONTEND_CODE_EXAMPLE_LAB.md) explains how to run an HTML, CSS, Bootstrap, or React card. Use the [NGINX lab](NGINX_LOCATION_LAB.md) for route examples.
 
 ## Store the snippet
 
@@ -8,9 +8,19 @@ Put the snippet in a YAML literal block (`|-`). Indent the block two spaces. Tho
 
 The block does not end with an extra blank line. `eol-last` applies when the snippet is saved as a file to run: that file ends with a newline. Do not add a blank display line on the card to satisfy it.
 
+## Read the code on a phone
+
+Aim for 36 columns including indentation. Keep 37–44 columns when that makes a statement easier to follow. Consider splitting lines of 45–60 columns and review every line over 60. These thresholds guide review. The validator has no line-length limit.
+
+- Put explanations immediately above the statement and expected output immediately below it. Keep directives and annotations in the positions required by the language.
+- Break long calls between arguments, markup between attributes, and configuration at valid boundaries. Keep short statements together to limit vertical scrolling. Preserve evaluation order, quoted strings, URLs, and significant whitespace.
+- Check shell continuations and HTML or JSX text spacing in the target environment. Review comments in context so that quoted text and URLs stay intact.
+
+At widths up to 480 CSS pixels the [card styling](../README.md#set-up-anki-once) wraps long lines visually and displays tabs at two-column stops. Wider viewports allow horizontal scrolling inside the code block. Check both sides of the breakpoint and copy the rendered text to verify its indentation and line breaks.
+
 ## JavaScript and TypeScript
 
-Format JavaScript, TypeScript, and JSX snippets with these ESLint core rules. LexForge does not install ESLint. The rules are independent of a parser, framework, build tool, and runtime. Cards tagged only `react` were not restyled when the `javascript` and `typescript` cards were aligned, so apply this style the next time one of those cards is edited.
+Format JavaScript, TypeScript, and JSX snippets with these ESLint core rules. LexForge does not install ESLint. The rules are independent of a parser, framework, build tool, and runtime.
 
 ```json
 {
@@ -36,7 +46,7 @@ Format JavaScript, TypeScript, and JSX snippets with these ESLint core rules. Le
 }
 ```
 
-All nine rules use `warn`. On a card tagged `javascript` or `typescript`, a scratch check with these rules reports no warnings. A card tagged only `react` can still warn until it is edited to this style.
+All nine rules use `warn`.
 
 ### Statements, quotes, and comments
 
@@ -45,8 +55,9 @@ End each statement with a semicolon. Use double quotes for strings. Leave a temp
 ```js
 const message = "Hello";
 const names = [ "Ada", "Grace" ];
-console.log(names[0], names.length); // Ada 3
-console.log(await Promise.all([ slow, fast ])); // [ 'first', 'second' ]
+names.push("Lin");
+console.log(names[0], names.length);
+// Ada 3
 ```
 
 ### Indentation

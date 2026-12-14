@@ -5,11 +5,23 @@ part_of_speech: noun phrase
 meaning: "状态设置函数，用于请求更新状态的函数"
 example: "Call the state setter to change the selected tab."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   export default function Demo() {
-    const [status, setStatus] = useState('Waiting');
-    return <><button onClick={() => setStatus('Ready to board')}>Enable boarding</button><output>{status}</output></>;
+    const [ status, setStatus ] =
+      useState("Waiting");
+    return (
+      <>
+        <button
+          onClick={() =>
+            setStatus("Ready to board")
+          }
+        >
+          Enable boarding
+        </button>
+        <output>{status}</output>
+      </>
+    );
   }
 notes: |-
   发音提示：state /steɪt/ [1]；setter —

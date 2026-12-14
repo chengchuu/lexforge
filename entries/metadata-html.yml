@@ -10,7 +10,10 @@ code_example: |-
   <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="description" content="Opening hours and directions">
+    <meta
+      name="description"
+      content="Opening hours and directions"
+    >
     <title>Museum visitor guide</title>
   </head>
   <body><h1>Plan your visit</h1></body>

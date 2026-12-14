@@ -10,7 +10,9 @@ code_example: |-
 
   func main() {
       ch := make(chan int)
-      <-ch // No goroutine can send. The runtime reports a deadlock.
+      // No goroutine can send. The runtime
+      // reports a deadlock.
+      <-ch
   }
 notes: |-
   Source: [1]

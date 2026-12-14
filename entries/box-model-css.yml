@@ -6,7 +6,12 @@ meaning: "盒模型，用内容、内边距、边框和外边距描述盒子的�
 example: "The box model explains where the component takes up space."
 code_example: |-
   <style>
-    .sample { width: 120px; padding: 12px; border: 2px solid; margin: 16px; }
+    .sample {
+      width: 120px;
+      padding: 12px;
+      border: 2px solid;
+      margin: 16px;
+    }
   </style>
   <div class="sample">Sample</div>
 notes: |-

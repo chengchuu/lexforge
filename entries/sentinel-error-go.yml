@@ -23,7 +23,8 @@ code_example: |-
 
   func main() {
       err := fmt.Errorf("parse: %w", parse(""))
-      fmt.Println(errors.Is(err, errEmpty)) // true
+      fmt.Println(errors.Is(err, errEmpty))
+      // true
   }
 notes: |-
   发音提示：sentinel —；error /ˈer.ɚ/ [1]

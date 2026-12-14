@@ -14,8 +14,10 @@ code_example: |-
   func main() {
       ch := make(chan int, 2)
       ch <- 10
-      ch <- 20                // Both sends finish before any receive.
-      fmt.Println(<-ch, <-ch) // 10 20
+      // Both sends finish before any receive.
+      ch <- 20
+      fmt.Println(<-ch, <-ch)
+      // 10 20
   }
 notes: |-
   发音提示：buffered —；channel /ˈtʃæn.əl/ [1]

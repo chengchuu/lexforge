@@ -6,8 +6,16 @@ meaning: "响应式图像，浏览器可根据显示条件选择合适资源的�
 example: "A responsive image can use a smaller file on a narrow screen."
 code_example: |-
   <picture>
-    <source media="(min-width: 600px)" srcset="/blue.svg">
-    <img src="/green.svg" width="48" height="48" alt="Trail map marker">
+    <source
+      media="(min-width: 600px)"
+      srcset="/blue.svg"
+    >
+    <img
+      src="/green.svg"
+      width="48"
+      height="48"
+      alt="Trail map marker"
+    >
   </picture>
 notes: |-
   发音提示：responsive —；image /ˈɪm.ɪdʒ/ [1]

@@ -6,7 +6,9 @@ part_of_speech: noun
 meaning: "徽标，用于显示简短标签或计数的小型组件"
 example: "The badge shows the number of unread messages."
 code_example: |-
-  <span class="badge text-bg-primary">New</span>
+  <span class="badge text-bg-primary">
+    New
+  </span>
 notes: |-
   Source: [1]
 

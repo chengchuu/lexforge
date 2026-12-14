@@ -10,7 +10,10 @@ code_example: |-
       .sample { display: grid; gap: 8px; }
     }
   </style>
-  <div class="sample"><div>One</div><div>Two</div></div>
+  <div class="sample">
+    <div>One</div>
+    <div>Two</div>
+  </div>
 notes: |-
   Source: [1]
 

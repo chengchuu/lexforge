@@ -9,7 +9,11 @@ code_example: |-
   function color(options: Options) {
     return options.color ?? "blue";
   }
-  console.log(color({}), color({ color: "green" })); // blue green
+  console.log(
+    color({}),
+    color({ color: "green" }),
+  );
+  // blue green
 notes: |-
   发音提示：optional /ˈɑːp.ʃən.əl/ [1]；property /ˈprɑpərti/ [2]
 

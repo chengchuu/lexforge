@@ -7,7 +7,10 @@ example: "Set a descriptive document title for the checkout page."
 code_example: |-
   <!doctype html>
   <html lang="en">
-  <head><meta charset="utf-8"><title>Order history</title></head>
+  <head>
+    <meta charset="utf-8">
+    <title>Order history</title>
+  </head>
   <body><h1>Your orders</h1></body>
   </html>
 notes: |-

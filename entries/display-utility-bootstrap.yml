@@ -5,7 +5,9 @@ part_of_speech: noun phrase
 meaning: "显示工具类，用于设置元素的 display 属性"
 example: "Use the display utility .d-none to hide the element."
 code_example: |-
-  <span class="d-inline-block border">Inline block</span>
+  <span class="d-inline-block border">
+    Inline block
+  </span>
 notes: |-
   发音提示：display /dɪˈspleɪ/ [1]；utility —
 

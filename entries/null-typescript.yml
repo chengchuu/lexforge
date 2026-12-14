@@ -6,10 +6,13 @@ part_of_speech: keyword
 meaning: "表示有意缺省的空值及其类型"
 example: "The lookup returns null when the record is missing."
 code_example: |-
-  function show(name: string | null = "default") {
+  function show(
+    name: string | null = "default",
+  ) {
     return name === null ? "missing" : name;
   }
-  console.log(show(null), show()); // missing default
+  console.log(show(null), show());
+  // missing default
 notes: |-
   Source: [1]
 

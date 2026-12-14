@@ -16,7 +16,8 @@ code_example: |-
       n := 3
       p := &n
       *p = 9
-      fmt.Println(n) // 9
+      fmt.Println(n)
+      // 9
   }
 notes: |-
   Source: [1]

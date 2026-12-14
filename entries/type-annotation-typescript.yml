@@ -9,7 +9,8 @@ code_example: |-
   function delay(attempt: number): number {
     return attempt * 100;
   }
-  console.log(delay(retries)); // 300
+  console.log(delay(retries));
+  // 300
 notes: |-
   发音提示：type /taɪp/ [1]；annotation /ˌæn.əˈteɪ.ʃən/ [2]
 

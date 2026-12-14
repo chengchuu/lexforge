@@ -14,8 +14,10 @@ code_example: |-
 
   func main() {
       var b byte = 'A'
-      var n uint8 = b // byte is an alias for uint8.
-      fmt.Println(n)  // 65
+      // byte is an alias for uint8.
+      var n uint8 = b
+      fmt.Println(n)
+      // 65
   }
 notes: |-
   Source: [1]

@@ -6,9 +6,17 @@ meaning: "交叉轴，与弹性容器主轴垂直的轴"
 example: "Align the items along the cross axis."
 code_example: |-
   <style>
-    .sample { display: flex; flex-direction: row; align-items: center; height: 80px; }
+    .sample {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      height: 80px;
+    }
   </style>
-  <div class="sample"><div>One</div><div>Two</div></div>
+  <div class="sample">
+    <div>One</div>
+    <div>Two</div>
+  </div>
 notes: |-
   发音提示：cross /krɑːs/ [1]；axis —
 

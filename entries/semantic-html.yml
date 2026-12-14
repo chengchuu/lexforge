@@ -7,7 +7,9 @@ example: "Semantic HTML makes the page's structure easier to understand."
 code_example: |-
   <article>
     <h2>Station opening</h2>
-    <p>The station opens on <time datetime="2026-11-21">November 21</time>.</p>
+    <p>The station opens on <time
+      datetime="2026-11-21"
+    >November 21</time>.</p>
   </article>
 notes: |-
   发音提示：semantic —；HTML /ˌeɪtʃ.tiː.emˈel/ [1]

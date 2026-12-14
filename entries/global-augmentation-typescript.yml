@@ -10,8 +10,11 @@ code_example: |-
     var exampleBuildId: string;
   }
   globalThis.exampleBuildId = "local";
-  console.log(globalThis.exampleBuildId.toUpperCase());
-  // The declaration describes the type. The assignment creates the runtime value.
+  console.log(
+    globalThis.exampleBuildId.toUpperCase(),
+  );
+  // The declaration describes the type. The
+  // assignment creates the runtime value.
 notes: |-
   扩充类型声明不会自动创建相应运行时行为。
 

@@ -6,9 +6,14 @@ meaning: "伪类，用来匹配元素的状态或结构条件"
 example: "Use the :focus-visible pseudo-class to style keyboard focus."
 code_example: |-
   <style>
-    .sample li:first-child { font-weight: bold; }
+    .sample li:first-child {
+      font-weight: bold;
+    }
   </style>
-  <ul class="sample"><li>First stop</li><li>Second stop</li></ul>
+  <ul class="sample">
+    <li>First stop</li>
+    <li>Second stop</li>
+  </ul>
 notes: |-
   Source: [1]
 

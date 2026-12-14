@@ -8,13 +8,17 @@ code_example: |-
   (
     work=$(mktemp -d) || exit
     trap 'rm -rf -- "$work"' EXIT
-    printf '%s\n' 'Hello from the build context' > "$work/message.txt"
+    printf '%s\n' \
+      'Hello from the build context' \
+      > "$work/message.txt"
     cat > "$work/Dockerfile" <<'DOCKERFILE'
   FROM alpine:3.22
   COPY message.txt /app/message.txt
   CMD ["cat", "/app/message.txt"]
   DOCKERFILE
-    docker build --tag lexforge-context-demo "$work" &&
+    docker build \
+      --tag lexforge-context-demo \
+      "$work" &&
     docker run --rm lexforge-context-demo
   )
 notes: |-

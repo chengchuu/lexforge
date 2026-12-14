@@ -11,7 +11,8 @@ code_example: |-
       return side * side;
     }
   }
-  console.log(Geometry.area(4)); // 16
+  console.log(Geometry.area(4));
+  // 16
 notes: |-
   这里采用 TypeScript namespace 的用法；不暗示所有模块都是 namespace 声明。
 

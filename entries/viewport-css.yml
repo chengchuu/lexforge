@@ -7,7 +7,10 @@ meaning: "视口，浏览器中供网页布局或显示的区域"
 example: "The viewport gets narrower when the window is resized."
 code_example: |-
   <style>
-    .sample { min-height: 50vh; background: aliceblue; }
+    .sample {
+      min-height: 50vh;
+      background: aliceblue;
+    }
   </style>
   <div class="sample">Sample</div>
 notes: |-

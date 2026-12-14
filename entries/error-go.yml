@@ -14,11 +14,14 @@ code_example: |-
 
   type badInput struct{}
 
-  func (badInput) Error() string { return "invalid input" }
+  func (badInput) Error() string {
+      return "invalid input"
+  }
 
   func main() {
       var err error = badInput{}
-      fmt.Println(err.Error()) // invalid input
+      fmt.Println(err.Error())
+      // invalid input
   }
 notes: |-
   Source: [1]

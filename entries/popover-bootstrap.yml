@@ -5,8 +5,13 @@ part_of_speech: noun
 meaning: "弹出提示，与触发元素关联且可包含标题和正文的浮层"
 example: "The popover shows extra details about the setting."
 code_example: |-
-  <button type="button" class="btn btn-outline-primary" id="policy"
-          data-bs-title="Check-in" data-bs-content="Closes 45 minutes before departure.">
+  <button
+    type="button"
+    class="btn btn-outline-primary"
+    id="policy"
+    data-bs-title="Check-in"
+    data-bs-content="Closes 45 minutes before departure."
+  >
     Check-in policy
   </button>
   <script>

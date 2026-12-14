@@ -6,14 +6,22 @@ part_of_speech: noun phrase
 meaning: "事件处理函数，在相应事件发生时运行的函数"
 example: "The event handler updates the component when the user clicks the button."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   export default function Demo() {
-    const [status, setStatus] = useState('Pending');
+    const [ status, setStatus ] =
+      useState("Pending");
     function handleConfirm() {
-      setStatus('Confirmed');
+      setStatus("Confirmed");
     }
-    return <><button onClick={handleConfirm}>Confirm</button><output>{status}</output></>;
+    return (
+      <>
+        <button onClick={handleConfirm}>
+          Confirm
+        </button>
+        <output>{status}</output>
+      </>
+    );
   }
 notes: |-
   Source: [1]

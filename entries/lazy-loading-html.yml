@@ -7,7 +7,11 @@ example: "Use lazy loading for images well below the first screen."
 code_example: |-
   <p>Scroll down to the preview.</p>
   <div style="min-height: 200vh"></div>
-  <iframe title="Local preview" loading="lazy" srcdoc="<p>Preview content</p>"></iframe>
+  <iframe
+    title="Local preview"
+    loading="lazy"
+    srcdoc="<p>Preview content</p>"
+  ></iframe>
 notes: |-
   Source: [1]
 

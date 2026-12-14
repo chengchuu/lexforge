@@ -6,7 +6,9 @@ part_of_speech: noun
 meaning: "Bootstrap，提供响应式布局、工具类和界面组件的前端框架"
 example: "Bootstrap provides styles for the page layout and controls."
 code_example: |-
-  <button class="btn btn-primary">Continue</button>
+  <button class="btn btn-primary">
+    Continue
+  </button>
 notes: |-
   Source: [1]
 

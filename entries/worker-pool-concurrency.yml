@@ -35,7 +35,8 @@ code_example: |-
       for n := range results {
           sum += n
       }
-      fmt.Println(sum) // 29; two workers handle three jobs.
+      fmt.Println(sum)
+      // 29; two workers handle three jobs.
   }
 notes: |-
   取出任务交给空闲工作单元，完成后补充下一个任务。要定义错误、取消、背压与结果顺序。异步任务的并发限制不等于创建线程；Node.js 的 Worker 线程池则可处理 CPU 密集工作。

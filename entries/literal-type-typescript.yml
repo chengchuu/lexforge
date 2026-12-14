@@ -8,7 +8,8 @@ code_example: |-
   type Direction = "left" | "right";
   const direction: Direction = "left";
   console.log(direction);
-  // const other: Direction = "up"; // "up" is not an allowed literal.
+  // "up" is not an allowed literal.
+  // const other: Direction = "up";
 notes: |-
   发音提示：literal /ˈlɪt̬.ɚ.əl/ [1]；type /taɪp/ [2]
 

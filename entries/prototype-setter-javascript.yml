@@ -8,9 +8,19 @@ code_example: |-
   const parent = { role: "reader" };
   const linked = { __proto__: parent };
   const own = { ["__proto__"]: parent };
-  console.log(Object.getPrototypeOf(linked) === parent); // true
-  console.log(Object.hasOwn(own, "__proto__")); // true
-  console.log(Object.getPrototypeOf(own) === parent); // false
+  console.log(
+    Object.getPrototypeOf(linked) ===
+      parent,
+  );
+  // true
+  console.log(
+    Object.hasOwn(own, "__proto__"),
+  );
+  // true
+  console.log(
+    Object.getPrototypeOf(own) === parent,
+  );
+  // false
 notes: |-
   发音提示：prototype /ˈproʊ.t̬ə.taɪp/ [1]；setter —
 

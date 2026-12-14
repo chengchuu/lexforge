@@ -5,9 +5,13 @@ part_of_speech: noun phrase
 meaning: "函数签名，描述可调用形式的参数和返回类型"
 example: "The function signature shows what callers can pass and what they receive."
 code_example: |-
-  type Formatter = (value: number) => string;
-  const format: Formatter = value => value.toFixed(2);
-  console.log(format(3)); // 3.00
+  type Formatter = (
+    value: number,
+  ) => string;
+  const format: Formatter = value =>
+    value.toFixed(2);
+  console.log(format(3));
+  // 3.00
 notes: |-
   发音提示：function /ˈfʌŋk.ʃən/ [1]；signature —
 

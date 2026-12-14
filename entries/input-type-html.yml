@@ -5,7 +5,14 @@ part_of_speech: noun phrase
 meaning: "输入类型，通过 type 属性决定 input 控件的行为"
 example: "Choose the email input type for the address field."
 code_example: |-
-  <label>Email <input type="email" name="email" value="not-an-email"></label>
+  <label>
+    Email
+    <input
+      type="email"
+      name="email"
+      value="not-an-email"
+    >
+  </label>
 notes: |-
   发音提示：input —；type /taɪp/ [1]
 

@@ -5,14 +5,17 @@ part_of_speech: "noun phrase"
 meaning: "模块说明符；导入或导出语句中用来指明模块的字符串。"
 example: "Changing import preferences can change the module specifier."
 code_example: |-
-  // Save each section under its filename, then compile main.ts with
+  // Save each section under its filename, then
+  // compile main.ts with
   // tsc --strict --target ES2022 --module commonjs main.ts
   // Run: node main.js
+
   // File: greet.ts
   export const greeting = "hello";
 
   // File: main.ts
-  import { greeting } from "./greet"; // "./greet" is the module specifier.
+  // "./greet" is the module specifier.
+  import { greeting } from "./greet";
   console.log(greeting);
 notes: |-
   发音提示：module /ˈmɑː.dʒuːl/ [1]；specifier —

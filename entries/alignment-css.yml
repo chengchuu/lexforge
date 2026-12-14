@@ -7,9 +7,17 @@ meaning: "对齐，按参考位置或轴布置盒子的方式"
 example: "Check the alignment of the icons in the toolbar."
 code_example: |-
   <style>
-    .sample { display: grid; place-items: center; min-height: 6rem; background: aliceblue; }
+    .sample {
+      display: grid;
+      place-items: center;
+      min-height: 6rem;
+      background: aliceblue;
+    }
   </style>
-  <div class="sample"><div>One</div><div>Two</div></div>
+  <div class="sample">
+    <div>One</div>
+    <div>Two</div>
+  </div>
 notes: |-
   Source: [1]
 

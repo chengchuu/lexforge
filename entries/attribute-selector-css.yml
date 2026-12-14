@@ -8,7 +8,12 @@ code_example: |-
   <style>
     a[download] { font-weight: bold; }
   </style>
-  <a download="notes.txt" href="data:text/plain,Notes">Download notes</a>
+  <a
+    download="notes.txt"
+    href="data:text/plain,Notes"
+  >
+    Download notes
+  </a>
 notes: |-
   发音提示：attribute /ˈæt.rɪ.bjuːt/ [1]；selector /səˈlek.tɚ/ [2]
 

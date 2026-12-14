@@ -9,7 +9,9 @@ code_example: |-
   (
     work=$(mktemp -d) || exit
     trap 'rm -rf -- "$work"' EXIT
-    printf '%s\n' 'Hello from the host' > "$work/host.txt"
+    printf '%s\n' \
+      'Hello from the host' \
+      > "$work/host.txt"
     docker run --rm \
       --mount "type=bind,src=$work,dst=/host,readonly" \
       alpine:3.22 cat /host/host.txt

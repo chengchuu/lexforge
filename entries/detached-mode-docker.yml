@@ -6,7 +6,10 @@ meaning: "分离模式；让容器在后台运行并立即返回终端。"
 example: "Run the container in detached mode so you can keep using the terminal."
 code_example: |-
   (
-    cid=$(docker run --rm --detach alpine:3.22 sh -c 'echo ready; sleep 60') || exit
+    cid=$(
+      docker run --rm --detach \
+        alpine:3.22 sh -c 'echo ready; sleep 60'
+    ) || exit
     trap 'docker stop "$cid" >/dev/null' EXIT
     docker ps --filter "id=$cid"
     docker logs "$cid"

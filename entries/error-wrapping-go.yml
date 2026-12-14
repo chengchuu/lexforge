@@ -15,8 +15,10 @@ code_example: |-
   func main() {
       base := errors.New("missing input")
       err := fmt.Errorf("load config: %w", base)
-      fmt.Println(err)                  // load config: missing input
-      fmt.Println(errors.Is(err, base)) // true
+      fmt.Println(err)
+      // load config: missing input
+      fmt.Println(errors.Is(err, base))
+      // true
   }
 notes: |-
   发音提示：error /ˈer.ɚ/ [1]；wrapping —

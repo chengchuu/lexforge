@@ -5,7 +5,9 @@ part_of_speech: noun
 meaning: "端口发布；将宿主机端口上的流量转发到容器端口。"
 example: "Port publishing makes the web server reachable from my browser."
 code_example: |-
-  docker run --rm --publish 127.0.0.1:8080:80 nginx:alpine
+  docker run --rm \
+    --publish 127.0.0.1:8080:80 \
+    nginx:alpine
 notes: |-
   发音提示：port /pɔːrt/ [1]；publishing —
 

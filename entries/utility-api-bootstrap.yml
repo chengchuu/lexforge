@@ -6,7 +6,12 @@ meaning: "工具类生成 API，使用 Sass 配置生成和扩展 Bootstrap 工�
 example: "Use the utility API to generate a project-specific class."
 code_example: |-
   <!-- HTML -->
-  <abbr class="cursor-help" title="Estimated time of arrival">ETA</abbr>
+  <abbr
+    class="cursor-help"
+    title="Estimated time of arrival"
+  >
+    ETA
+  </abbr>
 
   <!-- SCSS (paste into lab.scss) -->
   @import "bootstrap/scss/functions";
@@ -15,7 +20,11 @@ code_example: |-
   @import "bootstrap/scss/mixins";
 
   $utilities: (
-    "cursor": (property: cursor, class: cursor, values: (help: help))
+    "cursor": (
+      property: cursor,
+      class: cursor,
+      values: (help: help)
+    )
   );
   @import "bootstrap/scss/utilities/api";
 notes: |-

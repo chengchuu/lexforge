@@ -6,9 +6,17 @@ part_of_speech: noun
 meaning: "将类型的所有属性变为可选的工具类型"
 example: "Use Partial when a patch may omit any field."
 code_example: |-
-  type User = { name: string; active: boolean };
-  const user: User = { name: "Ada", active: false };
-  const patch: Partial<User> = { active: true };
+  type User = {
+    name: string;
+    active: boolean;
+  };
+  const user: User = {
+    name: "Ada",
+    active: false,
+  };
+  const patch: Partial<User> = {
+    active: true,
+  };
   console.log({ ...user, ...patch });
 notes: |-
   Source: [1]

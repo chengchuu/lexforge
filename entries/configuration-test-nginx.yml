@@ -5,7 +5,8 @@ part_of_speech: noun
 meaning: "配置测试；检查配置语法并尝试打开配置引用的文件。"
 example: "Run a configuration test before reloading the server."
 code_example: |-
-  nginx -p "$LAB/" -c nginx.conf -e stderr -t
+  nginx -p "$LAB/" -c nginx.conf \
+    -e stderr -t
 notes: |-
   发音提示：configuration /kənˌfɪɡjəˈreɪʃən/ [1]；test /tɛst/ [2]
 

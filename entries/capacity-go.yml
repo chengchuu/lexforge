@@ -14,9 +14,12 @@ code_example: |-
 
   func main() {
       s := make([]int, 2, 4)
-      fmt.Println(len(s), cap(s)) // 2 4
-      s = s[:4]                   // Extend within capacity.
-      fmt.Println(len(s), cap(s)) // 4 4
+      fmt.Println(len(s), cap(s))
+      // 2 4
+      // Extend within capacity.
+      s = s[:4]
+      fmt.Println(len(s), cap(s))
+      // 4 4
   }
 notes: |-
   Source: [1]

@@ -15,7 +15,8 @@ code_example: |-
   func main() {
       items := []string{"a"}
       items = append(items, "b", "c")
-      fmt.Println(items) // [a b c]
+      fmt.Println(items)
+      // [a b c]
   }
 notes: |-
   底层数组容量不足时，append 可能分配新的底层数组。

@@ -16,10 +16,14 @@ code_example: |-
 
   func main() {
       deadline := time.Now().Add(-time.Second)
-      ctx, cancel := context.WithDeadline(context.Background(), deadline)
+      ctx, cancel := context.WithDeadline(
+          context.Background(),
+          deadline,
+      )
       defer cancel()
       <-ctx.Done()
-      fmt.Println(ctx.Err()) // context deadline exceeded
+      fmt.Println(ctx.Err())
+      // context deadline exceeded
   }
 notes: |-
   Source: [1]

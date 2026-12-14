@@ -15,7 +15,8 @@ code_example: |-
       var value any = "go"
       switch v := value.(type) {
       case string:
-          fmt.Println("string", len(v)) // string 2
+          fmt.Println("string", len(v))
+          // string 2
       case int:
           fmt.Println("int", v)
       default:

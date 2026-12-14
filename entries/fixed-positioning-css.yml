@@ -6,7 +6,11 @@ meaning: "固定定位，使盒子脱离常规流并相对固定定位包含块�
 example: "Fixed positioning keeps the button visible while the page scrolls."
 code_example: |-
   <style>
-    .sample { position: fixed; right: 12px; bottom: 12px; }
+    .sample {
+      position: fixed;
+      right: 12px;
+      bottom: 12px;
+    }
   </style>
   <button class="sample">Help</button>
 notes: |-

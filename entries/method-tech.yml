@@ -14,11 +14,14 @@ code_example: |-
 
   type rectangle struct{ width, height int }
 
-  func (r rectangle) Area() int { return r.width * r.height }
+  func (r rectangle) Area() int {
+      return r.width * r.height
+  }
 
   func main() {
       r := rectangle{3, 4}
-      fmt.Println(r.Area()) // 12
+      fmt.Println(r.Area())
+      // 12
   }
 notes: |-
   这里采用编程含义。

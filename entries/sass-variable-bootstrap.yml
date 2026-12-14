@@ -6,7 +6,12 @@ meaning: "Sass 变量，用于在样式编译时保存和复用设置值"
 example: "Override the Sass variable before compiling Bootstrap."
 code_example: |-
   <!-- HTML -->
-  <button type="button" class="btn btn-primary">Continue</button>
+  <button
+    type="button"
+    class="btn btn-primary"
+  >
+    Continue
+  </button>
 
   <!-- SCSS (paste into lab.scss) -->
   $primary: #603a99;

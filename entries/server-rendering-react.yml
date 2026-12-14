@@ -5,10 +5,15 @@ part_of_speech: noun phrase
 meaning: "服务端渲染，在服务器上将组件输出生成为 HTML"
 example: "Server rendering sends the initial HTML to the browser."
 code_example: |-
-  import { renderToString } from 'react-dom/server';
+  import { renderToString } from "react-dom/server";
 
   function Ticket() {
-    return <article><h1>Ticket A17</h1><p>Seat 12A</p></article>;
+    return (
+      <article>
+        <h1>Ticket A17</h1>
+        <p>Seat 12A</p>
+      </article>
+    );
   }
 
   console.log(renderToString(<Ticket />));

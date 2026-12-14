@@ -15,7 +15,8 @@ code_example: |-
   func main() {
       var booking BookingID = 42
       var ticket TicketID = booking
-      fmt.Printf("%T %v\n", booking, ticket) // main.TicketID 42
+      fmt.Printf("%T %v\n", booking, ticket)
+      // main.TicketID 42
   }
 notes: |-
   发音提示：type /taɪp/ [1]；alias /ˈeɪ.li.əs/ [2]

@@ -17,7 +17,8 @@ code_example: |-
           Active bool
       }
       u := user{Name: "Ada", Active: true}
-      fmt.Println(u.Name, u.Active) // Ada true
+      fmt.Println(u.Name, u.Active)
+      // Ada true
   }
 notes: |-
   Source: [1]

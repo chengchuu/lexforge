@@ -14,7 +14,9 @@ code_example: |-
 
   func main() {
       defer fmt.Println("deferred call ran")
-      panic("demonstration") // Run: go run main.go. Expected: a panic and nonzero exit.
+      // Run: go run main.go
+      // Expected: a panic and nonzero exit.
+      panic("demonstration")
   }
 notes: |-
   Source: [1]

@@ -13,11 +13,20 @@ code_example: |-
   mkdir greetings
   cd greetings || exit
   go mod init example.com/greetings
-  printf '%s\n' 'package greetings' 'const Hello = "hello"' > greetings.go
+  printf '%s\n' \
+    'package greetings' \
+    'const Hello = "hello"' \
+    > greetings.go
   cd "$work" || exit
-  go mod edit -require=example.com/greetings@v0.0.0
-  go mod edit -replace=example.com/greetings=./greetings
-  printf '%s\n' 'package main' 'import "example.com/greetings"' 'func main() { println(greetings.Hello) }' > main.go
+  go mod edit \
+    -require=example.com/greetings@v0.0.0
+  go mod edit \
+    -replace=example.com/greetings=./greetings
+  printf '%s\n' \
+    'package main' \
+    'import "example.com/greetings"' \
+    'func main() { println(greetings.Hello) }' \
+    > main.go
   go run .
 notes: |-
   Source: [1]

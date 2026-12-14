@@ -8,7 +8,9 @@ code_example: |-
   (
     work=$(mktemp -d) || exit
     trap 'rm -rf -- "$work"' EXIT
-    printf '%s\n' 'read-only input' > "$work/input.txt"
+    printf '%s\n' \
+      'read-only input' \
+      > "$work/input.txt"
     docker run --rm \
       --mount "type=bind,src=$work,dst=/input,readonly" \
       alpine:3.22 cat /input/input.txt

@@ -14,13 +14,18 @@ code_example: |-
 
   type Point struct{ X, Y int }
   type Marker struct {
-      Point // Embedded field.
+      // Embedded field.
+      Point
       Label string
   }
 
   func main() {
-      m := Marker{Point: Point{X: 4, Y: 2}, Label: "home"}
-      fmt.Println(m.X) // 4; X is promoted from Point.
+      m := Marker{
+          Point: Point{X: 4, Y: 2},
+          Label: "home",
+      }
+      fmt.Println(m.X)
+      // 4; X is promoted from Point.
   }
 notes: |-
   Source: [1]

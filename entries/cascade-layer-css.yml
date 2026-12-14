@@ -7,8 +7,16 @@ example: "Put third-party styles in a separate cascade layer."
 code_example: |-
   <style>
     @layer base, overrides;
-    @layer overrides { .sample { color: navy; } }
-    @layer base { .sample { color: crimson; } }
+    @layer overrides {
+      .sample {
+        color: navy;
+      }
+    }
+    @layer base {
+      .sample {
+        color: crimson;
+      }
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

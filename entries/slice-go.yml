@@ -16,7 +16,8 @@ code_example: |-
       values := []int{10, 20, 30}
       tail := values[1:]
       tail[0] = 99
-      fmt.Println(tail, values) // [99 30] [10 99 30]
+      fmt.Println(tail, values)
+      // [99 30] [10 99 30]
   }
 notes: |-
   赋值会复制切片描述符。两个切片仍可能共享底层数组。

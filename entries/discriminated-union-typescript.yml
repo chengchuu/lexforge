@@ -5,11 +5,17 @@ part_of_speech: noun phrase
 meaning: "可辨识联合，用共同的字面量属性区分成员"
 example: "The discriminated union uses a kind field to distinguish its cases."
 code_example: |-
-  type Result = { ok: true; data: string } | { ok: false; error: Error };
+  type Result =
+    | { ok: true; data: string }
+    | { ok: false; error: Error };
   function describe(result: Result) {
-    return result.ok ? result.data : result.error.message;
+    return result.ok
+      ? result.data
+      : result.error.message;
   }
-  console.log(describe({ ok: true, data: "ready" }));
+  console.log(
+    describe({ ok: true, data: "ready" }),
+  );
 notes: |-
   发音提示：discriminated /dɪˈskrɪmɪneɪtɪd/ [1]；union /ˈjuː.njən/ [2]
 

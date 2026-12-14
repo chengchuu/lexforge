@@ -17,7 +17,8 @@ code_example: |-
           fmt.Println("work in another goroutine")
           close(done)
       }()
-      <-done // Wait so main cannot exit first.
+      // Wait so main cannot exit first.
+      <-done
   }
 notes: |-
   Source: [1]

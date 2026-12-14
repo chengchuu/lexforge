@@ -7,9 +7,11 @@ example: "Assignability determines whether this value can be passed to the param
 code_example: |-
   type Named = { name: string };
   const user = { name: "Ada", admin: true };
-  const named: Named = user; // user has the required member.
+  // user has the required member.
+  const named: Named = user;
   console.log(named.name);
-  // const invalid: Named = { name: 42 }; // Not assignable.
+  // Not assignable.
+  // const invalid: Named = { name: 42 };
 notes: |-
   Source: [1]
 

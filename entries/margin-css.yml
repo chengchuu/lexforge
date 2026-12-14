@@ -10,7 +10,9 @@ code_example: |-
     .sample { border: 1px solid; }
     .sample p { margin: 16px; }
   </style>
-  <div class="sample"><p>Space outside this paragraph</p></div>
+  <div class="sample">
+    <p>Space outside this paragraph</p>
+  </div>
 notes: |-
   Source: [1]
 

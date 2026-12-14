@@ -19,7 +19,8 @@ code_example: |-
 
   func main() {
       var value sizer = batch{"a", "b"}
-      fmt.Println(value.Size()) // 2
+      fmt.Println(value.Size())
+      // 2
   }
 notes: |-
   Source: [1]

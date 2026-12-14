@@ -6,11 +6,18 @@ meaning: "外边距折叠，符合条件的相邻块轴外边距合并为一个�
 example: "Margin collapsing explains the space between the two paragraphs."
 code_example: |-
   <style>
-    .sample p { margin: 0; }
-    .sample p:first-child { margin-bottom: 24px; }
-    .sample p + p { margin-top: 16px; }
+    .sample p {
+      margin: 0;
+    }
+    .sample p:first-child {
+      margin-bottom: 24px;
+    }
+    .sample p + p {
+      margin-top: 16px;
+    }
   </style>
-  <div class="sample"><p>First block</p><p>Second block</p></div>
+  <div class="sample"><p>First block</p>
+  <p>Second block</p></div>
 notes: |-
   发音提示：margin /ˈmɑːr.dʒɪn/ [1]；collapsing /kəˈlæpsɪŋ/ [2]
 

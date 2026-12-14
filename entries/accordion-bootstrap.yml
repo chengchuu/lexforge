@@ -9,13 +9,25 @@ code_example: |-
   <div class="accordion" id="faq">
     <div class="accordion-item">
       <h2 class="accordion-header">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#answer" aria-expanded="false" aria-controls="answer">
+        <button
+          class="accordion-button collapsed"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#answer"
+          aria-expanded="false"
+          aria-controls="answer"
+        >
           Can I change my seat?
         </button>
       </h2>
-      <div class="accordion-collapse collapse" id="answer" data-bs-parent="#faq">
-        <div class="accordion-body">Yes, until check-in closes.</div>
+      <div
+        class="accordion-collapse collapse"
+        id="answer"
+        data-bs-parent="#faq"
+      >
+        <div class="accordion-body">
+          Yes, until check-in closes.
+        </div>
       </div>
     </div>
   </div>

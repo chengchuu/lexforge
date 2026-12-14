@@ -17,13 +17,17 @@ code_example: |-
 
   type adder interface{ Add() }
 
-  var _ adder = (*counter)(nil) // *counter satisfies adder.
+  // *counter satisfies adder.
+  var _ adder = (*counter)(nil)
   // var _ adder = counter(0) would fail.
 
   func main() {
       var n counter
-      n.Add()        // An addressable value can call the pointer method.
-      fmt.Println(n) // 1
+      // An addressable value can call the
+      // pointer method.
+      n.Add()
+      fmt.Println(n)
+      // 1
   }
 notes: |-
   发音提示：method /ˈmɛθəd/ [1]；set —

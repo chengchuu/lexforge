@@ -13,7 +13,8 @@ code_example: |-
   }
   {
     const name = "inner";
-    console.log(name, readName()); // inner outer
+    console.log(name, readName());
+    // inner outer
   }
 notes: |-
   Source: react/react-37995.md. Distinct from the scope of a task or investigation.

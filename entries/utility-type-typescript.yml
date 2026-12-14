@@ -5,10 +5,20 @@ part_of_speech: noun phrase
 meaning: "工具类型，用于常见类型变换的内置泛型类型"
 example: "The utility type derives a smaller type from the original."
 code_example: |-
-  type Config = { timeout: number; retries: number };
-  const update: Partial<Config> = { retries: 3 };
-  const published: Readonly<Config> = { timeout: 500, retries: 1, ...update };
-  console.log(published.retries); // 3
+  type Config = {
+    timeout: number;
+    retries: number;
+  };
+  const update: Partial<Config> = {
+    retries: 3,
+  };
+  const published: Readonly<Config> = {
+    timeout: 500,
+    retries: 1,
+    ...update,
+  };
+  console.log(published.retries);
+  // 3
 notes: |-
   发音提示：utility —；type /taɪp/ [1]
 

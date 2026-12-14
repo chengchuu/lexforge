@@ -5,7 +5,7 @@ part_of_speech: noun phrase
 meaning: "错误边界，捕获下层组件的部分错误并显示后备界面的组件"
 example: "An error boundary displays a recovery message if its child fails to render."
 code_example: |-
-  import { Component } from 'react';
+  import { Component } from "react";
 
   class Boundary extends Component {
     state = { failed: false };
@@ -15,17 +15,28 @@ code_example: |-
     }
 
     render() {
-      if (this.state.failed) return <p role="alert">Could not show the ticket.</p>;
+      if (this.state.failed)
+        return (
+          <p role="alert">
+            Could not show the ticket.
+          </p>
+        );
       return this.props.children;
     }
   }
 
   function Ticket() {
-    throw new Error('Ticket temporarily unavailable');
+    throw new Error(
+      "Ticket temporarily unavailable",
+    );
   }
 
   export default function Demo() {
-    return <Boundary><Ticket /></Boundary>;
+    return (
+      <Boundary>
+        <Ticket />
+      </Boundary>
+    );
   }
 notes: |-
   发音提示：error /ˈer.ɚ/ [1]；boundary /ˈbaʊn.dər.i/ [2]

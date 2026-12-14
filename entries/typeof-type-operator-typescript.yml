@@ -5,9 +5,16 @@ part_of_speech: noun phrase
 meaning: "在类型位置获取值或属性的静态类型的运算符"
 example: "Use the typeof type operator to reuse the type of an existing value."
 code_example: |-
-  const defaults = { retries: 2, log: false };
-  type Settings = typeof defaults; // A type query, with no runtime effect.
-  const local: Settings = { retries: 4, log: true };
+  const defaults = {
+    retries: 2,
+    log: false,
+  };
+  // A type query, with no runtime effect.
+  type Settings = typeof defaults;
+  const local: Settings = {
+    retries: 4,
+    log: true,
+  };
   console.log(local.retries);
 notes: |-
   发音提示：typeof —；type /taɪp/ [1]；operator —

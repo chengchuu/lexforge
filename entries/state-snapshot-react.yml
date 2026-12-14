@@ -5,16 +5,25 @@ part_of_speech: noun phrase
 meaning: "状态快照，某次渲染中可读取的状态值"
 example: "The event handler reads the state snapshot from its render."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   export default function Demo() {
-    const [count, setCount] = useState(0);
-    const [before, setBefore] = useState(0);
+    const [ count, setCount ] = useState(0);
+    const [ before, setBefore ] = useState(0);
     function add() {
       setCount(count + 1);
-      setBefore(count); // The handler still sees this render's snapshot.
+      // The handler still sees this render's
+      // snapshot.
+      setBefore(count);
     }
-    return <><button onClick={add}>Add</button><output>Before: {before}; now: {count}</output></>;
+    return (
+      <>
+        <button onClick={add}>Add</button>
+        <output>
+          Before: {before}; now: {count}
+        </output>
+      </>
+    );
   }
 notes: |-
   发音提示：state /steɪt/ [1]；snapshot /ˈsnæp.ʃɑːt/ [2]

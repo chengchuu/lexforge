@@ -12,15 +12,21 @@ code_example: |-
       "testing"
   )
 
-  // Use a fresh module: go mod init example.com/snippet
-  // Save as example_test.go. Run: go test -fuzz=FuzzJoinSplit -fuzztime=1s
+  // Use a fresh module:
+  // go mod init example.com/snippet
+  // Save as example_test.go.
+  // Run: go test -fuzz=FuzzJoinSplit -fuzztime=1s
   func FuzzJoinSplit(f *testing.F) {
       f.Add("a", "b")
       f.Fuzz(func(t *testing.T, left, right string) {
           joined := left + ":" + right
           a, b, ok := strings.Cut(joined, ":")
-          if !strings.Contains(left, ":") && (!ok || a != left || b != right) {
-              t.Fatalf("failed to recover %q and %q from %q", left, right, joined)
+          if !strings.Contains(left, ":") &&
+              (!ok || a != left || b != right) {
+              t.Fatalf(
+                  "failed to recover %q and %q from %q",
+                  left, right, joined,
+              )
           }
       })
   }

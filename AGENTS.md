@@ -63,7 +63,7 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 
 - Reuse one entry when the rule and example apply across languages. When the rule differs, keep existing IDs and give new entries a language suffix and topic tag. Name the programming language in the meaning or context. Keep the spoken headword in `word` and its natural language in `language`.
 - Select at most one badge for the snippet with `code-js`, `code-ts`, or `code-go`. Topic tags alone do not select a badge. For example, [array-tech](entries/array-tech.yml) demonstrates JavaScript and [array-go](entries/array-go.yml) demonstrates Go. Both use `array-tech.mp3`.
-- Put runnable snippets in `code_example` when they demonstrate the concept. Use a literal YAML block (`|-`) for multiline code, without Markdown fences. Keep prose examples separate for Read Aloud. Format JavaScript, TypeScript, and JSX snippets with the [code example style](guides/CODE_EXAMPLE_STYLE.md).
+- Put runnable snippets in `code_example` when they demonstrate the concept. Use a literal YAML block (`|-`) for multiline code, without Markdown fences. Keep prose examples separate for Read Aloud. Follow the [code example style](guides/CODE_EXAMPLE_STYLE.md) for all languages. Aim for 36 columns, review lines over 60, and keep explanations above statements and expected results below them. Preserve directives and literal values.
 
 ### Pronunciation
 
@@ -83,7 +83,7 @@ Set `added_on` to the first collection date for new entries as a quoted `YYYY-MM
 
 - Keep the stable `ID` first for import matching and use `StudyOrder` as the browser sort field. The TSV has 18 note fields ending with `CodeExample` and `Image`, followed by Anki tags in column 19. Map the remaining fields by name. Keep `ID` separate from Anki's internal GUID and use the built-in tags column.
 - Keep `TTSLanguage`, `StudyOrder`, and `RelatedWords` derived. Preserve deterministic order, escaping, and atomic export replacement. Invalid input must leave the previous export intact.
-- Render the front and back explicitly. Keep Meaning on the back and place `Image` between PartOfSpeech and Meaning. Hide empty sections, including the Example TTS control. Preserve the documented word playback, manual example speech, and hidden tag behavior. Keep long code lines horizontally scrollable inside `CodeExample` and preserve its compact styling at viewport widths of 480px or less.
+- Render the front and back explicitly. Keep Meaning on the back and place `Image` between PartOfSpeech and Meaning. Hide empty sections, including the Example TTS control. Preserve the documented word playback, manual example speech, and hidden tag behavior. Wrap long lines visually inside `CodeExample` at viewport widths up to 480 CSS pixels. Keep horizontal scrolling inside the block on wider screens. Verify that copying preserves the source line breaks.
 - Reimport the complete export to refresh derived fields. Applying ranks to existing new cards requires repositioning in Anki. Removing YAML does not delete imported notes.
 
 ## Images

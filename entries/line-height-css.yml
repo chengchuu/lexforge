@@ -6,7 +6,10 @@ meaning: "行高，影响行盒高度和文本行间距的设置"
 example: "Increase the line height to make the paragraph easier to read."
 code_example: |-
   <style>
-    .sample { font-size: 16px; line-height: 1.5; }
+    .sample {
+      font-size: 16px;
+      line-height: 1.5;
+    }
   </style>
   <p class="sample">First line<br>Second line</p>
 notes: |-

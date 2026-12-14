@@ -6,10 +6,20 @@ meaning: "包含块，用于计算某些盒子的尺寸和位置的参考区域"
 example: "The wrapper establishes the containing block for the badge."
 code_example: |-
   <style>
-    .sample { position: relative; width: 180px; height: 70px; }
-    .sample span { position: absolute; right: 0; bottom: 0; }
+    .sample {
+      position: relative;
+      width: 180px;
+      height: 70px;
+    }
+    .sample span {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+    }
   </style>
-  <div class="sample"><span>Bottom right</span></div>
+  <div class="sample">
+    <span>Bottom right</span>
+  </div>
 notes: |-
   发音提示：containing —；block /blɑk/ [1]
 

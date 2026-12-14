@@ -6,7 +6,14 @@ meaning: "禁用控件，不能与用户正常交互且其值不会随表单提�
 example: "The disabled control is omitted from the submitted form data."
 code_example: |-
   <form>
-    <label>Region <input name="region" value="West" disabled></label>
+    <label>
+      Region
+      <input
+        name="region"
+        value="West"
+        disabled
+      >
+    </label>
   </form>
 notes: |-
   发音提示：disabled —；control /kənˈtroʊl/ [1]

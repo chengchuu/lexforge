@@ -7,14 +7,20 @@ meaning: "卸载"
 context: "从渲染环境移除组件或根节点并执行相关清理。"
 example: "Unmount the inner root before the outer root."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   export default function Demo() {
-    const [show, setShow] = useState(true);
-    return <>
-      <button onClick={() => setShow(false)}>Remove ticket</button>
-      {show && <aside>Ticket A17</aside>}
-    </>;
+    const [ show, setShow ] = useState(true);
+    return (
+      <>
+        <button
+          onClick={() => setShow(false)}
+        >
+          Remove ticket
+        </button>
+        {show && <aside>Ticket A17</aside>}
+      </>
+    );
   }
 notes: |-
   来源：[1]

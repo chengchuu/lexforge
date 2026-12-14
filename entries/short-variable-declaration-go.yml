@@ -13,8 +13,11 @@ code_example: |-
 
   func main() {
       count := 2
-      count, ready := 3, true   // Reuse count and declare ready in the same block.
-      fmt.Println(count, ready) // 3 true
+      // Reuse count and declare ready in the
+      // same block.
+      count, ready := 3, true
+      fmt.Println(count, ready)
+      // 3 true
   }
 notes: |-
   发音提示：short —；variable /ˈver.i.ə.bəl/ [1]；declaration /ˌdɛkləˈreɪʃən/ [2]

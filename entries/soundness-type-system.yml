@@ -8,9 +8,11 @@ example: "A faster type check must not sacrifice soundness."
 code_example: |-
   const numbers: number[] = [];
   const wider: (number | string)[] = numbers;
-  wider.push("surprise"); // TypeScript allows this assignment and write.
+  // TypeScript allows this assignment and write.
+  wider.push("surprise");
   const nominallyNumber: number = numbers[0];
-  console.log(typeof nominallyNumber); // string, despite the static type.
+  console.log(typeof nominallyNumber);
+  // string, despite the static type.
 notes: |-
   这是类型系统术语，不是声音质量。TypeScript 为实用性允许部分不可靠行为；不声称整个语言完全可靠。
 

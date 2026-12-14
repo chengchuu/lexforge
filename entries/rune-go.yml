@@ -14,8 +14,13 @@ code_example: |-
 
   func main() {
       var r rune = '猫'
-      var n int32 = r                                         // rune is an alias for int32.
-      fmt.Printf("%U %d bytes in UTF-8\n", n, len(string(r))) // U+732B 3 bytes in UTF-8
+      // rune is an alias for int32.
+      var n int32 = r
+      fmt.Printf(
+          "%U %d bytes in UTF-8\n",
+          n, len(string(r)),
+      )
+      // U+732B 3 bytes in UTF-8
   }
 notes: |-
   rune 通常表示码点。一个用户感知的字符可能包含多个码点。

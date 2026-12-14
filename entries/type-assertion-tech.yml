@@ -9,8 +9,10 @@ example: "The assignment target is wrapped in a type assertion."
 code_example: |-
   const input: unknown = "hello";
   const text = input as string;
-  console.log(text.toUpperCase()); // HELLO
-  // as string gives the checker a type without converting the value.
+  console.log(text.toUpperCase());
+  // HELLO
+  // as string gives the checker a type without
+  // converting the value.
 notes: "Source: typescript/typescript-64965.md. Distinct from a runtime or test assertion."
 audio: type-assertion-tech.mp3
 added_on: "2026-10-28"

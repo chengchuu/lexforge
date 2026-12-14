@@ -8,8 +8,12 @@ example: "Increase the horizontal gutter between the columns with .gx-4."
 code_example: |-
   <div class="container px-4">
     <div class="row gx-5">
-      <div class="col"><div class="border p-2">One</div></div>
-      <div class="col"><div class="border p-2">Two</div></div>
+      <div class="col">
+        <div class="border p-2">One</div>
+      </div>
+      <div class="col">
+        <div class="border p-2">Two</div>
+      </div>
     </div>
   </div>
 notes: |-

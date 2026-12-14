@@ -6,7 +6,12 @@ meaning: "控制指定宽高按内容盒还是边框盒计算的属性"
 example: "Set box-sizing to border-box so the declared width includes the padding and border."
 code_example: |-
   <style>
-    .sample { box-sizing: border-box; width: 120px; padding: 12px; border: 2px solid; }
+    .sample {
+      box-sizing: border-box;
+      width: 120px;
+      padding: 12px;
+      border: 2px solid;
+    }
   </style>
   <div class="sample">Sample</div>
 notes: |-

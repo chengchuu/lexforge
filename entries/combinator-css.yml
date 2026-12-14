@@ -8,7 +8,10 @@ code_example: |-
   <style>
     article > p { color: navy; }
   </style>
-  <article><p>Direct child</p><aside><p>Nested paragraph</p></aside></article>
+  <article>
+    <p>Direct child</p>
+    <aside><p>Nested paragraph</p></aside>
+  </article>
 notes: |-
   Source: [1]
 

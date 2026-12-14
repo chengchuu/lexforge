@@ -7,7 +7,8 @@ meaning: "表示没有可用返回值的类型"
 example: "The callback has a void return type."
 code_example: |-
   const callback: () => void = () => 42;
-  callback(); // The caller ignores the returned value.
+  // The caller ignores the returned value.
+  callback();
   function logStatus(): void {
     console.log("ready");
     // Returning 42 here would be a type error.

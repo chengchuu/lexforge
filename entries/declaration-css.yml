@@ -8,7 +8,9 @@ example: "The declaration sets the text color to blue."
 code_example: |-
   <style>
     /* This declaration assigns the value navy to color. */
-    .sample { color: navy; }
+    .sample {
+      color: navy;
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

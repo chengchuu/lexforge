@@ -6,7 +6,12 @@ meaning: "必填字段，需要满足必填要求才能通过表单验证的字�
 example: "The required field must be filled in before the form can be submitted."
 code_example: |-
   <form>
-    <label>Full name <input name="name" required></label>
+    <label>
+      Full name
+      <input
+        name="name"
+        required
+      ></label>
     <button>Continue</button>
   </form>
 notes: |-

@@ -6,12 +6,19 @@ meaning: "表单提交，浏览器收集表单数据并按指定方式处理的�
 example: "Form submission sends the selected values to the server."
 code_example: |-
   <form method="get">
-    <label>Search <input name="query" value="trains" required></label>
+    <label>
+      Search
+      <input
+        name="query"
+        value="trains"
+        required
+      ></label>
     <button>Search</button>
   </form>
   <p>Submitted query: <output></output></p>
   <script>
-    document.querySelector('output').value = location.search || '(none yet)';
+    document.querySelector('output').value =
+      location.search || '(none yet)';
   </script>
 notes: |-
   发音提示：form /fɔːrm/ [1]；submission /səbˈmɪʃ.ən/ [2]

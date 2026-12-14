@@ -6,7 +6,9 @@ part_of_speech: noun
 meaning: "Promise；表示异步操作最终成功或失败结果的对象。"
 example: "Return a Promise from the asynchronous callback."
 code_example: |-
-  const pending = new Promise(resolve => setTimeout(() => resolve("ready"), 0));
+  const pending = new Promise(resolve =>
+    setTimeout(() => resolve("ready"), 0),
+  );
   pending.then(value => console.log(value));
   console.log("registered handler");
   // Output: registered handler → ready.

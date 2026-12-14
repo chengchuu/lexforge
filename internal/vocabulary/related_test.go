@@ -53,12 +53,12 @@ func TestRelatedValidation(t *testing.T) {
 func TestRelatedDisplay(t *testing.T) {
 	entries := []Entry{
 		{ID: "a", Language: "en", Word: "A", Meaning: "甲", RelatedEntries: []string{"c", "b"}, Etymology: "<origin>", WordFormation: "root\nform", Mnemonic: "[sound:x.mp3]", Notes: "详细\n说明"},
-		{ID: "b", Language: "en", Word: "<B>", Meaning: "乙", RelatedEntries: []string{"a", "d"}},
-		{ID: "c", Language: "ja", Word: "語", Meaning: "丙"},
+		{ID: "b", Language: "en", Word: "<B>", Pronunciation: "/biː/", Meaning: "乙", RelatedEntries: []string{"a", "d"}},
+		{ID: "c", Language: "ja", Word: "語", Pronunciation: "ご", Meaning: "丙"},
 		{ID: "d", Language: "en", Word: "D", Meaning: "丁"},
 	}
 	got := relatedWords(entries)
-	if got["a"] != "<B> — 乙\n語 (ja) — 丙" || got["d"] != "<B> — 乙" {
+	if got["a"] != "<B> /biː/ — 乙\n語 ご (ja) — 丙" || got["d"] != "<B> /biː/ — 乙" || got["b"] != "A — 甲\nD — 丁" {
 		t.Fatalf("unexpected neighbors: %#v", got)
 	}
 	data, err := render(entries)
@@ -73,7 +73,7 @@ func TestRelatedDisplay(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if rows[0][12] != "&lt;origin&gt;" || rows[0][13] != "root<br>form" || rows[0][14] != "&#91;sound:x.mp3]" || rows[0][15] != "&lt;B&gt; — 乙<br>語 (ja) — 丙" || rows[0][8] != "详细<br>说明" {
+	if rows[0][12] != "&lt;origin&gt;" || rows[0][13] != "root<br>form" || rows[0][14] != "&#91;sound:x.mp3]" || rows[0][15] != "&lt;B&gt; /biː/ — 乙<br>語 ご (ja) — 丙" || rows[0][8] != "详细<br>说明" {
 		t.Fatalf("incorrect fields: %#v", rows[0])
 	}
 	entries[0].RelatedEntries = []string{"b", "c"}

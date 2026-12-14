@@ -55,6 +55,9 @@ func relatedWords(entries []Entry) map[string]string {
 		for _, id := range ids {
 			neighbor := byID[id]
 			word := neighbor.Word
+			if neighbor.Pronunciation != "" {
+				word += " " + neighbor.Pronunciation
+			}
 			if neighbor.Language != entry.Language {
 				word += " (" + neighbor.Language + ")"
 			}

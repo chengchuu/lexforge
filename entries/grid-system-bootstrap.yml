@@ -7,8 +7,12 @@ example: "Use the grid system to arrange the form beside the summary."
 code_example: |-
   <div class="container">
     <div class="row">
-      <div class="col-12 col-md-6 border">Departures</div>
-      <div class="col-12 col-md-6 border">Arrivals</div>
+      <div class="col-12 col-md-6 border">
+        Departures
+      </div>
+      <div class="col-12 col-md-6 border">
+        Arrivals
+      </div>
     </div>
   </div>
 notes: |-

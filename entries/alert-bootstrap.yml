@@ -6,7 +6,9 @@ part_of_speech: noun
 meaning: "提示框，用于在页面中显示操作结果或其他上下文反馈的组件"
 example: "Show an alert when the form cannot be saved."
 code_example: |-
-  <div class="alert alert-success">Your settings were saved.</div>
+  <div class="alert alert-success">
+    Your settings were saved.
+  </div>
 notes: |-
   Source: [1]
 

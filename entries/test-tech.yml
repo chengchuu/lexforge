@@ -10,8 +10,10 @@ code_example: |-
 
   import "testing"
 
-  // Use a fresh module: go mod init example.com/snippet
-  // Save as example_test.go. Run: go test -v
+  // Use a fresh module:
+  // go mod init example.com/snippet
+  // Save as example_test.go.
+  // Run: go test -v
   func twoPlusTwo() int { return 2 + 2 }
 
   func TestTwoPlusTwo(t *testing.T) {

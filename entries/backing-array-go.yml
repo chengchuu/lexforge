@@ -15,7 +15,8 @@ code_example: |-
       a := [3]int{1, 2, 3}
       view := a[1:]
       view[0] = 9
-      fmt.Println(a) // [1 9 3]
+      fmt.Println(a)
+      // [1 9 3]
   }
 notes: |-
   发音提示：backing —；array /əˈreɪ/ [1]

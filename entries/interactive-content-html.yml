@@ -7,7 +7,9 @@ example: "Check the content model before nesting interactive content inside a bu
 code_example: |-
   <details>
     <summary>Return policy</summary>
-    <p>Returns are accepted within 30 days.</p>
+    <p>
+      Returns are accepted within 30 days.
+    </p>
   </details>
 notes: |-
   Source: [1]

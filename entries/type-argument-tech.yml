@@ -10,7 +10,8 @@ code_example: |-
   function box<T>(value: T) {
     return { value };
   }
-  const item = box<string>("go"); // string is the type argument.
+  // string is the type argument.
+  const item = box<string>("go");
   console.log(item.value);
 notes: "Source: typescript/typescript-64952.md."
 audio: type-argument-tech.mp3

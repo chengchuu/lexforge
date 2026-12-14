@@ -15,7 +15,8 @@ code_example: |-
   func main() {
       var count int = 3
       count = 4
-      fmt.Println(count) // 4
+      fmt.Println(count)
+      // 4
   }
 notes: |-
   Source: [1]

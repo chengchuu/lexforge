@@ -427,9 +427,13 @@ Styling:
 
 @media (max-width: 480px) {
   .code-example {
-    padding: 8px;
+    padding: 10px 8px;
     font-size: 15px;
-    line-height: 1.4;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    tab-size: 2;
   }
 }
 
@@ -443,7 +447,7 @@ Styling:
 
 The styling uses Anki's [night-mode class](https://docs.ankiweb.net/templates/styling.html#night-mode), also supported by AnkiDroid. Font sizes adapt to the viewport and stop growing at desktop widths.
 
-The front shows the word, with pronunciation and audio when available. The back adds part of speech, an optional image, meaning, optional context, a prose example, a code example, memory aids, related entries, and notes. A populated `CodeExample` appears below the prose example and scrolls horizontally when a line is too long. Read Aloud uses only the prose example. Absent sections leave no labels, spacing, or replay controls. Japanese pronunciation uses kana.
+The front shows the word, with pronunciation and audio when available. The back adds part of speech, an optional image, meaning, optional context, a prose example, a code example, memory aids, related entries, and notes. A populated `CodeExample` appears below the prose example and preserves indentation. At viewport widths of 480 CSS pixels or less, long lines wrap visually. Wider screens keep horizontal scrolling inside the code block. To apply wrapping to installed cards, replace Styling and sync. To refresh edited snippets, [reimport the export](#import-and-update) as well. Read Aloud uses only the prose example. Absent sections leave no labels, spacing, or replay controls. Japanese pronunciation uses kana.
 
 Tags remain available for Anki searches and filtering, including derived language tags such as `lang-en`, but the tag text is hidden on cards. An entry with exactly one of `code-js`, `code-ts`, or `code-go` shows that language's wordmark beside the headword on both sides. The template reads `{{Tags}}` and appends `_code-js.png`, `_code-ts.png`, or `_code-go.png`. The alternative text is JavaScript, TypeScript, or Go. An entry without one of those tags does not reserve badge space. Copy `media/_code-js.png`, `media/_code-ts.png`, and `media/_code-go.png` into the Anki media folder once; the TSV does not repeat them on each note. The per-entry `Image` field remains the learning illustration. These three files are locally drawn wordmarks, not the language vendors' logos. Replace the front template, back template, and styling in the installed note type, then sync. That update also keeps tag text hidden. It does not require a TSV reimport or audio regeneration.
 

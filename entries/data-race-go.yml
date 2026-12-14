@@ -19,7 +19,10 @@ code_example: |-
       for range 2 {
           go func() {
               defer wg.Done()
-              count++ // Two read-modify-write operations with no ordering between them.
+              // Two read-modify-write
+              // operations with no ordering
+              // between them.
+              count++
           }()
       }
       wg.Wait()

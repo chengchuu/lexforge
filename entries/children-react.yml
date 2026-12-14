@@ -11,7 +11,11 @@ code_example: |-
   }
 
   export default function Demo() {
-    return <Notice><strong>Bring your ticket.</strong></Notice>;
+    return (
+      <Notice>
+        <strong>Bring your ticket.</strong>
+      </Notice>
+    );
   }
 notes: |-
   Source: [1]

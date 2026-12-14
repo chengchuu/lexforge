@@ -5,10 +5,16 @@ part_of_speech: noun phrase
 meaning: "泛型约束，限制类型参数可接受的类型"
 example: "The generic constraint requires a length property."
 code_example: |-
-  function lengthOf<T extends { length: number }>(value: T) {
+  function lengthOf<
+    T extends { length: number },
+  >(value: T) {
     return value.length;
   }
-  console.log(lengthOf("go"), lengthOf([ 10, 20, 30 ])); // 2 3
+  console.log(
+    lengthOf("go"),
+    lengthOf([ 10, 20, 30 ]),
+  );
+  // 2 3
   // lengthOf(42) would fail the constraint.
 notes: |-
   发音提示：generic /dʒəˈnɛrɪk/ [1]；constraint /kənˈstreɪnt/ [2]

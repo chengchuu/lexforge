@@ -6,7 +6,10 @@ meaning: "字体栈，按优先顺序排列的候选字体列表"
 example: "The font stack ends with a generic sans-serif family."
 code_example: |-
   <style>
-    .sample { font-family: system-ui, Arial, sans-serif; }
+    .sample {
+      font-family:
+        system-ui, Arial, sans-serif;
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

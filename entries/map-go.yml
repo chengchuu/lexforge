@@ -16,7 +16,8 @@ code_example: |-
       counts := map[string]int{"go": 2}
       n, found := counts["go"]
       _, missing := counts["js"]
-      fmt.Println(n, found, missing) // 2 true false
+      fmt.Println(n, found, missing)
+      // 2 true false
   }
 notes: |-
   Source: [1]

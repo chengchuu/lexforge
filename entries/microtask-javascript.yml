@@ -5,8 +5,12 @@ part_of_speech: noun
 meaning: "微任务；在规定的检查点处理、通常先于下一个任务的工作。"
 example: "The Promise handler runs as a microtask."
 code_example: |-
-  queueMicrotask(() => console.log("first microtask"));
-  Promise.resolve().then(() => console.log("promise callback"));
+  queueMicrotask(() =>
+    console.log("first microtask"),
+  );
+  Promise.resolve().then(() =>
+    console.log("promise callback"),
+  );
   console.log("sync");
   // Output: sync → first microtask → promise callback.
 notes: |-

@@ -13,7 +13,8 @@ code_example: |-
   func main() {
       var input any = 7
       number, ok := input.(int)
-      fmt.Println(number, ok) // 7 true
+      fmt.Println(number, ok)
+      // 7 true
   }
 notes: |-
   any 是空接口的别名。把整数存入 any 后，两次结果的类型断言可以取回 7 和 true。

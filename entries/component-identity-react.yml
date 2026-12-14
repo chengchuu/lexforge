@@ -5,19 +5,34 @@ part_of_speech: noun phrase
 meaning: "组件身份，由组件在渲染树中的位置、类型和 key 等决定的身份"
 example: "Changing a key changes the component identity at that position."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   function Counter() {
-    const [count, setCount] = useState(0);
-    return <button id="count" onClick={() => setCount(count + 1)}>{count}</button>;
+    const [ count, setCount ] = useState(0);
+    return (
+      <button
+        id="count"
+        onClick={() => setCount(count + 1)}
+      >
+        {count}
+      </button>
+    );
   }
 
   export default function Demo() {
-    const [station, setStation] = useState('East');
-    return <>
-      <button id="switch" onClick={() => setStation('West')}>Switch station</button>
-      <Counter key={station} />
-    </>;
+    const [ station, setStation ] =
+      useState("East");
+    return (
+      <>
+        <button
+          id="switch"
+          onClick={() => setStation("West")}
+        >
+          Switch station
+        </button>
+        <Counter key={station} />
+      </>
+    );
   }
 notes: |-
   发音提示：component /kəmˈpoʊ.nənt/ [1]；identity —

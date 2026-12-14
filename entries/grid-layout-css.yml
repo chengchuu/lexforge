@@ -6,9 +6,17 @@ meaning: "网格布局；通过行和列组织项目的二维布局。"
 example: "Grid layout defines rows and columns for the panel."
 code_example: |-
   <style>
-    .sample { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .sample {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
   </style>
-  <div class="sample"><span>One</span><span>Two</span><span>Three</span></div>
+  <div class="sample">
+    <span>One</span>
+    <span>Two</span>
+    <span>Three</span>
+  </div>
 notes: |-
   发音提示：grid —；layout /ˈleɪˌaʊt/ [1]
 

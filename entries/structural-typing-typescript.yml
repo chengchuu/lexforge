@@ -9,8 +9,13 @@ code_example: |-
     x: number;
     y: number;
   }
-  const fromElsewhere = { x: 3, y: 4, label: "home" };
-  const point: Point = fromElsewhere; // Its members satisfy Point.
+  const fromElsewhere = {
+    x: 3,
+    y: 4,
+    label: "home",
+  };
+  // Its members satisfy Point.
+  const point: Point = fromElsewhere;
   console.log(point.x, point.y);
 notes: |-
   Source: [1]

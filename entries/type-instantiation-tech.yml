@@ -6,7 +6,8 @@ meaning: "类型实例化；为泛型类型提供具体类型实参并得到相�
 example: "Repeated type instantiation can increase checking cost."
 code_example: |-
   type Box<T> = { value: T };
-  type NumberBox = Box<number>; // Substitute number for T.
+  // Substitute number for T.
+  type NumberBox = Box<number>;
   type TextBox = Box<string>;
   const numberBox: NumberBox = { value: 7 };
   const textBox: TextBox = { value: "go" };

@@ -8,7 +8,11 @@ code_example: |-
   <style>
     .sample span { display: block; }
   </style>
-  <div class="sample"><span>One</span><span>Two</span><span>Three</span></div>
+  <div class="sample">
+    <span>One</span>
+    <span>Two</span>
+    <span>Three</span>
+  </div>
 notes: |-
   Source: [1]
 

@@ -7,9 +7,18 @@ example: "Use a data table for the monthly figures."
 code_example: |-
   <table>
     <caption>Package deliveries</caption>
-    <tr><th scope="col">Day</th><th scope="col">Count</th></tr>
-    <tr><th scope="row">Monday</th><td>5</td></tr>
-    <tr><th scope="row">Tuesday</th><td>8</td></tr>
+    <tr>
+      <th scope="col">Day</th>
+      <th scope="col">Count</th>
+    </tr>
+    <tr>
+      <th scope="row">Monday</th>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th scope="row">Tuesday</th>
+      <td>8</td>
+    </tr>
   </table>
 notes: |-
   Source: [1]

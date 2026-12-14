@@ -8,12 +8,24 @@ example: "The final keyframe sets the opacity to one."
 code_example: |-
   <style>
     @keyframes appear {
-      from { opacity: 0; }
-      50% { opacity: 0.6; }
-      to { opacity: 1; }
+      from {
+        opacity: 0;
+      }
+      50% {
+        opacity: 0.6;
+      }
+      to {
+        opacity: 1;
+      }
     }
-    .sample { animation: appear 800ms; }
-    @media (prefers-reduced-motion: reduce) { .sample { animation: none; } }
+    .sample {
+      animation: appear 800ms;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sample {
+        animation: none;
+      }
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

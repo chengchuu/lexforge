@@ -8,11 +8,21 @@ example: "The carousel shows one featured image at a time."
 code_example: |-
   <div id="departures" class="carousel slide">
     <div class="carousel-inner">
-      <div class="carousel-item active"><p class="p-4">Departures</p></div>
-      <div class="carousel-item"><p class="p-4">Arrivals</p></div>
+      <div class="carousel-item active">
+        <p class="p-4">Departures</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-4">Arrivals</p>
+      </div>
     </div>
-    <button type="button" class="btn btn-secondary" data-bs-target="#departures"
-            data-bs-slide="next">Next slide</button>
+    <button
+      type="button"
+      class="btn btn-secondary"
+      data-bs-target="#departures"
+      data-bs-slide="next"
+    >
+      Next slide
+    </button>
   </div>
 notes: |-
   Source: [1]

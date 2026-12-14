@@ -11,11 +11,14 @@ code_example: |-
       "fmt"
   )
 
-  func quotient(n, d int) (int, int) { return n / d, n % d }
+  func quotient(n, d int) (int, int) {
+      return n / d, n % d
+  }
 
   func main() {
       q, remainder := quotient(17, 5)
-      fmt.Println(q, remainder) // 3 2
+      fmt.Println(q, remainder)
+      // 3 2
   }
 notes: |-
   发音提示：multiple —；return /rɪˈtɜrn/ [1]；values —

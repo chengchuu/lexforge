@@ -16,7 +16,11 @@ code_example: |-
       var b bool
       var s string
       var p *int
-      fmt.Printf("%d %t %q %t\n", n, b, s, p == nil) // 0 false "" true
+      fmt.Printf(
+          "%d %t %q %t\n",
+          n, b, s, p == nil,
+      )
+      // 0 false "" true
   }
 notes: |-
   Source: [1]

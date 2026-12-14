@@ -8,8 +8,15 @@ example: "The breadcrumb links back to the parent category."
 code_example: |-
   <nav aria-label="Breadcrumb">
     <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="#orders">Orders</a></li>
-      <li class="breadcrumb-item active" aria-current="page">Order A17</li>
+      <li class="breadcrumb-item">
+        <a href="#orders">Orders</a>
+      </li>
+      <li
+        class="breadcrumb-item active"
+        aria-current="page"
+      >
+        Order A17
+      </li>
     </ol>
   </nav>
 notes: |-

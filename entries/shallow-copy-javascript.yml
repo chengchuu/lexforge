@@ -5,10 +5,16 @@ part_of_speech: noun phrase
 meaning: "浅拷贝；复制外层结构，嵌套对象仍共享引用。"
 example: "A shallow copy retains references to nested objects."
 code_example: |-
-  const original = { user: { name: "Ada" } };
+  const original = {
+    user: { name: "Ada" },
+  };
   const copy = { ...original };
   copy.user.name = "Grace";
-  console.log(copy !== original, original.user.name); // true Grace
+  console.log(
+    copy !== original,
+    original.user.name,
+  );
+  // true Grace
 notes: |-
   发音提示：shallow —；copy /ˈkɑpi/ [1]
 

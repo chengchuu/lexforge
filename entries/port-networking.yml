@@ -7,7 +7,10 @@ meaning: "网络端口；用数字标识主机上的网络通信端点。"
 example: "The web server listens on port 80."
 code_example: |-
   (
-    cid=$(docker run --rm -d -p 127.0.0.1::80 nginx:alpine) || exit
+    cid=$(
+      docker run --rm -d \
+        -p 127.0.0.1::80 nginx:alpine
+    ) || exit
     trap 'docker stop "$cid" >/dev/null' EXIT
     docker port "$cid" 80/tcp
   )

@@ -9,7 +9,11 @@ code_example: |-
   const ticket = { seat: "A1" };
   const original = ticket;
   ticket.seat = "B2";
-  console.log(original === ticket, original.seat); // true B2
+  console.log(
+    original === ticket,
+    original.seat,
+  );
+  // true B2
 notes: |-
   const 固定的是绑定。对象仍是同一个，属性可以修改。
   Reference: [1]

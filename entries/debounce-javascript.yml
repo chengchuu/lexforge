@@ -9,7 +9,10 @@ code_example: |-
     let timer;
     return function (...args) {
       clearTimeout(timer);
-      timer = setTimeout(() => fn.apply(this, args), delay);
+      timer = setTimeout(
+        () => fn.apply(this, args),
+        delay,
+      );
     };
   }
 
@@ -20,7 +23,8 @@ code_example: |-
     }, 25),
   };
   search.submit("j");
-  search.submit("js"); // Only "Query js" is printed.
+  search.submit("js");
+  // Only "Query js" is printed.
 notes: |-
   常见尾部触发方式会在每次调用时重置定时器，等调用停止一段时间后执行。实现时保留 this 和参数，并明确首部、尾部及取消语义。与按固定频率限制执行的节流区分。
 

@@ -8,7 +8,10 @@ code_example: |-
   <style>
     .sample { display: flex; gap: 12px; }
   </style>
-  <div class="sample"><div>One</div><div>Two</div></div>
+  <div class="sample">
+    <div>One</div>
+    <div>Two</div>
+  </div>
 notes: |-
   发音提示：flex /fleks/ [1]；container /kənˈteɪ.nɚ/ [2]
 

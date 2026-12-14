@@ -16,7 +16,8 @@ code_example: |-
       var p *int
       var s []int
       var ch chan int
-      fmt.Println(p == nil, s == nil, ch == nil) // true true true
+      fmt.Println(p == nil, s == nil, ch == nil)
+      // true true true
   }
 notes: |-
   nil 适用于指针、函数、切片、映射、通道和接口等类型。包含具类型的 nil 值的接口不一定等于 nil。

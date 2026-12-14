@@ -5,8 +5,13 @@ part_of_speech: noun phrase
 meaning: "事件循环；协调 JavaScript 任务执行与宿主活动的机制。"
 example: "A long task can block the event loop."
 code_example: |-
-  setTimeout(() => console.log("timer task"), 0);
-  queueMicrotask(() => console.log("microtask"));
+  setTimeout(
+    () => console.log("timer task"),
+    0,
+  );
+  queueMicrotask(() =>
+    console.log("microtask"),
+  );
   console.log("current script");
   // Output: current script → microtask → timer task.
 notes: |-

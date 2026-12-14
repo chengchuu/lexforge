@@ -7,7 +7,12 @@ example: "JSX lets the component describe the button and its label."
 code_example: |-
   export default function Demo() {
     const platform = 4;
-    return <p className="notice">Departing from platform <strong>{platform}</strong>.</p>;
+    return (
+      <p className="notice">
+        Departing from platform{" "}
+        <strong>{platform}</strong>.
+      </p>
+    );
   }
 notes: |-
   JSX 是语法扩展。React 是使用 JSX 的常见库。

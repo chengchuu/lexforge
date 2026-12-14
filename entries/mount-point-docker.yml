@@ -5,8 +5,10 @@ part_of_speech: noun
 meaning: "挂载点；容器内接入外部文件或存储的位置。"
 example: "The application writes its files at the mount point."
 code_example: |-
-  docker run --rm --mount type=tmpfs,target=/work \
-    alpine:3.22 sh -c 'echo ok > /work/status; cat /work/status'
+  docker run --rm \
+    --mount type=tmpfs,target=/work \
+    alpine:3.22 sh -c \
+      'echo ok > /work/status; cat /work/status'
 notes: |-
   发音提示：mount /maʊnt/ [1]；point —
 

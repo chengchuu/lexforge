@@ -15,7 +15,8 @@ code_example: |-
   func main() {
       ch := make(chan string)
       go func() { ch <- "ready" }()
-      fmt.Println(<-ch) // ready
+      fmt.Println(<-ch)
+      // ready
   }
 notes: |-
   Source: [1]

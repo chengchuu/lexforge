@@ -5,7 +5,8 @@ part_of_speech: noun
 meaning: "镜像标签；仓库中用于引用某个版本或变体的可变名称。"
 example: "The tag identifies which Alpine release the build should use."
 code_example: |-
-  docker pull alpine:3.22 && docker image ls alpine:3.22
+  docker pull alpine:3.22 &&
+    docker image ls alpine:3.22
 notes: |-
   发音提示：image /ˈɪm.ɪdʒ/ [1]；tag /tæɡ/ [2]
 

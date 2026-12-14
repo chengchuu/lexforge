@@ -14,7 +14,8 @@ code_example: |-
       "testing"
   )
 
-  // Use a fresh module: go mod init example.com/snippet
+  // Use a fresh module:
+  // go mod init example.com/snippet
   // Save as example_test.go.
   // Run: go test -run '^$' -bench BenchmarkUppercase
   func BenchmarkUppercase(b *testing.B) {

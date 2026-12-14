@@ -6,7 +6,10 @@ meaning: "表头单元格，用于标识一组相关数据单元格的标题单�
 example: "Use a header cell to label the Revenue column."
 code_example: |-
   <table>
-    <tr><th scope="col">Product</th><th scope="col">Price</th></tr>
+    <tr>
+      <th scope="col">Product</th>
+      <th scope="col">Price</th>
+    </tr>
     <tr><td>Tea</td><td>$4</td></tr>
   </table>
 notes: |-

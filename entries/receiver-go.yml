@@ -14,11 +14,14 @@ code_example: |-
 
   type temperature float64
 
-  func (t temperature) Celsius() float64 { return float64(t) }
+  func (t temperature) Celsius() float64 {
+      return float64(t)
+  }
 
   func main() {
       reading := temperature(21.5)
-      fmt.Println(reading.Celsius()) // 21.5
+      fmt.Println(reading.Celsius())
+      // 21.5
   }
 notes: |-
   Source: [1]

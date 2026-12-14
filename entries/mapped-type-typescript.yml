@@ -5,9 +5,17 @@ part_of_speech: "noun phrase"
 meaning: "映射类型；遍历一组属性键，为各键构造属性类型的 TypeScript 类型写法。"
 example: "A mapped type can remove optional modifiers."
 code_example: |-
-  type Flags<T> = { [Key in keyof T]: boolean };
-  type Settings = { theme: string; retries: number };
-  const changed: Flags<Settings> = { theme: true, retries: false };
+  type Flags<T> = {
+    [Key in keyof T]: boolean;
+  };
+  type Settings = {
+    theme: string;
+    retries: number;
+  };
+  const changed: Flags<Settings> = {
+    theme: true,
+    retries: false,
+  };
   console.log(changed);
 notes: |-
   发音提示：mapped —；type /taɪp/ [1]

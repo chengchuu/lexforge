@@ -8,8 +8,12 @@ example: "Link the stylesheet from the document head."
 code_example: |-
   <style>
     /* This style element supplies an embedded stylesheet. */
-    .sample { color: navy; }
-    .sample strong { text-decoration: underline; }
+    .sample {
+      color: navy;
+    }
+    .sample strong {
+      text-decoration: underline;
+    }
   </style>
   <p class="sample">Train <strong>arriving</strong></p>
 notes: |-

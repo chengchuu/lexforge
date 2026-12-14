@@ -9,8 +9,10 @@ code_example: |-
   const first = Symbol("id");
   const second = Symbol("id");
   const user = { [first]: 7 };
-  console.log(Object.is(first, second)); // false, even with the same description.
-  console.log(user[first]); // 7
+  console.log(Object.is(first, second));
+  // false, even with the same description.
+  console.log(user[first]);
+  // 7
 notes: |-
   Symbol('x') 创建的不同符号不因描述相同而相等；不要等同于普通标识符文本。
 

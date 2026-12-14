@@ -7,11 +7,22 @@ meaning: "过渡，在属性值变化时按时间平滑切换的效果"
 example: "Add a transition to soften the color change."
 code_example: |-
   <style>
-    .sample { background-color: whitesmoke; transition: background-color 250ms; }
-    .sample:is(:hover, :focus-visible) { background-color: gold; }
-    @media (prefers-reduced-motion: reduce) { .sample { transition: none; } }
+    .sample {
+      background-color: whitesmoke;
+      transition: background-color 250ms;
+    }
+    .sample:is(:hover, :focus-visible) {
+      background-color: gold;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sample {
+        transition: none;
+      }
+    }
   </style>
-  <button class="sample">Hover or focus</button>
+  <button class="sample">
+    Hover or focus
+  </button>
 notes: |-
   Source: [1]
 

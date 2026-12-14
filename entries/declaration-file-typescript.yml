@@ -8,6 +8,7 @@ code_example: |-
   // Save each section under its filename. Run:
   // tsc --strict --target ES2022 --module commonjs main.ts
   // node main.js
+
   // File: model.d.ts
   export interface User {
     id: number;

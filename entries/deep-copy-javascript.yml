@@ -5,10 +5,16 @@ part_of_speech: noun phrase
 meaning: "深拷贝；复制嵌套数据，使相应对象引用与原数据隔离。"
 example: "A deep copy isolates changes to nested data."
 code_example: |-
-  const original = { user: { name: "Ada" } };
+  const original = {
+    user: { name: "Ada" },
+  };
   const copy = structuredClone(original);
   copy.user.name = "Grace";
-  console.log(original.user.name, copy.user.name); // Ada Grace
+  console.log(
+    original.user.name,
+    copy.user.name,
+  );
+  // Ada Grace
 notes: |-
   发音提示：deep /diːp/ [1]；copy /ˈkɑpi/ [2]
 

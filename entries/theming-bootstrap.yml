@@ -11,7 +11,9 @@ code_example: |-
       --bs-card-border-color: #35668b;
     }
   </style>
-  <div class="card station-card"><div class="card-body">Station guide</div></div>
+  <div class="card station-card">
+    <div class="card-body">Station guide</div>
+  </div>
 notes: |-
   Source: [1]
 

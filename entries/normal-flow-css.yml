@@ -8,7 +8,8 @@ code_example: |-
   <style>
     p { margin: 0; }
   </style>
-  <p>First block</p><p>Second block with <em>inline text</em></p>
+  <p>First block</p>
+  <p>Second block with <em>inline text</em></p>
 notes: |-
   发音提示：normal /ˈnɔːr.məl/ [1]；flow /floʊ/ [2]
 

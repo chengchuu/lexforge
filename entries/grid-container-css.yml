@@ -6,9 +6,15 @@ meaning: "网格容器，使用网格布局安排项目的容器"
 example: "The grid container defines three columns."
 code_example: |-
   <style>
-    .sample { display: grid; grid-template-columns: 1fr 1fr; }
+    .sample {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
   </style>
-  <div class="sample"><div>One</div><div>Two</div></div>
+  <div class="sample">
+    <div>One</div>
+    <div>Two</div>
+  </div>
 notes: |-
   发音提示：grid /ɡrɪd/ [1]；container /kənˈteɪ.nɚ/ [2]
 

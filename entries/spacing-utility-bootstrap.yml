@@ -5,7 +5,9 @@ part_of_speech: noun phrase
 meaning: "间距工具类，用于设置外边距、内边距或间隔"
 example: "Use the spacing utility .mt-3 to add top margin."
 code_example: |-
-  <div class="p-3 mt-4 border">Padding and top margin</div>
+  <div class="p-3 mt-4 border">
+    Padding and top margin
+  </div>
 notes: |-
   Source: [1]
 

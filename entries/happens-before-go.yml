@@ -18,8 +18,11 @@ code_example: |-
           message = "written"
           close(ready)
       }()
-      <-ready              // The close synchronizes before this receive.
-      fmt.Println(message) // written
+      // The close synchronizes before this
+      // receive.
+      <-ready
+      fmt.Println(message)
+      // written
   }
 notes: |-
   Source: [1]

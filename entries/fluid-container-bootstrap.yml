@@ -5,7 +5,9 @@ part_of_speech: noun phrase
 meaning: "流式容器，在各断点都采用百分之百宽度的 Bootstrap 容器"
 example: "Use .container-fluid for a fluid container."
 code_example: |-
-  <div class="container-fluid border">Full-width page content</div>
+  <div class="container-fluid border">
+    Full-width page content
+  </div>
 notes: |-
   发音提示：fluid /ˈfluː.ɪd/ [1]；container /kənˈteɪ.nɚ/ [2]
 

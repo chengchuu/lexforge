@@ -8,8 +8,13 @@ code_example: |-
   const parent = { role: "reader" };
   const child = Object.create(parent);
   child.name = "Ada";
-  console.log("role" in child); // true
-  console.log(Object.hasOwn(child, "role"), Object.hasOwn(child, "name")); // false true
+  console.log("role" in child);
+  // true
+  console.log(
+    Object.hasOwn(child, "role"),
+    Object.hasOwn(child, "name"),
+  );
+  // false true
 notes: |-
   发音提示：own —；property /ˈprɑpərti/ [1]
 

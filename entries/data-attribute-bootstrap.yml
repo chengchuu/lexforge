@@ -9,7 +9,9 @@ code_example: |-
   <output id="sku"></output>
   <script>
     document.querySelector('#sku').value =
-      document.querySelector('#product').dataset.sku;
+      document.querySelector(
+        '#product',
+      ).dataset.sku;
   </script>
 notes: |-
   发音提示：data —；attribute /ˈæt.rɪ.bjuːt/ [1]

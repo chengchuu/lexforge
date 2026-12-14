@@ -17,8 +17,10 @@ code_example: |-
   func (bot) Greet() string { return "hello" }
 
   func main() {
-      var g greeter = bot{}  // No implements declaration is needed.
-      fmt.Println(g.Greet()) // hello
+      // No implements declaration is needed.
+      var g greeter = bot{}
+      fmt.Println(g.Greet())
+      // hello
   }
 notes: |-
   Source: [1]

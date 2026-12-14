@@ -12,7 +12,8 @@ code_example: |-
   func main() {
       var input any = "7"
       number, ok := input.(int)
-      fmt.Println(number, ok) // 0 false
+      fmt.Println(number, ok)
+      // 0 false
   }
 notes: |-
   发音提示：type /taɪp/ [1]；assertion /əˈsɝː.ʃən/ [2]

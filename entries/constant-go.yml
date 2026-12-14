@@ -15,7 +15,8 @@ code_example: |-
   func main() {
       const secondsPerMinute = 60
       const secondsPerHour = 60 * secondsPerMinute
-      fmt.Println(secondsPerHour) // 3600
+      fmt.Println(secondsPerHour)
+      // 3600
   }
 notes: |-
   Source: [1]

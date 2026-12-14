@@ -5,14 +5,26 @@ part_of_speech: noun phrase
 meaning: "后备界面，内容暂不可用时显示的替代内容"
 example: "Show a fallback UI while the search results component is still loading."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   export default function Demo() {
-    const [ticket, setTicket] = useState(null);
-    return <>
-      <button onClick={() => setTicket('Ready to board')}>Show ticket</button>
-      <p>{ticket ?? 'Your ticket is unavailable.'}</p>
-    </>;
+    const [ ticket, setTicket ] =
+      useState(null);
+    return (
+      <>
+        <button
+          onClick={() =>
+            setTicket("Ready to board")
+          }
+        >
+          Show ticket
+        </button>
+        <p>
+          {ticket ??
+            "Your ticket is unavailable."}
+        </p>
+      </>
+    );
   }
 notes: |-
   发音提示：fallback /ˈfɑːl.bæk/ [1]；UI /ˌjuːˈaɪ/ [2]

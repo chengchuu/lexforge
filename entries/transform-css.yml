@@ -9,7 +9,8 @@ code_example: |-
     .sample { transform: translateX(20px); }
     p { margin: 0; }
   </style>
-  <p class="sample">Translated visually</p><p>Original alignment</p>
+  <p class="sample">Translated visually</p>
+  <p>Original alignment</p>
 notes: |-
   Source: [1]
 

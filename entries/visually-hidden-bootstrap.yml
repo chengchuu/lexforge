@@ -5,9 +5,14 @@ part_of_speech: adjective phrase
 meaning: "视觉隐藏，使内容在视觉上不可见但仍可被辅助技术读取的方式"
 example: "Add .visually-hidden to the loading status text."
 code_example: |-
-  <button type="button" class="btn btn-primary">
+  <button
+    type="button"
+    class="btn btn-primary"
+  >
     <span aria-hidden="true">×</span>
-    <span class="visually-hidden">Close preview</span>
+    <span class="visually-hidden">
+      Close preview
+    </span>
   </button>
 notes: |-
   发音提示：visually —；hidden /ˈhɪdən/ [1]

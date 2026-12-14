@@ -5,7 +5,12 @@ part_of_speech: noun phrase
 meaning: "替代文本，以文字传达图像在当前上下文中的含义或作用"
 example: "Write alternative text that explains what the diagram conveys."
 code_example: |-
-  <img src="/blue.svg" width="48" height="48" alt="Blue dot marks rain in the forecast">
+  <img
+    src="/blue.svg"
+    width="48"
+    height="48"
+    alt="Blue dot marks rain in the forecast"
+  >
 notes: |-
   发音提示：alternative /ɑːlˈtɝː.nə.t̬ɪv/ [1]；text —
 

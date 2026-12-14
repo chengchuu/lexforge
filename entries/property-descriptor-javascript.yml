@@ -6,9 +6,21 @@ meaning: "属性描述符；描述属性的值、访问器及相关特性的信�
 example: "Inspect the property descriptor before changing the object."
 code_example: |-
   const item = {};
-  Object.defineProperty(item, "id", { value: 7, writable: false });
-  const descriptor = Object.getOwnPropertyDescriptor(item, "id");
-  console.log(descriptor.value, descriptor.writable, descriptor.enumerable); // 7 false false
+  Object.defineProperty(item, "id", {
+    value: 7,
+    writable: false,
+  });
+  const descriptor =
+    Object.getOwnPropertyDescriptor(
+      item,
+      "id",
+    );
+  console.log(
+    descriptor.value,
+    descriptor.writable,
+    descriptor.enumerable,
+  );
+  // 7 false false
 notes: |-
   发音提示：property /ˈprɑpərti/ [1]；descriptor —
 

@@ -6,8 +6,14 @@ meaning: "媒体查询，根据视口或用户偏好等媒体特征应用样式"
 example: "A media query applies the wider layout at larger viewport widths."
 code_example: |-
   <style>
-    .sample { color: black; }
-    @media (min-width: 640px) { .sample { color: navy; } }
+    .sample {
+      color: black;
+    }
+    @media (min-width: 640px) {
+      .sample {
+        color: navy;
+      }
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

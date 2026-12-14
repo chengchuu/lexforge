@@ -5,15 +5,33 @@ part_of_speech: noun phrase
 meaning: "单向数据流；让状态沿明确方向传递并由指定入口更新。"
 example: "One-way data flow clarifies state ownership."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
-  function TicketQuantity({ quantity, onAdd }) {
-    return <><output>{quantity} tickets</output><button onClick={onAdd}>Add ticket</button></>;
+  function TicketQuantity({
+    quantity,
+    onAdd,
+  }) {
+    return (
+      <>
+        <output>{quantity} tickets</output>
+        <button onClick={onAdd}>
+          Add ticket
+        </button>
+      </>
+    );
   }
 
   export default function Demo() {
-    const [quantity, setQuantity] = useState(1);
-    return <TicketQuantity quantity={quantity} onAdd={() => setQuantity(n => n + 1)} />;
+    const [ quantity, setQuantity ] =
+      useState(1);
+    return (
+      <TicketQuantity
+        quantity={quantity}
+        onAdd={() =>
+          setQuantity(n => n + 1)
+        }
+      />
+    );
   }
 notes: |-
   发音提示：one-way /ˌwʌnˈweɪ/ [1]；data /ˈdeɪ.t̬ə/ [2]；flow /floʊ/ [3]

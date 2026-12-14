@@ -14,7 +14,9 @@ code_example: |-
 
   func main() {
       s := make([]int, 2, 5)
-      fmt.Println(len(s)) // 2; the slice currently has two elements.
+      fmt.Println(len(s))
+      // 2; the slice currently has two
+      // elements.
   }
 notes: |-
   Source: [1]

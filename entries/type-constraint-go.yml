@@ -13,12 +13,18 @@ code_example: |-
 
   type integer interface{ ~int | ~int64 }
 
-  func double[T integer](n T) T { return n + n }
+  func double[T integer](n T) T {
+      return n + n
+  }
 
   type count int
 
   func main() {
-      fmt.Println(double(count(3)), double(int64(5))) // 6 10
+      fmt.Println(
+          double(count(3)),
+          double(int64(5)),
+      )
+      // 6 10
   }
 notes: |-
   发音提示：type /taɪp/ [1]；constraint /kənˈstreɪnt/ [2]

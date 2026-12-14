@@ -11,7 +11,8 @@ code_example: |-
   go mod init example.com/study
   mkdir greet
   printf 'package greet\n' > greet/greet.go
-  go list ./greet # example.com/study/greet
+  go list ./greet
+  # example.com/study/greet
 notes: |-
   发音提示：module /ˈmɑː.dʒuːl/ [1]；path —
 

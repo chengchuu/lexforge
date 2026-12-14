@@ -9,10 +9,17 @@ example: "Preserve overload handling when resolving parameter documentation."
 code_example: |-
   function normalize(value: string): string;
   function normalize(value: number): number;
-  function normalize(value: string | number) {
-    return typeof value === "string" ? value.trim() : Math.round(value);
+  function normalize(
+    value: string | number,
+  ) {
+    return typeof value === "string"
+      ? value.trim()
+      : Math.round(value);
   }
-  console.log(normalize(" go ").toUpperCase(), normalize(3.2).toFixed(0));
+  console.log(
+    normalize(" go ").toUpperCase(),
+    normalize(3.2).toFixed(0),
+  );
 notes: |-
   Memory-aid source: [1]
   Memory-aid source: [2]

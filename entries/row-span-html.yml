@@ -6,7 +6,12 @@ meaning: "跨行，单元格在表格网格中占据的行数"
 example: "Use a row span to associate the category with both rows."
 code_example: |-
   <table>
-    <tr><th scope="rowgroup" rowspan="2">Monday</th><td>Morning</td></tr>
+    <tr>
+      <th scope="rowgroup" rowspan="2">
+        Monday
+      </th>
+      <td>Morning</td>
+    </tr>
     <tr><td>Afternoon</td></tr>
   </table>
 notes: |-

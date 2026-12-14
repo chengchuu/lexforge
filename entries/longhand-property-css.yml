@@ -6,7 +6,10 @@ meaning: "细分属性，可以单独设置且可能由简写属性统一设置�
 example: "Use the longhand property margin-top to change just the top margin."
 code_example: |-
   <style>
-    .sample { margin-top: 8px; margin-bottom: 24px; }
+    .sample {
+      margin-top: 8px;
+      margin-bottom: 24px;
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

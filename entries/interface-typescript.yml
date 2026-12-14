@@ -11,7 +11,8 @@ code_example: |-
     y: number;
   }
   const p: Point = { x: 3, y: 4 };
-  console.log(Math.hypot(p.x, p.y)); // 5
+  console.log(Math.hypot(p.x, p.y));
+  // 5
 notes: |-
   例如 interface User { name: string } 描述具有 name 字符串属性的对象形状。
   Reference: [1]

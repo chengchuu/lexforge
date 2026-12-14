@@ -13,9 +13,11 @@ code_example: |-
 
   func main() {
       p := new(int)
-      fmt.Println(*p) // 0; p has type *int.
+      fmt.Println(*p)
+      // 0; p has type *int.
       *p = 7
-      fmt.Println(*p) // 7
+      fmt.Println(*p)
+      // 7
   }
 notes: |-
   Source: [1]

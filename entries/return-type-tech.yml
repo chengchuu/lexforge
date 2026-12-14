@@ -8,7 +8,8 @@ code_example: |-
   function sum(a: number, b: number): number {
     return a + b;
   }
-  console.log(sum(2, 3)); // 5; the return type is number.
+  console.log(sum(2, 3));
+  // 5; the return type is number.
 notes: |-
   发音提示：return /rɪˈtɜrn/ [1]；type /taɪp/ [2]
 

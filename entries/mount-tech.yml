@@ -7,14 +7,22 @@ meaning: "挂载"
 context: "创建并将组件或根节点接入实际渲染环境。"
 example: "Mount the inner root after its container commits."
 code_example: |-
-  import { useState } from 'react';
+  import { useState } from "react";
 
   export default function Demo() {
-    const [show, setShow] = useState(false);
-    return <>
-      <button onClick={() => setShow(true)}>Mount ticket</button>
-      {show && <aside>Ticket mounted</aside>}
-    </>;
+    const [ show, setShow ] = useState(false);
+    return (
+      <>
+        <button
+          onClick={() => setShow(true)}
+        >
+          Mount ticket
+        </button>
+        {show && (
+          <aside>Ticket mounted</aside>
+        )}
+      </>
+    );
   }
 notes: |-
   骑上马或把装置装上去是另一个义项，不是把组件接入页面。

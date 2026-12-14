@@ -6,7 +6,12 @@ meaning: "内容盒，位于内边距以内、容纳内容的区域"
 example: "The image fits entirely inside the content box."
 code_example: |-
   <style>
-    .sample { box-sizing: content-box; width: 100px; padding: 10px; border: 2px solid; }
+    .sample {
+      box-sizing: content-box;
+      width: 100px;
+      padding: 10px;
+      border: 2px solid;
+    }
   </style>
   <div class="sample">Sample</div>
 notes: |-

@@ -8,8 +8,12 @@ example: "The column spans six grid units at the md breakpoint."
 code_example: |-
   <div class="container">
     <div class="row">
-      <div class="col-4 border">One third</div>
-      <div class="col-8 border">Two thirds</div>
+      <div class="col-4 border">
+        One third
+      </div>
+      <div class="col-8 border">
+        Two thirds
+      </div>
     </div>
   </div>
 notes: |-

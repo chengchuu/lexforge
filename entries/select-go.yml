@@ -17,7 +17,8 @@ code_example: |-
       ch <- "ready"
       select {
       case value := <-ch:
-          fmt.Println(value) // ready
+          fmt.Println(value)
+          // ready
       default:
           fmt.Println("no value yet")
       }

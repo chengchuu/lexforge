@@ -6,10 +6,25 @@ meaning: "网格区域，由网格线界定的矩形布局区域"
 example: "The heading spans the grid area above the sidebar."
 code_example: |-
   <style>
-    .sample { display: grid; grid-template-areas: "title title" "main side"; }
-    h2 { grid-area: title; } p { grid-area: main; } aside { grid-area: side; }
+    .sample {
+      display: grid;
+      grid-template-areas: 'title title' 'main side';
+    }
+    h2 {
+      grid-area: title;
+    }
+    p {
+      grid-area: main;
+    }
+    aside {
+      grid-area: side;
+    }
   </style>
-  <section class="sample"><h2>Orders</h2><p>Today’s orders</p><aside>Filters</aside></section>
+  <section class="sample">
+    <h2>Orders</h2>
+    <p>Today’s orders</p>
+    <aside>Filters</aside>
+  </section>
 notes: |-
   Source: [1]
 

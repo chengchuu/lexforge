@@ -6,7 +6,10 @@ meaning: "自定义属性，以 -- 开头并可供 var() 引用的 CSS 属性"
 example: "Define a custom property for the brand color."
 code_example: |-
   <style>
-    .sample { --accent: teal; color: var(--accent); }
+    .sample {
+      --accent: teal;
+      color: var(--accent);
+    }
   </style>
   <p class="sample">Sample</p>
 notes: |-

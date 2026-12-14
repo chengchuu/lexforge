@@ -5,10 +5,19 @@ part_of_speech: noun phrase
 meaning: "可选形参，调用时可以省略的参数"
 example: "The optional parameter lets callers supply a label."
 code_example: |-
-  function greet(name: string, title?: string) {
-    return title === undefined ? name : title + " " + name;
+  function greet(
+    name: string,
+    title?: string,
+  ) {
+    return title === undefined
+      ? name
+      : title + " " + name;
   }
-  console.log(greet("Ada"), greet("Ada", "Dr.")); // Ada Dr. Ada
+  console.log(
+    greet("Ada"),
+    greet("Ada", "Dr."),
+  );
+  // Ada Dr. Ada
 notes: |-
   发音提示：optional /ˈɑːp.ʃən.əl/ [1]；parameter /pəˈræmətər/ [2]
 

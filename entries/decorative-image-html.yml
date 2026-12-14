@@ -5,7 +5,12 @@ part_of_speech: noun phrase
 meaning: "装饰性图像，只起装饰作用且不提供额外信息的图像"
 example: "Give the decorative image an empty alt attribute."
 code_example: |-
-  <p><img src="/blue.svg" width="16" height="16" alt=""> Forecast</p>
+  <p><img
+    src="/blue.svg"
+    width="16"
+    height="16"
+    alt=""
+  > Forecast</p>
 notes: |-
   发音提示：decorative —；image /ˈɪm.ɪdʒ/ [1]
 

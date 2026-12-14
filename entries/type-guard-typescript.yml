@@ -6,10 +6,15 @@ meaning: "类型守卫，用于帮助收窄类型的检查"
 example: "The typeof check acts as a type guard."
 code_example: |-
   function size(value: string | string[]) {
-    if (Array.isArray(value)) return value.length;
+    if (Array.isArray(value))
+      return value.length;
     return value.trim().length;
   }
-  console.log(size([ "a", "b" ]), size(" go ")); // 2 2
+  console.log(
+    size([ "a", "b" ]),
+    size(" go "),
+  );
+  // 2 2
 notes: |-
   发音提示：type /taɪp/ [1]；guard /ɡɑːrd/ [2]
 
