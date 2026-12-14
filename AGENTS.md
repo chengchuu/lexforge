@@ -54,10 +54,16 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 - Word can name a concept and Meaning can state its principle. Keep detailed explanation in plain-text Notes. Omit optional sections that add no value, and keep their labels and spacing conditional in templates. Add no question-and-answer fields or Notes length limit.
 - Use sourced `etymology`, supported `word_formation`, and clearly identified `mnemonic` content. Preserve uncertainty and provenance in Notes.
 - Verify local sources before citing them. Use the immediate parent and filename, as in `Source: Prompt/20261104-lexforge.md.` Keep absolute checkout paths and line numbers out of Notes because the exporter carries this text into Anki. Verify renamed sources against their history, record a Git revision for sources verified only in history, and report unresolved references.
-- Put learning prose first in Notes, after any pronunciation hint. For Tears of the Kingdom entries, start that prose with gameplay and place each `玩法来源` citation immediately after its paragraph.
+- Put learning prose first in Notes, after any pronunciation hint. When gameplay applies, put it first in that prose and place each `玩法来源` citation immediately after its paragraph.
 - Follow the prose with each `Source:` group, including its source example or source form. Keep `Pronunciation source`, `配图来源` or `配图`, and `Game text reference` or `Game text source` in their existing order at the end of the body, even when there is no `Source:` group.
 - Cite web sources beside the claims they support. Number citations by first appearance and put the [Notes references](guides/ENTRY_SCHEMA.md#notes-references) after a blank line under `--- References ---`. In a YAML literal Notes block with references, escape literal bracketed numbers such as `\[3]int` so the parser treats them as text.
 - Add `related_entries` only for human-approved pairs. Present both stable IDs, the words and meanings, rationale, and confusion risks for review. Keep mnemonic rewrites under their own approval. Declare each pair once. The exporter displays direct associations in both directions without affecting learning order.
+
+### Zelda gameplay checks
+
+- For every Tears of the Kingdom import, review each new, updated, or reused stable ID once, including shared entries and components. Check the intended sense and existing Notes even when the entry already has the `zelda-totk` tag. Follow the [gameplay review procedure](guides/MAINTENANCE.prompt.md#zelda-gameplay-checks).
+- Verify a concrete in-game use against evidence from this game. Preserve accurate, sourced gameplay. Add a concise Chinese paragraph and citation where useful and authorized. A game-themed example, name, image, or citation marker alone does not establish gameplay.
+- Account for every ID in the import plan or report. Distinguish proposed additions from completed edits. Report totals for added, already covered, not applicable, and deferred entries after implementation. Explain exclusions and evidence gaps outside the cards. Check the exported Notes against the approved text and citations.
 
 ### Programming entries
 
