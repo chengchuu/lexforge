@@ -1,0 +1,22 @@
+id: "travel-general"
+language: "en"
+word: "travel"
+pronunciation: "/ˈtrævl/"
+part_of_speech: "verb"
+meaning: "旅行；从一地前往另一地。"
+example: "We traveled to the village on horseback."
+notes: |-
+  travel 表示出行，traveler 指出行的人。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — travel verb | https://www.oxfordlearnersdictionaries.com/definition/english/travel_1 | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: travel-general.mp3
+tags:
+  - general
+  - game
+  - zelda-totk
+  - travel

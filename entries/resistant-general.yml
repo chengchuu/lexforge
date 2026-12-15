@@ -1,0 +1,22 @@
+id: "resistant-general"
+language: "en"
+word: "resistant"
+pronunciation: "/rɪˈzɪstənt/"
+part_of_speech: "adjective"
+meaning: "有抵抗力的；能抵御某种影响的。"
+example: "This fabric is resistant to water."
+notes: |-
+  resistant to cold 和 cold-resistant 都可以描述耐寒的材料。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — resistant adjective | https://www.oxfordlearnersdictionaries.com/definition/english/resistant | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: resistant-general.mp3
+tags:
+  - general
+  - game
+  - zelda-totk
+  - equipment

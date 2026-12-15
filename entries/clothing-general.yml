@@ -1,0 +1,22 @@
+id: "clothing-general"
+language: "en"
+word: "clothing"
+pronunciation: "/ˈkloʊðɪŋ/"
+part_of_speech: "noun"
+meaning: "衣物；服装的总称。"
+example: "Pack warm clothing for the trip."
+notes: |-
+  clothing 是不可数名词。说一件衣物可以用 an item of clothing。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: clothing.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced American Dictionary — clothing noun | https://www.oxfordlearnersdictionaries.com/definition/american_english/clothing | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: clothing-general.mp3
+tags:
+  - daily
+  - noun

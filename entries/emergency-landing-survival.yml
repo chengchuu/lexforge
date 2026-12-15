@@ -7,12 +7,16 @@ example: "Prepare for an emergency landing."
 notes: |-
   发音提示：emergency —；landing /ˈlændɪŋ/ [1]
 
+  滑翔途中留意精力。如果快撑不到陆地而下方有深水，可以改在深水里紧急降落，避开坠落伤害。
+  玩法来源：[2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: emergency landing.
 
   Pronunciation source: [1]
 
   --- References ---
   [1] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/landing | Collins Dictionary — landing; landing in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [2] TotKText · Tips | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0003.json | USen · Player_24_Text、Player_27_Text · v1.2.1
 added_on: "2026-12-03"
 learning_priority: 2
 audio: emergency-landing-survival.mp3

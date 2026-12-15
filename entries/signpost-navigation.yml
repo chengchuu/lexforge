@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "路标；指示牌"
 example: "The signpost points toward the village."
 notes: |-
+  沿死亡之山的路前进时，读第 4 号路标可以辨认鼓隆城的方向。登山路上另有指示牌提醒前方是奥尔汀桥。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: signpost.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Lorc 的 wooden sign 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Lorc 的 wooden sign 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — signpost | https://www.oxfordlearnersdictionaries.com/definition/english/signpost_1 | accent: US; accessed 2026-12-05.
-  [2] wooden sign · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/wooden-sign.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] TotKText · SignboardWood | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/SignboardWood/0000.json | USen、CNzh · Kanban_G-2_001、Kanban_G-2_006 · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — signpost | https://www.oxfordlearnersdictionaries.com/definition/english/signpost_1 | accent: US; accessed 2026-12-05.
+  [3] wooden sign · Lorc（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/lorc/wooden-sign.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: signpost-navigation.png
 added_on: "2026-12-03"
 learning_priority: 1

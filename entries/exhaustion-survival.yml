@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "精疲力竭；耗尽"
 example: "Avoid exhaustion during the climb."
 notes: |-
+  攀爬时盯住精力槽，尽量在耗尽前找地方落脚。精力一旦用光，林克就会松手掉下去。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: exhaustion.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — exhaustion | https://www.oxfordlearnersdictionaries.com/definition/english/exhaustion | accent: US; accessed 2026-12-05.
+  [1] TotKText · Tips | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0003.json | USen · Player_13_Text · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — exhaustion | https://www.oxfordlearnersdictionaries.com/definition/english/exhaustion | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: exhaustion-survival.mp3

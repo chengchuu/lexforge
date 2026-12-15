@@ -1,0 +1,21 @@
+id: "adapt-general"
+language: "en"
+word: "adapt"
+pronunciation: "/əˈdæpt/"
+part_of_speech: "verb"
+meaning: "使适应；改造以适合新用途。"
+example: "We adapted the tool for smaller screens."
+notes: |-
+  adapt A for B 表示调整 A 以适合 B。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — adapt verb | https://www.oxfordlearnersdictionaries.com/definition/english/adapt | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: adapt-general.mp3
+tags:
+  - general
+  - tech
+  - programming

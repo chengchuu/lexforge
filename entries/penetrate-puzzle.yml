@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "穿透；进入"
 example: "The arrow penetrated the surface."
 notes: |-
+  查看岩石巨人的图鉴时，注意它坚硬的石头身体。说明里的 pierce 表示穿透，和 penetrate 在这里的意思相近。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: penetrate.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — penetrate | https://www.oxfordlearnersdictionaries.com/definition/english/penetrate | accent: US; accessed 2026-12-05.
+  [1] TotKText · PictureBook | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0002.json | USen · Enemy_Golem_Junior_Caption · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — penetrate | https://www.oxfordlearnersdictionaries.com/definition/english/penetrate | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: penetrate-puzzle.mp3

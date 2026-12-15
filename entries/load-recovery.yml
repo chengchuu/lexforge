@@ -6,6 +6,8 @@ part_of_speech: "verb"
 meaning: "加载；读取。"
 example: "Load the latest configuration."
 notes: |-
+  同一份配置，retrieve the configuration from the server 强调从服务器取回，load the configuration into memory 强调加载到内存。一次操作也可以同时做到这两件事。
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: load.
 
   Pronunciation source: [1]

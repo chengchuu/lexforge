@@ -27,6 +27,8 @@ notes: |-
   [4] Mayachin Shrine（GameWith） | https://gamewith.net/zelda-totk/article/show/39033
   [5] TotKText — Mayachin Shrine | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0000.json | key: 0004; version: 1.2.1
   [6] TotKText — A Fixed Device | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/LocationMsg/Dungeon/0001.json | key: 2004; version: 1.2.1
+related_entries:
+  - mayausiy-shrine-zelda
 added_on: "2026-12-05"
 learning_priority: 3
 audio: mayachin-shrine-zelda.mp3

@@ -19,6 +19,8 @@ related_entries:
 audio: resumption-workflow.mp3
 added_on: "2026-10-28"
 learning_priority: 2
+prerequisites:
+  - resume-workflow
 tags:
   - tech
   - devops

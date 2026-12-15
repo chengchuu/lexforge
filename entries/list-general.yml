@@ -1,0 +1,22 @@
+id: "list-general"
+language: "en"
+word: "list"
+pronunciation: "/lɪst/"
+part_of_speech: "noun"
+meaning: "清单；逐项列出的名称或事物。"
+example: "Check the list before you add another item."
+notes: |-
+  allowlist 按准入条件列项，watchlist 按关注对象列项。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — list noun | https://www.oxfordlearnersdictionaries.com/definition/english/list_1 | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: list-general.mp3
+tags:
+  - general
+  - tech
+  - compiler
+  - finance

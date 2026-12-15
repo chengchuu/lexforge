@@ -6,12 +6,16 @@ part_of_speech: "verb"
 meaning: "淹没；使充满水"
 example: "Water flooded the chamber."
 notes: |-
+  向旅人打听拉姆达的财宝时，留意 Floria River 北岸的洞穴。河水淹了洞，旅人说自己因此进不去。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: flood.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — flood | https://www.oxfordlearnersdictionaries.com/definition/english/flood_2 | accent: US; accessed 2026-12-05.
+  [1] TotKText · Npc_Road_041_Road | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_Road_041_Road/0000.json | USen · GoRange_01、GoRange_01_2 · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — flood | https://www.oxfordlearnersdictionaries.com/definition/english/flood_2 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: flood-puzzle.mp3

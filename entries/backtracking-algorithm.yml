@@ -23,6 +23,8 @@ word_formation: "back + track + -ing。backtrack 是沿先前路径返回；算�
 added_on: "2026-10-31"
 learning_priority: 3
 audio: backtracking-algorithm.mp3
+prerequisites:
+  - backtrack-navigation
 tags:
   - tech
   - algorithm

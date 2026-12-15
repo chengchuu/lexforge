@@ -1,0 +1,22 @@
+id: "latest-recovery"
+language: "en"
+word: "latest"
+pronunciation: "/ˈleɪtɪst/"
+part_of_speech: "adjective"
+meaning: "最新的；最近一次的。"
+example: "Load the latest save before you continue."
+notes: |-
+  a recent save 可以是近期的某个存档，the latest save 指时间上最近的那一个。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — latest adjective | https://www.oxfordlearnersdictionaries.com/definition/english/latest_1 | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: latest-recovery.mp3
+tags:
+  - game
+  - zelda-totk
+  - recovery
+  - adjective

@@ -6,12 +6,16 @@ part_of_speech: "adjective"
 meaning: "空心的；中空的。"
 example: "Distinguish a hollow shape from a filled one."
 notes: |-
+  查看卡卡利科村的特色菜 Meat-Stuffed Pumpkin。南瓜中间挖空才装得下肉馅，hollow 描述的就是这个空腔。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: hollow.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — hollow | https://dictionary.cambridge.org/dictionary/english/hollow | US, accessed 2026-12-08
+  [1] TotKText · PouchContent | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0012.json | USen · Item_Cook_B_20_Caption、Item_Cook_B_20_Name · v1.2.1
+  [2] Cambridge Dictionary — hollow | https://dictionary.cambridge.org/dictionary/english/hollow | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: hollow-motion.mp3

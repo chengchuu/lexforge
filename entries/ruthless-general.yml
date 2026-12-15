@@ -28,6 +28,8 @@ added_on: "2026-11-04"
 learning_priority: 2
 audio: ruthless-general.mp3
 image: ruthless-general.png
+prerequisites:
+  - suffix-less-without
 tags:
   - "game"
   - "zelda-totk"

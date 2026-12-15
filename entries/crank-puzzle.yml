@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "曲柄；手摇机构"
 example: "Turn the crank to change direction."
 notes: |-
+  在 Sikukuu Shrine 第二间，用究极手转动大齿轮右侧的曲柄。改变曲柄的转向，大齿轮也会跟着换方向。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: crank.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — crank | https://www.oxfordlearnersdictionaries.com/definition/english/crank_1 | accent: US; accessed 2026-12-05.
+  [1] Zelda Tears of the Kingdom Sikukuu Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-sikukuu-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — crank | https://www.oxfordlearnersdictionaries.com/definition/english/crank_1 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: crank-puzzle.mp3

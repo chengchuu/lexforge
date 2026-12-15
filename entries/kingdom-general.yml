@@ -33,6 +33,8 @@ added_on: "2026-11-04"
 learning_priority: 1
 audio: kingdom-general.mp3
 image: kingdom-general.jpg
+prerequisites:
+  - king-general
 tags:
   - "game"
   - "zelda-totk"

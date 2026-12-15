@@ -1,0 +1,22 @@
+id: "retrieval-general"
+language: "en"
+word: "retrieval"
+pronunciation: "/rɪˈtriːvl/"
+part_of_speech: "noun"
+meaning: "取回；找回物品的过程。"
+example: "The retrieval of the lost keys took an hour."
+notes: |-
+  retrieve 描述动作，the retrieval of the keys 把取回钥匙这件事当作名词来讲。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: retrieval.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — retrieval noun | https://www.oxfordlearnersdictionaries.com/definition/english/retrieval | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 2
+audio: retrieval-general.mp3
+tags:
+  - general
+  - noun

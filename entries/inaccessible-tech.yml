@@ -20,6 +20,8 @@ word_formation: "in- + accessible。in- 在这里表示否定；inaccessible 指
 audio: inaccessible-tech.mp3
 added_on: "2026-10-28"
 learning_priority: 2
+prerequisites:
+  - accessible-navigation
 tags:
   - zelda-totk
   - tech

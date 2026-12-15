@@ -6,16 +6,21 @@ part_of_speech: "noun"
 meaning: "光标"
 example: "Move the cursor to the tower."
 notes: |-
+  在地图上把光标移到左纳乌装置制造机的图标上，就能查看你从这台机器拿到过哪些装置胶囊。
+  玩法来源：[1] [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: cursor.
 
-  Pronunciation source: [1]
+  Pronunciation source: [3]
 
-  配图：Delapouite 的 arrow cursor 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 arrow cursor 示意图 [4]，由 SVG 转为 PNG。许可：CC BY 3.0 [5]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — cursor | https://www.oxfordlearnersdictionaries.com/definition/english/cursor | accent: US; accessed 2026-12-05.
-  [2] arrow cursor · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/arrow-cursor.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Zelda TOTK Device Dispenser Locations | https://www.gosunoob.com/zelda-tears-of-the-kindom/device-dispenser-locations/
+  [2] TotKText · Tips | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0004.json | USen · ZonauGear_08_Text · v1.2.1
+  [3] Oxford Advanced Learner’s Dictionary — cursor | https://www.oxfordlearnersdictionaries.com/definition/english/cursor | accent: US; accessed 2026-12-05.
+  [4] arrow cursor · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/arrow-cursor.svg
+  [5] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: cursor-ui.png
 added_on: "2026-12-03"
 learning_priority: 1

@@ -17,6 +17,8 @@ word_formation: "identify → identifier: 结尾 y 变为 i，再接 -er。这�
 audio: identifier-tech.mp3
 added_on: "2026-10-28"
 learning_priority: 1
+prerequisites:
+  - identify-general
 tags:
   - tech
   - unicode

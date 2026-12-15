@@ -7,12 +7,16 @@ example: "The chest is submerged."
 notes: |-
   发音提示：submerged /səbˈmɜːrdʒd/ [1]
 
+  把食材浸入冰冷的水中，有些会冻起来。submerged 描述食材没入水里的状态。
+  玩法来源：[2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: submerged.
 
   Pronunciation source: [1]
 
   --- References ---
   [1] 有道词典 — submerged | https://dict.youdao.com/result?lang=en&word=submerged | 美式英语，查阅于 2026-12-14
+  [2] TotKText · Tips | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0002.json | USen · Material_12_Text · v1.2.1
 added_on: "2026-12-03"
 learning_priority: 2
 audio: submerged-puzzle.mp3

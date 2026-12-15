@@ -1,0 +1,20 @@
+id: "balance-finance"
+language: "en"
+word: "balance"
+pronunciation: "/ˈbæləns/"
+part_of_speech: "noun"
+meaning: "余额；账户中剩余的金额。"
+example: "Check your account balance before you pay."
+notes: |-
+  账簿记录每笔收支，balance 表示结算后还剩多少。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — balance noun | https://www.oxfordlearnersdictionaries.com/definition/english/balance_1 | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: balance-finance.mp3
+tags:
+  - finance
+  - noun

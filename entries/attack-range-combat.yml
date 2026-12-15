@@ -7,6 +7,9 @@ example: "Stay outside its attack range."
 notes: |-
   发音提示：attack /əˈtæk/ [1]；range /reɪndʒ/ [2]
 
+  在洞里碰到 Like Like 时，留意它能把林克吞进去的范围。靠得太近还可能丢失装备，所以先保持距离。
+  玩法来源：[3]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: attack range.
 
   Pronunciation source: [1] [2]
@@ -14,6 +17,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — attack | https://dictionary.cambridge.org/dictionary/english/attack | US, accessed 2026-12-10
   [2] Cambridge Dictionary — range (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/range
+  [3] TotKText · Npc_Attacked02_003 | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_Attacked02_003/0000.json | USen · Talk01_00 · v1.2.1
 added_on: "2026-12-03"
 learning_priority: 2
 audio: attack-range-combat.mp3

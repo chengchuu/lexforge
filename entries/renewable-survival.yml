@@ -7,12 +7,16 @@ meaning: "可再生的；可更新的。"
 context: "能够反复获取的资源。"
 example: "Apples are a renewable resource in the game."
 notes: |-
+  在 Uma 的田里等作物长成再收获，收完还可以找她轮种。renewable 强调下一茬还能长出来。
+  玩法来源：[1]
+
   Source: Prompt/20261205-lexforge-collect.md. Source form: renewable.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — renewable | https://dictionary.cambridge.org/dictionary/english/renewable | US; accessed 2026-12-05
+  [1] TotKText · Npc_HatenoVillage023 | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_HatenoVillage023/0000.json | USen · Talk_3106、Talk_3200 · v1.2.1
+  [2] Cambridge Dictionary — renewable | https://dictionary.cambridge.org/dictionary/english/renewable | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: renewable-survival.mp3

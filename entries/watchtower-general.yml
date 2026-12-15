@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "瞭望塔；警戒塔"
 example: "Guards stood in the watchtower."
 notes: |-
+  在沙漠里找 Kara Kara Bazaar 时，先找高高的瞭望塔。旅人会提示你用这座塔估计离集市还有多远。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: watchtower.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 watchtower 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 watchtower 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — watchtower | https://www.oxfordlearnersdictionaries.com/definition/english/watchtower | accent: US; accessed 2026-12-05.
-  [2] watchtower · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/watchtower.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] TotKText · Npc_OasisGoron_001 | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_OasisGoron_001/0000.json | USen · Talk_PointA_00、Talk_PointA_02 · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — watchtower | https://www.oxfordlearnersdictionaries.com/definition/english/watchtower | accent: US; accessed 2026-12-05.
+  [3] watchtower · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/watchtower.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: watchtower-general.png
 added_on: "2026-12-03"
 learning_priority: 2

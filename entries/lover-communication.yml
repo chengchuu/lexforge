@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "爱人；爱好者。"
 example: "She is a music lover."
 notes: |-
+  遇到喜欢马的 Baddek，带巨马给他看就能换到水晶。任务日志称他为 horse-lover，lover 在这里指爱好者。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: lover.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — lover | https://dictionary.cambridge.org/dictionary/english/lover | US, accessed 2026-12-08
+  [1] TotKText · Info_GiantHorse | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_GiantHorse/0000.json | USen · Step1、Step2 · v1.2.1
+  [2] Cambridge Dictionary — lover | https://dictionary.cambridge.org/dictionary/english/lover | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 2
 audio: lover-communication.mp3

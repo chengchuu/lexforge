@@ -6,21 +6,25 @@ part_of_speech: "noun"
 meaning: "正直；诚信；坚持诚实和道德原则。"
 example: "Sidon acts with integrity."
 notes: |-
+  打开希多的人物档案，读到他无私地守护卓拉领地时，留意 integrity。这里说的是他为人正直。
+  玩法来源：[1]
+
   这里采用人物品格的含义；数据完整性是另一个技术用法。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
-  Memory-aid source: [1]
+  Memory-aid source: [2]
 
   Source: Prompt/20261104-lexforge.md. Source form: integrity.
 
-  Pronunciation source: [2]
+  Pronunciation source: [3]
 
   配图：AI 生成的原创助记图，以店员没看见时主动补付零钱的情境联想诚信。
 
   --- References ---
-  [1] Online Etymology Dictionary — integrity | https://www.etymonline.com/word/integrity
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/integrity | Collins Dictionary — integrity; integrity in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [1] TotKText · CharaDirectory | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/CharaDirectory/0000.json | USen · Npc_ZoraB001_Normal_Caption · v1.2.1
+  [2] Online Etymology Dictionary — integrity | https://www.etymonline.com/word/integrity
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/integrity | Collins Dictionary — integrity; integrity in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
 etymology: "与拉丁语 integritas (完整、健全) 和 integer (完整的) 有关；完整无损的含义也发展为品格健全、正直。这里是历史联系，不是把现代词拆成 in + tegrity。"
 added_on: "2026-11-04"
 learning_priority: 2

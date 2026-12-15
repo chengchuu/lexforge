@@ -6,15 +6,20 @@ meaning: "此处指 Nous Research 的 Hermes Agent，开源 AI 智能体项目�
 context: "围绕任务调用工具，并支持会话、记忆和技能等智能体能力。"
 example: "Configure Hermes before asking the agent to run a task."
 notes: |-
+  发音提示：希腊神话中的 Hermes 英语读作 /ˈhɝmiːz/ [1]。这里只对照同名神祇，Hermes Agent 的产品读法尚未核实。
+
   用户确认本条指 Hermes Agent，不与同名模型或其他产品混为一谈。保留 Hermes 的整体拼写，不机械拆分。
   Hermes 也指希腊神话中的赫尔墨斯，是众神的信使；这只是同名专名知识，不作为本项目已核实的命名来源。
   学习语境: AI Coding Agent and Harness。
-  来源：[1]
-  词义参考：[2]
+  来源：[2]
+  词义参考：[3]
+
+  Pronunciation source: [1]
 
   --- References ---
-  [1] Nous Research《Hermes Agent》 | https://github.com/NousResearch/hermes-agent
-  [2] Merriam-Webster《Hermes》 | https://www.merriam-webster.com/dictionary/Hermes
+  [1] Wiktionary — Hermes (English, Greek mythology) | https://en.wiktionary.org/wiki/Hermes | US, accessed 2026-12-15
+  [2] Nous Research《Hermes Agent》 | https://github.com/NousResearch/hermes-agent
+  [3] Merriam-Webster《Hermes》 | https://www.merriam-webster.com/dictionary/Hermes
 added_on: "2026-11-01"
 learning_priority: 2
 prerequisites:

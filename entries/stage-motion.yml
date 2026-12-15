@@ -9,6 +9,8 @@ notes: |-
   在欧亚米欧神庙摘下树上的火焰果，投向高台上的魔像。第一次命中后，第二轮要瞄准移动中的目标。
   玩法来源：[1]
 
+  stage 和 phase 都可以表示阶段。说到游戏关卡，the last stage 可以指最后一关。同一场首领战进入第二阶段，可以说 the second phase of the fight。
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: stage.
 
   Pronunciation source: [2]
@@ -16,6 +18,9 @@ notes: |-
   --- References ---
   [1] PowerPyx · TotK - Yamiyo Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-yamiyo-shrine-walkthrough/
   [2] Cambridge Dictionary — stage | https://dictionary.cambridge.org/dictionary/english/stage | US, accessed 2026-12-08
+related_entries:
+  - phase-combat
+  - step-general
 added_on: "2026-12-08"
 learning_priority: 1
 audio: stage-motion.mp3

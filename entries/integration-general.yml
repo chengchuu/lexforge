@@ -1,0 +1,22 @@
+id: "integration-general"
+language: "en"
+word: "integration"
+pronunciation: "/ˌɪntɪˈɡreɪʃn/"
+part_of_speech: "noun"
+meaning: "整合；使多个部分协同工作的过程。"
+example: "The integration of the two systems took a week."
+notes: |-
+  用 integrate A into B 表示把 A 纳入 B。描述这一过程可以说 the integration of A into B。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — integration noun | https://www.oxfordlearnersdictionaries.com/definition/english/integration | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 2
+audio: integration-general.mp3
+tags:
+  - general
+  - tech
+  - zelda-totk
+  - noun

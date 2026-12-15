@@ -6,12 +6,18 @@ part_of_speech: "verb"
 meaning: "重新加载。"
 example: "Reload the previous save."
 notes: |-
+  在水之神殿尝试触发旋转塔里的开关时，如果箭用完了，可以重新载入最近的自动存档，从保存时的状态重试。
+  玩法来源：[1]
+
+  Reload the previous save. 这里的 save 是名词，指上一份存档。要说“再保存一次”，用 Save again.
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: reload.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — reload | https://dictionary.cambridge.org/dictionary/english/reload | US, accessed 2026-12-08
+  [1] Zelda Tears of the Kingdom - Sidon of the Zora Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-sidon-of-the-zora-walkthrough/
+  [2] Cambridge Dictionary — reload | https://dictionary.cambridge.org/dictionary/english/reload | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 prerequisites:

@@ -7,12 +7,17 @@ meaning: "将指针悬停在界面元素上"
 context: "在地图上将光标移到图标上，查看详情。"
 example: "Hover over the icon to see what the dispenser offers."
 notes: |-
+  在地图上把光标停在左纳乌装置制造机的图标上，查看从这台机器拿到过的装置胶囊。hover 在这里指让光标停留在图标上。
+  玩法来源：[1] [2]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: hover.
 
-  Pronunciation source: [1]
+  Pronunciation source: [3]
 
   --- References ---
-  [1] Cambridge Dictionary — hover | https://dictionary.cambridge.org/us/pronunciation/english/hover | US, accessed 2026-12-12
+  [1] Zelda TOTK Device Dispenser Locations | https://www.gosunoob.com/zelda-tears-of-the-kindom/device-dispenser-locations/
+  [2] TotKText · Tips | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0004.json | USen · ZonauGear_08_Text · v1.2.1
+  [3] Cambridge Dictionary — hover | https://dictionary.cambridge.org/us/pronunciation/english/hover | US, accessed 2026-12-12
 added_on: "2026-12-03"
 learning_priority: 1
 audio: hover-ui.mp3

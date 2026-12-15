@@ -1,0 +1,22 @@
+id: "arrival-general"
+language: "en"
+word: "arrival"
+pronunciation: "/əˈraɪvl/"
+part_of_speech: "noun"
+meaning: "到达；抵达。"
+example: "We checked the map on arrival at the station."
+notes: |-
+  reach the station 表示到达车站，on arrival at the station 表示到达车站时。arrival 对应的动词是 arrive。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: arrival.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — arrival noun | https://www.oxfordlearnersdictionaries.com/definition/english/arrival | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: arrival-general.mp3
+tags:
+  - general
+  - noun

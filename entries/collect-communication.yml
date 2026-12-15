@@ -9,6 +9,8 @@ notes: |-
   在洞窟里找到并打败魔犹伊，捡起它掉落的遗失物，就能拿去和柯尔天交换。
   玩法来源：[1]
 
+  collect 和 gather 都能表示收集。例句里的 collect three items 强调捡到了几件物品，gather ingredients 强调把做饭需要的食材凑齐。
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: collect.
 
   Pronunciation source: [2]
@@ -16,6 +18,10 @@ notes: |-
   --- References ---
   [1] Koltin Locations and Bubbul Gem Rewards · Zelda TOTK · FinalBoss.io | https://finalboss.io/zelda-totk-koltin-locations-and-bubbul-gem-rewards
   [2] Cambridge Dictionary — collect | https://dictionary.cambridge.org/dictionary/english/collect | US, accessed 2026-12-08
+related_entries:
+  - obtain-general
+  - accumulate-general
+  - gather-survival
 added_on: "2026-12-08"
 learning_priority: 1
 audio: collect-communication.mp3

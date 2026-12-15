@@ -18,6 +18,8 @@ notes: |-
 added_on: "2026-12-14"
 learning_priority: 1
 audio: tiring.mp3
+prerequisites:
+  - tired
 tags:
   - game
   - zelda-totk

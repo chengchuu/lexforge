@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "拱门；拱形通道"
 example: "Walk through the archway."
 notes: |-
+  参加沙漠竞赛时，先穿过离起点近的那座拱门，再按顺序穿过其余拱门，最后前往终点。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: archway.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — archway | https://www.oxfordlearnersdictionaries.com/definition/english/archway | accent: US; accessed 2026-12-05.
+  [1] TotKText · Circuit_Desert | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Circuit_Desert/0000.json | USen · talk0001、talk0006、talk0016 · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — archway | https://www.oxfordlearnersdictionaries.com/definition/english/archway | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: archway-navigation.mp3

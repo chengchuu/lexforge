@@ -29,6 +29,8 @@ added_on: "2026-11-04"
 learning_priority: 1
 audio: traveler-general.mp3
 image: traveler-general.jpg
+prerequisites:
+  - travel-general
 tags:
   - "game"
   - "zelda-totk"

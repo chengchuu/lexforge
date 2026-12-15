@@ -7,14 +7,18 @@ meaning: "余烬。"
 context: "还没灭的炭火，通常可以数。"
 example: "The fire still has a few embers."
 notes: |-
+  读到旅人说自己心里的余烬快凉了，再看他打算睡一觉把火重新燃旺。这里把疲倦比作火烧到只剩 embers。
+  玩法来源：[1]
+
   ember 是余烬。amber 是琥珀，说材料时通常不可数。两词不是同一种东西。
 
   Source: Prompt/20261209-lexforge-collect.md. Source form: ember.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — ember | https://dictionary.cambridge.org/dictionary/english/ember | US, accessed 2026-12-10
+  [1] TotKText · Npc_HyrulePlain006 | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_HyrulePlain006/0000.json | USen · Talk_15 · v1.2.1
+  [2] Cambridge Dictionary — ember | https://dictionary.cambridge.org/dictionary/english/ember | US, accessed 2026-12-10
 added_on: "2026-12-09"
 learning_priority: 2
 audio: ember-general.mp3

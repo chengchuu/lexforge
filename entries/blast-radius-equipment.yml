@@ -7,6 +7,9 @@ example: "In the game, Link stood outside the blast radius."
 notes: |-
   发音提示：blast /blæst/ [1]；radius /ˈreɪdiəs/ [2]
 
+  丘丘受击时会爆开。遇到它先拉开距离，留意爆开时能波及多远，这段距离就是 blast radius。
+  玩法来源：[3]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: blast radius.
 
   Pronunciation source: [1] [2]
@@ -14,6 +17,7 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — blast | https://dictionary.cambridge.org/dictionary/english/blast | 美式英语，查阅于 2026-12-14
   [2] 有道词典 — radius | https://dict.youdao.com/result?lang=en&word=radius | 美式英语，查阅于 2026-12-14
+  [3] TotKText · Tips | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0000.json | USen · EnemyChuchu_00_Text · v1.2.1
 added_on: "2026-12-03"
 learning_priority: 2
 audio: blast-radius-equipment.mp3

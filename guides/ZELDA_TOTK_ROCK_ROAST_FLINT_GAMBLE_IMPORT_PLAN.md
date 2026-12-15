@@ -14,7 +14,7 @@
 - 另取第 3 节对照表中的 promise、wood、bring、take，第 4 节的 walk over to 和 walk up to，以及八个已有表达或基础词。合计 128 个不同 ID，其中新增 75 个，更新 25 个，原样复用 28 个。第 9.1 节的 18 项包含在内，17 项新增，chamber 补充洞室义。第 9.2 节的 15 句均进入例句或备注。
 - 现有卡保留释义、例句、语音和学习元数据，仅补充 Notes 和一条空缺 Example。trade 指物品交易，return 指返回，lift 指抬起，promise 指承诺。分别与证券交易、投资回报、升力、JavaScript Promise 分卡。topaz 在历史材料里出现过，基线没有对应词头。
 - 英语新卡沿用 game、zelda-totk 和已有主题标签。按第 9.1 节设重点项优先级。新增 59 条完整美式音标，16 条仅在 Notes 首行标注组成词。读音取自 Oxford Advanced Learner’s Dictionary 北美栏，逐卡记录具体词条、网址及日期。Seared、Hylian、Shroom 用破折号留空，分词、专名及词典中窄义的蘑菇不能直接套用。未拼接整句音标。
-- 以下链接指向实际 YAML，包含精确的释义、例句、提示和来源。学习例句含编辑改写。没有新增词源、助记字段或录音。第 9.4、9.5 节需另审，未写入关系或先修。
+- 以下链接指向实际 YAML，包含精确的释义、例句、提示和来源。学习例句含编辑改写。没有新增词源、助记字段或录音。首次导入时，第 9.4、9.5 节留待另审。2026-12-15 已完成后续实施。
 
 ## 新词与重点用法
 
@@ -447,26 +447,26 @@
 
 ## 关联审阅
 
-第 9.4 节的候选逐对检查双向声明。已有连接沿用，其他连接待单独批准。若批准，只在左侧声明右侧 ID。
+第 9.4 节的候选逐对检查双向声明。12 对均已覆盖，沿用 1 对已有连接，另 11 对获批后仅在左侧声明右侧 ID。
 
 | 左侧 ID、词与义 | 右侧 ID、词与义 | 学习价值 | 混淆风险 | 状态 |
 | :--- | :--- | :--- | :--- | :--- |
-| `tired` tired · 感到累的；疲倦的。 | `tiring` tiring · 累人的；令人疲倦的。 | 区分感受与原因 | High | 待审 |
-| `gamble` gamble · 结果难料的一次冒险；碰运气的事。 | `risk-general` risk · 风险；发生损失的可能性。 | 理解决策的不确定性 | Medium | 待审 |
-| `gamble` gamble · 结果难料的一次冒险；碰运气的事。 | `pay-off-produce-results` pay off · 取得成效；得到回报。 | 建立投入与结果语境 | Low | 待审 |
-| `meat-food` meat · 肉；供食用的肉类。 | `meet-communication` meet · 遇见；见面。 | 同音异义 | High | 待审 |
-| `attach-general` attach · 连接、附加 | `attack-combat` attack · 攻击。 | 潜在听辨及词义区别 | Medium | 待审 |
+| `tired` tired · 感到累的；疲倦的。 | `tiring` tiring · 累人的；令人疲倦的。 | 区分感受与原因 | High | 已实施 |
+| `gamble` gamble · 结果难料的一次冒险；碰运气的事。 | `risk-general` risk · 风险；发生损失的可能性。 | 理解决策的不确定性 | Medium | 已实施 |
+| `gamble` gamble · 结果难料的一次冒险；碰运气的事。 | `pay-off-produce-results` pay off · 取得成效；得到回报。 | 建立投入与结果语境 | Low | 已实施 |
+| `meat-food` meat · 肉；供食用的肉类。 | `meet-communication` meet · 遇见；见面。 | 同音异义 | High | 已实施 |
+| `attach-general` attach · 连接、附加 | `attack-combat` attack · 攻击。 | 潜在听辨及词义区别 | Medium | 已实施 |
 | `cave-architecture` cave · 洞穴 | `cavern-architecture` cavern · 大型洞穴 | 区分通用名称与空间特点 | Medium | 已有 |
-| `cavern-architecture` cavern · 大型洞穴 | `chamber-architecture` chamber · 房间、密室 | 理解内部空间 | Medium | 待审 |
-| `challenge-general` challenge · 挑战；有难度的任务。 | `competition-general` competition · 比赛；竞争。 | 区分任务与竞争 | Medium | 待审 |
-| `challenge-general` challenge · 挑战；有难度的任务。 | `attempt-general` attempt · 一次尝试。 | 区分目标与尝试次数 | Medium | 待审 |
-| `carry-travel` carry · 携带；搬运；承载。 | `deliver` deliver · 运送到；交付。 | 区分运输过程与送达结果 | Medium | 待审 |
-| `trade-trading` trade · 一笔交易；物品交换。 | `deal-exploration` deal · 交易；协议。 | 区分使用语境 | Medium | 待审 |
-| `blood-general` blood · 血液。 | `health-survival` health · 健康状况；游戏中的生命值。 | 避免游戏语境误用 | High | 待审 |
+| `cavern-architecture` cavern · 大型洞穴 | `chamber-architecture` chamber · 房间、密室 | 理解内部空间 | Medium | 已实施 |
+| `challenge-general` challenge · 挑战；有难度的任务。 | `competition-general` competition · 比赛；竞争。 | 区分任务与竞争 | Medium | 已实施 |
+| `challenge-general` challenge · 挑战；有难度的任务。 | `attempt-general` attempt · 一次尝试。 | 区分目标与尝试次数 | Medium | 已实施 |
+| `carry-travel` carry · 携带；搬运；承载。 | `deliver` deliver · 运送到；交付。 | 区分运输过程与送达结果 | Medium | 已实施 |
+| `trade-trading` trade · 一笔交易；物品交换。 | `deal-exploration` deal · 交易；协议。 | 区分使用语境 | Medium | 已实施 |
+| `blood-general` blood · 血液。 | `health-survival` health · 健康状况；游戏中的生命值。 | 避免游戏语境误用 | High | 已实施 |
 
 ## 先修审阅
 
-第 9.5 节单独审阅，未写入依赖。下表左侧为目标。
+第 9.5 节已按[合并计划](TOTK_INCREMENTAL_RELATIONSHIPS_PLAN.md#已实施的先修)实施 P07-01 至 P07-04，共 6 条依赖。下表左侧为目标。
 
 | 目标 | 候选基础 | 处理 |
 | :--- | :--- | :--- |
@@ -482,3 +482,9 @@
 - 以本轮开始时的 YAML、导出和媒体为基线。go test ./...、go vet ./...、go run scripts/validate/main.go、go run scripts/build/main.go 及 git diff --check 通过。检查了未跟踪文件的空白与本记录中的本地链接。
 - 两次构建逐字节相同。3,128 条数据，每行 19 列。按 ID 对比，既有 3,053 条的 StudyOrder 整体后移，原有相对次序不变。其余变化为 25 条 Notes 和 amber-zelda 的 Example。原有录音引用、关联和先修不变，所有先修早于目标，zelda-totk 标签覆盖先修。
 - 复核本批 128 条的正文、例句、读音、玩法段落和引文链接。旧卡引文在新增引用时按首次出现顺序重排。完整读音与首行组成词提示分开检查。3,747 个媒体文件哈希一致。未生成音频，未做听音、Anki 导入或真机验证。
+
+## 2026-12-15 追加审批与验证
+
+已核对全部 128 个稳定 ID、12 对关联和 6 条先修。此前已有 11 对关联，6 条先修也已生效。本次按第 9.4 节的完整批准范围，在 gamble 的 related_entries 中追加 pay-off-produce-results，保留 risk-general。这对关联沿用合并计划编号 D02。例句 My gamble didn't pay off this time. 提醒学习者冒险可能没有回报。
+
+Go 测试、vet、词库验证与空白检查通过。两次构建逐字节一致。3,134 条记录中只有上述两行的 RelatedWords 变化，StudyOrder 和其余列保持不变。3,825 个媒体文件的哈希未变。未操作 Anki 或验证真机显示。

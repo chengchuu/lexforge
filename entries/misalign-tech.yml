@@ -17,6 +17,8 @@ word_formation: "mis- + align。mis- 在这里表示错误或不当；misalign �
 audio: misalign-tech.mp3
 added_on: "2026-10-28"
 learning_priority: 2
+prerequisites:
+  - align-puzzle
 tags:
   - tech
   - unicode

@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "故障；发生故障。"
 example: "A mechanical malfunction prevented the door from opening."
 notes: |-
+  Popla Foothills Skyview Tower 的控制台出了故障。到塔南侧下方的洞里踩下牢门前的踏板，救出维修员，再回塔就能启动控制台。
+  玩法来源：[1]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: malfunction.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — malfunction | https://dictionary.cambridge.org/dictionary/english/malfunction | US, accessed 2026-12-08
+  [1] TotK - All Skyview Tower Locations | https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-skyview-tower-locations/
+  [2] Cambridge Dictionary — malfunction | https://dictionary.cambridge.org/dictionary/english/malfunction | US, accessed 2026-12-08
 added_on: "2026-12-08"
 learning_priority: 1
 audio: malfunction-recovery.mp3

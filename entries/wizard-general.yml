@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "巫师；魔法师"
 example: "The wizard cast a spell."
 notes: |-
+  翻图鉴找能召来雷暴的魔法师时，认准 Electric Wizzrobe。wizard 可以用来描述这类会施法的角色，图鉴里要查的是具体名称。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: wizard.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：Delapouite 的 wizard face 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：Delapouite 的 wizard face 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — wizard | https://www.oxfordlearnersdictionaries.com/definition/english/wizard | accent: US; accessed 2026-12-05.
-  [2] wizard face · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/wizard-face.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] TotKText · PictureBook | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | USen · Enemy_Wizzrobe_Electric_Caption、Enemy_Wizzrobe_Electric_Name · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — wizard | https://www.oxfordlearnersdictionaries.com/definition/english/wizard | accent: US; accessed 2026-12-05.
+  [3] wizard face · Delapouite（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/delapouite/wizard-face.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: wizard-general.png
 added_on: "2026-12-03"
 learning_priority: 1

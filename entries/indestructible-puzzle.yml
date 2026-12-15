@@ -6,12 +6,16 @@ part_of_speech: "adjective"
 meaning: "无法破坏的"
 example: "Some blocks are indestructible."
 notes: |-
+  读依盖队成员的对白时，留意他听说可盖大人倒下后仍坚称首领 indestructible。这是他对首领的夸口，不能当作首领无敌的判定。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: indestructible.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — indestructible | https://www.oxfordlearnersdictionaries.com/definition/english/indestructible | accent: US; accessed 2026-12-05.
+  [1] TotKText · Npc_Assassin_Junior_Azito009 | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_Assassin_Junior_Azito009/0000.json | USen · Talk_04 · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — indestructible | https://www.oxfordlearnersdictionaries.com/definition/english/indestructible | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: indestructible-puzzle.mp3

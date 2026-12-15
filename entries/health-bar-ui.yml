@@ -19,6 +19,8 @@ notes: |-
 added_on: "2026-12-14"
 learning_priority: 2
 audio: health-bar-ui.mp3
+prerequisites:
+  - health-survival
 tags:
   - game
   - zelda-totk

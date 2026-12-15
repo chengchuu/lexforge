@@ -17,6 +17,8 @@ word_formation: "allow + list: 把允许采用或通过的项目列成名单。�
 audio: allowlist-tech.mp3
 added_on: "2026-10-28"
 learning_priority: 2
+prerequisites:
+  - list-general
 tags:
   - tech
   - compiler

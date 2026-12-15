@@ -7,10 +7,13 @@ example: "The waistguard protects the fighter's waist."
 notes: |-
   发音提示：组成词 waist（腰） /weɪst/ [1]；组成词 guard（护具） /ɡɑːrd/ [2]
 
+  在防具栏找到 Zonaite Waistguard（左纳尼乌姆之前挂）。穿上这件护腰能提高左纳乌装置的能源利用效率。
+  玩法来源：[3]
+
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
-  Memory-aid source: [3]
   Memory-aid source: [4]
+  Memory-aid source: [5]
 
   Source: Prompt/20261104-lexforge.md. Source form: waistguard.
 
@@ -21,8 +24,9 @@ notes: |-
   --- References ---
   [1] Cambridge Dictionary — waist | https://dictionary.cambridge.org/dictionary/english/waist | 美式英语，查阅于 2026-12-14
   [2] Cambridge Dictionary — guard | https://dictionary.cambridge.org/dictionary/english/guard | 美式英语，查阅于 2026-12-14
-  [3] Merriam-Webster.com Dictionary — waist | https://www.merriam-webster.com/dictionary/waist
-  [4] Merriam-Webster.com Dictionary — guard | https://www.merriam-webster.com/dictionary/guard
+  [3] TotKText · PouchContent | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0006.json | USen、CNzh · Armor_1091_Upper_Caption、Armor_1091_Upper_Name · v1.2.1
+  [4] Merriam-Webster.com Dictionary — waist | https://www.merriam-webster.com/dictionary/waist
+  [5] Merriam-Webster.com Dictionary — guard | https://www.merriam-webster.com/dictionary/guard
 word_formation: "waist (腰部) + guard (防护物)，表示保护腰部的装备。"
 added_on: "2026-11-04"
 learning_priority: 2

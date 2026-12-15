@@ -7,6 +7,9 @@ example: "Let the platform drift downstream."
 notes: |-
   发音提示：downstream /ˌdaʊnˈstriːm/ [1]
 
+  读格鲁德高地鸟望台的施工日记时，留意第三天的 downstream。施工队顺水往洞里走，听见了敲打声，到第六天的记录里就能确认洞穴通到塔下。
+  玩法来源：[2]
+
   downstream 在工作场景也能指依赖上游产出的服务或流程。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: downstream.
@@ -15,6 +18,7 @@ notes: |-
 
   --- References ---
   [1] Cambridge Dictionary — downstream | https://dictionary.cambridge.org/dictionary/english/downstream | 美式英语，查阅于 2026-12-14
+  [2] TotKText · Obj_DiaryCannon02_A_01 | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Obj_DiaryCannon02_A_01/0000.json | USen · Talk_0003、Talk_0005、Talk_0006 · v1.2.1
 added_on: "2026-12-08"
 learning_priority: 1
 audio: downstream-motion.mp3

@@ -6,12 +6,16 @@ part_of_speech: "adjective"
 meaning: "致命的"
 example: "A single hit can be lethal."
 notes: |-
+  去格鲁德沙漠前按时段准备衣物或料理。白天酷热，夜晚严寒，毫无防护时两种气温都可能致命。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: lethal.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — lethal | https://www.oxfordlearnersdictionaries.com/definition/english/lethal | accent: US; accessed 2026-12-05.
+  [1] TotKText · Tips | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0001.json | USen · GerudoChallenge_09_Text · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — lethal | https://www.oxfordlearnersdictionaries.com/definition/english/lethal | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: lethal-combat.mp3

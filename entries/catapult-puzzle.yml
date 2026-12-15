@@ -6,16 +6,20 @@ part_of_speech: "noun"
 meaning: "弹射器"
 example: "The catapult sends objects into the air."
 notes: |-
+  在 Makasura Shrine，把带碗的平台和装有不倒翁的板子纵向接起来，朝向出口。站进碗里启动不倒翁，整套弹射器就会把林克抛过缺口。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: catapult.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
-  配图：HeavenlyDog 的 catapult 示意图 [2]，由 SVG 转为 PNG。许可：CC BY 3.0 [3]。
+  配图：HeavenlyDog 的 catapult 示意图 [3]，由 SVG 转为 PNG。许可：CC BY 3.0 [4]。
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — catapult | https://www.oxfordlearnersdictionaries.com/definition/english/catapult_1 | accent: US; accessed 2026-12-05.
-  [2] catapult · HeavenlyDog（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/heavenly-dog/catapult.svg
-  [3] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+  [1] Zelda Tears of the Kingdom - Makasura Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-makasura-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — catapult | https://www.oxfordlearnersdictionaries.com/definition/english/catapult_1 | accent: US; accessed 2026-12-05.
+  [3] catapult · HeavenlyDog（Game-icons） | https://github.com/game-icons/icons/blob/82d948812bfe3f269ef8f731dcdb07b08160edc4/heavenly-dog/catapult.svg
+  [4] Creative Commons Attribution 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
 image: catapult-puzzle.png
 added_on: "2026-12-03"
 learning_priority: 2

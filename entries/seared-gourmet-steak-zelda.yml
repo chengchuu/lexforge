@@ -23,6 +23,10 @@ notes: |-
 added_on: "2026-12-14"
 learning_priority: 3
 audio: seared-gourmet-steak-zelda.mp3
+prerequisites:
+  - sear-cooking
+  - gourmet-food
+  - steak
 tags:
   - game
   - zelda-totk

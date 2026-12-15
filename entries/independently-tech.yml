@@ -19,6 +19,8 @@ word_formation: "independent + -ly。-ly 将形容词转为副词；independentl
 audio: independently-tech.mp3
 added_on: "2026-10-28"
 learning_priority: 1
+prerequisites:
+  - independent-general
 tags:
   - zelda-totk
   - tech

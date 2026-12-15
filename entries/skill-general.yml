@@ -1,0 +1,21 @@
+id: "skill-general"
+language: "en"
+word: "skill"
+pronunciation: "/skɪl/"
+part_of_speech: "noun"
+meaning: "技能；做某事的能力。"
+example: "Reading a map is a useful skill."
+notes: |-
+  这里说的是人掌握的本领。形容一个人熟练可以用 skilled。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — skill noun | https://www.oxfordlearnersdictionaries.com/definition/english/skill | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: skill-general.mp3
+tags:
+  - general
+  - game
+  - zelda-totk

@@ -1,0 +1,22 @@
+id: "textile-general"
+language: "en"
+word: "textile"
+pronunciation: "/ˈtekstaɪl/"
+part_of_speech: "noun"
+meaning: "纺织品；机织或针织的布料。"
+example: "The factory produces cotton textiles."
+notes: |-
+  说一块布料可以用 fabric。谈纺织行业时常用 textile，如 the textile industry。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: textile.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — textile noun | https://www.oxfordlearnersdictionaries.com/definition/english/textile | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 2
+audio: textile-general.mp3
+tags:
+  - general
+  - noun

@@ -1,0 +1,22 @@
+id: "step-general"
+language: "en"
+word: "step"
+pronunciation: "/step/"
+part_of_speech: "noun"
+meaning: "为完成某件事而采取的一个步骤。"
+example: "The first step is to check the file name."
+notes: |-
+  一个测试阶段可以包含好几个步骤。这里用 stage 表示阶段，用 step 表示其中一次具体操作。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: step.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — step noun | https://www.oxfordlearnersdictionaries.com/definition/english/step_1 | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: step-general.mp3
+tags:
+  - general
+  - noun

@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "发射器；弹射装置"
 example: "Adjust the launcher before using it."
 notes: |-
+  在 Ekochiu Shrine 最后一间，把方块摆在地面凸起的方形装置上，踩按钮把它弹起。等它落回后爬上去，使用倒转乾坤升空，再滑翔到出口。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: launcher.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — launcher | https://www.oxfordlearnersdictionaries.com/definition/english/launcher | accent: US; accessed 2026-12-05.
+  [1] TotK - Ekochiu Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-ekochiu-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary — launcher | https://www.oxfordlearnersdictionaries.com/definition/english/launcher | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 prerequisites:

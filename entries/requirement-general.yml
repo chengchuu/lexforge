@@ -1,0 +1,22 @@
+id: "requirement-general"
+language: "en"
+word: "requirement"
+pronunciation: "/rɪˈkwaɪərmənt/"
+part_of_speech: "noun"
+meaning: "必须满足的条件；必要的要求。"
+example: "The only requirement is a valid ticket."
+notes: |-
+  meet a requirement 表示满足一项要求。要求可以是持有有效票据，也可以是达到指定分数。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — requirement noun | https://www.oxfordlearnersdictionaries.com/definition/english/requirement | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: requirement-general.mp3
+tags:
+  - general
+  - game
+  - zelda-totk
+  - noun

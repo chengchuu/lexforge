@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "咒语；魔法"
 example: "The wizard cast a spell."
 notes: |-
+  遇到 Electric Wizzrobe 时留意天气，它能施法引来雷暴。打倒它后，由它引起的异常天气就会恢复正常。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: spell.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — spell | https://www.oxfordlearnersdictionaries.com/definition/english/spell_2 | accent: US; accessed 2026-12-05.
+  [1] TotKText · PictureBook | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PictureBook/0003.json | USen · Enemy_Wizzrobe_Electric_Caption、Enemy_Wizzrobe_Electric_Name · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — spell | https://www.oxfordlearnersdictionaries.com/definition/english/spell_2 | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 1
 audio: spell-equipment.mp3

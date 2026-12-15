@@ -1,0 +1,22 @@
+id: "equivalence-general"
+language: "en"
+word: "equivalence"
+pronunciation: "/ɪˈkwɪvələns/"
+part_of_speech: "noun"
+meaning: "等价；在价值、数量或意义等方面相等的关系。"
+example: "The test checks the equivalence of the two expressions."
+notes: |-
+  比较 A 和 B 时，可以说 A and B are equivalent，也可以说 the equivalence between A and B。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: equivalence.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — equivalence noun | https://www.oxfordlearnersdictionaries.com/definition/english/equivalence | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 2
+audio: equivalence-general.mp3
+tags:
+  - general
+  - noun

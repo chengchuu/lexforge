@@ -17,6 +17,8 @@ word_formation: "adapt + -er。adapt 表示使适应，-er 在这里指承担这
 audio: adapter-tech.mp3
 added_on: "2026-10-28"
 learning_priority: 2
+prerequisites:
+  - adapt-general
 tags:
   - tech
   - programming

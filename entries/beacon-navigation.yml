@@ -6,12 +6,16 @@ part_of_speech: "noun"
 meaning: "信标；指引光源"
 example: "Follow the blue beacon."
 notes: |-
+  暴风雪里看不清路时，找为迷路旅人持续燃着的篝火。火光在这里就像信标，能帮你辨认方向。
+  玩法来源：[1]
+
   Source: Prompt/20261203-lexforge-collect.md. Source form: beacon.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Oxford Advanced Learner’s Dictionary — beacon | https://www.oxfordlearnersdictionaries.com/definition/english/beacon | accent: US; accessed 2026-12-05.
+  [1] TotKText · Npc_HighMountain008 | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_HighMountain008/0000.json | USen · Talk1028 · v1.2.1
+  [2] Oxford Advanced Learner’s Dictionary — beacon | https://www.oxfordlearnersdictionaries.com/definition/english/beacon | accent: US; accessed 2026-12-05.
 added_on: "2026-12-03"
 learning_priority: 2
 audio: beacon-navigation.mp3

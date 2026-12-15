@@ -25,6 +25,8 @@ word_formation: "skill (技能) + -ed (具有……的)，表示有技能的、�
 added_on: "2026-11-04"
 learning_priority: 2
 audio: skilled-general.mp3
+prerequisites:
+  - skill-general
 tags:
   - "game"
   - "zelda-totk"

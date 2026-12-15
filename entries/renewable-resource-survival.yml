@@ -8,6 +8,9 @@ example: "This location provides renewable resources."
 notes: |-
   发音提示：renewable /rɪˈnuː.ə.bəl/ [1]；resource —
 
+  收完 Uma 田里的第一茬作物，再找她谈谈，还能换种别的作物。这块田能反复提供收成，可以用来理解 renewable resource。
+  玩法来源：[2]
+
   能再次获得的资源适合标记补给地点；标记本身不说明要等多久才能再次采集。
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: renewable resource.
@@ -16,6 +19,7 @@ notes: |-
 
   --- References ---
   [1] Cambridge Dictionary — renewable | https://dictionary.cambridge.org/dictionary/english/renewable | US; accessed 2026-12-05
+  [2] TotKText · Info_Hateno_WhatToPlant | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_Hateno_WhatToPlant/0000.json | USen · Complete · v1.2.1
 added_on: "2026-12-05"
 learning_priority: 1
 prerequisites:

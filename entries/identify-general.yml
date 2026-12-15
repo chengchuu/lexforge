@@ -1,0 +1,21 @@
+id: "identify-general"
+language: "en"
+word: "identify"
+pronunciation: "/aɪˈdentɪfaɪ/"
+part_of_speech: "verb"
+meaning: "辨认；使人能认出或区分。"
+example: "Each ID identifies one entry."
+notes: |-
+  用 identify 表示识别动作，用 identifier 指帮助识别的名称。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — identify verb | https://www.oxfordlearnersdictionaries.com/definition/english/identify | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: identify-general.mp3
+tags:
+  - general
+  - tech
+  - unicode

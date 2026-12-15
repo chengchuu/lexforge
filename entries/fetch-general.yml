@@ -1,0 +1,22 @@
+id: "fetch-general"
+language: "en"
+word: "fetch"
+pronunciation: "/fetʃ/"
+part_of_speech: "verb"
+meaning: "去取来；去接来。"
+example: "Could you fetch my bag from the car?"
+notes: |-
+  fetch 强调去一趟再带回来。包可以是特意留在车里的。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: fetch.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — fetch verb | https://www.oxfordlearnersdictionaries.com/definition/english/fetch_1 | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 1
+audio: fetch-general.mp3
+tags:
+  - daily
+  - verb

@@ -7,14 +7,18 @@ meaning: "边界；界限。"
 context: "地图边缘及收集范围。"
 example: "The shrine is close to the map boundary."
 notes: |-
+  改建房屋时，以围绳为界。把不用的房间移到绳外，施工结束后就会有人收走。
+  玩法来源：[1]
+
   Stay within the map boundary.
 
   Source: Prompt/20261205-lexforge-collect.md. Source form: boundary.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — boundary | https://dictionary.cambridge.org/dictionary/english/boundary | US; accessed 2026-12-05
+  [1] TotKText · Npc_AncientAssistant003 | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Npc_AncientAssistant003/0000.json | USen · talk_0147 · v1.2.1
+  [2] Cambridge Dictionary — boundary | https://dictionary.cambridge.org/dictionary/english/boundary | US; accessed 2026-12-05
 added_on: "2026-12-05"
 learning_priority: 1
 audio: boundary-navigation.mp3

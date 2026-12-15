@@ -6,14 +6,21 @@ part_of_speech: "adverb"
 meaning: "向上游；逆流方向。"
 example: "Travel upstream on a floating platform."
 notes: |-
+  从 Ralis Channel 搬运水晶时，沿水流的反方向往上游走。把水晶献到目的地，就能进入神庙。
+  玩法来源：[1]
+
   本卡是实际流向。工程语境里 upstream dependency 指为下游提供输入的依赖。
 
   Source: lexforge/20261208-lexforge-collect.md. Source form: upstream.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — upstream | https://dictionary.cambridge.org/dictionary/english/upstream | US, accessed 2026-12-08
+  [1] TotKText · Info_CarryToShrine08_Zora | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ChallengeMsg/Info_CarryToShrine08_Zora/0000.json | USen · Complete · v1.2.1
+  [2] Cambridge Dictionary — upstream | https://dictionary.cambridge.org/dictionary/english/upstream | US, accessed 2026-12-08
+related_entries:
+  - downstream-motion
+  - current-motion
 added_on: "2026-12-08"
 learning_priority: 1
 audio: upstream-motion.mp3

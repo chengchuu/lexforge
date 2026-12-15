@@ -18,6 +18,8 @@ word_formation: "watch + list: 把需要持续关注的项目列成清单。自�
 added_on: "2026-11-06"
 learning_priority: 1
 audio: watchlist-finance.mp3
+prerequisites:
+  - list-general
 tags:
   - finance
   - noun

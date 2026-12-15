@@ -1,6 +1,6 @@
 # Mobile code example readability plan
 
-**Status** · Implemented in the repository. AnkiDroid device checks are pending.
+**Status** · Completed on 2026-12-15 at the user’s request. Repository changes are implemented. No AnkiDroid device results were recorded.
 
 Make the statement, its explanation, and its expected output readable together on a portrait phone. Keep examples runnable and preserve the desktop layout.
 
@@ -19,7 +19,7 @@ Reviewed all 440 examples by stable ID. Updated 358 and kept 82 unchanged. No ex
 
 The revised examples contain 5,013 lines. Of those, 436 exceed 36 columns and 68 exceed 44. The only line over 60 is the 64-column compiler command in [declaration emit](../entries/declaration-emit-tech.yml). Keeping it intact lets readers copy the command without joining lines.
 
-Chrome previews in both themes showed no horizontal overflow at the six narrow widths below. Wider previews at 481, 800, and 1280 pixels kept overflow inside the block. Selected text matched the source for every example. The longest block at 320px grew from 1,010 to 1,460 CSS pixels after reformatting. Check vertical scrolling and text scaling on both phones before closing device verification.
+Chrome previews in both themes showed no horizontal overflow at the six narrow widths below. Wider previews at 481, 800, and 1280 pixels kept overflow inside the block. Selected text matched the source for every example. The longest block at 320px grew from 1,010 to 1,460 CSS pixels after reformatting. The Chrome previews did not verify vertical scrolling or text scaling on either phone.
 
 Go tests, vet, vocabulary validation, and two byte-identical builds passed. The 89 duplicate-word warnings matched the baseline. All 3,053 rows retained their order and 19 columns. Only column 17 changed for edited entries. All 3,748 media files, including 3,041 MP3s, retained their hashes.
 

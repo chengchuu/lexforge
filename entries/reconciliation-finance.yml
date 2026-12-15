@@ -1,0 +1,22 @@
+id: "reconciliation-finance"
+language: "en"
+word: "reconciliation"
+pronunciation: "/ˌrekənsɪliˈeɪʃn/"
+part_of_speech: "noun"
+meaning: "对账；核对两份账目并处理差异的过程。"
+example: "The monthly reconciliation revealed a missing payment."
+notes: |-
+  ledger 记录交易，reconciliation 指核对账目、查找差异的过程。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: reconciliation.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — reconciliation noun | https://www.oxfordlearnersdictionaries.com/definition/english/reconciliation | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 2
+audio: reconciliation-finance.mp3
+tags:
+  - finance
+  - noun

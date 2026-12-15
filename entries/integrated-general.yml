@@ -1,0 +1,22 @@
+id: "integrated-general"
+language: "en"
+word: "integrated"
+pronunciation: "/ˈɪntɪɡreɪtɪd/"
+part_of_speech: "adjective"
+meaning: "一体化的；各部分紧密结合、协同工作的。"
+example: "The city has an integrated transport system."
+notes: |-
+  integrate 描述整合的动作，integrated 在这里修饰 system，描述整合后的状态。
+
+  Source: game-zelda-sources/20261208-lexforge-collect.md. Source form: integrated.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — integrated adjective | https://www.oxfordlearnersdictionaries.com/definition/english/integrated | US, accessed 2026-12-15
+added_on: "2026-12-15"
+learning_priority: 2
+audio: integrated-general.mp3
+tags:
+  - general
+  - adjective

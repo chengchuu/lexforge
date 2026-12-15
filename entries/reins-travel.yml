@@ -7,12 +7,16 @@ example: "Hold the reins while riding."
 notes: |-
   发音提示：reins /reɪnz/ [1]
 
+  参加运货赛马时，用缰绳稳住马匹，别只顾加速。比赛中还得让货物留在车上。
+  玩法来源：[2]
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: reins.
 
   Pronunciation source: [1]
 
   --- References ---
   [1] 有道词典 — reins | https://dict.youdao.com/result?lang=en&word=reins | 美式英语，查阅于 2026-12-14
+  [2] TotKText · Circuit_FaronWoods_MiniGame | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/EventFlowMsg/Circuit_FaronWoods_MiniGame/0000.json | USen · Talk_401 · v1.2.1
 added_on: "2026-12-08"
 learning_priority: 2
 audio: reins-travel.mp3

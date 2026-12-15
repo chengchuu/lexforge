@@ -7,14 +7,18 @@ meaning: "死。"
 context: "说刚才死了，用过去式 died。"
 example: "I died again."
 notes: |-
+  从高处跳下时及时打开滑翔帆。落差太大时，林克可能直接摔死。
+  玩法来源：[1]
+
   原话 I die again 改成 I died again。He attacked me once, and I died。once 这里是打了一下。
 
   Source: game-zelda-num/20261212-lexforge-collect.md. Source form: die.
 
-  Pronunciation source: [1]
+  Pronunciation source: [2]
 
   --- References ---
-  [1] Cambridge Dictionary — die | https://dictionary.cambridge.org/us/pronunciation/english/die | US, accessed 2026-12-12
+  [1] TotKText · Tips | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/StaticMsg/Tips/0000.json | USen、CNzh · Fall_01_Text · v1.2.1
+  [2] Cambridge Dictionary — die | https://dictionary.cambridge.org/us/pronunciation/english/die | US, accessed 2026-12-12
 added_on: "2026-12-12"
 learning_priority: 1
 audio: die-general.mp3
