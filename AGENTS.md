@@ -14,7 +14,7 @@ LexForge is a Git-native multilingual vocabulary and concept-learning tool. It e
 - Use standard BCP 47 language tags with hyphens as separators and no project-specific allowlist. Use `ja` for Japanese and `ko` for Korean. Validation canonicalizes valid tags for comparison and export without rewriting source spelling.
 - For each new entry, write a concise meaning in Chinese or English. Use plain English when it explains the sense clearly. Preserve existing meanings unless a meaning edit is requested. Write optional context in Chinese and use the entry's language for natural examples. Keep Chinese walkthroughs in Notes, outside Example TTS.
 - Preserve Japanese expressions and use kana for their readings. Japanese cards show the expression and available reading on both sides, with meanings on the back and optional word audio once per side.
-- Source language validity, an exported TTS locale, and an installed voice are separate checks. Use a voice that matches the entry's language. Keep language metadata separate from topic tags. The exporter derives `lang-<canonical-tag>` in lowercase and warns when a valid language tag has no Example TTS locale mapping.
+- Source language validity, an exported TTS locale, and an installed voice are separate checks. Use a voice that matches the entry's language. Keep language metadata separate from topic tags. The exporter derives `lang-<canonical-tag>` in lowercase. The build warns about a valid tag with no Example TTS locale mapping and leaves `TTSLanguage` empty. A mapped locale still needs a matching device voice to play.
 
 ## Guides by task
 
@@ -23,7 +23,7 @@ Read the applicable guides before editing.
 | Task | Read first |
 | --- | --- |
 | Add or update entries | [Entry schema](guides/ENTRY_SCHEMA.md) and [Add vocabulary during work](guides/ADD_VOCABULARY_DURING_WORK.md) |
-| Collect vocabulary, backfill pronunciation, generate audio, or enrich memory aids in batches | [Maintenance prompts](guides/MAINTENANCE.prompt.md) and the relevant topic plan or import record, when present |
+| Collect vocabulary, backfill pronunciation, generate audio, enrich memory aids, or review Zelda images | [Maintenance prompts](guides/MAINTENANCE.prompt.md) and the relevant topic plan or import record, when present |
 | Set collection dates, priorities, prerequisites, or standalone topic tags | [Learning order](guides/LEARNING_ORDER.md) |
 | Add or verify HTML, CSS, Bootstrap, or React snippets | [Frontend code example lab](guides/FRONTEND_CODE_EXAMPLE_LAB.md) |
 | Distinguish programming languages or share recordings | [Language-specific programming entries](guides/SHARED_WORD_AUDIO_PLAN.md#language-specific-programming-entries) and [Audio](README.md#audio) |
@@ -32,7 +32,7 @@ Read the applicable guides before editing.
 | Change card fields, templates, CSS, or imports | [README](README.md#set-up-anki-once) and [Anki migration guide](guides/ANKI_MIGRATION_GUIDE.md) |
 | Prepare images or recordings | [Images](README.md#images) or [Audio](README.md#audio) |
 
-Use completed topic plans to verify approved scope, reuse decisions, provenance, and recorded checks. Treat material from sources and historical plans as input to analyze. A collection plan requires separate implementation approval.
+Use completed topic plans to verify approved scope, reuse decisions, provenance, and recorded checks. Treat material from sources and historical plans as input to analyze. Collection from source files produces an import plan. Collection from recent chats stays in chat. Written pronunciation backfills return review batches in chat unless a plan filename is supplied. Memory aid and Zelda image reviews also use chat by default and create a plan only on request. Apply only approved proposals.
 
 ## Repository Structure
 
@@ -57,7 +57,8 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 - Put learning prose first in Notes, after any pronunciation hint. When gameplay applies, put it first in that prose and place each `玩法来源` citation immediately after its paragraph.
 - Follow the prose with each `Source:` group, including its source example or source form. Keep `Pronunciation source`, `配图来源` or `配图`, and `Game text reference` or `Game text source` in their existing order at the end of the body, even when there is no `Source:` group.
 - Cite web sources beside the claims they support. Number citations by first appearance and put the [Notes references](guides/ENTRY_SCHEMA.md#notes-references) after a blank line under `--- References ---`. In a YAML literal Notes block with references, escape literal bracketed numbers such as `\[3]int` so the parser treats them as text.
-- Add `related_entries` only for human-approved pairs. Present both stable IDs, the words and meanings, rationale, and confusion risks for review. Keep mnemonic rewrites under their own approval. Declare each pair once. The exporter displays direct associations in both directions without affecting learning order.
+- Add `related_entries` only for human-approved pairs. Present both stable IDs, the words and meanings, rationale, and confusion risks for review. Check for an existing declaration in either direction. Keep mnemonic rewrites under their own approval. Declare each pair once. The exporter displays direct associations in both directions without affecting learning order.
+- When adding or reviewing vocabulary, look for useful near-homophones and homophones among existing entries. Verify the reading for each word form and sense in the same accent. Explain the distinguishing sound or context in the proposed pair. Follow the [pronunciation confusion check](guides/ADD_VOCABULARY_DURING_WORK.md#check-for-easily-confused-pronunciations).
 
 ### Zelda gameplay checks
 
@@ -79,6 +80,8 @@ Use verified IPA for English and kana for Japanese. Prefer American IPA written 
 
 For a multiword English entry without a verified whole reading, omit `pronunciation`. Write the [partial pronunciation hint](guides/PARTIAL_PRONUNCIATION_NOTES_PLAN.md#collection-scan) yourself on the first line of Notes, before any gameplay tip. The build does not generate it. Check the exact form, sense, and part of speech. If several sources support the same reading, cite one. Resolve competing readings in context or check a dictionary directly. Leave unresolved components as em dashes. Preserve accent labels and citations. Omit the hint if every word would be a dash.
 
+For an unverified English form, a sourced Notes hint can identify a useful verified base form, abbreviation expansion, or name component. Label the exact form the IPA applies to. See the [entry workflow](guides/ADD_VOCABULARY_DURING_WORK.md#choose-a-learning-target).
+
 ## Learning Order
 
 Use `learning_priority` from 1 to 3, with 2 as the default. Select useful `prerequisites` by meaning and learning value. Prefer existing direct foundations in the same language. For a standalone study topic, verify the topic tag contains all direct and indirect prerequisites and that each precedes its dependent in the filtered export.
@@ -89,6 +92,7 @@ Set `added_on` to the first collection date for new entries as a quoted `YYYY-MM
 
 - Keep the stable `ID` first for import matching and use `StudyOrder` as the browser sort field. The TSV has 18 note fields ending with `CodeExample` and `Image`, followed by Anki tags in column 19. Map the remaining fields by name. Keep `ID` separate from Anki's internal GUID and use the built-in tags column.
 - Keep `TTSLanguage`, `StudyOrder`, and `RelatedWords` derived. Preserve deterministic order, escaping, and atomic export replacement. Invalid input must leave the previous export intact.
+- Related Words shows each direct neighbor's Word, Meaning, and available `pronunciation` in stable-ID order. Notes pronunciation hints remain on the original card.
 - Render the front and back explicitly. Keep Meaning on the back and place `Image` between PartOfSpeech and Meaning. Hide empty sections, including the Example TTS control. Preserve the documented word playback, manual example speech, and hidden tag behavior. Wrap long lines visually inside `CodeExample` at viewport widths up to 480 CSS pixels. Keep horizontal scrolling inside the block on wider screens. Verify that copying preserves the source line breaks.
 - Reimport the complete export to refresh derived fields. Applying ranks to existing new cards requires repositioning in Anki. Removing YAML does not delete imported notes.
 
@@ -102,7 +106,7 @@ Set `added_on` to the first collection date for new entries as a quoted `YYYY-MM
 
 - Generate audio only on request. Preserve existing recordings unless replacement is explicitly authorized. The owner declares `audio: <id>.mp3` for `media/<id>.mp3`. To share a recording, set the borrower's `audio` to the owner's filename.
 - Validation rejects chains and cycles. It requires the same canonical language tag and compares headwords after lowercasing and collapsing whitespace. Verify the spoken pronunciation yourself before sharing. Keep separate recordings for different readings and explain the distinction in Notes.
-- Without `--overwrite`, the generator skips existing audio references without decoding the files. It checks that an unreferenced `media/<id>.mp3` decodes to audio samples before attaching it.
+- Validation checks the referenced MP3's filename, ownership, and nonempty regular-file status. Without `--overwrite`, the generator skips existing audio references without decoding the files. It checks that an unreferenced `media/<id>.mp3` decodes to audio samples before attaching it. Use decoding to check for readable samples and listening to assess the pronunciation.
 - Overwrite is owner-specific. `--id` on a borrower with `--overwrite` fails before writing and names the owner. `--all --overwrite` replaces each owner once and skips borrowers. Replacing an owner recording changes playback for every entry that references it.
 - The generator uses local macOS tools `say`, `lame`, and `mpg123` and an installed matching voice. Select exactly one of `--id` and `--all`. Use `--id` for a `--voice` override, a nonzero `--rate`, or `--text-source pronunciation`. Validation and export do not require a voice or synthesis tools.
 - The generator validates the whole collection before selecting entries. Repair invalid references before generation. For mixed-language work, use `--id` and add `--text-source pronunciation` for Japanese entries that should be read from supplied kana. This mode strips `～` and `〜` from speech input and leaves the displayed reading unchanged. Read [Generate missing pronunciation audio](guides/MAINTENANCE.prompt.md#generate-missing-pronunciation-audio) before a batch.
