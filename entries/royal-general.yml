@@ -25,6 +25,8 @@ added_on: "2026-11-04"
 learning_priority: 2
 audio: royal-general.mp3
 image: royal-general.jpg
+related_entries:
+  - loyal-general
 tags:
   - "game"
   - "zelda-totk"

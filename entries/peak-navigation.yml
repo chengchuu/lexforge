@@ -24,6 +24,8 @@ image: peak-navigation.png
 added_on: "2026-12-03"
 learning_priority: 1
 audio: peak-navigation.mp3
+related_entries:
+  - pick-utility-type-typescript
 tags:
   - game
   - zelda-totk

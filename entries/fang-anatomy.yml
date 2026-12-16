@@ -24,6 +24,8 @@ image: fang-anatomy.png
 added_on: "2026-11-30"
 learning_priority: 2
 audio: fang-anatomy.mp3
+related_entries:
+  - fan-engineering
 tags:
   - game
   - zelda-totk

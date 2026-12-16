@@ -88,6 +88,7 @@ For each entry:
 - Choose Chinese or English for a self-contained meaning or a short explanation of a principle. Use plain English for an English definition. Preserve an existing meaning unless a meaning edit is requested. Add context, and a natural example in the entry's language, only when useful. Use Notes for steps, reasoning, limitations, and sources. Do not truncate useful notes. Put Chinese walkthroughs in Notes, outside Example TTS.
 - Add verified etymology or word formation only when useful. Keep historical facts separate from mnemonics, and keep source titles and URLs in Notes.
 - Propose `related_entries` with both stable IDs, words, meanings, the rationale, and confusion risks. Write only a human-approved pair. The exporter shows both directions. A mnemonic rewrite needs its own approval. An association is not a prerequisite.
+- Screen for useful listening contrasts with existing entries. Cite verified readings in the same accent, check for an existing pair in either direction, and explain the distinguishing sound or context. Follow [Check for easily confused pronunciations](ADD_VOCABULARY_DURING_WORK.md#check-for-easily-confused-pronunciations).
 - For runnable code, follow guides/CODE_EXAMPLE_STYLE.md. Use a literal code_example block separate from Example TTS. Aim for 36 columns and review lines over 60. Put explanations above statements and expected output below. Preserve directives, strings, and behavior. When implementing edits, run the changed snippets and check the export at narrow and wide widths.
 - Reuse relevant vocabulary in the same language when it fits naturally in an example. Otherwise use a suitable example. Prefer accuracy, naturalness, and practical context over forced overlap.
 - Prefer the software-engineering sense when it matches the supplied context.
@@ -253,6 +254,7 @@ Related-entry proposals:
 - Check existing declarations in both directions. A reverse display can exist when the entry has no local `related_entries` list. Do not propose an existing direct pair again, and do not infer a relationship from a prerequisite.
 - List both stable IDs, Words, current Meanings, why the association helps, and the confusion risk. Say which endpoint would declare the other ID, and keep the existing list members.
 - Search by meaning, not only spelling. A cross-language pair is allowed when it helps. Shared spelling or an approximate translation is not enough.
+- Include useful near-homophones and homophones with distinct meanings. Verify the readings and explain the listening contrast or the context that distinguishes the words using the [pronunciation confusion check](ADD_VOCABULARY_DURING_WORK.md#check-for-easily-confused-pronunciations).
 - Keep pair approval separate from mnemonic approval. A pair does not authorize an explanation rewrite, a new prerequisite, or a new entry. The exporter shows both directions and only direct neighbors.
 Present the review in chat:
 1. Summarize the scope, selection criteria, and existing aids to keep.

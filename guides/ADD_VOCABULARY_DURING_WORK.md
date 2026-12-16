@@ -29,6 +29,12 @@ When a name has limited context, verify recognizable components before proposing
 
 When consolidating a supplied list, record how each source item maps to a retained entry or preserved example. Follow the approved scope when deleting entries or changing IDs or recordings.
 
+## Check for easily confused pronunciations
+
+When adding or reviewing a word or expression, look for existing entries that a learner could plausibly confuse by ear. Prioritize useful contrasts such as *alive* /əˈlaɪv/ and *arrive* /əˈraɪv/, and homophones with distinct meanings such as *steak* and *stake*. Spelling can help locate candidates. Check the cited pronunciation for the exact word form and sense before proposing a pair. Compare readings in the same accent and defer uncertain matches.
+
+Check both directions for an existing association. For each new candidate, list both stable IDs, headwords, meanings, verified readings, and the sound or context that helps tell them apart. After the pair is approved, declare it once in `related_entries`. The exporter shows it in Related Words on both cards. For the field behavior, see the [entry schema](ENTRY_SCHEMA.md).
+
 ## Write the entry
 
 For example, `entries/idiomatic.yml` can contain:

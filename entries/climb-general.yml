@@ -25,6 +25,8 @@ added_on: "2026-11-04"
 learning_priority: 1
 audio: climb-general.mp3
 image: climb-general.jpg
+related_entries:
+  - claim-general
 tags:
   - "game"
   - "zelda-totk"

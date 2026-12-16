@@ -19,6 +19,8 @@ notes: |-
 added_on: "2026-12-08"
 learning_priority: 1
 audio: drift-motion.mp3
+related_entries:
+  - draft-airflow
 tags:
   - game
   - zelda-totk

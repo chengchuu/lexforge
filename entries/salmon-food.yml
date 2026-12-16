@@ -27,6 +27,8 @@ added_on: "2026-11-04"
 learning_priority: 1
 audio: salmon-food.mp3
 image: salmon-food.jpg
+related_entries:
+  - summon-general
 tags:
   - "game"
   - "zelda-totk"
