@@ -29,29 +29,36 @@ func Build(root string) (int, []string, error) {
 	if err != nil {
 		return 0, warnings, fmt.Errorf("encode TSV: %w", err)
 	}
+	if err := writeExport(root, "vocabulary.tsv", data); err != nil {
+		return 0, warnings, err
+	}
+	return len(entries), warnings, nil
+}
+
+func writeExport(root, name string, data []byte) error {
 	dir := filepath.Join(root, "dist")
 	if err := os.MkdirAll(dir, 0755); err != nil {
-		return 0, warnings, fmt.Errorf("dist: %w", err)
+		return fmt.Errorf("dist: %w", err)
 	}
-	file, err := os.CreateTemp(dir, ".vocabulary-*.tsv")
+	file, err := os.CreateTemp(dir, "."+name+"-*")
 	if err != nil {
-		return 0, warnings, fmt.Errorf("dist: %w", err)
+		return fmt.Errorf("dist: %w", err)
 	}
 	defer os.Remove(file.Name())
 	defer file.Close()
 	if err := file.Chmod(0644); err != nil {
-		return 0, warnings, fmt.Errorf("set export permissions: %w", err)
+		return fmt.Errorf("set export permissions: %w", err)
 	}
 	if _, err := file.Write(data); err != nil {
-		return 0, warnings, fmt.Errorf("write export: %w", err)
+		return fmt.Errorf("write export: %w", err)
 	}
 	if err := file.Close(); err != nil {
-		return 0, warnings, fmt.Errorf("close export: %w", err)
+		return fmt.Errorf("close export: %w", err)
 	}
-	if err := os.Rename(file.Name(), filepath.Join(dir, "vocabulary.tsv")); err != nil {
-		return 0, warnings, fmt.Errorf("replace dist/vocabulary.tsv: %w", err)
+	if err := os.Rename(file.Name(), filepath.Join(dir, name)); err != nil {
+		return fmt.Errorf("replace dist/%s: %w", name, err)
 	}
-	return len(entries), warnings, nil
+	return nil
 }
 
 func render(entries []Entry) ([]byte, error) {
