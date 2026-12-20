@@ -1,0 +1,21 @@
+id: consecutive-general
+language: en
+word: "consecutive"
+pronunciation: "/kənˈsek.jə.t̬ɪv/"
+part_of_speech: adjective
+meaning: "连续的，中间没有间隔的。"
+example: "The test passed on three consecutive runs."
+notes: |-
+  Source: react/react-38262-compiler.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — consecutive | https://dictionary.cambridge.org/us/dictionary/english/consecutive | US, accessed 2026-12-19
+mnemonic: "助记画面：想象日历上紧挨着的三个日期都画了圈，中间没有漏掉一天。这只是记忆提示。"
+added_on: "2026-12-20"
+learning_priority: 1
+audio: consecutive-general.mp3
+tags:
+  - general
+  - adjective

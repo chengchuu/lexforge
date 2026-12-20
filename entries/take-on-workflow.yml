@@ -1,0 +1,23 @@
+id: take-on-workflow
+language: en
+word: "take on"
+part_of_speech: phrasal verb
+meaning: "接手任务或承担责任。"
+example: "Can you take on this issue?"
+notes: |-
+  发音提示：take /teɪk/ [1]；on /ɑːn/ [2]
+
+  Source: archives/typescript-20261113.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — take something on (take) | https://dictionary.cambridge.org/dictionary/english/take-on | US, accessed 2026-12-19
+  [2] Cambridge Dictionary — on | https://dictionary.cambridge.org/us/pronunciation/english/on | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: take-on-workflow.mp3
+tags:
+  - general
+  - communication
+  - phrase

@@ -1,0 +1,23 @@
+id: work-in-progress-workflow
+language: en
+word: "work in progress"
+pronunciation: "/ˌwɜːrk ɪn ˈprɑːɡres/"
+part_of_speech: noun phrase
+meaning: "仍在进行、尚未完成的工作或作品。"
+example: "The draft is still a work in progress."
+notes: |-
+  Source: typescript/typescript-a-compiler.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — work in progress | https://www.oxfordlearnersdictionaries.com/us/definition/english/work-in-progress | US, accessed 2026-12-20
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - progress-general
+audio: work-in-progress-workflow.mp3
+tags:
+  - general
+  - communication
+  - phrase

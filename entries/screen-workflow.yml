@@ -1,0 +1,24 @@
+id: screen-workflow
+language: en
+word: "screen"
+pronunciation: "/skriːn/"
+part_of_speech: verb
+meaning: "按条件初步筛选。"
+context: "先排除已有修复的候选问题。"
+example: "Screen the issues before choosing one to investigate."
+notes: |-
+  Source: archives/typescript-20261107.md. Source form: Screened.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — screen | https://dictionary.cambridge.org/dictionary/english/screen?q=screen_1 | US, accessed 2026-12-19
+related_entries:
+  - shortlist-workflow
+added_on: "2026-12-20"
+learning_priority: 2
+audio: screen-workflow.mp3
+tags:
+  - general
+  - devops
+  - verb

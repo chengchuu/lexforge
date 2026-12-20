@@ -1,0 +1,23 @@
+id: iterator-programming
+language: en
+word: "iterator"
+part_of_speech: noun
+meaning: "迭代器，逐次给出遍历结果并指示遍历是否结束的对象。"
+context: "在 JavaScript 中通过 next 方法取得下一次迭代结果。"
+example: "The iterator returns one result at a time."
+notes: |-
+  JavaScript 迭代结果中的 done 表示是否已经遍历完毕。 [1]
+
+  Source: archives/typescript-20261115.md.
+
+  --- References ---
+  [1] MDN — Iterators and generators | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_generators | accessed 2026-12-19
+related_entries:
+  - iterable-tech
+added_on: "2026-12-20"
+learning_priority: 3
+audio: iterator-programming.mp3
+tags:
+  - tech
+  - programming
+  - noun

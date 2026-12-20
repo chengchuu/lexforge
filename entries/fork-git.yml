@@ -1,0 +1,30 @@
+id: fork-git
+language: en
+word: "fork"
+pronunciation: "/fɔɹk/"
+part_of_speech: noun
+meaning: "从另一个仓库派生、保留上游关系的独立仓库。"
+context: "在 GitHub 上向上游项目贡献代码。"
+example: "Push the branch to your fork."
+notes: |-
+  在 GitHub 上，fork 保留与原仓库的关联，可以在自己的仓库中提交改动。 [1]
+
+  Source: PR/PR_COMMANDS.read.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] GitHub Docs — About repositories | https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories | accessed 2026-12-19
+  [2] Wiktionary — fork | https://en.wiktionary.org/wiki/fork | General American, accessed 2026-12-19
+related_entries:
+  - branch-git
+  - pork-food
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - repository-git
+audio: fork-git.mp3
+tags:
+  - tech
+  - git
+  - noun

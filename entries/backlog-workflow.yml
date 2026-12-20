@@ -1,0 +1,22 @@
+id: backlog-workflow
+language: en
+word: "backlog"
+pronunciation: "/ˈbæk.lɑːɡ/"
+part_of_speech: noun
+meaning: "积压的待办工作。"
+context: "从尚待处理的问题中挑选下一项。"
+example: "We picked a bug from the backlog."
+notes: |-
+  Source: archives/typescript-20261028.md. Source form: Backlog.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — backlog | https://dictionary.cambridge.org/us/dictionary/english/backlog | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: backlog-workflow.mp3
+tags:
+  - tech
+  - devops
+  - noun

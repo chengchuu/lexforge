@@ -1,0 +1,21 @@
+id: observable-general
+language: en
+word: "observable"
+pronunciation: "/əbˈzɜrvəbəl/"
+part_of_speech: adjective
+meaning: "可以观察到的。"
+context: "从外部能看到行为变化。"
+example: "The change has no observable effect on the output."
+notes: |-
+  Source: maintainers/andrewbranch-review-profile.read.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — observable | https://www.collinsdictionary.com/dictionary/english/observable | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: observable-general.mp3
+tags:
+  - general
+  - adjective

@@ -1,0 +1,20 @@
+id: narrow-general
+language: en
+word: "narrow"
+pronunciation: "/ˈner.oʊ/"
+part_of_speech: verb
+meaning: "缩小范围或限制适用条件。"
+example: "Narrow the search to open issues."
+notes: |-
+  Source: maintainers/javache-compiler-review-profile.read.md. Source form: Narrow.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — narrow | https://dictionary.cambridge.org/us/dictionary/english/narrow | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: narrow-general.mp3
+tags:
+  - general
+  - verb

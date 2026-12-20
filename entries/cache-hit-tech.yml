@@ -1,0 +1,28 @@
+id: cache-hit-tech
+language: en
+word: "cache hit"
+part_of_speech: noun phrase
+meaning: "缓存命中，查找时在缓存中找到可复用的结果。"
+example: "A cache hit lets us reuse the previous result."
+notes: |-
+  发音提示：cache /kæʃ/ [1]；hit /hɪt/ [2]
+
+  例如，同一查询再次命中缓存时，可以跳过重新计算。 [3]
+
+  Source: react/react-j-compiler.md. Source form: cache hits.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — cache | https://dictionary.cambridge.org/us/dictionary/english/cache | US, accessed 2026-12-19
+  [2] Cambridge Dictionary — hit | https://dictionary.cambridge.org/us/dictionary/english/hit | US, accessed 2026-12-19
+  [3] AWS Prescriptive Guidance — Caching mechanism | https://docs.aws.amazon.com/prescriptive-guidance/latest/automating-aws-infrastructure-documentation-generation-and-analysis/caching-mechanism.html | accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - cache-tech
+audio: cache-hit-tech.mp3
+tags:
+  - tech
+  - programming
+  - phrase

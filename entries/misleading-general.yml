@@ -1,0 +1,20 @@
+id: misleading-general
+language: en
+word: "misleading"
+pronunciation: "/ˌmɪsˈliː.dɪŋ/"
+part_of_speech: adjective
+meaning: "容易使人得出错误结论的。"
+example: "The error message is misleading."
+notes: |-
+  Source: react/react-38302-compiler.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — misleading | https://dictionary.cambridge.org/us/dictionary/english/misleading | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: misleading-general.mp3
+tags:
+  - general
+  - adjective

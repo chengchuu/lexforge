@@ -1,0 +1,23 @@
+id: reviewer-workflow
+language: en
+word: "reviewer"
+pronunciation: "/rɪˈvjuər/"
+part_of_speech: noun
+meaning: "审阅者，检查他人提交的内容并给出意见的人。"
+example: "The reviewer asked for a smaller test case."
+notes: |-
+  Source: PR/PR_INVESTIGATIONS.read.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — reviewer | https://www.collinsdictionary.com/dictionary/english/reviewer | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+prerequisites:
+  - review-workflow
+audio: reviewer-workflow.mp3
+tags:
+  - tech
+  - devops
+  - noun

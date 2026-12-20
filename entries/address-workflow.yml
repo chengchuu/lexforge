@@ -1,0 +1,25 @@
+id: address-workflow
+language: en
+word: "address"
+pronunciation: "/əˈdres/"
+part_of_speech: verb
+meaning: "着手处理某个问题或回应某项关切。"
+example: "This patch addresses only the first issue."
+notes: |-
+  address an issue 侧重回应或处理。要明确问题已经解决，可用 resolve the issue。
+
+  Source: reports/react-candidates-history.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — address | https://dictionary.cambridge.org/us/dictionary/english/address | US, accessed 2026-12-19
+related_entries:
+  - resolve-workflow
+added_on: "2026-12-20"
+learning_priority: 1
+audio: address-workflow.mp3
+tags:
+  - general
+  - communication
+  - verb

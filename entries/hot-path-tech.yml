@@ -1,0 +1,28 @@
+id: hot-path-tech
+language: en
+word: "hot path"
+part_of_speech: noun phrase
+meaning: "热点路径，程序频繁执行、对总耗时影响较大的代码路径。"
+example: "Measure the hot path before adding another check."
+notes: |-
+  发音提示：hot /hɑːt/ [1]；path /pæθ/ [2]
+
+  hot 关注执行频率和耗时，fast 关注特定条件下走更快的处理流程。 [3]
+
+  Source: maintainers/andrewbranch-review-profile.read.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — hot | https://dictionary.cambridge.org/us/dictionary/english/hot | US, accessed 2026-12-19
+  [2] Cambridge Dictionary — path | https://dictionary.cambridge.org/pronunciation/english/path | US, accessed 2026-12-19
+  [3] Microsoft Learn — ASP.NET Core Best Practices (hot code paths) | https://learn.microsoft.com/en-us/aspnet/core/fundamentals/best-practices?view=aspnetcore-11.0 | accessed 2026-12-19
+related_entries:
+  - fast-path-tech
+added_on: "2026-12-20"
+learning_priority: 3
+audio: hot-path-tech.mp3
+tags:
+  - tech
+  - compiler
+  - phrase

@@ -1,0 +1,20 @@
+id: diverge-general
+language: en
+word: "diverge"
+pronunciation: "/dɪˈvɝːdʒ/"
+part_of_speech: verb
+meaning: "出现分歧或差异，逐渐偏离。"
+example: "The two implementations diverge on empty input."
+notes: |-
+  Source: maintainers/jakebailey-review-profile.read.md. Source form: diverged.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — diverge | https://dictionary.cambridge.org/us/dictionary/english/diverge | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: diverge-general.mp3
+tags:
+  - general
+  - verb

@@ -1,0 +1,21 @@
+id: compatibility-tech
+language: en
+word: "compatibility"
+pronunciation: "/kəmˌpæt̬.əˈbɪl.ə.t̬i/"
+part_of_speech: noun
+meaning: "兼容性，不同系统或版本能按要求配合使用的性质。"
+example: "Check compatibility with older clients."
+notes: |-
+  Source: archives/typescript-20261114.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — compatibility | https://dictionary.cambridge.org/us/dictionary/english/compatibility | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: compatibility-tech.mp3
+tags:
+  - tech
+  - programming
+  - noun

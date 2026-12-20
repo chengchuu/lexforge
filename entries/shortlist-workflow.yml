@@ -1,0 +1,23 @@
+id: shortlist-workflow
+language: en
+word: "shortlist"
+pronunciation: "/ˈʃɔːrt.lɪst/"
+part_of_speech: noun
+meaning: "入围名单，从较长名单中筛选出的少数候选项。"
+example: "Only two issues made the shortlist."
+notes: |-
+  make the shortlist 表示进入候选名单。
+
+  Source: archives/typescript-20261107.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — shortlist | https://dictionary.cambridge.org/us/dictionary/english/shortlist | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: shortlist-workflow.mp3
+tags:
+  - general
+  - devops
+  - noun

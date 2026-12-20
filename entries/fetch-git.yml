@@ -1,0 +1,26 @@
+id: fetch-git
+language: en
+word: "fetch"
+pronunciation: "/fetʃ/"
+part_of_speech: verb
+meaning: "从另一个 Git 仓库取回对象，并按配置或参数更新相应引用。"
+example: "Fetch the latest changes before comparing the branches."
+notes: |-
+  fetch 获取更新。要把更新整合进当前分支，还需另行操作。 [1]
+
+  Source: PR/PR_SOP.prompt.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Git — git-fetch | https://git-scm.com/docs/git-fetch | accessed 2026-12-19
+  [2] Cambridge Dictionary — fetch | https://dictionary.cambridge.org/pronunciation/english/fetch | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - repository-git
+audio: fetch-git.mp3
+tags:
+  - tech
+  - git
+  - verb

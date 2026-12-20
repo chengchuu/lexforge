@@ -1,0 +1,24 @@
+id: return-programming
+language: en
+word: "return"
+pronunciation: "/ɹɪˈtɝn/"
+part_of_speech: noun
+meaning: "返回，函数把控制权交还给调用方的动作。"
+example: "An early return can simplify a long function."
+notes: |-
+  early return 强调执行时机，bare return 强调语句没有带表达式。一次返回可以同时符合这两种描述。 [1]
+
+  Source: react/react-a-compiler.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — return | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return | accessed 2026-12-19
+  [2] Wiktionary — return | https://en.wiktionary.org/wiki/return | General American and Canada, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: return-programming.mp3
+tags:
+  - tech
+  - programming
+  - noun

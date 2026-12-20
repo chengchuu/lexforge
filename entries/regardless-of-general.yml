@@ -1,0 +1,20 @@
+id: regardless-of-general
+language: en
+word: "regardless of"
+pronunciation: "/rɪˈɡɑːrdləs əv/"
+part_of_speech: preposition
+meaning: "不论，不受某个条件影响。"
+example: "Keep the test regardless of the final patch size."
+notes: |-
+  Source: PR/PR_SOP.prompt.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — regardless of | https://www.oxfordlearnersdictionaries.com/us/definition/english/regardless-of | US, accessed 2026-12-20
+added_on: "2026-12-20"
+learning_priority: 1
+audio: regardless-of-general.mp3
+tags:
+  - general
+  - phrase

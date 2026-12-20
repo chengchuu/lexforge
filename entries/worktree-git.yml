@@ -1,0 +1,22 @@
+id: worktree-git
+language: en
+word: "worktree"
+part_of_speech: noun
+meaning: "Git 工作树，供检出和编辑文件的目录及其相关仓库状态。"
+example: "Use a second worktree to test the patch."
+notes: |-
+  同一仓库可以有多个工作树，各自检出文件。分支指向提交，工作树容纳实际文件。 [1]
+
+  Source: PR/PR_COMMANDS.read.md.
+
+  --- References ---
+  [1] Git — gitglossary (worktree) | https://git-scm.com/docs/gitglossary.html | accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - repository-git
+audio: worktree-git.mp3
+tags:
+  - tech
+  - git
+  - noun

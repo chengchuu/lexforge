@@ -1,0 +1,22 @@
+id: reconsider-general
+language: en
+word: "reconsider"
+pronunciation: "/ˌrikənˈsɪdər/"
+part_of_speech: verb
+meaning: "重新考虑先前的决定或看法。"
+example: "Reconsider the patch if the bug returns."
+notes: |-
+  Source: archives/typescript-20261107.md. Source form: Reconsider.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — reconsider | https://www.collinsdictionary.com/us/dictionary/english/reconsider | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - prefix-re-again
+audio: reconsider-general.mp3
+tags:
+  - general
+  - verb

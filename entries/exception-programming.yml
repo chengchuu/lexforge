@@ -1,0 +1,20 @@
+id: exception-programming
+language: en
+word: "exception"
+part_of_speech: noun
+meaning: "异常，程序执行时打断正常流程、可以由异常处理机制捕获的情况。"
+example: "The handler catches the exception."
+notes: |-
+  在 JavaScript 中，抛出异常后，控制权会转到最近的适用 catch 子句。 [1]
+
+  Source: issues/react-compiler-array-spread-catch.md.
+
+  --- References ---
+  [1] MDN — throw | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw | accessed 2026-12-20
+added_on: "2026-12-20"
+learning_priority: 2
+audio: exception-programming.mp3
+tags:
+  - tech
+  - programming
+  - noun

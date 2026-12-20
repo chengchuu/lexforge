@@ -1,0 +1,23 @@
+id: follow-up-workflow
+language: en
+word: "follow-up"
+pronunciation: "/ˈfɑː.loʊ.ʌp/"
+part_of_speech: noun
+meaning: "对先前事项的后续行动。"
+example: "I left the cleanup for a follow-up."
+notes: |-
+  名词用 a follow-up。表示跟进某事时用动词短语 follow up on something。
+
+  Source: typescript/typescript-64965-compiler.read.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — follow-up | https://dictionary.cambridge.org/us/dictionary/english/follow-up | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: follow-up-workflow.mp3
+tags:
+  - general
+  - communication
+  - noun

@@ -1,0 +1,22 @@
+id: receiver-javascript
+language: en
+word: "receiver"
+part_of_speech: noun
+meaning: "JavaScript 方法调用中的接收者，即调用普通未绑定方法时为 this 提供值的对象。"
+context: "同一个函数通过不同对象调用，读取的属性值可能不同。"
+example: "The method reads the label from its receiver."
+notes: |-
+  这里讨论普通的直接方法调用。箭头函数从外层获取 this，绑定函数也有自己的绑定规则。 [1]
+
+  Source: react/react-j-compiler.md.
+
+  --- References ---
+  [1] MDN — this | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this | accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 3
+audio: receiver-javascript.mp3
+tags:
+  - tech
+  - javascript
+  - programming
+  - noun

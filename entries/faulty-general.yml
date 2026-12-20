@@ -1,0 +1,20 @@
+id: faulty-general
+language: en
+word: "faulty"
+pronunciation: "/ˈfɑːl.t̬i/"
+part_of_speech: adjective
+meaning: "有缺陷或有错误的。"
+example: "A faulty test can hide a real bug."
+notes: |-
+  Source: archives/typescript-20261108.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — faulty | https://dictionary.cambridge.org/us/dictionary/english/faulty | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: faulty-general.mp3
+tags:
+  - general
+  - adjective

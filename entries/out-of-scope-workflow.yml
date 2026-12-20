@@ -1,0 +1,26 @@
+id: out-of-scope-workflow
+language: en
+word: "out of scope"
+part_of_speech: phrase
+meaning: "超出本次任务约定的范围。"
+example: "Changes to the parser are out of scope."
+notes: |-
+  发音提示：out /aʊt/ [1]；of /əv/ [2]；scope /skoʊp/ [3]
+
+  Source: PR/PR_SOP.prompt.md.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Cambridge Dictionary — out | https://dictionary.cambridge.org/us/dictionary/english/out | US, accessed 2026-12-19
+  [2] Cambridge Dictionary — of | https://dictionary.cambridge.org/us/pronunciation/english/of | US weak form, accessed 2026-12-19
+  [3] Cambridge Dictionary — scope | https://dictionary.cambridge.org/us/dictionary/english/scope | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - scope-workflow
+audio: out-of-scope-workflow.mp3
+tags:
+  - tech
+  - devops
+  - phrase

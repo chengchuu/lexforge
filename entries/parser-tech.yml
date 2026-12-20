@@ -1,0 +1,23 @@
+id: parser-tech
+language: en
+word: "parser"
+pronunciation: "/ˈpɑɹ.sɚ/"
+part_of_speech: noun
+meaning: "语法分析器，根据语法规则识别输入结构的程序或模块。"
+example: "The parser reads the closing tag as text."
+notes: |-
+  Source: typescript/typescript-b-language-service.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — parser | https://en.wiktionary.org/wiki/parser | General American, accessed 2026-12-20
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - syntax-tech
+audio: parser-tech.mp3
+tags:
+  - tech
+  - compiler
+  - noun

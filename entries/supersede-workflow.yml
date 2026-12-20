@@ -1,0 +1,23 @@
+id: supersede-workflow
+language: en
+word: "supersede"
+pronunciation: "/ˌsuː.pɚˈsiːd/"
+part_of_speech: verb
+meaning: "取代旧的方案、版本或记录。"
+example: "The new proposal supersedes the earlier draft."
+notes: |-
+  A is superseded by B 表示 B 取代了 A。
+
+  Source: PR/PR_SOP.prompt.md. Source form: superseded.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — supersede | https://dictionary.cambridge.org/us/dictionary/english/supersede | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: supersede-workflow.mp3
+tags:
+  - general
+  - documentation
+  - verb

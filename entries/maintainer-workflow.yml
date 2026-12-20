@@ -1,0 +1,26 @@
+id: maintainer-workflow
+language: en
+word: "maintainer"
+pronunciation: "UK /meɪnˈteɪnə/"
+part_of_speech: noun
+meaning: "维护者，持续负责项目或某个模块日常维护的人。"
+example: "Ask the maintainer which versions to test."
+notes: |-
+  Word formation source: [1]
+
+  Source: PR/PR_HEALTH.read.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — maintainer | https://en.wiktionary.org/wiki/maintainer | UK, no accent-labeled American transcription verified for the project role, accessed 2026-12-20
+word_formation: "可按 maintain（维护）和 -er（做这件事的人）理解 maintainer。"
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - maintain-general
+audio: maintainer-workflow.mp3
+tags:
+  - tech
+  - devops
+  - noun

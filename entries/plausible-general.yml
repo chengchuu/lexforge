@@ -1,0 +1,20 @@
+id: plausible-general
+language: en
+word: "plausible"
+pronunciation: "/ˈplɔzəbəl/"
+part_of_speech: adjective
+meaning: "看似合理、值得相信的。"
+example: "The explanation sounds plausible, but we still need a test."
+notes: |-
+  Source: PR/PR_SOP.prompt.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — plausible | https://www.collinsdictionary.com/us/dictionary/english/plausible | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: plausible-general.mp3
+tags:
+  - general
+  - adjective

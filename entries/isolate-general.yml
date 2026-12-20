@@ -1,0 +1,21 @@
+id: isolate-general
+language: en
+word: "isolate"
+pronunciation: "/ˈaɪ.sə.leɪt/"
+part_of_speech: verb
+meaning: "把某物从其他事物中分离出来。"
+context: "将不同文档的结果分开存放。"
+example: "Isolate each document's results to avoid mixing them up."
+notes: |-
+  Source: react/react-g-compiler.md. Source form: Isolate.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — isolate | https://dictionary.cambridge.org/dictionary/english/isolate | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: isolate-general.mp3
+tags:
+  - general
+  - verb

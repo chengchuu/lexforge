@@ -1,0 +1,29 @@
+id: smoke-test-tech
+language: en
+word: "smoke test"
+part_of_speech: noun
+meaning: "冒烟测试，在深入测试前快速检查基本功能能否运行。"
+example: "The smoke test checks that the app starts."
+notes: |-
+  发音提示：smoke /smoʊk/ [1]；test /test/ [2]
+
+  例如，先检查程序能否启动，再做详细测试。 [3]
+
+  Source: typescript/typescript-64965-compiler.read.md. Source form: smoke tests.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — smoke | https://dictionary.cambridge.org/us/pronunciation/english/smoke | US, accessed 2026-12-20
+  [2] Cambridge Dictionary — test | https://dictionary.cambridge.org/us/dictionary/english/test | US, accessed 2026-12-19
+  [3] Cambridge Dictionary — smoke test | https://dictionary.cambridge.org/us/dictionary/english/smoke-test | accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - test-tech
+audio: smoke-test-tech.mp3
+tags:
+  - tech
+  - testing
+  - noun
+  - phrase

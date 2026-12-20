@@ -1,0 +1,29 @@
+id: merge-base-git
+language: en
+word: "merge base"
+part_of_speech: noun phrase
+meaning: "合并基点，Git 为两个提交选出的最佳共同祖先。"
+example: "Compare the branch tip with the merge base."
+notes: |-
+  发音提示：merge /mɝːdʒ/ [1]；base /beɪs/ [2]
+
+  若一个共同祖先还有后代也是共同祖先，就优先选后代。可能存在多个同样合适的基点。 [3]
+
+  Source: PR/PR_SOP.prompt.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — merge | https://dictionary.cambridge.org/us/pronunciation/english/merge | US, accessed 2026-12-19
+  [2] Cambridge Dictionary — base | https://dictionary.cambridge.org/us/dictionary/english/base | US, accessed 2026-12-19
+  [3] Git — git-merge-base | https://git-scm.com/docs/git-merge-base | accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 3
+prerequisites:
+  - commit-git
+  - merge-git
+audio: merge-base-git.mp3
+tags:
+  - tech
+  - git
+  - phrase

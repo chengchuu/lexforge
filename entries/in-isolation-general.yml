@@ -1,0 +1,24 @@
+id: in-isolation-general
+language: en
+word: "in isolation"
+part_of_speech: phrase
+meaning: "单独地，脱离其他因素或上下文。"
+example: "The test passes in isolation but fails in the full suite."
+notes: |-
+  发音提示：in /ɪn/ [1]；isolation /ˌaɪsəˈleɪʃən/ [2]
+
+  Source: reports/react-candidates-history.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — in | https://dictionary.cambridge.org/us/dictionary/english/in | US, accessed 2026-12-19
+  [2] Collins Dictionary — isolation | https://www.collinsdictionary.com/dictionary/english/isolation | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - isolate-general
+audio: in-isolation-general.mp3
+tags:
+  - general
+  - phrase

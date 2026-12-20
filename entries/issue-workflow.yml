@@ -1,0 +1,24 @@
+id: issue-workflow
+language: en
+word: "issue"
+pronunciation: "/ˈɪʃ.uː/"
+part_of_speech: noun
+meaning: "待跟踪的问题或任务。"
+example: "Open an issue to track the missing tests."
+notes: |-
+  GitHub 上的 issue 也可以用来讨论新功能或跟踪任务。 [1]
+
+  Source: PR/PR_SOP.prompt.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] GitHub Docs — About issues | https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues | accessed 2026-12-19
+  [2] Cambridge Dictionary — issue | https://dictionary.cambridge.org/us/dictionary/english/issue | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: issue-workflow.mp3
+tags:
+  - tech
+  - devops
+  - noun

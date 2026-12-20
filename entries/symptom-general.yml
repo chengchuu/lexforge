@@ -1,0 +1,20 @@
+id: symptom-general
+language: en
+word: "symptom"
+pronunciation: "/ˈsɪmp.təm/"
+part_of_speech: noun
+meaning: "症状或表象，提示背后可能有更深层的问题。"
+example: "The crash was a symptom of a larger problem."
+notes: |-
+  Source: maintainers/jakebailey-review-profile.read.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — symptom | https://dictionary.cambridge.org/us/dictionary/english/symptom | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: symptom-general.mp3
+tags:
+  - general
+  - noun

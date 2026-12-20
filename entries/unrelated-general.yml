@@ -1,0 +1,20 @@
+id: unrelated-general
+language: en
+word: "unrelated"
+pronunciation: "/ˌʌn.rɪˈleɪ.t̬ɪd/"
+part_of_speech: adjective
+meaning: "无关的，没有联系的。"
+example: "Leave unrelated files alone."
+notes: |-
+  Source: PR/AGENTS.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — unrelated | https://dictionary.cambridge.org/us/dictionary/english/unrelated | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: unrelated-general.mp3
+tags:
+  - general
+  - adjective

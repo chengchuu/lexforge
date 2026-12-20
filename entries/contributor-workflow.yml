@@ -1,0 +1,21 @@
+id: contributor-workflow
+language: en
+word: "contributor"
+pronunciation: "/kənˈtrɪb.jə.t̬ɚ/"
+part_of_speech: noun
+meaning: "贡献者，为共同项目提供代码、文档或其他成果的人。"
+example: "A contributor added a test for the crash."
+notes: |-
+  Source: archives/typescript-20261113.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — contributor | https://dictionary.cambridge.org/us/dictionary/english/contributor | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: contributor-workflow.mp3
+tags:
+  - tech
+  - documentation
+  - noun

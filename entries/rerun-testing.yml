@@ -1,0 +1,23 @@
+id: rerun-testing
+language: en
+word: "rerun"
+pronunciation: "/ɹiˈɹʌn/"
+part_of_speech: verb
+meaning: "重新运行已经执行过的程序或测试。"
+example: "Rerun the test after the fix."
+notes: |-
+  Source: PR/PR_SOP.prompt.md. Source form: Rerun.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — rerun | https://en.wiktionary.org/wiki/rerun | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+prerequisites:
+  - prefix-re-again
+audio: rerun-testing.mp3
+tags:
+  - tech
+  - testing
+  - verb

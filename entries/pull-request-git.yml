@@ -1,0 +1,28 @@
+id: pull-request-git
+language: en
+word: "pull request"
+part_of_speech: noun phrase
+meaning: "拉取请求，提出将一条分支上的改动合入目标分支，供他人讨论和审查。"
+example: "Open a pull request for the fix."
+notes: |-
+  发音提示：pull /pʊl/ [1]；request /rɪˈkwest/ [2]
+
+  PR 是 pull request 的缩写。发起请求后仍需决定是否合并。 [3]
+
+  Source: maintainers/javache-compiler-review-profile.read.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Wiktionary — pull | https://en.wiktionary.org/wiki/pull | General American, accessed 2026-12-20
+  [2] Cambridge Dictionary — request | https://dictionary.cambridge.org/us/dictionary/english/request | US, accessed 2026-12-19
+  [3] GitHub Docs — About pull requests | https://docs.github.com/en/pull-requests/get-started/about-pull-requests | accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+prerequisites:
+  - branch-git
+audio: pull-request-git.mp3
+tags:
+  - tech
+  - git
+  - phrase

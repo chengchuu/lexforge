@@ -1,0 +1,27 @@
+id: shadow-programming
+language: en
+word: "shadow"
+pronunciation: "/ˈʃædoʊ/"
+part_of_speech: verb
+meaning: "遮蔽，内层同名声明使当前作用域中的名字指向内层绑定。"
+example: "A local variable can shadow an outer binding."
+notes: |-
+  内层声明遮住同名的外层绑定，离开该作用域后外层绑定仍在。 [1]
+
+  Source: react/react-a-compiler.md. Source form: shadowed.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — Variable Declaration (shadowing) | https://www.typescriptlang.org/docs/handbook/variable-declarations.html | accessed 2026-12-19
+  [2] Wiktionary — shadow | https://en.wiktionary.org/wiki/shadow | US and Canada, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 3
+prerequisites:
+  - scope-lexical
+  - binding-tech
+audio: shadow-programming.mp3
+tags:
+  - tech
+  - compiler
+  - verb

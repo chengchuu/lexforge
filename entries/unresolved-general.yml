@@ -1,0 +1,23 @@
+id: unresolved-general
+language: en
+word: "unresolved"
+pronunciation: "/ˌʌn.rɪˈzɑːlvd/"
+part_of_speech: adjective
+meaning: "尚未解决或没有定论的。"
+example: "One question remains unresolved."
+notes: |-
+  Source: PR/AGENTS.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — unresolved | https://dictionary.cambridge.org/us/dictionary/english/unresolved | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+prerequisites:
+  - prefix-un-negative
+  - resolve-workflow
+audio: unresolved-general.mp3
+tags:
+  - general
+  - adjective

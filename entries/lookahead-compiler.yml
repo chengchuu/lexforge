@@ -1,0 +1,22 @@
+id: lookahead-compiler
+language: en
+word: "lookahead"
+part_of_speech: noun
+meaning: "向前查看，解析时先查看后续输入，再决定当前采用哪条语法规则。"
+example: "The parser uses lookahead to distinguish the two forms."
+notes: |-
+  例如，分析器可以先看下一个词法单元，再决定当前如何归约。 [1]
+
+  Source: maintainers/jakebailey-review-profile.read.md.
+
+  --- References ---
+  [1] GNU Bison — The Bison Parser Algorithm, Lookahead Tokens | https://www.gnu.org/software/bison/manual/bison.pdf#page=120 | accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 3
+prerequisites:
+  - parser-tech
+audio: lookahead-compiler.mp3
+tags:
+  - tech
+  - compiler
+  - noun

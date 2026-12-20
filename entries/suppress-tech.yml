@@ -1,0 +1,24 @@
+id: suppress-tech
+language: en
+word: "suppress"
+pronunciation: "/səˈpres/"
+part_of_speech: verb
+meaning: "抑制，阻止某条信息显示或发出。"
+context: "编译时不报告某条诊断。"
+example: "Suppress only the expected warning."
+notes: |-
+  隐藏诊断后，触发诊断的问题仍可能存在。
+
+  Source: archives/typescript-20261110.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — suppress | https://dictionary.cambridge.org/us/dictionary/english/suppress | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 2
+audio: suppress-tech.mp3
+tags:
+  - tech
+  - compiler
+  - verb

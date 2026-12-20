@@ -1,0 +1,21 @@
+id: feedback-communication
+language: en
+word: "feedback"
+pronunciation: "/ˈfiːd.bæk/"
+part_of_speech: noun
+meaning: "反馈意见，帮助判断工作效果或改进做法的信息。"
+example: "Thanks for the feedback on my patch."
+notes: |-
+  Source: PR/PR_HEALTH.read.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — feedback | https://dictionary.cambridge.org/us/dictionary/english/feedback | US, accessed 2026-12-19
+added_on: "2026-12-20"
+learning_priority: 1
+audio: feedback-communication.mp3
+tags:
+  - general
+  - communication
+  - noun
