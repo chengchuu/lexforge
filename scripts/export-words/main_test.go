@@ -7,7 +7,7 @@ import (
 
 func TestOptions(t *testing.T) {
 	defaults, err := parseOptions(flag.NewFlagSet("export-words", flag.ContinueOnError), nil)
-	if err != nil || defaults.Languages != "en" || defaults.Separator != "newline" || defaults.Tags != "" || defaults.Exclude {
+	if err != nil || defaults.Output != "words.txt" || defaults.Languages != "en" || defaults.Separator != "newline" || defaults.Tags != "" || defaults.Exclude {
 		t.Fatal(defaults, err)
 	}
 	for _, args := range [][]string{
@@ -16,6 +16,7 @@ func TestOptions(t *testing.T) {
 		{"--include-tags=", "--exclude-tags=y"},
 		{"--exclude-tags=", "--include-tags="},
 		{"extra"},
+		{"--output="},
 	} {
 		if _, err := parseOptions(flag.NewFlagSet("export-words", flag.ContinueOnError), args); err == nil {
 			t.Errorf("accepted %v", args)

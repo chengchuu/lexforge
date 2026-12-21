@@ -2,13 +2,17 @@ package vocabulary
 
 import (
 	"fmt"
+	"path/filepath"
 	"slices"
 	"strings"
 
 	"golang.org/x/text/language"
 )
 
+const DefaultWordListName = "words.txt"
+
 type WordListOptions struct {
+	Output               string
 	Languages, Separator string
 	Tags                 string
 	Exclude              bool
@@ -26,6 +30,13 @@ type LanguageCounts struct {
 // ExportWords filters the full study order so excluded dependents still
 // promote their prerequisites just as they do in the Anki export.
 func ExportWords(root string, opts WordListOptions) (WordListStats, []string, error) {
+	name := opts.Output
+	if name == "" {
+		name = DefaultWordListName
+	}
+	if !filepath.IsLocal(name) || name == "." || strings.ContainsAny(name, "/\\\r\n") || strings.TrimSpace(name) == "" || strings.EqualFold(strings.TrimRight(name, ". "), "vocabulary.tsv") {
+		return WordListStats{}, nil, fmt.Errorf("--output: expected a filename in dist other than vocabulary.tsv, got %q", name)
+	}
 	entries, warnings, err := Load(root)
 	if err != nil {
 		return WordListStats{}, warnings, err
@@ -34,7 +45,7 @@ func ExportWords(root string, opts WordListOptions) (WordListStats, []string, er
 	if err != nil {
 		return stats, warnings, err
 	}
-	return stats, warnings, writeExport(root, "words.txt", data)
+	return stats, warnings, writeExport(root, name, data)
 }
 
 func wordList(entries []Entry, opts WordListOptions) ([]byte, WordListStats, error) {
@@ -104,7 +115,7 @@ func wordList(entries []Entry, opts WordListOptions) ([]byte, WordListStats, err
 	}
 	stats.Words = len(words)
 	if len(words) == 0 {
-		return nil, stats, fmt.Errorf("no words matched; dist/words.txt was not changed")
+		return nil, stats, fmt.Errorf("no words matched; output file was not changed")
 	}
 	if opts.Separator == "comma" {
 		return []byte(strings.Join(words, ",")), stats, nil

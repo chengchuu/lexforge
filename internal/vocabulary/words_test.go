@@ -119,3 +119,26 @@ func TestWordListDoesNotReportPartialCounts(t *testing.T) {
 		t.Fatalf("missing zero-match counts: %+v, %v", stats, err)
 	}
 }
+
+func TestWordListOutputName(t *testing.T) {
+	root := t.TempDir()
+	writeFile(t, root, "entries/sample.yml", validEntry+"pronunciation: /a/\n")
+	writeFile(t, root, "dist/words.txt", "default")
+	writeFile(t, root, "dist/vocabulary.tsv", "anki")
+	opts := WordListOptions{Languages: "en", Separator: "newline", Output: "学习 list.txt"}
+	if _, _, err := ExportWords(root, opts); err != nil {
+		t.Fatal(err)
+	}
+	for _, name := range []string{"..", ".", "../outside", "sub/file", "/abs", "sub\\file", "vocabulary.tsv", "Vocabulary.TSV", "   "} {
+		opts.Output = name
+		if _, _, err := ExportWords(root, opts); err == nil {
+			t.Errorf("accepted %q", name)
+		}
+	}
+	for name, want := range map[string]string{"words.txt": "default", "vocabulary.tsv": "anki", "学习 list.txt": "idiomatic\n"} {
+		got, err := os.ReadFile(filepath.Join(root, "dist", name))
+		if err != nil || string(got) != want {
+			t.Errorf("%s: %q, %v", name, got, err)
+		}
+	}
+}

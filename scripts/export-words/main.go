@@ -13,12 +13,16 @@ import (
 
 func parseOptions(flags *flag.FlagSet, args []string) (vocabulary.WordListOptions, error) {
 	var opts vocabulary.WordListOptions
+	flags.StringVar(&opts.Output, "output", vocabulary.DefaultWordListName, "output filename inside dist")
 	flags.StringVar(&opts.Languages, "languages", "en", "comma-separated primary language codes")
 	flags.StringVar(&opts.Separator, "separator", "newline", "newline or comma")
 	include := flags.String("include-tags", "", "keep words matching any listed tag (comma-separated)")
 	exclude := flags.String("exclude-tags", "", "omit words matching any listed tag (comma-separated)")
 	if err := flags.Parse(args); err != nil {
 		return opts, err
+	}
+	if opts.Output == "" {
+		return opts, errors.New("--output requires a filename")
 	}
 	if flags.NArg() != 0 {
 		return opts, fmt.Errorf("unexpected argument %q", flags.Arg(0))
@@ -63,5 +67,5 @@ func main() {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}
-	fmt.Printf("Collection: %d entries, %d filtered by tags, %d duplicates removed\nWrote dist/words.txt: %d words\n", stats.Total, stats.Filtered, stats.Duplicates, stats.Words)
+	fmt.Printf("Collection: %d entries, %d filtered by tags, %d duplicates removed\nWrote dist/%s: %d words\n", stats.Total, stats.Filtered, stats.Duplicates, opts.Output, stats.Words)
 }
