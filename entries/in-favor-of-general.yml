@@ -1,0 +1,25 @@
+id: in-favor-of-general
+language: en
+word: "in favor of"
+part_of_speech: "phrase"
+meaning: "在两个方案中选择后者，放弃前者。"
+example: "We dropped the custom script in favor of a built-in tool."
+notes: |-
+  发音提示：in /ɪn/ [1]；favor /ˈfeɪ.vɚ/ [2]；of /əv/ [3]
+
+  在 drop A in favor of B 中，最终采用的是 B。
+
+  Source: Sources-Draft/macos-x64-20260812.md.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Cambridge Dictionary — in | https://dictionary.cambridge.org/dictionary/english/in | US, accessed 2026-12-27. The American collocation page supplies no complete IPA.
+  [2] Cambridge Dictionary — favor | https://dictionary.cambridge.org/dictionary/english/favor | US, accessed 2026-12-27. The American collocation page supplies no complete IPA.
+  [3] Cambridge Dictionary — of | https://dictionary.cambridge.org/dictionary/english/of | US, accessed 2026-12-27. The American collocation page supplies no complete IPA.
+added_on: "2026-12-27"
+learning_priority: 2
+audio: in-favor-of-general.mp3
+tags:
+  - general
+  - phrase

@@ -1,0 +1,36 @@
+id: bubble-sort-algorithm
+language: en
+word: "bubble sort"
+part_of_speech: "noun phrase"
+meaning: "冒泡排序，反复比较相邻元素并在顺序错误时交换，直到整轮无需交换。"
+example: "Bubble sort moved the largest value to the end on the first pass."
+notes: |-
+  发音提示：bubble /ˈbʌb.əl/ [1]；sort（名词） /sɔːrt/ [2]
+
+  例句采用从左向右扫描的升序版本。
+  助记依据：[3]
+
+  Source: Sources/tech-javascript-20260812.md.
+  Source form: Bubble Sort.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — bubble | https://dictionary.cambridge.org/dictionary/english/bubble | US, accessed 2026-12-27, No full compound IPA verified.
+  [2] Oxford Advanced Learner’s Dictionary · sort noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/sort_1 | US, accessed 2026-12-27, No full compound IPA verified.
+  [3] NIST Dictionary of Algorithms and Data Structures — bubble sort | https://xlinux.nist.gov/dads/HTML/bubblesort.html
+mnemonic: "自编联想：把最大的数想成气泡。升序从左到右扫一轮，它通过相邻交换一路浮到最右端。"
+added_on: "2026-12-27"
+learning_priority: 2
+prerequisites:
+  - sort-general
+  - adjacent-tech
+  - swap-general
+related_entries:
+  - quicksort-algorithm
+audio: bubble-sort-algorithm.mp3
+tags:
+  - tech
+  - algorithm
+  - noun
+  - phrase

@@ -1,0 +1,24 @@
+id: workload-career
+language: en
+word: "workload"
+pronunciation: "/ˈwɝːk.loʊd/"
+part_of_speech: "noun"
+meaning: "工作量，个人或团队在一定时间内需要完成的工作总量。"
+example: "Sharing components reduced the team's workload."
+notes: |-
+  估算所需人力时，工作量和日历上的工期要分开说明。
+
+  Source: interview/interview-20260606.md. 原文：工作量。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary · workload noun | https://dictionary.cambridge.org/dictionary/english/workload | US, accessed 2026-12-27
+related_entries:
+  - workload-tech
+added_on: "2026-12-27"
+learning_priority: 1
+audio: workload-career.mp3
+tags:
+  - general
+  - noun

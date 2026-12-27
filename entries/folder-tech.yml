@@ -1,0 +1,22 @@
+id: folder-tech
+language: en
+word: "folder"
+pronunciation: "/ˈfoʊl.dɚ/"
+part_of_speech: "noun"
+meaning: "文件夹，用来组织文件和子文件夹的目录。"
+example: "Save both files in the same folder."
+notes: |-
+  文件管理器常用 folder 表示目录。
+
+  Source: Sources/tech-windows-20260423.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — folder | https://dictionary.cambridge.org/dictionary/english/folder | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: folder-tech.mp3
+tags:
+  - tech
+  - noun

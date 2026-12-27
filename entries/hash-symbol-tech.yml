@@ -1,0 +1,25 @@
+id: hash-symbol-tech
+language: en
+word: "hash"
+pronunciation: "/hæʃ/"
+part_of_speech: "noun"
+meaning: "井号，即字符 #。"
+example: "Keep the leading hash in the label."
+notes: |-
+  leading hash 指开头的井号。这里没有涉及哈希计算。
+
+  Source: reports/typescript-investigations-history.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — hash | https://dictionary.cambridge.org/dictionary/english/hash | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - cache-tech
+audio: hash-symbol-tech.mp3
+tags:
+  - tech
+  - programming
+  - noun

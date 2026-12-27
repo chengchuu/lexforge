@@ -1,0 +1,23 @@
+id: given-name-general
+language: en
+word: "given name"
+pronunciation: "/ˈɡɪv.ən ˌneɪm/"
+part_of_speech: "noun phrase"
+meaning: "名字中区别于姓的个人名。"
+example: "My given name is Alex."
+notes: |-
+  表格上的 given name 可以包含多个词。
+
+  Source: Sources/learn-jp-20260801.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — given name | https://dictionary.cambridge.org/dictionary/english/given-name | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: given-name-general.mp3
+tags:
+  - general
+  - phrase
+  - noun

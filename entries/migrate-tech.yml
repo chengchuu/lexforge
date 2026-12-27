@@ -1,0 +1,30 @@
+id: migrate-tech
+language: en
+word: "migrate"
+pronunciation: "/ˈmaɪ.ɡreɪt/"
+part_of_speech: "verb"
+meaning: "迁移，把数据或应用从一个环境转移到另一个环境。"
+example: "We migrated the files from the old laptop to the new one."
+notes: |-
+  migrate X from A to B 表示把 X 从 A 迁往 B。过程可称为 migration。
+
+  Source: Sources-Draft/macos-arm64-20261225.md.
+  Source form: migrated.
+
+  Source: Sources-Draft/macos-x64-20261213.md.
+
+  Source: Sources-Draft/macos-x64-20261214.md.
+
+  Source: Sources-Draft/tech-trojan-20261127.md.
+  Source form: migration.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — migrate | https://dictionary.cambridge.org/dictionary/english/migrate | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: migrate-tech.mp3
+tags:
+  - tech
+  - verb

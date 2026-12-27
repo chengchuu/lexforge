@@ -1,0 +1,23 @@
+id: fluffy-general
+language: en
+word: "fluffy"
+pronunciation: "/ˈflʌf.i/"
+part_of_speech: "adjective"
+meaning: "蓬松柔软的。"
+example: "The cat has a fluffy tail."
+notes: |-
+  形容毛发时强调蓬松的质感。
+
+  Source: Sources/learn-en-20260809.md.
+  Source form: Fluffy.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — fluffy | https://dictionary.cambridge.org/dictionary/english/fluffy | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: fluffy-general.mp3
+tags:
+  - general
+  - adjective

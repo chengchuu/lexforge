@@ -1,0 +1,21 @@
+id: replacement-general
+language: en
+word: "replacement"
+pronunciation: "/rɪˈpleɪsmənt/"
+part_of_speech: "noun"
+meaning: "替换，或用来取代原有内容的新内容。"
+example: "Check the replacement text before saving."
+notes: |-
+  Source: tech/tech-gulp-20260423_v01.md.
+  Source: tech/tech-gulp-20260801.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · replacement noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/replacement | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: replacement-general.mp3
+tags:
+  - general
+  - noun

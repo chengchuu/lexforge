@@ -1,0 +1,22 @@
+id: generate-tech
+language: en
+word: "generate"
+pronunciation: "/ˈdʒen.ə.reɪt/"
+part_of_speech: "verb"
+meaning: "生成，按规则或根据输入产生结果。"
+example: "The build generates a list of pages."
+notes: |-
+  generate files from a template 表示根据模板生成文件。
+
+  Source: Sources-Draft/tech-chengchuu-20260907.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — generate | https://dictionary.cambridge.org/dictionary/english/generate | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: generate-tech.mp3
+tags:
+  - tech
+  - verb

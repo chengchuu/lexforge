@@ -1,0 +1,25 @@
+id: sdk-tech
+language: en
+word: "SDK"
+pronunciation: "/ˌes.diːˈkeɪ/"
+part_of_speech: "noun"
+meaning: "软件开发工具包，提供接入某个平台或功能所需的工具、库或示例等。"
+example: "The SDK gives each game a common way to handle payments."
+notes: |-
+  全称是 software development kit。文中用支付和分享说明工具包如何封装平台差异。
+
+  Source: interview/interview-20260606.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary · SDK noun | https://dictionary.cambridge.org/dictionary/english/sdk | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+prerequisites:
+  - interface-integration
+audio: sdk-tech.mp3
+tags:
+  - tech
+  - programming
+  - noun

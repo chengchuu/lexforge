@@ -1,0 +1,26 @@
+id: directory-tech
+language: en
+word: "directory"
+pronunciation: "/dɪˈrek.tɚ.i/"
+part_of_speech: "noun"
+meaning: "目录，文件系统中组织文件和子目录的结构。"
+example: "Run the command from the project directory."
+notes: |-
+  路径和命令行中常说 directory，图形界面中常说 folder。
+
+  Source: Sources-Draft/macos-x64-20261214.md.
+
+  Source: Sources-Draft/tech-usb-drive-20261023.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — directory | https://dictionary.cambridge.org/dictionary/english/directory | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - folder-tech
+audio: directory-tech.mp3
+tags:
+  - tech
+  - noun

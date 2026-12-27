@@ -1,0 +1,24 @@
+id: surname-general
+language: en
+word: "surname"
+pronunciation: "/ˈsɝː.neɪm/"
+part_of_speech: "noun"
+meaning: "姓，表示家族的姓名部分。"
+example: "Please enter your surname here."
+notes: |-
+  跨语言填写表格时按姓名成分判断，不能只看顺序。
+
+  Source: Sources/learn-jp-20260801.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — surname | https://dictionary.cambridge.org/dictionary/english/surname | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - given-name-general
+audio: surname-general.mp3
+tags:
+  - general
+  - noun

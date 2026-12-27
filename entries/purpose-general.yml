@@ -1,0 +1,22 @@
+id: purpose-general
+language: en
+word: "purpose"
+pronunciation: "/ˈpɝː.pəs/"
+part_of_speech: "noun"
+meaning: "目的，做某事或某物存在的原因。"
+example: "The purpose of this check is to catch mistakes early."
+notes: |-
+  the purpose of X is to do Y 用来说明 X 的用途。
+
+  Source: Sources-Draft/macos-x64-20260812.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — purpose | https://dictionary.cambridge.org/dictionary/english/purpose | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: purpose-general.mp3
+tags:
+  - general
+  - noun

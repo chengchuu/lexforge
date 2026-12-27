@@ -6,7 +6,12 @@ part_of_speech: noun
 meaning: "桥接层"
 context: "连接不同语言或运行环境并传递数据的组件。"
 example: "The bridge must preserve the original string values."
-notes: "Source: reports/react-b-plan.md."
+notes: |-
+  这里的 JSBridge 指网页脚本和原生代码之间的桥接层。介绍方案时可以分两个方向说清楚谁发起调用、谁接收结果。例如，网页可以通过应用注入的对象调用原生功能。
+
+  Source: reports/react-b-plan.md.
+
+  Source: interview/interview-20260606.md. Source form: JSBridge.
 audio: bridge-tech.mp3
 added_on: "2026-10-28"
 learning_priority: 2

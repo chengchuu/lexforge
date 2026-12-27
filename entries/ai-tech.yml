@@ -1,0 +1,22 @@
+id: ai-tech
+language: en
+word: "AI"
+pronunciation: "/ˌeɪ ˈaɪ/"
+part_of_speech: "noun"
+meaning: "人工智能，利用计算机系统执行通常需要人类智能的任务的技术。"
+example: "Our team uses AI to draft test cases."
+notes: |-
+  AI 是 artificial intelligence 的缩写。介绍工作流程时，可以说明哪些结果需要人工复核。
+
+  Source: interview/interview-20260606.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · AI noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/ai | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: ai-tech.mp3
+tags:
+  - tech
+  - noun

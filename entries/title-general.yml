@@ -1,0 +1,22 @@
+id: title-general
+language: en
+word: "title"
+pronunciation: "/ˈtaɪ.t̬əl/"
+part_of_speech: "noun"
+meaning: "标题，概括文章、文档或变更请求内容的名称。"
+example: "Give the pull request a descriptive title."
+notes: |-
+  标题相同的两项改动可能解决不同的问题。
+
+  Source: Sources-Draft/tech-server-llm-github-20261208.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — title | https://dictionary.cambridge.org/dictionary/english/title | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: title-general.mp3
+tags:
+  - general
+  - noun

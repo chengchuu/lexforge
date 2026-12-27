@@ -1,0 +1,23 @@
+id: job-description-career
+language: en
+word: "job description"
+pronunciation: "/ˈdʒɑːb dɪskrɪpʃn/"
+part_of_speech: "noun phrase"
+meaning: "职位描述，说明一个岗位的职责和要求的文字。"
+example: "The job description mentions experience with mobile apps."
+notes: |-
+  结合岗位契合度这一段，把 JD 理解为 job description。
+
+  Source: interview/interview-20260606.md. Source form: JD Alignment.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · job description noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/job-description | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: job-description-career.mp3
+tags:
+  - communication
+  - interview
+  - phrase

@@ -1,0 +1,22 @@
+id: abstract-general
+language: en
+word: "abstract"
+pronunciation: "/ˈæbstrækt/"
+part_of_speech: "adjective"
+meaning: "抽象的，只描述共同特征或一般原理。"
+example: "The description is too abstract to explain the fix."
+notes: |-
+  这里修饰描述的概括程度。
+
+  Source: tech/Tech_Disguise-GitHub-PR_20260418_v02.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · abstract adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/abstract_1 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: abstract-general.mp3
+tags:
+  - general
+  - adjective

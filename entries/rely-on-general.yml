@@ -1,0 +1,27 @@
+id: rely-on-general
+language: en
+word: "rely on"
+part_of_speech: "phrasal verb"
+meaning: "依靠某人或某物，或以某种信息为依据。"
+example: "We relied on the logs to reconstruct the failure."
+notes: |-
+  发音提示：rely /rɪˈlaɪ/ [1]；on /ɑːn/ [2]
+
+  rely on evidence 表示判断以证据为依据。
+
+  Source: reports/typescript-investigations-history.md.
+  Source form: relied on.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — rely on/upon someone/something | https://dictionary.cambridge.org/dictionary/english/rely-on | US, accessed 2026-12-27, verb only on phrase page
+  [2] Cambridge Dictionary — on | https://dictionary.cambridge.org/dictionary/english/on | US, accessed 2026-12-27, verb only on phrase page
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - depend-on-general
+audio: rely-on-general.mp3
+tags:
+  - general
+  - phrase

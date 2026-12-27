@@ -1,0 +1,22 @@
+id: removable-tech
+language: en
+word: "removable"
+pronunciation: "/rɪˈmuː.və.bəl/"
+part_of_speech: "adjective"
+meaning: "可移除的，可以从设备上取下的。"
+example: "Save a copy on a removable drive."
+notes: |-
+  removable storage 指可以与设备分离的存储介质。
+
+  Source: Sources-Draft/tech-usb-drive-20261023.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — removable | https://dictionary.cambridge.org/dictionary/english/removable | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: removable-tech.mp3
+tags:
+  - tech
+  - adjective

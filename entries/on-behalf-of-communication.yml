@@ -1,0 +1,25 @@
+id: on-behalf-of-communication
+language: en
+word: "on behalf of"
+part_of_speech: "phrase"
+meaning: "代表某人或某个团体行事。"
+example: "I’m writing on behalf of the team."
+notes: |-
+  发音提示：on /ɑːn/ [1]；behalf /bɪˈhæf/ [2]；of /əv/ [3]
+
+  of 后接所代表的人或组织。
+
+  Source: Sources/finance-20260809.md.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Cambridge Dictionary — on | https://dictionary.cambridge.org/dictionary/english/on | US, accessed 2026-12-27, The entry defines the phrase without full IPA.
+  [2] Cambridge Dictionary — behalf | https://dictionary.cambridge.org/dictionary/english/behalf | US, accessed 2026-12-27, The entry defines the phrase without full IPA.
+  [3] Cambridge Dictionary — of | https://dictionary.cambridge.org/dictionary/english/of | US, accessed 2026-12-27, The entry defines the phrase without full IPA.
+added_on: "2026-12-27"
+learning_priority: 2
+audio: on-behalf-of-communication.mp3
+tags:
+  - communication
+  - phrase

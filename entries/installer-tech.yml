@@ -1,0 +1,24 @@
+id: installer-tech
+language: en
+word: "installer"
+pronunciation: "/ɪnˈstɑː.lɚ/"
+part_of_speech: "noun"
+meaning: "安装程序，负责把软件安装到设备上的程序。"
+example: "Run the installer after the download finishes."
+notes: |-
+  下载完成后，通常还需要运行安装程序。
+
+  Source: Sources-Draft/macos-arm64-20261021.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — installer | https://dictionary.cambridge.org/dictionary/english/installer | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+prerequisites:
+  - install-tech
+audio: installer-tech.mp3
+tags:
+  - tech
+  - noun

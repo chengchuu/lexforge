@@ -1,0 +1,26 @@
+id: log-record-tech
+language: en
+word: "log"
+pronunciation: "/lɑːɡ/"
+part_of_speech: "verb"
+meaning: "记录，把事件或操作信息写入日志。"
+example: "Log the request time and response status."
+notes: |-
+  原文的 request logging 指记录请求这一过程。
+
+  Source: Sources-Draft/tech-node-feperf-20261023.md.
+  Source form: Log.
+  Source form: logging.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — log | https://dictionary.cambridge.org/dictionary/english/log | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - log-puzzle
+audio: log-record-tech.mp3
+tags:
+  - tech
+  - verb

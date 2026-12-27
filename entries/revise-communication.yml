@@ -1,0 +1,24 @@
+id: revise-communication
+language: en
+word: "revise"
+pronunciation: "/rɪˈvaɪz/"
+part_of_speech: "verb"
+meaning: "修订，重新检查并修改已有内容。"
+example: "I revised the sentence after reading it aloud."
+notes: |-
+  revise a draft 表示修改草稿。
+
+  Source: Sources-Draft/tech-chrome-plugin-20261017.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — revise | https://dictionary.cambridge.org/dictionary/english/revise | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+related_entries:
+  - revision-general
+audio: revise-communication.mp3
+tags:
+  - communication
+  - verb

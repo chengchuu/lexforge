@@ -1,0 +1,20 @@
+id: pitfall-general
+language: en
+word: "pitfall"
+pronunciation: "/ˈpɪtfɔːl/"
+part_of_speech: "noun"
+meaning: "容易忽略、可能导致问题的陷阱。"
+example: "A missing slash is a common pitfall."
+notes: |-
+  Source: tech/tech-nginx-20260503_v01.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · pitfall noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/pitfall | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: pitfall-general.mp3
+tags:
+  - general
+  - noun

@@ -1,0 +1,23 @@
+id: expectation-general
+language: en
+word: "expectation"
+pronunciation: "/ˌekspekˈteɪʃn/"
+part_of_speech: "noun"
+meaning: "预期，对可能发生的事情或应达到的水平的看法。"
+example: "What are your salary expectations?"
+notes: |-
+  标题使用单数。面试中询问薪资预期时常用复数 salary expectations。
+
+  Source: interview/interview-20260606.md. Source form: Expectation.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · expectation noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/expectation | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: expectation-general.mp3
+tags:
+  - communication
+  - interview
+  - noun

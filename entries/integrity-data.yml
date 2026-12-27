@@ -1,0 +1,24 @@
+id: integrity-data
+language: en
+word: "integrity"
+pronunciation: "/ɪnˈteɡrəti/"
+part_of_speech: "noun"
+meaning: "完整性，数据保持完整且未遭意外改动的性质。"
+example: "Verify the integrity of the downloaded archive."
+notes: |-
+  文件大小相同仍可能内容不同。
+
+  Source: tech/Tech_Windows_20260423_v01.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · integrity noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/integrity | US, accessed 2026-12-27
+related_entries:
+  - integrity-general
+added_on: "2026-12-27"
+learning_priority: 1
+audio: integrity-data.mp3
+tags:
+  - tech
+  - noun

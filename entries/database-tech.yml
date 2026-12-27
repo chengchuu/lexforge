@@ -1,0 +1,27 @@
+id: database-tech
+language: en
+word: "database"
+pronunciation: "/ˈdeɪ.t̬ə.beɪs/"
+part_of_speech: "noun"
+meaning: "按一定方式组织、可供查询和更新的数据集合。"
+example: "The database stores order history."
+notes: |-
+  database 指数据集合，数据库管理系统负责管理它。
+
+  Source: Sources/tech-mysql-20260812.md.
+
+  Source: Sources/tech-sqlite-20261027.md.
+
+  Source: Sources/tech-wordpress-20260812.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — database | https://dictionary.cambridge.org/dictionary/english/database | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: database-tech.mp3
+tags:
+  - tech
+  - database
+  - noun

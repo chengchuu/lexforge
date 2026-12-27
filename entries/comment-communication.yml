@@ -1,0 +1,27 @@
+id: comment-communication
+language: en
+word: "comment"
+pronunciation: "/ˈkɑː.ment/"
+part_of_speech: "noun"
+meaning: "针对内容发表的评论或意见。"
+example: "She left a comment on the video."
+notes: |-
+  comment 可以开启讨论，reply 回应已有内容。
+
+  Source: Sources/note-attraction-20260812.md.
+
+  Source: Sources/tech-giscus-20261023.md.
+  Source form: comments.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — comment | https://dictionary.cambridge.org/dictionary/english/comment | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - reply-communication
+audio: comment-communication.mp3
+tags:
+  - communication
+  - noun

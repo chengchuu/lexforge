@@ -1,0 +1,25 @@
+id: as-needed-general
+language: en
+word: "as needed"
+part_of_speech: "phrase"
+meaning: "按需要，在有必要时。"
+example: "Update the examples as needed."
+notes: |-
+  发音提示：as /əz/ [1]；needed /ˈniː.dɪd/ [2]
+
+  强调根据实际需要决定是否执行。
+
+  Source: Sources-Draft/macos-x64-20261214.md.
+  Source form: As needed.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — as | https://dictionary.cambridge.org/dictionary/english/as | US, accessed 2026-12-27. No complete reading found for this reduced clause.
+  [2] Cambridge Dictionary — needed | https://dictionary.cambridge.org/dictionary/english/needed | US, accessed 2026-12-27. No complete reading found for this reduced clause.
+added_on: "2026-12-27"
+learning_priority: 2
+audio: as-needed-general.mp3
+tags:
+  - general
+  - phrase

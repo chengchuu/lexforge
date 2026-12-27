@@ -1,0 +1,29 @@
+id: conversion-rate-product
+language: en
+word: "conversion rate"
+part_of_speech: "noun phrase"
+meaning: "转化率，统计范围内完成目标行为的用户占符合统计条件用户的比例。"
+example: "We measured the conversion rate among first-time visitors."
+notes: |-
+  发音提示：conversion /kənˈvɝː.ʒən/ [1]；rate /reɪt/ [2]
+
+  例如，100 名访客中有 12 人预约，按访客人数计算的预约转化率就是 12%。这是演示数据。
+
+  Source: interview/interview-20260606.md. 原文：转化率。
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary · conversion noun | https://dictionary.cambridge.org/dictionary/english/conversion | US, accessed 2026-12-27
+  [2] Oxford Advanced Learner’s Dictionary · rate noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/rate_1 | US, accessed 2026-12-27
+related_entries:
+  - retention-product
+  - conversion-rate-general
+added_on: "2026-12-27"
+learning_priority: 2
+prerequisites:
+  - metric-product
+audio: conversion-rate-product.mp3
+tags:
+  - general
+  - phrase

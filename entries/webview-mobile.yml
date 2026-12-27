@@ -1,0 +1,17 @@
+id: webview-mobile
+language: en
+word: "WebView"
+part_of_speech: "noun"
+meaning: "嵌入应用、用于加载和显示网页的组件。"
+example: "The app opens the help page in a WebView."
+notes: |-
+  这里指承载网页的视图。网页与原生代码怎样通信取决于具体接入方式。
+
+  Source: interview/interview-20260606.md.
+added_on: "2026-12-27"
+learning_priority: 2
+audio: webview-mobile.mp3
+tags:
+  - tech
+  - frontend
+  - noun

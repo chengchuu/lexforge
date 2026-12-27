@@ -1,0 +1,24 @@
+id: in-use-general
+language: en
+word: "in use"
+part_of_speech: "phrase"
+meaning: "正在使用中，或仍有人在使用。"
+example: "The old tool is still in use."
+notes: |-
+  发音提示：in /ɪn/ [1]；use（名词） /juːs/ [2]
+
+  这里的 use 是名词，末尾读清辅音。
+
+  Source: Sources-Draft/tech-postscript-20261005.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — in | https://dictionary.cambridge.org/dictionary/english/in | US, accessed 2026-12-27. The idiom page lacks full IPA. Use the noun reading of use.
+  [2] Cambridge Dictionary — use | https://dictionary.cambridge.org/dictionary/english/use | US, accessed 2026-12-27. The idiom page lacks full IPA. Use the noun reading of use.
+added_on: "2026-12-27"
+learning_priority: 1
+audio: in-use-general.mp3
+tags:
+  - general
+  - phrase

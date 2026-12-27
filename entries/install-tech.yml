@@ -1,0 +1,22 @@
+id: install-tech
+language: en
+word: "install"
+pronunciation: "/ɪnˈstɑːl/"
+part_of_speech: "verb"
+meaning: "把软件安装到设备或系统上供使用。"
+example: "Install the app on a test device."
+notes: |-
+  install 是动作，installation 可指安装过程。
+
+  Source: Sources/tech-android-20261023.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — install | https://dictionary.cambridge.org/dictionary/english/install | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: install-tech.mp3
+tags:
+  - tech
+  - verb

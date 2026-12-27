@@ -1,0 +1,22 @@
+id: archive-file-tech
+language: en
+word: "archive"
+pronunciation: "/ˈɑːr.kaɪv/"
+part_of_speech: "noun"
+meaning: "归档文件，把一个或多个文件打包保存的文件。"
+example: "The archive contains three documents."
+notes: |-
+  归档可以把文件集中在一起，压缩则用于减小体积。
+
+  Source: Sources-Draft/tech-python3-7z-20261128.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — archive | https://dictionary.cambridge.org/dictionary/english/archive | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: archive-file-tech.mp3
+tags:
+  - tech
+  - noun

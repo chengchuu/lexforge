@@ -1,0 +1,22 @@
+id: deadline-workflow
+language: en
+word: "deadline"
+pronunciation: "/ˈdedlaɪn/"
+part_of_speech: "noun"
+meaning: "截止时间，必须完成或交付工作的最晚时间。"
+example: "We reduced the scope to meet the deadline."
+notes: |-
+  meet a deadline 表示按期完成。miss a deadline 表示未能按期完成。
+
+  Source: interview/interview-20260606.md. 原文：按时交付。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · deadline noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/deadline | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: deadline-workflow.mp3
+tags:
+  - general
+  - noun

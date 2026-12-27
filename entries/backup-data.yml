@@ -1,0 +1,25 @@
+id: backup-data
+language: en
+word: "backup"
+pronunciation: "/ˈbæk.ʌp/"
+part_of_speech: "noun"
+meaning: "备份副本，用于原数据丢失或损坏后恢复。"
+example: "Keep a backup of the database."
+notes: |-
+  名词 backup 合写，动词 back up 分写。
+
+  Source: Sources/tech-wordpress-20260817.md.
+  Source form: backups.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — backup | https://dictionary.cambridge.org/dictionary/english/backup | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - back-up-data
+audio: backup-data.mp3
+tags:
+  - tech
+  - noun

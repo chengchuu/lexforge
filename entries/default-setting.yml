@@ -1,0 +1,23 @@
+id: default-setting
+language: en
+word: "default"
+pronunciation: "/dɪˈfɔːlt/"
+part_of_speech: "noun"
+meaning: "默认设置，未另作选择时系统采用的选项。"
+example: "The default is a local installation."
+notes: |-
+  用户可以显式指定其他选项。
+
+  Source: tech/tech-macos-20260801_v02.md.
+  Source: tech/tech-frontend-20260715_v02.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · default noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/default_1 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: default-setting.mp3
+tags:
+  - tech
+  - noun

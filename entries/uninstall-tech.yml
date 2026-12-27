@@ -1,0 +1,26 @@
+id: uninstall-tech
+language: en
+word: "uninstall"
+pronunciation: "/ˌʌn.ɪnˈstɑːl/"
+part_of_speech: "verb"
+meaning: "卸载，从系统中移除已安装的软件。"
+example: "Uninstall the version you no longer need."
+notes: |-
+  卸载某一版本与切换当前版本是两个操作。
+
+  Source: Sources-Draft/tech-nvm-20261023.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — uninstall | https://dictionary.cambridge.org/dictionary/english/uninstall | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+prerequisites:
+  - install-tech
+related_entries:
+  - install-tech
+audio: uninstall-tech.mp3
+tags:
+  - tech
+  - verb

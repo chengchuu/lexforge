@@ -1,0 +1,23 @@
+id: client-networking
+language: en
+word: "client"
+pronunciation: "/ˈklaɪ.ənt/"
+part_of_speech: "noun"
+meaning: "向服务器请求服务的程序或设备。"
+example: "The database client opened a connection."
+notes: |-
+  原文指访问数据库的工具。
+
+  Source: Sources/tech-mysql-20260812.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — client | https://dictionary.cambridge.org/dictionary/english/client | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: client-networking.mp3
+tags:
+  - tech
+  - networking
+  - noun

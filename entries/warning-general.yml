@@ -1,0 +1,22 @@
+id: warning-general
+language: en
+word: "warning"
+pronunciation: "/ˈwɔːrnɪŋ/"
+part_of_speech: "noun"
+meaning: "警告，提示可能发生问题的信息。"
+example: "Read the warning before continuing."
+notes: |-
+  隐藏提示不会消除它指出的兼容性问题。
+
+  Source: tech/tech-macos-20260801_v01.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · warning noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/warning_1 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: warning-general.mp3
+tags:
+  - tech
+  - noun

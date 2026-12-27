@@ -1,0 +1,27 @@
+id: set-up-tech
+language: en
+word: "set up"
+part_of_speech: "phrasal verb"
+meaning: "设置或搭建，使系统或项目可以使用。"
+example: "Set up a local test environment."
+notes: |-
+  发音提示：set /set/ [1]；up /ʌp/ [2]
+
+  动词分写。setup 作名词时可指配置或安装过程。
+
+  Source: Sources-Draft/macos-x64-20260812.md.
+  Source form: Set up.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — set | https://dictionary.cambridge.org/dictionary/english/set | US, accessed 2026-12-27. The phrasal verb page transcribes only set. Exclude the noun setup.
+  [2] Cambridge Dictionary — up | https://dictionary.cambridge.org/dictionary/english/up | US, accessed 2026-12-27. The phrasal verb page transcribes only set. Exclude the noun setup.
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - setup-tech
+audio: set-up-tech.mp3
+tags:
+  - tech
+  - phrase

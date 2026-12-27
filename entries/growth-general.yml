@@ -1,0 +1,22 @@
+id: growth-general
+language: en
+word: "growth"
+pronunciation: "/ɡroʊθ/"
+part_of_speech: "noun"
+meaning: "规模、数量或水平随时间的增长。"
+example: "The chart shows growth in sales over five years."
+notes: |-
+  growth 是增长本身，growth rate 才是增长率。
+
+  Source: Sources/finance-20260809.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — growth | https://dictionary.cambridge.org/dictionary/english/growth | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: growth-general.mp3
+tags:
+  - general
+  - noun

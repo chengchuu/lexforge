@@ -1,0 +1,22 @@
+id: launch-product
+language: en
+word: "launch"
+pronunciation: "/lɔːntʃ/"
+part_of_speech: "verb"
+meaning: "推出产品或服务，使其首次面向用户开放。"
+example: "We launched the game in Japan first."
+notes: |-
+  launch a game 指向玩家推出游戏，launch a campaign 指发起宣传活动。游戏正式上线可以说 The game went live.
+
+  Source: interview/interview-20260606.md. 原文：上线。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · launch verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/launch_1 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: launch-product.mp3
+tags:
+  - tech
+  - verb

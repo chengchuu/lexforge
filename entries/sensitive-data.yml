@@ -1,0 +1,20 @@
+id: sensitive-data
+language: en
+word: "sensitive"
+pronunciation: "/ˈsɛn.sɪt.ɪv/"
+part_of_speech: "adjective"
+meaning: "敏感的，指需要谨慎处理以免泄露的信息或文件。"
+example: "Keep sensitive files outside the public directory."
+notes: |-
+  Source: tech/tech-nginx-20260801.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary · sensitive (English adjective, confidential) | https://en.wiktionary.org/wiki/sensitive | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: sensitive-data.mp3
+tags:
+  - tech
+  - adjective

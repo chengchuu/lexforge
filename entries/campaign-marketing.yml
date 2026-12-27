@@ -1,0 +1,22 @@
+id: campaign-marketing
+language: en
+word: "campaign"
+pronunciation: "/kæmˈpeɪn/"
+part_of_speech: "noun"
+meaning: "为实现特定目标而组织的一系列推广活动。"
+example: "We ran a campaign to encourage players to sign up early."
+notes: |-
+  说活动的目标可以用 run a campaign to do something。
+
+  Source: interview/interview-20260606.md. 原文：预约裂变活动。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · campaign noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/campaign_1 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: campaign-marketing.mp3
+tags:
+  - general
+  - noun

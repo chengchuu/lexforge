@@ -1,0 +1,23 @@
+id: annual-general
+language: en
+word: "annual"
+pronunciation: "/ˈæn.ju.əl/"
+part_of_speech: "adjective"
+meaning: "每年的，按一年为周期的。"
+example: "The team publishes an annual report."
+notes: |-
+  annual report 指年度报告。
+
+  Source: Sources-Draft/tech-futu-tax-20260930.md.
+  Source form: Annual.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — annual | https://dictionary.cambridge.org/dictionary/english/annual | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: annual-general.mp3
+tags:
+  - general
+  - adjective

@@ -1,0 +1,26 @@
+id: on-purpose-general
+language: en
+word: "on purpose"
+part_of_speech: "phrase"
+meaning: "故意地，有意为之。"
+example: "I left the field blank on purpose."
+notes: |-
+  发音提示：on /ɑːn/ [1]；purpose /ˈpɝː.pəs/ [2]
+
+  表示这是有意做出的选择。
+
+  Source: Sources-Draft/x-surge-20261217.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — on | https://dictionary.cambridge.org/dictionary/english/on | US, accessed 2026-12-27. The phrase page gives the meaning without full IPA.
+  [2] Cambridge Dictionary — purpose | https://dictionary.cambridge.org/dictionary/english/purpose | US, accessed 2026-12-27. The phrase page gives the meaning without full IPA.
+added_on: "2026-12-27"
+learning_priority: 1
+prerequisites:
+  - purpose-general
+audio: on-purpose-general.mp3
+tags:
+  - general
+  - phrase

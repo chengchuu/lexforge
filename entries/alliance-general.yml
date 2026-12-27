@@ -1,0 +1,20 @@
+id: alliance-general
+language: en
+word: "alliance"
+pronunciation: "/əˈlaɪəns/"
+part_of_speech: "noun"
+meaning: "联盟，为了共同目标而合作的团体或组织。"
+example: "Players could form an alliance before the game launched."
+notes: |-
+  Source: interview/interview-20260606.md. 原文：联盟。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · alliance noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/alliance | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: alliance-general.mp3
+tags:
+  - general
+  - noun

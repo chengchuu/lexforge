@@ -1,0 +1,25 @@
+id: preview-tech
+language: en
+word: "preview"
+pronunciation: "/ˈpriː.vjuː/"
+part_of_speech: "noun"
+meaning: "预览，在实际执行操作前查看预期结果。"
+example: "The preview lists the files that would change."
+notes: |-
+  预览成功不能保证实际执行也成功。
+
+  Source: Sources-Draft/tech-gee-scripts-20261206.md.
+  Source form: Preview.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — preview | https://dictionary.cambridge.org/dictionary/english/preview | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - execution-tech
+audio: preview-tech.mp3
+tags:
+  - tech
+  - noun

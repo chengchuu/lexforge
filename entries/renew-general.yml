@@ -1,0 +1,22 @@
+id: renew-general
+language: en
+word: "renew"
+pronunciation: "/rɪˈnuː/"
+part_of_speech: "verb"
+meaning: "续期，使有期限的事物在到期后仍可继续使用。"
+example: "We need to renew the certificate before it expires."
+notes: |-
+  renewal 是名词，automatic renewal 表示自动续期。
+
+  Source: Sources/tech-ssl-20260812.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — renew | https://dictionary.cambridge.org/dictionary/english/renew | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: renew-general.mp3
+tags:
+  - general
+  - verb

@@ -1,0 +1,23 @@
+id: interface-integration
+language: en
+word: "interface"
+pronunciation: "/ˈɪntərfeɪs/"
+part_of_speech: "noun"
+meaning: "软件系统之间约定的交互方式，包括可调用的操作和传递的数据。"
+example: "We agreed on the interface before either team started coding."
+notes: |-
+  说明接口时可以举出输入、返回值和出错时的行为。这里不限于某种语言的声明语法。
+
+  Source: interview/interview-20260606.md. 原文：接口。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · interface noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/interface_1 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: interface-integration.mp3
+tags:
+  - tech
+  - programming
+  - noun

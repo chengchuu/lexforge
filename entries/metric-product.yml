@@ -1,0 +1,22 @@
+id: metric-product
+language: en
+word: "metric"
+pronunciation: "/ˈmetrɪk/"
+part_of_speech: "noun"
+meaning: "指标，用来衡量表现或结果的量化标准。"
+example: "Which metric tells us whether the campaign worked?"
+notes: |-
+  说明指标时交代衡量的行为和时间范围。
+
+  Source: interview/interview-20260606.md. 原文：指标。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · metric noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/metric_2 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: metric-product.mp3
+tags:
+  - general
+  - noun

@@ -1,0 +1,25 @@
+id: delay-general
+language: en
+word: "delay"
+pronunciation: "/dɪˈleɪ/"
+part_of_speech: "verb"
+meaning: "使某事比预期更晚发生。"
+example: "A slow connection can delay startup."
+notes: |-
+  原文用过去分词 delayed 修饰 startup，表示启动比预期晚。
+
+  Source: PR/PR_INVESTIGATIONS.read.md.
+  Source form: delayed startup.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — delay | https://dictionary.cambridge.org/dictionary/english/delay | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - stall-workflow
+audio: delay-general.mp3
+tags:
+  - general
+  - verb

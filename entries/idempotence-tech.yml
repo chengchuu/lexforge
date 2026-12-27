@@ -1,0 +1,25 @@
+id: idempotence-tech
+language: en
+word: "idempotence"
+pronunciation: "/ˈaɪdəmˌpoʊtəns/"
+part_of_speech: "noun"
+meaning: "幂等性，对已经处理过的结果再次应用同一变换，结果仍与第一次处理后相同。"
+example: "We tested idempotence by running the formatter twice and comparing the outputs."
+notes: |-
+  以格式化为例，第二次处理应使用第一次的输出。固定输入得到稳定结果只说明确定性。
+  助记依据：[1]
+
+  Source: Sources-Draft/tech-parse-yml-20261005.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary — idempotence | https://en.wiktionary.org/wiki/idempotence | US, accessed 2026-12-27
+mnemonic: "自编联想：把已经排好的书再按同一规则排一次，书架上的顺序不变。想象第二次整理前的书架就是第一次整理后的结果。"
+added_on: "2026-12-27"
+learning_priority: 3
+audio: idempotence-tech.mp3
+tags:
+  - tech
+  - programming
+  - noun

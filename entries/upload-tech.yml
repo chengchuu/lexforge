@@ -1,0 +1,22 @@
+id: upload-tech
+language: en
+word: "upload"
+pronunciation: "/ʌpˈloʊd/"
+part_of_speech: "verb"
+meaning: "上传，把本地数据传到远端。"
+example: "Upload the files to the test server."
+notes: |-
+  upload something to a server 说明接收数据的一端。
+
+  Source: Sources-Draft/tech-node-ssh-20261023.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — upload | https://dictionary.cambridge.org/dictionary/english/upload | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: upload-tech.mp3
+tags:
+  - tech
+  - verb

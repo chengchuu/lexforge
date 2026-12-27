@@ -1,0 +1,24 @@
+id: reusable-tech
+language: en
+word: "reusable"
+pronunciation: "/ˌriːˈjuːzəbl/"
+part_of_speech: "adjective"
+meaning: "可复用的，能在其他场景再次使用的。"
+example: "We turned the login flow into a reusable module."
+notes: |-
+  说明如何复用时，可以用 turn a repeated task into a reusable module。
+
+  Source: interview/interview-20260606.md. 原文：可复用。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · reusable adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/reusable | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+prerequisites:
+  - reuse-general
+audio: reusable-tech.mp3
+tags:
+  - tech
+  - adjective

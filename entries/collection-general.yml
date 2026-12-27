@@ -1,0 +1,22 @@
+id: collection-general
+language: en
+word: "collection"
+pronunciation: "/kəˈlek.ʃən/"
+part_of_speech: "noun"
+meaning: "按某个共同特点汇集在一起的一组事物。"
+example: "This repository contains a collection of examples."
+notes: |-
+  a collection of 后可接同类事物的复数形式。
+
+  Source: Sources-Draft/tech-conf-20261130.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — collection | https://dictionary.cambridge.org/dictionary/english/collection | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: collection-general.mp3
+tags:
+  - general
+  - noun

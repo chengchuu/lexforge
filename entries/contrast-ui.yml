@@ -1,0 +1,22 @@
+id: contrast-ui
+language: en
+word: "contrast"
+pronunciation: "/ˈkɑːn.træst/"
+part_of_speech: "noun"
+meaning: "对比度，两个视觉元素在明暗或色彩上的差异程度。"
+example: "Increase the contrast between the text and the background."
+notes: |-
+  名词用 contrast between A and B 指出比较对象。
+
+  Source: Sources-Draft/tech-gallery-20260829.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — contrast | https://dictionary.cambridge.org/dictionary/english/contrast | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: contrast-ui.mp3
+tags:
+  - tech
+  - noun

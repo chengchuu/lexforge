@@ -1,0 +1,22 @@
+id: practice-general
+language: en
+word: "practice"
+pronunciation: "/ˈpræk.tɪs/"
+part_of_speech: "noun"
+meaning: "为提高技能而反复进行的练习。"
+example: "Speaking takes practice."
+notes: |-
+  表示练习活动时通常不可数。
+
+  Source: Sources/learn-en-20261028.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — practice | https://dictionary.cambridge.org/dictionary/english/practice | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: practice-general.mp3
+tags:
+  - general
+  - noun

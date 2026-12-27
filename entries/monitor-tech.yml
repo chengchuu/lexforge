@@ -1,0 +1,25 @@
+id: monitor-tech
+language: en
+word: "monitor"
+pronunciation: "/ˈmɑː.nə.t̬ɚ/"
+part_of_speech: "verb"
+meaning: "持续观察并检查变化。"
+example: "Monitor the logs for errors."
+notes: |-
+  monitor X for Y 表示观察 X，留意是否出现 Y。
+
+  Source: Sources/tech-debian-20261023.md.
+  Source form: monitoring.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — monitor | https://dictionary.cambridge.org/dictionary/english/monitor | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - monitor-hardware
+audio: monitor-tech.mp3
+tags:
+  - tech
+  - verb

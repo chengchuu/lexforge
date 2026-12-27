@@ -1,0 +1,23 @@
+id: reply-communication
+language: en
+word: "reply"
+pronunciation: "/rɪˈplaɪ/"
+part_of_speech: "noun"
+meaning: "对消息、问题或评论作出的答复。"
+example: "I received a reply to my question."
+notes: |-
+  用 a reply to a comment 表示对评论的回复。
+
+  Source: Sources/note-attraction-20260812.md.
+  Source form: replies.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — reply | https://dictionary.cambridge.org/dictionary/english/reply | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: reply-communication.mp3
+tags:
+  - communication
+  - noun

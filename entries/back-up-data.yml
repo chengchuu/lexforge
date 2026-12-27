@@ -1,0 +1,26 @@
+id: back-up-data
+language: en
+word: "back up"
+part_of_speech: "phrasal verb"
+meaning: "备份，另存一份数据以便日后恢复。"
+example: "Back up the database before reinstalling the app."
+notes: |-
+  发音提示：back /bæk/ [1]；up /ʌp/ [2]
+
+  动词短语分写。作名词时可说 a backup。
+
+  Source: tech/tech-macos-20260801_v03.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · back verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/back_4 | US, accessed 2026-12-27
+  [2] Oxford Advanced Learner’s Dictionary · up adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/up_1 | US, accessed 2026-12-27
+related_entries:
+  - cache-tech
+added_on: "2026-12-27"
+learning_priority: 1
+audio: back-up-data.mp3
+tags:
+  - tech
+  - phrase

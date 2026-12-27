@@ -1,0 +1,22 @@
+id: execution-tech
+language: en
+word: "execution"
+pronunciation: "/ˌek.səˈkjuː.ʃən/"
+part_of_speech: "noun"
+meaning: "执行，实际运行程序或完成指定操作的过程。"
+example: "The error occurred during execution."
+notes: |-
+  这里指脚本实际运行的阶段。
+
+  Source: Sources-Draft/tech-gee-scripts-20261206.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — execution | https://dictionary.cambridge.org/dictionary/english/execution | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: execution-tech.mp3
+tags:
+  - tech
+  - noun

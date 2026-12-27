@@ -1,0 +1,23 @@
+id: network-tech
+language: en
+word: "network"
+pronunciation: "/ˈnet.wɝːk/"
+part_of_speech: "noun"
+meaning: "网络，连接多个设备以交换数据的系统。"
+example: "Both computers are on the same network."
+notes: |-
+  local network 指局域网。
+
+  Source: Sources-Draft/tech-macos-20261023.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — network | https://dictionary.cambridge.org/dictionary/english/network | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: network-tech.mp3
+tags:
+  - tech
+  - networking
+  - noun

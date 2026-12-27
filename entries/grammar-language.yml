@@ -1,0 +1,24 @@
+id: grammar-language
+language: en
+word: "grammar"
+pronunciation: "/ˈɡræm.ɚ/"
+part_of_speech: "noun"
+meaning: "语法，决定词形以及词语如何组合成句子的规则。"
+example: "Check the grammar without changing the meaning."
+notes: |-
+  拼写正确的句子仍可能有语法问题。
+
+  Source: Sources-Draft/tech-go101-20261006.md.
+
+  Source: Sources-Draft/tech-go101-20261011.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — grammar | https://dictionary.cambridge.org/dictionary/english/grammar | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: grammar-language.mp3
+tags:
+  - general
+  - noun

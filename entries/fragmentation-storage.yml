@@ -1,0 +1,22 @@
+id: fragmentation-storage
+language: en
+word: "fragmentation"
+pronunciation: "/ˌfræɡmenˈteɪʃn/"
+part_of_speech: "noun"
+meaning: "碎片化，同一文件的数据分散在不连续的存储块中。"
+example: "File fragmentation can slow down reads on a spinning disk."
+notes: |-
+  碎片化本身并不表示文件损坏。
+
+  Source: tech/Tech_Windows_20260423_v01.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · fragmentation noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/fragmentation | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 3
+audio: fragmentation-storage.mp3
+tags:
+  - tech
+  - noun

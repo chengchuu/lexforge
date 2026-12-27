@@ -1,0 +1,22 @@
+id: career-general
+language: en
+word: "career"
+pronunciation: "/kəˈrɪr/"
+part_of_speech: "noun"
+meaning: "职业生涯，一个人在工作中长期积累和发展的历程。"
+example: "I started my career in web development."
+notes: |-
+  career path 指职业发展路径。单个岗位可以说 a job 或 a role。
+
+  Source: interview/interview-20260606.md. 原文：职业方向。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · career noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/career_1 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: career-general.mp3
+tags:
+  - general
+  - noun

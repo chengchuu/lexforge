@@ -1,0 +1,26 @@
+id: storage-tech
+language: en
+word: "storage"
+pronunciation: "/ˈstɔːr.ɪdʒ/"
+part_of_speech: "noun"
+meaning: "用于保存数据的存储空间或设施。"
+example: "The team shares a limited amount of storage."
+notes: |-
+  shared storage 表示多人或多个系统共用的存储空间。
+
+  Source: Sources-Draft/macos-x64-20261214.md.
+
+  Source: Sources-Draft/macos-x64-20261213.md.
+
+  Source: Sources-Draft/tech-usb-drive-20261023.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — storage | https://dictionary.cambridge.org/dictionary/english/storage | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: storage-tech.mp3
+tags:
+  - tech
+  - noun

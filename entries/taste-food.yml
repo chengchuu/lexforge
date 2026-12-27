@@ -1,0 +1,22 @@
+id: taste-food
+language: en
+word: "taste"
+pronunciation: "/teɪst/"
+part_of_speech: "noun"
+meaning: "供品尝的一小口食物或饮料。"
+example: "Can I have a taste of the soup?"
+notes: |-
+  a taste of 强调尝一点。
+
+  Source: Sources/note-dudu-20260809.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — taste | https://dictionary.cambridge.org/dictionary/english/taste | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: taste-food.mp3
+tags:
+  - food
+  - noun

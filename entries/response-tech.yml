@@ -1,0 +1,26 @@
+id: response-tech
+language: en
+word: "response"
+pronunciation: "/rɪˈspɑːns/"
+part_of_speech: "noun"
+meaning: "响应，服务端针对请求返回的结果。"
+example: "The server sent an empty response."
+notes: |-
+  HTTP 响应可以包含状态码、响应头和内容。
+
+  Source: Sources-Draft/tech-node-feperf-20261023.md.
+
+  Source: Sources-Draft/tech-postscript-20261005.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — response | https://dictionary.cambridge.org/dictionary/english/response | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - request-general
+audio: response-tech.mp3
+tags:
+  - tech
+  - noun

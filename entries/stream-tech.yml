@@ -1,0 +1,26 @@
+id: stream-tech
+language: en
+word: "stream"
+pronunciation: "/striːm/"
+part_of_speech: "noun"
+meaning: "数据流，程序可以分段读取或处理的一系列数据。"
+example: "The next step reads from the stream."
+notes: |-
+  示例中的变量承载文件流，学习目标是数据的传递方式。
+
+  Source: tech/tech-gulp-20260423_v01.md. Source form: stream (variable in a Gulp pipeline).
+  Source: tech/tech-gulp-20260801.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · stream noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/stream_1 | US, accessed 2026-12-27
+related_entries:
+  - steam-cooking
+added_on: "2026-12-27"
+learning_priority: 2
+audio: stream-tech.mp3
+tags:
+  - tech
+  - programming
+  - noun

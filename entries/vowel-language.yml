@@ -1,0 +1,24 @@
+id: vowel-language
+language: en
+word: "vowel"
+pronunciation: "/ˈvaʊ.əl/"
+part_of_speech: "noun"
+meaning: "元音，发音时气流通过口腔而不受明显阻碍的语音。"
+example: "The first vowel in “ship” differs from the one in “sheep.”"
+notes: |-
+  这里讨论语音。一个元音可以由多个字母表示。
+
+  Source: Sources/learn-en-20260809.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — vowel | https://dictionary.cambridge.org/dictionary/english/vowel | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - vow-general
+audio: vowel-language.mp3
+tags:
+  - general
+  - noun

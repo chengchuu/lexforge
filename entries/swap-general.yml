@@ -1,0 +1,26 @@
+id: swap-general
+language: en
+word: "swap"
+pronunciation: "/swɑːp/"
+part_of_speech: "verb"
+meaning: "交换两个对象的位置或内容。"
+example: "Swap the first two rows."
+notes: |-
+  swap A and B 表示将两者互换。
+
+  Source: Sources/tech-javascript-20260812.md.
+  Source form: swaps.
+
+  Source: Sources/tech-windows-20261121.md.
+  Source form: swaps.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — swap | https://dictionary.cambridge.org/dictionary/english/swap | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: swap-general.mp3
+tags:
+  - general
+  - verb

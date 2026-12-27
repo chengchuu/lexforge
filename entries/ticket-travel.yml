@@ -1,0 +1,23 @@
+id: ticket-travel
+language: en
+word: "ticket"
+pronunciation: "/ˈtɪk.ɪt/"
+part_of_speech: "noun"
+meaning: "乘坐交通工具的票或乘车凭证。"
+example: "Where can I pick up my train ticket?"
+notes: |-
+  pick up a ticket 指取票。
+
+  Source: Sources/note-attraction-20260503.md.
+  Source form: Tickets.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — ticket | https://dictionary.cambridge.org/dictionary/english/ticket | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: ticket-travel.mp3
+tags:
+  - travel
+  - noun

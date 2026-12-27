@@ -1,0 +1,25 @@
+id: alignment-career
+language: en
+word: "alignment"
+pronunciation: "/əˈlaɪnmənt/"
+part_of_speech: "noun"
+meaning: "契合，经验、目标或方向彼此一致的程度。"
+example: "There is a clear alignment between my experience and the needs of the team."
+notes: |-
+  面试里也可以说 My experience aligns with the role.
+
+  Source: interview/interview-20260606.md. Source form: Alignment.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · alignment noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/alignment | US, accessed 2026-12-27
+related_entries:
+  - alignment-css
+added_on: "2026-12-27"
+learning_priority: 2
+audio: alignment-career.mp3
+tags:
+  - communication
+  - interview
+  - noun

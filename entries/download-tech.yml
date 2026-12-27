@@ -1,0 +1,24 @@
+id: download-tech
+language: en
+word: "download"
+pronunciation: "/ˈdaʊn.loʊd/"
+part_of_speech: "verb"
+meaning: "下载，把远端的数据传到本地。"
+example: "Download the installer from the project website."
+notes: |-
+  download something from a server 说明数据的来源。
+
+  Source: Sources-Draft/macos-arm64-20261021.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — download | https://dictionary.cambridge.org/dictionary/english/download | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+related_entries:
+  - upload-tech
+audio: download-tech.mp3
+tags:
+  - tech
+  - verb

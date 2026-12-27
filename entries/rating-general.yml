@@ -1,0 +1,23 @@
+id: rating-general
+language: en
+word: "rating"
+pronunciation: "/ˈreɪ.t̬ɪŋ/"
+part_of_speech: "noun"
+meaning: "评分，用数值或等级表示评价结果。"
+example: "The app has a high rating but very few reviews."
+notes: |-
+  看评分时也要区分平均分与参与评分的人数。
+
+  Source: Sources-Draft/tech-chrome-plugin-20261017.md.
+  Source form: Rating.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — rating | https://dictionary.cambridge.org/dictionary/english/rating | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: rating-general.mp3
+tags:
+  - general
+  - noun

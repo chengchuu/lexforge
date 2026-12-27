@@ -1,0 +1,23 @@
+id: depend-on-general
+language: en
+word: "depend on"
+part_of_speech: "phrasal verb"
+meaning: "取决于某个条件，或依赖某事物才能正常工作。"
+example: "The result depends on the order of the checks."
+notes: |-
+  发音提示：depend /dɪˈpend/ [1]；on /ɑːn/ [2]
+
+  Source: tech/tech-typescript-20261024.md.
+  Source: tech/tech-frontend-20260715_v02.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · depend verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/depend | US, accessed 2026-12-27
+  [2] Oxford Advanced Learner’s Dictionary · on preposition | https://www.oxfordlearnersdictionaries.com/us/definition/english/on_1 | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: depend-on-general.mp3
+tags:
+  - general
+  - phrase

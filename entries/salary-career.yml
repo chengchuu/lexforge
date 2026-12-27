@@ -1,0 +1,23 @@
+id: salary-career
+language: en
+word: "salary"
+pronunciation: "/ˈsæləri/"
+part_of_speech: "noun"
+meaning: "薪资，雇主定期支付的固定工作报酬。"
+example: "Could you share the salary range for this role?"
+notes: |-
+  Source: interview/interview-20260606.md. Source form: Salary.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · salary noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/salary | US, accessed 2026-12-27
+related_entries:
+  - compensation-career
+added_on: "2026-12-27"
+learning_priority: 1
+audio: salary-career.mp3
+tags:
+  - communication
+  - interview
+  - noun

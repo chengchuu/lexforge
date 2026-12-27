@@ -1,0 +1,22 @@
+id: tender-food
+language: en
+word: "tender"
+pronunciation: "/ˈten.dɚ/"
+part_of_speech: "adjective"
+meaning: "食物软嫩，容易咬开或咀嚼。"
+example: "The meat was tender and juicy."
+notes: |-
+  形容肉质时强调容易咀嚼。
+
+  Source: Sources/note-restaurant-20260427.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — tender | https://dictionary.cambridge.org/dictionary/english/tender | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: tender-food.mp3
+tags:
+  - food
+  - adjective

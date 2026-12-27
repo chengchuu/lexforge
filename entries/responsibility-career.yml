@@ -1,0 +1,23 @@
+id: responsibility-career
+language: en
+word: "responsibility"
+pronunciation: "/rɪˌspɑːnsəˈbɪləti/"
+part_of_speech: "noun"
+meaning: "职责，某人需要承担并对结果负责的工作。"
+example: "My main responsibility was to design the login flow."
+notes: |-
+  介绍分工时也可以说 I was responsible for designing the login flow.
+
+  Source: interview/interview-20260606.md. 原文：职责。
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · responsibility noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/responsibility | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: responsibility-career.mp3
+tags:
+  - communication
+  - interview
+  - noun

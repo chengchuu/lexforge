@@ -1,0 +1,22 @@
+id: message-communication
+language: en
+word: "message"
+pronunciation: "/ˈmes.ɪdʒ/"
+part_of_speech: "noun"
+meaning: "发送给他人的一条消息。"
+example: "The message includes a timestamp."
+notes: |-
+  message content 指消息内容。
+
+  Source: Sources/tech-frontend-20260812.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — message | https://dictionary.cambridge.org/dictionary/english/message | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: message-communication.mp3
+tags:
+  - communication
+  - noun

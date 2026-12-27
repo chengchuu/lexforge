@@ -1,0 +1,22 @@
+id: proposal-workflow
+language: en
+word: "proposal"
+pronunciation: "/prəˈpoʊ.zəl/"
+part_of_speech: "noun"
+meaning: "提案，供他人审阅或决定是否采用的具体建议。"
+example: "The proposal includes a shorter title."
+notes: |-
+  这里指拟议的改写方案。
+
+  Source: Sources-Draft/tech-server-llm-github-20261208.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — proposal | https://dictionary.cambridge.org/dictionary/english/proposal | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 2
+audio: proposal-workflow.mp3
+tags:
+  - communication
+  - noun

@@ -1,0 +1,22 @@
+id: active-tech
+language: en
+word: "active"
+pronunciation: "/ˈæk.tɪv/"
+part_of_speech: "adjective"
+meaning: "当前生效或正在使用的。"
+example: "Check which version is active."
+notes: |-
+  可以同时安装多个版本，而当前环境只选用其中一个。
+
+  Source: Sources-Draft/tech-nvm-20261023.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — active | https://dictionary.cambridge.org/dictionary/english/active | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: active-tech.mp3
+tags:
+  - tech
+  - adjective

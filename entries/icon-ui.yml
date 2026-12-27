@@ -1,0 +1,21 @@
+id: icon-ui
+language: en
+word: "icon"
+pronunciation: "/ˈaɪkɑːn/"
+part_of_speech: "noun"
+meaning: "图标，用小图形代表文件、应用或操作。"
+example: "Choose an icon for the folder."
+notes: |-
+  Source: tech/Tech_Windows_20260423_v02.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · icon noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/icon | US, accessed 2026-12-27
+added_on: "2026-12-27"
+learning_priority: 1
+audio: icon-ui.mp3
+tags:
+  - tech
+  - ui
+  - noun
