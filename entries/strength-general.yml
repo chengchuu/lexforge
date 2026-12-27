@@ -1,0 +1,26 @@
+id: strength-general
+language: en
+word: "strength"
+pronunciation: "/streŋkθ/"
+part_of_speech: "noun"
+meaning: "力量；力气。"
+example: "It took all my strength to lift the rock."
+notes: |-
+  看骑士之剑的说明时，留意只剩最后一颗心时攻击变强的描述。这里的 strength 指攻击的力量。
+  玩法来源：[1]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TotKText · PouchContent 0028 (1.2.1) | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0028.json
+  [2] Oxford Advanced Learner’s Dictionary · strength noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/strength | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: strength-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

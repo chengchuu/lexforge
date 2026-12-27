@@ -1,0 +1,35 @@
+id: spring-shield-zelda
+language: en
+word: "Spring Shield"
+part_of_speech: "noun phrase"
+meaning: "弹簧盾；装有弹簧的盾牌。"
+example: "Which launches me higher, a rocket shield or a spring shield?"
+notes: |-
+  发音提示：Spring /sprɪŋ/ [1]；Shield /ʃiːld/ [2]
+
+  在 Kamizun Shrine 可以从宝箱取得 Spring Shield。自己制作时，把弹簧装到盾上即可。
+  玩法来源：[3]
+
+  比较多个选项也可以用 which。higher 表示更高，这个问句没有预设比较结果。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · spring noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/spring_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · shield noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/shield_1 | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Spring Shield | https://www.zeldadungeon.net/wiki/Spring_Shield
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - spring-mechanical
+  - shield-weapon
+audio: spring-shield-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - phrase

@@ -1,0 +1,26 @@
+id: soaked-general
+language: en
+word: "soaked"
+pronunciation: "/səʊkt/"
+part_of_speech: "adjective"
+meaning: "湿透的；浸透的。"
+example: "We were soaked by the time we reached the stable."
+notes: |-
+  soaked 比 wet 程度更深，常用来形容全身湿透。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · soaked adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/soaked | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - wet-general
+audio: soaked-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - adjective

@@ -1,0 +1,29 @@
+id: opal-material
+language: en
+word: "opal"
+pronunciation: "/ˈəʊpl/"
+part_of_speech: "noun"
+meaning: "欧泊；蛋白石。"
+example: "I found an opal in the cave."
+notes: |-
+  想清理淤泥时，可以在 Magic Scepter 上融合蛋白石，用杖发出的水球冲洗。
+  玩法来源：[1]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  Game text reference: [3]
+
+  --- References ---
+  [1] Zelda Dungeon · Magic Scepter | https://www.zeldadungeon.net/wiki/Magic_Scepter
+  [2] Oxford Advanced Learner’s Dictionary · opal noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/opal | US, accessed 2026-12-26
+  [3] TotKText · PouchContent 0019 (1.2.1) | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json
+added_on: "2026-12-26"
+learning_priority: 2
+audio: opal-material.mp3
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

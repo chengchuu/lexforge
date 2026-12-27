@@ -1,0 +1,26 @@
+id: shimmer-general
+language: en
+word: "shimmer"
+pronunciation: "/ˈʃɪmər/"
+part_of_speech: "verb"
+meaning: "泛着微微摇曳的光。"
+example: "Moonlight shimmered on the pond."
+notes: |-
+  shimmer 侧重光泽轻轻变化，glow 则可以形容持续发光。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · shimmer verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/shimmer_1 | US, accessed 2026-12-26
+related_entries:
+  - glow-equipment
+added_on: "2026-12-26"
+learning_priority: 2
+audio: shimmer-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

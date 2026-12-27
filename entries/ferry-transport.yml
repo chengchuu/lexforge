@@ -1,0 +1,26 @@
+id: ferry-transport
+language: en
+word: "ferry"
+pronunciation: "/ˈferi/"
+part_of_speech: "verb"
+meaning: "渡运；用船等把人或物送到另一边。"
+example: "We used a raft to ferry supplies across the river."
+notes: |-
+  在 Tajikats Shrine 最后一段水路，可以把三根原木并排接好，末端装两台风扇，乘筏渡到对面。
+  玩法来源：[1]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Tajikats Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tajikats-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · ferry verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/ferry_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: ferry-transport.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel
+  - verb

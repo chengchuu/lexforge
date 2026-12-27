@@ -1,0 +1,28 @@
+id: twin-general
+language: en
+word: "twin"
+pronunciation: "/twɪn/"
+part_of_speech: "noun"
+meaning: "双胞胎中的一个；成对事物中的一个。"
+example: "Each twin had a copy of the map."
+notes: |-
+  解读 Twins Manuscript 时，可以把两座洞窟当成一对。一边的图案提示另一边哪些踏板上要放石头。
+  玩法来源：[1]
+
+  说两人时用复数 twins。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Dungeon · Misko's Treasure: Twins Manuscript | https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Misko%27s_Treasure%3A_Twins_Manuscript
+  [2] Oxford Advanced Learner’s Dictionary · twin noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/twin_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: twin-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

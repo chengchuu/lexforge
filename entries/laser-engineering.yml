@@ -1,0 +1,28 @@
+id: laser-engineering
+language: en
+word: "laser"
+pronunciation: "/ˈleɪzər/"
+part_of_speech: "noun"
+meaning: "激光器；激光。"
+example: "Both the laser and the cannon are firing."
+notes: |-
+  把 Beam Emitter 的发射端朝向目标并启动。只要供能持续，它就能连续射出激光束。
+  玩法来源：[1]
+
+  laser beam 指激光束。描述观察时可说 The two devices can fire simultaneously. 这句话表示两个装置可以同时发射。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] GameWith · Beam Emitter Guide | https://gamewith.net/zelda-totk/article/show/39512
+  [2] Oxford Advanced Learner’s Dictionary · laser noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/laser_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: laser-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - noun

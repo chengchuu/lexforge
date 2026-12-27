@@ -1,0 +1,26 @@
+id: sludge-general
+language: en
+word: "sludge"
+pronunciation: "/slʌdʒ/"
+part_of_speech: "noun"
+meaning: "淤泥；黏稠的泥状污物。"
+example: "The entrance was blocked by sludge."
+notes: |-
+  在 Mired in Muck 中，可以用水之果释放出的水冲走困住 Bazz 的淤泥。
+  玩法来源：[1]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Mired in Muck Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mired-in-muck-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · sludge noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/sludge | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: sludge-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - terrain
+  - noun

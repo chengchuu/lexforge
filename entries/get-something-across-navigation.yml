@@ -1,0 +1,31 @@
+id: get-something-across-navigation
+language: en
+word: "get something across"
+part_of_speech: "verb phrase"
+meaning: "把人或物送到另一边。"
+example: "I finally got the Korok across the river."
+notes: |-
+  发音提示：get /ɡet/ [1]；something /ˈsʌmθɪŋ/ [2]；across /əˈkrɔːs/ [3]
+
+  要把东西送过水面，可以参考 Tajikats Shrine 的渡水装置，把几根原木并排接好，用风扇推动木筏。
+  玩法来源：[4]
+
+  I got across the river. 表示我自己过了河。加上 the Korok，就说清了把谁送过去。计划出发时可以说 I'll build a raft with a fan to get the Korok across the river.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md. Source form: get the Korok across the river.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · get verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/get | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · something pronoun | https://www.oxfordlearnersdictionaries.com/us/definition/english/something | US, accessed 2026-12-26
+  [3] Oxford Advanced Learner’s Dictionary · across preposition | https://www.oxfordlearnersdictionaries.com/us/definition/english/across_1 | US, accessed 2026-12-26
+  [4] PowerPyx · Tajikats Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-tajikats-shrine-walkthrough/
+added_on: "2026-12-26"
+learning_priority: 1
+audio: get-something-across-navigation.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

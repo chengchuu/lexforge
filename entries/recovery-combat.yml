@@ -1,0 +1,24 @@
+id: recovery-combat
+language: en
+word: "recovery"
+pronunciation: "/rɪˈkʌvəri/"
+part_of_speech: "noun"
+meaning: "收招后的恢复阶段；动作结束后尚未恢复行动能力的时间。"
+example: "The heavy attack has a long recovery time."
+notes: |-
+  在简化的动作模型中，recovery state 指动作结束后、再次就绪前的状态。不同游戏允许的后续操作可能不同。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · recovery noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/recovery | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: recovery-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - noun

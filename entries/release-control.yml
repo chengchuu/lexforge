@@ -1,0 +1,30 @@
+id: release-control
+language: en
+word: "release"
+pronunciation: "/rɪˈliːs/"
+part_of_speech: "verb"
+meaning: "松开按键或放开抓住的物体。"
+example: "Release the button when you're ready."
+notes: |-
+  用究极手移动固定桩，把尖端插入可固定的表面后松开即可。这里不用再选择 Attach 去粘合两个物体。
+  玩法来源：[1]
+
+  hold down the button 是按住按键。release the button 是松开按键。放开抓住的物体和把两个物体接在一起是不同的操作。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Gamer Guides · How to Use Zonai Stake Devices in Tears of the Kingdom | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/guide/zonai-devices/types/how-to-use-zonai-stake-devices-in-tears-of-the-kingdom
+  [2] Oxford Advanced Learner’s Dictionary · release verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/release_1 | US, accessed 2026-12-26
+related_entries:
+  - insert-general
+added_on: "2026-12-26"
+learning_priority: 1
+audio: release-control.mp3
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

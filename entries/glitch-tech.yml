@@ -1,0 +1,27 @@
+id: glitch-tech
+language: en
+word: "glitch"
+pronunciation: "/ɡlɪtʃ/"
+part_of_speech: "noun"
+meaning: "故障；系统运行中出现的异常现象。"
+example: "Can you reproduce the glitch?"
+notes: |-
+  glitch 侧重观察到的异常，bug 侧重导致行为偏离预期的缺陷。仅凭一次意外结果，还不能断定具体原因。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · glitch noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/glitch | US, accessed 2026-12-26
+related_entries:
+  - bug-tech
+  - exploit-game
+added_on: "2026-12-26"
+learning_priority: 1
+audio: glitch-tech.mp3
+tags:
+  - game
+  - zelda-totk
+  - tech
+  - noun

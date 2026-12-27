@@ -1,0 +1,26 @@
+id: manage-to-communication
+language: en
+word: "manage to"
+part_of_speech: "verb phrase"
+meaning: "设法做成某事；强调克服了困难。"
+example: "I finally managed to reproduce the bug."
+notes: |-
+  发音提示：manage /ˈmænɪdʒ/ [1]；to /tə/ [2]
+
+  manage to 后接动词原形。I tried to fix it. 只说明尝试过，I managed to fix it. 则说明修好了。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md. Source form: I finally managed to + verb.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · manage verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/manage | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · to infinitive marker | https://www.oxfordlearnersdictionaries.com/us/definition/english/to_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: manage-to-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - phrase

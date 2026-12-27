@@ -9,7 +9,11 @@ notes: |-
   解锁 Sensor + 后，在地图上按 Y，选择从图鉴指定目标。要找的对象须已登记在图鉴中。
   玩法来源：[1]
 
+  先发现目标，再决定瞄准谁，最后持续跟踪。可以分别用 detection、targeting 和 tracking 描述这三个过程。
+
   Source: lexforge/20261208-lexforge-collect.md. Source form: detection.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
 
   Pronunciation source: [2]
 

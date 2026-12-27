@@ -13,7 +13,11 @@ code_example: |-
 notes: |-
   发音提示：type /taɪp/ [1]；alias /ˈeɪ.li.əs/ [2]
 
-  Source: [3]
+  type 和 interface 都能描述对象结构。例子中的 UserId 是字符串或数字，type 可以直接给这种联合类型命名。同一个作用域内，不能再写一条同名的 type 声明来追加成员 [3]。
+
+  想比较两者的用法，可以问 What's the difference between a type alias and an interface?
+
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: Type vs. Interface.
 
   Pronunciation source: [1] [2]
 
@@ -21,6 +25,8 @@ notes: |-
   [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
   [2] Cambridge Dictionary — alias | https://dictionary.cambridge.org/dictionary/english/alias | (US, accessed 2026-11-20).
   [3] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+related_entries:
+  - interface-typescript
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

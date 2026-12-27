@@ -1,0 +1,28 @@
+id: sample-general
+language: en
+word: "sample"
+pronunciation: "/ˈsæm.pəl/"
+part_of_speech: noun
+meaning: "样本；样品；用来展示某种做法的示例。"
+example: "Let's start with a simple sample."
+notes: |-
+  在 a simple sample 中，simple 说明这个示例很简单，sample 才是示例本身。注意 sample 的第一个元音是 /æ/ [1]，simple 的是 /ɪ/ [2]。
+
+  演示程序时，sample data 指示例数据。
+
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: sample vs. simple.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — sample | https://dictionary.cambridge.org/pronunciation/english/sample | US, accessed 2026-12-26
+  [2] Cambridge Dictionary — simple | https://dictionary.cambridge.org/pronunciation/english/simple | US, accessed 2026-12-26
+related_entries:
+  - simple-communication
+added_on: "2026-12-26"
+learning_priority: 1
+audio: sample-general.mp3
+tags:
+  - general
+  - noun
+  - pronunciation-confusion

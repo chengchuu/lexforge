@@ -1,0 +1,33 @@
+id: stamina-wheel-ui
+language: en
+word: "stamina wheel"
+part_of_speech: "noun phrase"
+meaning: "精力槽；显示剩余精力的圆形量表。"
+example: "Check your stamina wheel before you glide."
+notes: |-
+  发音提示：stamina /ˈstæmɪnə/ [1]；wheel /wiːl/ [2]
+
+  攀爬或游泳时留意精力槽。需要补充精力时，可以使用带 Energizing 效果的药剂。
+  玩法来源：[3]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  Game text reference: [4]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · stamina noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/stamina | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · wheel noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/wheel_1 | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Tears of the Kingdom Elixirs | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_Elixirs
+  [4] TotKText · PouchContent 0021 (1.2.1) | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0021.json
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - stamina-general
+audio: stamina-wheel-ui.mp3
+tags:
+  - game
+  - zelda-totk
+  - ui
+  - phrase

@@ -1,0 +1,30 @@
+id: float-physics
+language: en
+word: "float"
+pronunciation: "/fləʊt/"
+part_of_speech: "verb"
+meaning: "漂浮；使物体浮在水面上。"
+example: "Will the plank float with this much weight on it?"
+notes: |-
+  在 Rasiwak Shrine 造船时，可以把黄色浮球接到平台上，再装风扇，让平台浮在水面上前进。
+  玩法来源：[1]
+
+  float 常描述物体浮在水上。hover 可以描述物体停在空中某个位置。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Rasiwak Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-rasiwak-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · float verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/float_1 | US, accessed 2026-12-26
+related_entries:
+  - hover-general
+added_on: "2026-12-26"
+learning_priority: 1
+audio: float-physics.mp3
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - verb

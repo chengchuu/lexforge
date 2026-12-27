@@ -1,0 +1,24 @@
+id: stable-general
+language: en
+word: "stable"
+pronunciation: "/ˈsteɪbl/"
+part_of_speech: "adjective"
+meaning: "稳定的；不易晃动或发生明显变化的。"
+example: "The connection is stable."
+notes: |-
+  a stable connection 指稳定的连接。We stopped at a stable. 中的 stable 是名词，指马厩。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · stable adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/stable_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: stable-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - adjective

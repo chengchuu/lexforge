@@ -1,0 +1,30 @@
+id: reappear-general
+language: en
+word: "reappear"
+pronunciation: "/ˌriːəˈpɪr/"
+part_of_speech: "verb"
+meaning: "再次出现；重新显现。"
+example: "The icon reappeared when I opened the map."
+notes: |-
+  血月过后，之前击败的怪物可能又出现在原处。描述看到它们重新出现，可以用 reappear。
+  玩法来源：[1]
+
+  reappear 只说明再次出现。respawn 说的是游戏实体重新生成，reload 则是重新加载。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Wiki · Blood Moon (Tears of the Kingdom) | https://zeldawiki.wiki/wiki/Blood_Moon
+  [2] Oxford Advanced Learner’s Dictionary · reappear verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/reappear | US, accessed 2026-12-26
+related_entries:
+  - respawn-equipment
+added_on: "2026-12-26"
+learning_priority: 1
+audio: reappear-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

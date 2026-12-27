@@ -1,0 +1,24 @@
+id: inconsistent-general
+language: en
+word: "inconsistent"
+pronunciation: "/ˌɪnkənˈsɪstənt/"
+part_of_speech: "adjective"
+meaning: "不一致的；在相同条件下表现不稳定的。"
+example: "The test produces inconsistent results."
+notes: |-
+  描述时好时坏的现象，可以说 Sometimes it works, and sometimes it doesn't. 或 It doesn't always work.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · inconsistent adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/inconsistent | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: inconsistent-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - testing
+  - adjective

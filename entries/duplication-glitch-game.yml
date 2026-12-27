@@ -1,0 +1,29 @@
+id: duplication-glitch-game
+language: en
+word: "duplication glitch"
+part_of_speech: "noun phrase"
+meaning: "复制漏洞；意外生成物品副本的游戏异常。"
+example: "Did the latest patch fix the duplication glitch?"
+notes: |-
+  发音提示：duplication /ˌduːplɪˈkeɪʃn/ [1]；glitch /ɡlɪtʃ/ [2]
+
+  提问并未断定某个版本修复过这类问题。提高采集效率本身不足以证明发生了物品复制。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · duplication noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/duplication | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · glitch noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/glitch | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 3
+prerequisites:
+  - duplication-tech
+  - glitch-tech
+audio: duplication-glitch-game.mp3
+tags:
+  - game
+  - zelda-totk
+  - tech
+  - phrase

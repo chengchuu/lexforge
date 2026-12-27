@@ -1,0 +1,26 @@
+id: state-machine-tech
+language: en
+word: "state machine"
+part_of_speech: "noun phrase"
+meaning: "状态机；根据当前状态和输入决定下一个状态的模型。"
+example: "The state machine returns to the idle state after recovery."
+notes: |-
+  发音提示：state /steɪt/ [1]；machine /məˈʃiːn/ [2]
+
+  可以把动作简化为空闲、蓄力、攻击、恢复四种状态。这个模型用来描述现象，游戏内部如何实现仍待确认。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · state noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/state_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · machine noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/machine | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: state-machine-tech.mp3
+tags:
+  - game
+  - zelda-totk
+  - tech
+  - phrase

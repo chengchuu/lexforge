@@ -1,0 +1,30 @@
+id: go-missing-communication
+language: en
+word: "go missing"
+part_of_speech: "verb phrase"
+meaning: "失踪；不知去向。"
+example: "Three travelers have gone missing."
+notes: |-
+  发音提示：go /ɡəʊ/ [1]；missing /ˈmɪsɪŋ/ [2]
+
+  在 Riverside Stable 接到 Gourmets Gone Missing 后，往 Owlan Bridge 东边的树林找帐篷，那里能找到失踪的人。
+  玩法来源：[3]
+
+  go missing 表示从在场到失踪的变化。过去式是 went missing，现在完成时用 have gone missing。missing people 指失踪人员。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · go verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/go_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · missing adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/missing | US, accessed 2026-12-26
+  [3] PowerPyx · Gourmets Gone Missing Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-gourmets-gone-missing-walkthrough/
+added_on: "2026-12-26"
+learning_priority: 1
+audio: go-missing-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - phrase

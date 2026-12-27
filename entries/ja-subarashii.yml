@@ -1,0 +1,24 @@
+id: ja-subarashii
+language: ja
+word: "素晴らしい"
+pronunciation: "すばらしい"
+part_of_speech: "adjective"
+meaning: "极好的；精彩的；了不起的。"
+example: "素晴らしい景色ですね。"
+notes: |-
+  看到精彩的表现时，也可以直接说「素晴らしい！」。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] コトバンク · 素晴しい | https://kotobank.jp/word/%E7%B4%A0%E6%99%B4%E3%81%97%E3%81%84-543000 | Japanese, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: ja-subarashii.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - adjective

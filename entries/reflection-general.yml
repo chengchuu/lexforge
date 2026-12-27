@@ -1,0 +1,22 @@
+id: reflection-general
+language: en
+word: "reflection"
+pronunciation: "/rɪˈflekʃn/"
+part_of_speech: "noun"
+meaning: "倒影；反射的光。"
+example: "I saw the tower's reflection in the pond."
+notes: |-
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · reflection noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/reflection | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: reflection-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

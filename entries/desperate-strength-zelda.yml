@@ -1,0 +1,33 @@
+id: desperate-strength-zelda
+language: en
+word: "Desperate Strength"
+part_of_speech: "noun phrase"
+meaning: "危急时增强攻击力的武器特性。"
+example: "Does this sword have Desperate Strength?"
+notes: |-
+  发音提示：Desperate /ˈdespərət/ [1]；Strength /streŋkθ/ [2]
+
+  装备 Knight's Broadsword 时，只剩最后一颗心会触发 Desperate Strength，提高攻击力。
+  玩法来源：[3]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · desperate adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/desperate | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · strength noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/strength | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Weapon Trait | https://www.zeldadungeon.net/wiki/Weapon_Trait
+added_on: "2026-12-26"
+learning_priority: 3
+prerequisites:
+  - desperate-general
+  - strength-general
+audio: desperate-strength-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - weapon
+  - phrase

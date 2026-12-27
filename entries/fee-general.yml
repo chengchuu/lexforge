@@ -1,0 +1,24 @@
+id: fee-general
+language: en
+word: "fee"
+pronunciation: "/fiː/"
+part_of_speech: noun
+meaning: "为某项服务或使用权支付的费用；手续费。"
+example: "Is there an additional fee for delivery?"
+notes: |-
+  付款的人说 pay a fee，收费的一方说 charge a fee。fee 以元音 /iː/ 结尾 [1]，fill 的词尾还有 /l/ [2]。
+
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: fill vs. fee.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — fee noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/fee | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary — fill verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/fill_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: fee-general.mp3
+tags:
+  - daily
+  - noun
+  - pronunciation-confusion

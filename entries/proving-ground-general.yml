@@ -1,0 +1,28 @@
+id: proving-ground-general
+language: en
+word: "proving ground"
+pronunciation: "/ˈpruːvɪŋ ɡraʊnd/"
+part_of_speech: "noun phrase"
+meaning: "试验场；检验技能或设备性能的地方。"
+example: "The empty field became a proving ground for our new cart."
+notes: |-
+  Mayachideg Shrine 的试炼名为 Proving Grounds: The Hunt。可以把尖刺装在追踪平台车前面，再让小车靠近魔像。
+  玩法来源：[1]
+
+  复数形式是 proving grounds。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md. Source form: proving grounds.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Thonky · Mayachideg Shrine | https://www.thonky.com/zelda-tears-of-the-kingdom/mayachideg-shrine
+  [2] Oxford Advanced Learner’s Dictionary · proving ground noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/proving-ground | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: proving-ground-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

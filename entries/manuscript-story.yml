@@ -1,0 +1,28 @@
+id: manuscript-story
+language: en
+word: "manuscript"
+pronunciation: "/ˈmænjuskrɪpt/"
+part_of_speech: "noun"
+meaning: "手稿；尚未出版的文稿。"
+example: "The manuscript contains a clue to the treasure."
+notes: |-
+  在 Misko's Treasure: Twins Manuscript 中，先记下一个洞里的图案，再到另一个洞里按图案把石头摆上对应的踏板。
+  玩法来源：[1]
+
+  manuscript 写成一个词。列举两个标题时可以说 One is called X, and the other is called Y.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Dungeon · Misko's Treasure: Twins Manuscript | https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Misko%27s_Treasure%3A_Twins_Manuscript
+  [2] Oxford Advanced Learner’s Dictionary · manuscript noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/manuscript | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: manuscript-story.mp3
+tags:
+  - game
+  - zelda-totk
+  - story
+  - noun

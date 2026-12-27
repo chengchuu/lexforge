@@ -1,0 +1,30 @@
+id: sparkle-general
+language: en
+word: "sparkle"
+pronunciation: "/ˈspɑːrkl/"
+part_of_speech: "verb"
+meaning: "闪闪发光；发出细碎的亮光。"
+example: "The water sparkled in the sun."
+notes: |-
+  卖矿石前可以看看钻石的说明。里面的 sparkle 指它特有的闪光，说明还提到这种矿石能卖出高价。
+  玩法来源：[1]
+
+  sparkle 让人想到一个个亮点。仅凭水面闪光，不能判断水下是否有宝箱。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TotKText · PouchContent 0019 (1.2.1) | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0019.json
+  [2] Oxford Advanced Learner’s Dictionary · sparkle verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/sparkle_1 | US, accessed 2026-12-26
+related_entries:
+  - shimmer-general
+added_on: "2026-12-26"
+learning_priority: 1
+audio: sparkle-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

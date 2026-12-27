@@ -1,0 +1,28 @@
+id: gourmet-person
+language: en
+word: "gourmet"
+pronunciation: "/ˈɡʊrmeɪ/"
+part_of_speech: "noun"
+meaning: "美食家；精于品尝美食的人。"
+example: "The gourmets went looking for a rare ingredient."
+notes: |-
+  在 Gourmets Gone Missing 中，要找的 gourmets 是在 Owlan Bridge 东边扎营的那群人。
+  玩法来源：[1]
+
+  a gourmet 指人，gourmet food 中的 gourmet 则修饰食物。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Gourmets Gone Missing Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-gourmets-gone-missing-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · gourmet noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/gourmet_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: gourmet-person.mp3
+tags:
+  - game
+  - zelda-totk
+  - food
+  - noun

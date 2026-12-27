@@ -1,0 +1,30 @@
+id: mired-in-general
+language: en
+word: "mired in"
+part_of_speech: "adjective phrase"
+meaning: "陷在泥里；深陷困境而难以脱身。"
+example: "The project is mired in technical debt."
+notes: |-
+  发音提示：mired /ˈmaɪərd/ [1]；in /ɪn/ [2]
+
+  在 Mired in Muck 中，Bazz 陷在泥里无法脱身。清掉泥污后再和他交谈。
+  玩法来源：[3]
+
+  mire 作动词可表示使陷入困境。常见结构是 be mired in，后面既能接 mud，也能接 debt。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md. Source form: mired.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · mired adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/mired | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · in preposition | https://www.oxfordlearnersdictionaries.com/us/definition/english/in_1 | US, accessed 2026-12-26
+  [3] PowerPyx · Mired in Muck Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mired-in-muck-walkthrough/
+added_on: "2026-12-26"
+learning_priority: 2
+audio: mired-in-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

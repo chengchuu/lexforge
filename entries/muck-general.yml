@@ -1,0 +1,28 @@
+id: muck-general
+language: en
+word: "muck"
+pronunciation: "/mʌk/"
+part_of_speech: "noun"
+meaning: "泥污；脏兮兮的泥状物。"
+example: "His boots were covered in muck."
+notes: |-
+  在鸟望台前找到陷在泥里的 Bazz。任务名中的 muck 就是要用水清掉的泥污。
+  玩法来源：[1]
+
+  Mired in Muck 可以理解为困在泥污里。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Mired in Muck Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mired-in-muck-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · muck noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/muck | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: muck-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - terrain
+  - noun

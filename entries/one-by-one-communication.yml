@@ -1,0 +1,30 @@
+id: one-by-one-communication
+language: en
+word: "one by one"
+part_of_speech: "phrase"
+meaning: "逐个；依次。"
+example: "I want to complete the side quests one by one."
+notes: |-
+  发音提示：one /wʌn/ [1]；by /baɪ/ [2]；one /wʌn/ [1]
+
+  解 Twins Manuscript 的踏板谜题时，可以对照另一座洞里的图案，逐个把石头放到对应的踏板上。
+  玩法来源：[3]
+
+  强调先后顺序。要询问先做哪一个，可以说 Which one do you recommend starting with? 代码审查时也可以说 Let's address the comments one by one.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · one pronoun | https://www.oxfordlearnersdictionaries.com/us/definition/english/one_2 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · by preposition | https://www.oxfordlearnersdictionaries.com/us/definition/english/by_1 | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Misko's Treasure: Twins Manuscript | https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Misko%27s_Treasure%3A_Twins_Manuscript
+added_on: "2026-12-26"
+learning_priority: 1
+audio: one-by-one-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - phrase

@@ -1,0 +1,24 @@
+id: smoke-signal-general
+language: en
+word: "smoke signal"
+pronunciation: "/ˈsməʊk sɪɡnəl/"
+part_of_speech: "noun phrase"
+meaning: "烟雾信号；用烟传递的信息。"
+example: "Was that a smoke signal or just a cooking fire?"
+notes: |-
+  看见烟可以说 I can see smoke. 称为 signal 则暗示有人借烟传递信息。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · smoke signal noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/smoke-signal | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: smoke-signal-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

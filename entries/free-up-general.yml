@@ -1,0 +1,30 @@
+id: free-up-general
+language: en
+word: "free up"
+part_of_speech: "phrasal verb"
+meaning: "腾出被占用的空间、时间或资源。"
+example: "I need to free up a weapon slot before I can receive the reward."
+notes: |-
+  发音提示：free /friː/ [1]；up /ʌp/ [2]
+
+  要区分腾出已有栏位和扩充容量。想增加能携带的武器数量，可以找伯库林用克洛格的果实换取新栏位。
+  玩法来源：[3]
+
+  free up disk space 表示腾出磁盘空间。free up a slot 指腾出一个已有的栏位。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · free verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/free_3 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · up adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/up_1 | US, accessed 2026-12-26
+  [3] Nintendo · More tips for your The Legend of Zelda: Tears of the Kingdom adventures! | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+added_on: "2026-12-26"
+learning_priority: 1
+audio: free-up-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

@@ -1,0 +1,31 @@
+id: hit-general
+language: en
+word: "hit"
+pronunciation: "/hɪt/"
+part_of_speech: "verb"
+meaning: "击打；击中。"
+example: "I hit the target with an arrow."
+notes: |-
+  对付顶部有矿石的岩石巨人时，爬上去打凸出的矿石。这里 hit 的目标是矿石。
+  玩法来源：[1]
+
+  hit 的原形、过去式和过去分词相同。hit 的元音是 /ɪ/ [2]，hate 的元音是 /eɪ/ [3]。讲述这次经历时，hit 表示打了一下，hate 表示讨厌。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2] [3]
+
+  --- References ---
+  [1] Kiranico · Stone Talus | https://zelda.kiranico.com/totk/data/enemies/Enemy_Golem_Junior
+  [2] Oxford Advanced Learner’s Dictionary · hit verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/hit_1 | US, accessed 2026-12-26
+  [3] Oxford Advanced Learner’s Dictionary · hate verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/hate_1 | US, accessed 2026-12-26
+related_entries:
+  - hate-general
+added_on: "2026-12-26"
+learning_priority: 1
+audio: hit-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

@@ -1,0 +1,26 @@
+id: take-back-communication
+language: en
+word: "take back"
+part_of_speech: "phrasal verb"
+meaning: "收回说过的话；拿回某物。"
+example: "I take back what I said about the cart."
+notes: |-
+  发音提示：take /teɪk/ [1]；back /bæk/ [2]
+
+  代词放在中间，如 take it back。遭到攻击后还击用 fight back。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · take verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/take_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · back adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/back_3 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: take-back-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - phrase

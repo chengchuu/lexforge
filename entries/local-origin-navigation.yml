@@ -1,0 +1,28 @@
+id: local-origin-navigation
+language: en
+word: "local origin"
+part_of_speech: "noun phrase"
+meaning: "局部原点；为某个对象或区域选定的坐标零点。"
+example: "Let's use Lookout Landing as our local origin."
+notes: |-
+  发音提示：local /ˈləʊkl/ [1]；origin /ˈoɹ.ɪ.d͡ʒɪn/ [2]
+
+  可以自己选监视堡垒作参照。这并不能确定游戏内置的世界原点在哪里。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · local adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/local | US, accessed 2026-12-26
+  [2] Wiktionary · origin (mathematics) | https://en.wiktionary.org/wiki/origin | General American, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - origin-coordinates
+audio: local-origin-navigation.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

@@ -1,0 +1,24 @@
+id: origin-coordinates
+language: en
+word: "origin"
+pronunciation: "/ˈoɹ.ɪ.d͡ʒɪn/"
+part_of_speech: "noun"
+meaning: "坐标原点；各坐标都为零的点。"
+example: "The two maps use different origins."
+notes: |-
+  先确定原点，再说明各轴的正方向。同一个点在不同坐标系下可以有不同的坐标。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary · origin (mathematics) | https://en.wiktionary.org/wiki/origin | General American, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: origin-coordinates.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

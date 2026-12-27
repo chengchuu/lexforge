@@ -1,0 +1,33 @@
+id: improved-sneakstrike-zelda
+language: en
+word: "Improved Sneakstrike"
+part_of_speech: "noun phrase"
+meaning: "加强偷袭威力的武器特性。"
+example: "The Eightfold Blade has Improved Sneakstrike."
+notes: |-
+  发音提示：Improved /ɪmˈpruːvd/ [1]；Sneakstrike —
+
+  用 Eightfold Blade 发动 Sneakstrike，可以借助 Improved Sneakstrike 提高这次偷袭的威力。
+  玩法来源：[2]
+
+  名称中的 Sneakstrike 连写。描述普通的偷袭也可以说 a sneak attack。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  Game text reference: [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · improve verb (improved) | https://www.oxfordlearnersdictionaries.com/us/definition/english/improve | US, accessed 2026-12-26
+  [2] Zelda Dungeon · Weapon Trait | https://www.zeldadungeon.net/wiki/Weapon_Trait
+added_on: "2026-12-26"
+learning_priority: 3
+prerequisites:
+  - sneak-attack-combat
+audio: improved-sneakstrike-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - weapon
+  - phrase

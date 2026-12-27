@@ -14,13 +14,21 @@ code_example: |-
   console.log(canEdit.editor);
   // true
 notes: |-
-  Source: [1]
+  Record<K, V> 用 K 指定属性键，用 V 指定属性值的类型。例子中的 Role 只有 reader 和 editor 两个成员，所以 canEdit 必须同时提供这两个键 [1]。
 
-  Pronunciation source: [2]
+  Record<string, boolean> 不要求某个具体的字符串键一定存在。即使对象是空的，也可以符合这个类型 [1] [2]。类型标注在编译时会被擦除，运行时仍需单独检查外部数据 [3]。
+
+  询问工具类型的用法，可以说 How does Record work in TypeScript?
+
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: Record of typescript.
+
+  Pronunciation source: [4]
 
   --- References ---
   [1] TypeScript Handbook — Utility Types | https://www.typescriptlang.org/docs/handbook/utility-types.html
-  [2] Cambridge Dictionary — record (noun) | https://dictionary.cambridge.org/pronunciation/english/record | US, accessed 2026-12-13, English headword reading
+  [2] TypeScript Handbook — Object Types (Index Signatures) | https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures
+  [3] TypeScript Handbook — The Basics (Erased Types) | https://www.typescriptlang.org/docs/handbook/2/basic-types.html#erased-types
+  [4] Cambridge Dictionary — record (noun) | https://dictionary.cambridge.org/pronunciation/english/record | US, accessed 2026-12-13, English headword reading
 added_on: "2026-11-19"
 learning_priority: 3
 prerequisites:

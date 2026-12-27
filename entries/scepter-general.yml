@@ -1,0 +1,28 @@
+id: scepter-general
+language: en
+word: "scepter"
+pronunciation: "/ˈseptər/"
+part_of_speech: "noun"
+meaning: "权杖；象征权力或具有特殊力量的杖。"
+example: "The queen held a golden scepter."
+notes: |-
+  要给 Magic Scepter 配宝石时，可以按需要的效果来选。红宝石能让杖发出火球，蓝宝石则能释放寒气。
+  玩法来源：[1]
+
+  美式拼写是 scepter，英式拼写是 sceptre。普通的长杖可以叫 staff，杆状物可以叫 rod。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Dungeon · Magic Scepter | https://www.zeldadungeon.net/wiki/Magic_Scepter
+  [2] Oxford Advanced Learner’s Dictionary · scepter noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/scepter | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: scepter-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

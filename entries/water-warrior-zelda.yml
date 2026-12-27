@@ -1,0 +1,34 @@
+id: water-warrior-zelda
+language: en
+word: "Water Warrior"
+part_of_speech: "noun phrase"
+meaning: "沾水时增强攻击力的武器特性。"
+example: "How do I activate Water Warrior on this spear?"
+notes: |-
+  发音提示：Water /ˈwɔːtər/ [1]；Warrior /ˈwɔːriər/ [2]
+
+  用带有 Water Warrior 的卓拉武器时，可以先让林克沾水。身上还湿着时，武器的攻击力会提高。
+  玩法来源：[3]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  Game text reference: [4]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · water noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/water | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · warrior noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/warrior | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Water Warrior | https://www.zeldadungeon.net/wiki/Water_Warrior
+  [4] Zelda Dungeon · Weapon Trait | https://www.zeldadungeon.net/wiki/Weapon_Trait
+added_on: "2026-12-26"
+learning_priority: 3
+prerequisites:
+  - warrior-general
+  - water-general
+audio: water-warrior-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - weapon
+  - phrase

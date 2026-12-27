@@ -1,0 +1,32 @@
+id: targeting-engineering
+language: en
+word: "targeting"
+pronunciation: "/ˈtɑːrɡɪtɪŋ/"
+part_of_speech: "noun"
+meaning: "选定目标并瞄准的过程。"
+example: "The targeting system selects the nearest enemy."
+notes: |-
+  要让攻击装置朝向敌人，可以把它装到 Construct Head 上，让头部带着装置转向目标。
+  玩法来源：[1]
+
+  detection 发现目标，targeting 决定瞄准谁，tracking 持续跟踪目标。actuation 指驱动机构实际执行转向等动作。这是通用工程模型。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Kiranico · Construct Head | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_GolemHead_A_01
+  [2] Oxford Advanced Learner’s Dictionary · target verb (targeting) | https://www.oxfordlearnersdictionaries.com/us/definition/english/target_2 | US, accessed 2026-12-26
+related_entries:
+  - tracking-interface
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - target-combat
+audio: targeting-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - noun

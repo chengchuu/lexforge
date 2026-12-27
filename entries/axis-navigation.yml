@@ -1,0 +1,24 @@
+id: axis-navigation
+language: en
+word: "axis"
+pronunciation: "/ˈæksɪs/"
+part_of_speech: "noun"
+meaning: "坐标轴；用来表示位置和方向的基准线。"
+example: "Which axis represents height on this map?"
+notes: |-
+  复数是 axes。描述三维位置时，可以分别说明三个轴上的坐标值。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · axis noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/axis | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: axis-navigation.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

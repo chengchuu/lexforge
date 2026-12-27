@@ -1,0 +1,25 @@
+id: change-general
+language: en
+word: "change"
+pronunciation: "/tʃeɪndʒ/"
+part_of_speech: "verb"
+meaning: "改变；更换。"
+example: "Let's change our approach."
+notes: |-
+  change weapons 表示换武器，charge an attack 表示为攻击蓄力。注意 change 中的 /eɪ/ [1] 和 charge 中的 /ɑːr/ [2]。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · change verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/change_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · charge verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/charge_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: change-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

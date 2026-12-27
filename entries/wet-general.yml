@@ -1,0 +1,28 @@
+id: wet-general
+language: en
+word: "wet"
+pronunciation: "/wet/"
+part_of_speech: "adjective"
+meaning: "湿的；沾有水的。"
+example: "My clothes got wet in the rain."
+notes: |-
+  拿着有 Water Warrior 特性的卓拉武器时，可以往脚边扔水之果，让林克沾水来提高攻击力。
+  玩法来源：[1]
+
+  get wet 表示变湿，be wet 表示已经湿了。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Zelda Dungeon · Water Warrior | https://www.zeldadungeon.net/wiki/Water_Warrior
+  [2] Oxford Advanced Learner’s Dictionary · wet adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/wet_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: wet-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - adjective

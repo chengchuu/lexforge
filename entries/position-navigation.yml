@@ -1,0 +1,28 @@
+id: position-navigation
+language: en
+word: "position"
+pronunciation: "/pəˈzɪʃn/"
+part_of_speech: "noun"
+meaning: "位置；人或物所在的地方。"
+example: "Can you mark my current position on the map?"
+notes: |-
+  找失踪的美食家时，可以先在地图上找到 Owlan Bridge，再到桥东边的树林确认帐篷的位置。
+  玩法来源：[1]
+
+  My position is ... 可以用来报告位置。要逐项报出数值，可说 My current coordinates are X, Y, and Z.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Gourmets Gone Missing Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-gourmets-gone-missing-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · position noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/position_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: position-navigation.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - noun

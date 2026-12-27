@@ -1,0 +1,22 @@
+id: duplication-tech
+language: en
+word: "duplication"
+pronunciation: "/ˌduːplɪˈkeɪʃn/"
+part_of_speech: "noun"
+meaning: "复制；重复生成相同内容。"
+example: "The bug caused data duplication."
+notes: |-
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · duplication noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/duplication | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: duplication-tech.mp3
+tags:
+  - game
+  - zelda-totk
+  - tech
+  - noun

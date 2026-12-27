@@ -7,20 +7,25 @@ meaning: "闪电。"
 example: "Lightning struck a tree near the bridge."
 notes: |-
   雷雨中如果已装备的金属武器、弓或盾出现电火花，可以卸下这些装备，再继续移动。
-  玩法来源：[1]
+  玩法来源：[1] [2]
+
+  I saw lightning. 这里的 lightning 是名词，指闪电。The sky is lightening. 这里的 lightening 是动词 lighten 的现在分词，表示天色渐亮。两者在美式英语中可以同音 [3] [4]。
 
   学习主题: The Legend of Zelda: Tears of the Kingdom。
 
   Source: Prompt/20261104-lexforge.md. Source form: Lightning Temple.
 
-  Pronunciation source: [2]
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: lightning pronunciation.
 
-  配图来源：[3]
+  Pronunciation source: [3]
+
+  配图来源：[2]
 
   --- References ---
   [1] Tips & Strategies — Zelda: Tears of the Kingdom（Hyrule Archive） | https://hyrulearchive.com/tears-of-the-kingdom/tips
-  [2] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/lightning | Collins Dictionary — lightning; lightning in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
-  [3] gamewith.net《王国之泪》游戏截图，展示天空中的闪电 | https://gamewith.net/zelda-totk/article/show/38929
+  [2] gamewith.net《王国之泪》游戏截图，展示天空中的闪电 | https://gamewith.net/zelda-totk/article/show/38929
+  [3] www.collinsdictionary.com | https://www.collinsdictionary.com/dictionary/english/lightning | Collins Dictionary — lightning; lightning in American English; Webster’s New World College Dictionary, 5th Digital Edition · (accent: US; accessed 2026-11-18).
+  [4] Oxford Advanced Learner’s Dictionary — lighten verb (lightening) | https://www.oxfordlearnersdictionaries.com/us/definition/english/lighten | US, accessed 2026-12-26
 added_on: "2026-11-04"
 learning_priority: 1
 audio: lightning-terrain.mp3
@@ -30,3 +35,4 @@ tags:
   - "zelda-totk"
   - "terrain"
   - "noun"
+  - "pronunciation-confusion"

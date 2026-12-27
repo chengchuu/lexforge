@@ -1,0 +1,26 @@
+id: disappear-general
+language: en
+word: "disappear"
+pronunciation: "/ˌdɪsəˈpɪr/"
+part_of_speech: "verb"
+meaning: "消失；从视野中不见。"
+example: "The trail disappeared into the forest."
+notes: |-
+  乘 Wing 滑翔时要预留落地的余地。它有使用时限，到时会消失。
+  玩法来源：[1]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Nintendo · Beginning Your Journey | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+  [2] Oxford Advanced Learner’s Dictionary · disappear verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/disappear | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: disappear-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

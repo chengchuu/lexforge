@@ -10,7 +10,11 @@ notes: |-
 
   Memory-aid source: [1]
 
+  reproduce a bug 指复现缺陷。先描述看到的异常，再排查原因，例如 I can reproduce the glitch, but I haven't found the bug yet.
+
   Source: react/react-37871-rust-compiler.md. Source form: bug.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
 
   Pronunciation source: [2]
 

@@ -1,0 +1,28 @@
+id: retaliate-combat
+language: en
+word: "retaliate"
+pronunciation: "/rɪˈtælieɪt/"
+part_of_speech: "verb"
+meaning: "报复；为还击而采取行动。"
+example: "The enemy retaliated with a ranged attack."
+notes: |-
+  想避免遭到鸡群反击，就别反复攻击 Cucco。retaliate 强调受到攻击之后的反应。
+  玩法来源：[1]
+
+  口语中描述还击也常用 fight back。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Can You Carry a Cucco Across TotK Without Stopping? · TotK gameplay | https://www.youtube.com/watch?v=TqvCcFwq0Hk
+  [2] Oxford Advanced Learner’s Dictionary · retaliate verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/retaliate | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: retaliate-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

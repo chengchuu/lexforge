@@ -1,0 +1,24 @@
+id: simultaneously-general
+language: en
+word: "simultaneously"
+pronunciation: "/ˌsaɪmlˈteɪniəsli/"
+part_of_speech: "adverb"
+meaning: "同时；在同一时间。"
+example: "The two processes can run simultaneously."
+notes: |-
+  也可以说 Both the laser and the cannon are firing. 强调两个装置都在发射。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · simultaneously adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/simultaneously | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: simultaneously-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - adverb

@@ -1,0 +1,30 @@
+id: fight-back-combat
+language: en
+word: "fight back"
+part_of_speech: "phrasal verb"
+meaning: "反击；受到攻击后还击。"
+example: "I hit a chicken, and it fought back."
+notes: |-
+  发音提示：fight /faɪt/ [1]；back /bæk/ [2]
+
+  反复攻击 Cucco 可能引来一群鸡反击。讲述这次遭遇时，可以用 fought back 表示还击。
+  玩法来源：[3]
+
+  过去式是 fought back。讲述这只鸡的反应时可以用 it，知道性别时也可以用 he 或 she。take back 表示收回或拿回。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · fight verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/fight_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · back adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/back_3 | US, accessed 2026-12-26
+  [3] Can You Carry a Cucco Across TotK Without Stopping? · TotK gameplay | https://www.youtube.com/watch?v=TqvCcFwq0Hk
+added_on: "2026-12-26"
+learning_priority: 1
+audio: fight-back-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

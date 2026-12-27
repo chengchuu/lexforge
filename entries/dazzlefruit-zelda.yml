@@ -1,0 +1,32 @@
+id: dazzlefruit-zelda
+language: en
+word: "Dazzlefruit"
+part_of_speech: "noun"
+meaning: "闪耀果；破裂时发出强光的果实。"
+example: "I threw a Dazzlefruit at the monsters."
+notes: |-
+  发音提示：组成词 dazzle /ˈdæzl/ [1]；组成词 fruit /fruːt/ [2]
+
+  想短暂干扰附近怪物的视线，可以在它们身边打破闪耀果，利用果实迸出的强光。
+  玩法来源：[3]
+
+  英文名称连写。和 Splash Fruit 对照时，可以用 light 和 water 区分两种效果。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · dazzle verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/dazzle_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · fruit noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/fruit | US, accessed 2026-12-26
+  [3] TotKText · PouchContent 0020 (1.2.1) | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0020.json
+added_on: "2026-12-26"
+learning_priority: 3
+audio: dazzlefruit-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - material
+  - noun

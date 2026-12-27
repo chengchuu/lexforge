@@ -1,0 +1,24 @@
+id: radius-general
+language: en
+word: "radius"
+pronunciation: "/ˈreɪdiəs/"
+part_of_speech: "noun"
+meaning: "半径；圆心到圆周的距离。"
+example: "The circle has a radius of five meters."
+notes: |-
+  描述圆形攻击区域时可以用 radius。attack range 泛指能打到的范围，形状不一定是圆形。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · radius noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/radius | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: radius-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - noun

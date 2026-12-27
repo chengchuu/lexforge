@@ -1,0 +1,28 @@
+id: lightening-general
+language: en
+word: "lightening"
+pronunciation: "/ˈlaɪtnɪŋ/"
+part_of_speech: "present participle"
+meaning: "正在变亮；正在减轻重量或负担。"
+example: "The sky is lightening."
+notes: |-
+  lightening 是 lighten 的现在分词。The sky is lightening. 表示天色渐亮。We're lightening the load. 表示我们正在减轻负担。
+
+  lightening [1] 和 lightning [2] 在美式英语中可以同音。听到 I saw lightning. 时，lightning 是名词，指闪电。
+
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: Lightening pronunciation.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — lighten verb (lightening) | https://www.oxfordlearnersdictionaries.com/us/definition/english/lighten | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary — lightning noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/lightning | US, accessed 2026-12-26
+related_entries:
+  - lightning-terrain
+added_on: "2026-12-26"
+learning_priority: 1
+audio: lightening-general.mp3
+tags:
+  - general
+  - verb
+  - pronunciation-confusion

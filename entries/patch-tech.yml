@@ -8,7 +8,11 @@ example: "The patch preserves the existing behavior."
 notes: |-
   不限定为某一种补丁文件格式。
 
+  release a patch 指发布补丁。询问某个问题有没有修好，可以说 Did the patch fix the glitch?
+
   Source: schedulers/daily-1am-issue-investigation.md. Source form: patch.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
 
   Pronunciation source: [1]
 

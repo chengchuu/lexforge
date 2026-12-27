@@ -1,0 +1,34 @@
+id: quick-charge-zelda
+language: en
+word: "Quick Charge"
+part_of_speech: "noun phrase"
+meaning: "缩短攻击蓄力时间的武器特性。"
+example: "This sword has Quick Charge."
+notes: |-
+  发音提示：Quick /kwɪk/ [1]；动词 charge /tʃɑːrdʒ/ [2]
+
+  想更快蓄好力，可以试试带 Quick Charge 的 Soldier's Broadsword。这项特性缩短蓄力准备时间。
+  玩法来源：[3]
+
+  charge 在这里指蓄力。change 表示改变，如 change weapons。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  Game text reference: [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · quick adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/quick | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · charge verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/charge_2 | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Weapon Trait | https://www.zeldadungeon.net/wiki/Weapon_Trait
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - charge-attack-combat
+audio: quick-charge-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - weapon
+  - phrase

@@ -1,0 +1,30 @@
+id: charge-attack-combat
+language: en
+word: "charge"
+pronunciation: "/tʃɑːrdʒ/"
+part_of_speech: "verb"
+meaning: "为攻击蓄力；在出招前积蓄力量。"
+example: "Hold the button to charge your attack."
+notes: |-
+  按住 Y 为攻击蓄力。换不同类型的武器试试，蓄力后使出的招式会有区别。
+  玩法来源：[1]
+
+  charge an attack 指为攻击蓄力，charge at an enemy 指向敌人冲去，charge a battery 指给电池充电。change weapons 则是更换武器。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Nintendo · More tips for your The Legend of Zelda: Tears of the Kingdom adventures! | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+  [2] Oxford Advanced Learner’s Dictionary · charge verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/charge_2 | US, accessed 2026-12-26
+related_entries:
+  - change-general
+added_on: "2026-12-26"
+learning_priority: 1
+audio: charge-attack-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - verb

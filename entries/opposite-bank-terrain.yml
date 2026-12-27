@@ -1,0 +1,30 @@
+id: opposite-bank-terrain
+language: en
+word: "opposite bank"
+part_of_speech: "noun phrase"
+meaning: "对岸；河流另一侧的岸边。"
+example: "We finally reached the opposite bank."
+notes: |-
+  发音提示：opposite /ˈɑːpəzɪt/ [1]；bank /bæŋk/ [2]
+
+  在 Rasiwak Shrine 渡水时，把两个浮球、平台和风扇组装成船，就能驶向对岸。
+  玩法来源：[3]
+
+  这里的 bank 指河岸。on the opposite bank 表示在对岸。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · opposite adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/opposite_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · bank noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/bank_1 | US, accessed 2026-12-26
+  [3] PowerPyx · Rasiwak Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-rasiwak-shrine-walkthrough/
+added_on: "2026-12-26"
+learning_priority: 2
+audio: opposite-bank-terrain.mp3
+tags:
+  - game
+  - zelda-totk
+  - terrain
+  - phrase

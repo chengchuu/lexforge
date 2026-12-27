@@ -1,0 +1,30 @@
+id: lift-off-motion
+language: en
+word: "lift off"
+part_of_speech: "phrasal verb"
+meaning: "起飞；升离地面。"
+example: "The bike tipped over before it could lift off."
+notes: |-
+  发音提示：lift /lɪft/ [1]；off /ɔːf/ [2]
+
+  在初始空岛，把 Wing 放进起飞用的滑槽，站上去让它加速滑出。站在中间有助于直飞。
+  玩法来源：[3]
+
+  动词短语写成 lift off。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · lift verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/lift_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · off adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/off_1 | US, accessed 2026-12-26
+  [3] Nintendo · Beginning Your Journey | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+added_on: "2026-12-26"
+learning_priority: 1
+audio: lift-off-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion
+  - phrase

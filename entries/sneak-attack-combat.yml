@@ -1,0 +1,33 @@
+id: sneak-attack-combat
+language: en
+word: "sneak attack"
+part_of_speech: "noun phrase"
+meaning: "偷袭；趁对方没有察觉时发动的攻击。"
+example: "They launched a sneak attack from behind."
+notes: |-
+  发音提示：sneak /sniːk/ [1]；attack /əˈtæk/ [2]
+
+  准备发动偷袭时，可以换上 Eightfold Blade，利用它增强偷袭威力的特性。
+  玩法来源：[3]
+
+  sneak attack 是通用说法，游戏中的动作名写作 Sneakstrike。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · sneak adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/sneak_3 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · attack noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/attack_1 | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Weapon Trait | https://www.zeldadungeon.net/wiki/Weapon_Trait
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - sneak-navigation
+  - attack-combat
+audio: sneak-attack-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

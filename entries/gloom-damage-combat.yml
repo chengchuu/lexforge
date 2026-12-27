@@ -1,0 +1,30 @@
+id: gloom-damage-combat
+language: en
+word: "Gloom damage"
+part_of_speech: "noun phrase"
+meaning: "瘴气伤害；会使部分心之容器暂时无法使用的损伤。"
+example: "How can I recover from Gloom damage?"
+notes: |-
+  发音提示：Gloom /ɡluːm/ [1]；damage /ˈdæmɪdʒ/ [2]
+
+  瘴气使部分心之容器受损后，可以到已经点亮的破魔之根下稍作停留，恢复可用的红心上限。
+  玩法来源：[3]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · gloom noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/gloom | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · damage noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/damage_1 | US, accessed 2026-12-26
+  [3] Nintendo · 12 advanced tips for The Legend of Zelda: Tears of the Kingdom players! | https://www.nintendo.com/en-gb/News/2023/August/12-advanced-tips-for-The-Legend-of-Zelda-Tears-of-the-Kingdom-players--2428580.html
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - gloom-zelda
+audio: gloom-damage-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

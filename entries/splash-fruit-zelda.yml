@@ -1,0 +1,34 @@
+id: splash-fruit-zelda
+language: en
+word: "Splash Fruit"
+part_of_speech: "noun phrase"
+meaning: "水之果；内含加压水的果实。"
+example: "Where can I find some Splash Fruit?"
+notes: |-
+  发音提示：Splash /splæʃ/ [1]；Fruit /fruːt/ [2]
+
+  做 Mired in Muck 时，先在 Bazz 旁边的小树上摘水之果，放在淤泥旁打破，用水冲掉淤泥。
+  玩法来源：[3]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  Game text reference: [4]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · splash verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/splash_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · fruit noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/fruit | US, accessed 2026-12-26
+  [3] PowerPyx · Mired in Muck Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mired-in-muck-walkthrough/
+  [4] TotKText · PouchContent 0023 (1.2.1) | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0023.json
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - splash-general
+  - fruit-food
+audio: splash-fruit-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - material
+  - phrase

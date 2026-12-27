@@ -1,0 +1,28 @@
+id: favorite-ui
+language: en
+word: "favorite"
+pronunciation: "/ˈfeɪvərɪt/"
+part_of_speech: "noun"
+meaning: "收藏项；加入收藏列表以便再次使用的内容。"
+example: "I've saved the blueprint as a favorite."
+notes: |-
+  打开 Autobuild 的历史记录，选中想反复使用的设计，按 Y 加入收藏，避免它被后来的记录挤掉。
+  玩法来源：[1]
+
+  a favorite 指一个收藏项。说加入收藏列表可以用 I've added it to my favorites.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] GameWith · Autobuild — How To Unlock & Use | https://gamewith.net/zelda-totk/article/show/39048
+  [2] Oxford Advanced Learner’s Dictionary · favourite noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/favourite_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: favorite-ui.mp3
+tags:
+  - game
+  - zelda-totk
+  - ui
+  - noun

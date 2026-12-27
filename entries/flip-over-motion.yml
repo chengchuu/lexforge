@@ -1,0 +1,30 @@
+id: flip-over-motion
+language: en
+word: "flip over"
+part_of_speech: "phrasal verb"
+meaning: "翻过来；翻车。"
+example: "The cart flipped over on the slope."
+notes: |-
+  发音提示：flip /flɪp/ [1]；over /ˈəʊvər/ [2]
+
+  小车翻倒时，可以用究极手抓起车身，旋转到车轮朝下，再放回地面。
+  玩法来源：[3]
+
+  The cart flipped over. 表示车翻了。I flipped the cart over. 表示我把车翻了个面。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · flip verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/flip_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · over adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/over_2 | US, accessed 2026-12-26
+  [3] Nintendo · Beginning Your Journey | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+added_on: "2026-12-26"
+learning_priority: 1
+audio: flip-over-motion.mp3
+tags:
+  - game
+  - zelda-totk
+  - motion
+  - phrase

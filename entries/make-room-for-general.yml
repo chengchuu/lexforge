@@ -1,0 +1,33 @@
+id: make-room-for-general
+language: en
+word: "make room for"
+part_of_speech: "phrase"
+meaning: "为人或物腾出空间。"
+example: "I dropped an old sword to make room for the spear."
+notes: |-
+  发音提示：make /meɪk/ [1]；room /ruːm/ [2]；for /fər/ [3]
+
+  背包容量不够时，找伯库林兑换栏位要选对类别。想多带一把剑，就要选武器栏。
+  玩法来源：[4]
+
+  这里的 room 指可用空间，是不可数名词。询问空间是否足够可以说 Do we have enough room?
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · make verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/make_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · room noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/room_1 | US, accessed 2026-12-26
+  [3] Oxford Advanced Learner’s Dictionary · for preposition | https://www.oxfordlearnersdictionaries.com/us/definition/english/for_1 | US, accessed 2026-12-26
+  [4] Nintendo · More tips for your The Legend of Zelda: Tears of the Kingdom adventures! | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+added_on: "2026-12-26"
+learning_priority: 1
+prerequisites:
+  - room-space-general
+audio: make-room-for-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

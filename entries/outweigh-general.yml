@@ -1,0 +1,24 @@
+id: outweigh-general
+language: en
+word: "outweigh"
+pronunciation: "/ˌaʊtˈweɪ/"
+part_of_speech: "verb"
+meaning: "在重要性或影响上超过。"
+example: "The cost outweighed the benefit."
+notes: |-
+  主语是分量更重的一方。The benefits outweigh the costs. 表示收益大于成本。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · outweigh verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/outweigh | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: outweigh-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

@@ -1,0 +1,24 @@
+id: amazing-general
+language: en
+word: "amazing"
+pronunciation: "/əˈmeɪzɪŋ/"
+part_of_speech: "adjective"
+meaning: "令人惊叹的；非常棒的。"
+example: "That was amazing!"
+notes: |-
+  刚看完精彩的表现，用 That was amazing! 表达赞叹。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · amazing adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/amazing | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: amazing-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - adjective

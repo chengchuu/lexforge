@@ -1,0 +1,35 @@
+id: magic-scepter-zelda
+language: en
+word: "Magic Scepter"
+part_of_speech: "noun phrase"
+meaning: "魔法大杖；可与宝石组合使用的长柄魔法武器。"
+example: "What should I fuse to my Magic Scepter?"
+notes: |-
+  发音提示：Magic /ˈmædʒɪk/ [1]；Scepter /ˈseptər/ [2]
+
+  想用魔法大杖发射火球，可以融合红宝石。想用水球冲掉淤泥，可以改用蛋白石。
+  玩法来源：[3]
+
+  fuse A to B 表示把材料 A 融合到装备 B 上。也可以问 Which gemstone should I fuse to this weapon?
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  Game text reference: [4]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · magic adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/magic_2 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · scepter noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/scepter | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Magic Scepter | https://www.zeldadungeon.net/wiki/Magic_Scepter
+  [4] TotKText · PouchContent 0025 (1.2.1) | https://github.com/sh0wer1ee/TotkText/blob/1c66ac1a02edf2d73d10b0dc6f0f2de29da7b119/data/chunks/ActorMsg/PouchContent/0025.json
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - scepter-general
+audio: magic-scepter-zelda.mp3
+tags:
+  - game
+  - zelda-totk
+  - weapon
+  - phrase

@@ -9,12 +9,19 @@ example: "Use simple words."
 notes: |-
   实时说话时可以先用简单词和短句。更复杂的同义说法不是当时必须换成的表达。
 
+  Keep the code simple. 这里的 simple 指简单、容易理解。读 simple [1] 和 sample [2] 时，注意第一个元音分别是 /ɪ/ 和 /æ/。
+
+  想请人示范这两个词的读音，可以问 How do you pronounce “simple” and “sample”?
+
   Source: Prompt/20261209-lexforge-collect.md. Source form: simple.
+
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: sample vs. simple.
 
   Pronunciation source: [1]
 
   --- References ---
   [1] Cambridge Dictionary — simple | https://dictionary.cambridge.org/dictionary/english/simple | US, accessed 2026-12-10
+  [2] Cambridge Dictionary — sample | https://dictionary.cambridge.org/pronunciation/english/sample | US, accessed 2026-12-26
 added_on: "2026-12-09"
 learning_priority: 1
 audio: simple-communication.mp3
@@ -22,3 +29,4 @@ tags:
   - game
   - zelda-totk
   - communication
+  - pronunciation-confusion

@@ -1,0 +1,28 @@
+id: reference-point-navigation
+language: en
+word: "reference point"
+pronunciation: "/ˈrefrəns pɔɪnt/"
+part_of_speech: "noun phrase"
+meaning: "参考点；用来说明相对位置或作比较的基准。"
+example: "I'll use the tower as a reference point."
+notes: |-
+  寻找失踪的美食家时，可以把 Owlan Bridge 当作参考点，再去桥东边的树林找帐篷。
+  玩法来源：[1]
+
+  Use A as a reference point for B. 选定参照物后，可以说明目标离它多远、在哪个方向。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Gourmets Gone Missing Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-gourmets-gone-missing-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · reference point noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/reference-point | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: reference-point-navigation.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

@@ -1,0 +1,28 @@
+id: world-coordinates-navigation
+language: en
+word: "world coordinates"
+part_of_speech: "noun phrase"
+meaning: "世界坐标；相对于整个场景的坐标系表示的位置数值。"
+example: "The map shows the marker's world coordinates."
+notes: |-
+  发音提示：world /wɜːrld/ [1]；单数 coordinate /kəʊˈɔːrdɪnət/ [2]
+
+  描述同一场景中的多个对象时，使用同一套坐标系才能直接比较位置。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · world noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/world | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · coordinate noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/coordinate_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - coordinate-map
+audio: world-coordinates-navigation.mp3
+tags:
+  - game
+  - zelda-totk
+  - navigation
+  - phrase

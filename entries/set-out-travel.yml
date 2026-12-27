@@ -1,0 +1,24 @@
+id: set-out-travel
+language: en
+word: "set out"
+pronunciation: "/ˈsɛt‿aʊt/"
+part_of_speech: "phrasal verb"
+meaning: "出发；启程。"
+example: "We set out for the village at dawn."
+notes: |-
+  set out for 后接目的地。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Wiktionary · set out | https://en.wiktionary.org/wiki/set_out | General American, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: set-out-travel.mp3
+tags:
+  - game
+  - zelda-totk
+  - travel
+  - phrase

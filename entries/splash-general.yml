@@ -1,0 +1,28 @@
+id: splash-general
+language: en
+word: "splash"
+pronunciation: "/splæʃ/"
+part_of_speech: "verb"
+meaning: "泼洒；使液体飞溅。"
+example: "I splashed water on the stone."
+notes: |-
+  把水之果放在 Bazz 身边的淤泥旁，打破果实，让水溅到泥上。
+  玩法来源：[1]
+
+  splash water on something 表示把水泼到某物上。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Mired in Muck Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-mired-in-muck-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · splash verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/splash_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: splash-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

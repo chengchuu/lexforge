@@ -1,0 +1,26 @@
+id: input-buffering-game
+language: en
+word: "input buffering"
+part_of_speech: "noun phrase"
+meaning: "输入缓冲；暂存提前收到的操作，等到可以执行时再处理。"
+example: "Input buffering lets the player queue the next move."
+notes: |-
+  发音提示：input /ˈɪnpʊt/ [1]；buffering /ˈbʌfərɪŋ/ [2]
+
+  例如角色还在收招时先记录按键，等恢复后再执行。能否缓存、缓存多久取决于具体实现。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · input noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/input_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · buffer verb (buffering) | https://www.oxfordlearnersdictionaries.com/us/definition/english/buffer_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 3
+audio: input-buffering-game.mp3
+tags:
+  - game
+  - zelda-totk
+  - tech
+  - phrase

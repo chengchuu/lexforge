@@ -1,0 +1,30 @@
+id: spin-attack-combat
+language: en
+word: "spin attack"
+part_of_speech: "noun phrase"
+meaning: "旋转攻击；转身挥动武器攻击周围目标的招式。"
+example: "I used a spin attack when the enemies surrounded me."
+notes: |-
+  发音提示：spin /spɪn/ [1]；attack /əˈtæk/ [2]
+
+  拿单手武器时，按住攻击键可为旋转攻击蓄力。换成其他类型的武器，蓄力招式可能不同。
+  玩法来源：[3]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · spin noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/spin_2 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · attack noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/attack_1 | US, accessed 2026-12-26
+  [3] Zelda Dungeon · Tears of the Kingdom One-Handed Weapons | https://www.zeldadungeon.net/wiki/Tears_of_the_Kingdom_One-Handed_Weapons
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - charged-attack-combat
+audio: spin-attack-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

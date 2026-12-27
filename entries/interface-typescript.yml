@@ -14,14 +14,18 @@ code_example: |-
   console.log(Math.hypot(p.x, p.y));
   // 5
 notes: |-
-  例如 interface User { name: string } 描述具有 name 字符串属性的对象形状。
-  Reference: [1]
+  例如 interface User { name: string } 描述具有 name 字符串属性的对象形状 [1]。
 
-  Pronunciation source: [2]
+  同一作用域中的同名接口可以合并。如果再声明一个 Point 接口并添加必需属性 z，例子中的 p 就得补上 z。如果两次声明都定义了非函数属性 x，属性类型必须一致 [2]。
+
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: Type vs. Interface.
+
+  Pronunciation source: [3]
 
   --- References ---
   [1] TypeScript Handbook — Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
-  [2] Cambridge Dictionary — interface (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/interface
+  [2] TypeScript Handbook — Declaration Merging (Merging Interfaces) | https://www.typescriptlang.org/docs/handbook/declaration-merging.html#merging-interfaces
+  [3] Cambridge Dictionary — interface (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/interface
 added_on: "2026-11-19"
 learning_priority: 2
 prerequisites:

@@ -1,0 +1,25 @@
+id: emergent-gameplay-game
+language: en
+word: "emergent gameplay"
+part_of_speech: "noun phrase"
+meaning: "涌现式玩法；由多种规则相互作用产生的玩法。"
+example: "Combining simple rules can lead to emergent gameplay."
+notes: |-
+  发音提示：emergent /ɪˈmɜːrdʒənt/ [1]；gameplay /ˈɡeɪmpleɪ/ [2]
+
+  组合已有能力可能产生出人意料的玩法。仅凭结果新奇，无法判定是否存在程序缺陷，也无法确定开发者的意图。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · emergent adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/emergent | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · gameplay noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/gameplay | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 3
+audio: emergent-gameplay-game.mp3
+tags:
+  - game
+  - zelda-totk
+  - phrase

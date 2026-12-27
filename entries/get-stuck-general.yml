@@ -1,0 +1,30 @@
+id: get-stuck-general
+language: en
+word: "get stuck"
+part_of_speech: "verb phrase"
+meaning: "被卡住；遇到困难而无法继续。"
+example: "The cart got stuck on a rock."
+notes: |-
+  发音提示：get /ɡet/ [1]；stuck /stʌk/ [2]
+
+  解谜卡住时，打开究极手环顾四周。留意颜色变化的物体，看看哪些能拿来解谜。
+  玩法来源：[3]
+
+  说调试遇到困难也可以用 I got stuck while debugging the compiler.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · get verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/get | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · stuck adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/stuck | US, accessed 2026-12-26
+  [3] Nintendo · Beginning Your Journey | https://www.nintendo.com/jp/zelda/totk/guide/en/index.html
+added_on: "2026-12-26"
+learning_priority: 1
+audio: get-stuck-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

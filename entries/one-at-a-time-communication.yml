@@ -1,0 +1,28 @@
+id: one-at-a-time-communication
+language: en
+word: "one at a time"
+part_of_speech: "phrase"
+meaning: "一次一个；每次只处理一个。"
+example: "I'll review the entries one at a time."
+notes: |-
+  发音提示：one /wʌn/ [1]；at /ət/ [2]；a /ə/ [3]；time /taɪm/ [4]
+
+  one at a time 强调同时只处理一个，one by one 强调依次处理，step by step 强调分步骤。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2] [3] [4]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · one pronoun | https://www.oxfordlearnersdictionaries.com/us/definition/english/one_2 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · at preposition | https://www.oxfordlearnersdictionaries.com/us/definition/english/at | US, accessed 2026-12-26
+  [3] Oxford Advanced Learner’s Dictionary · a indefinite article | https://www.oxfordlearnersdictionaries.com/us/definition/english/a_1 | US, accessed 2026-12-26
+  [4] Oxford Advanced Learner’s Dictionary · time noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/time_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: one-at-a-time-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - phrase

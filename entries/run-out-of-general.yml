@@ -1,0 +1,31 @@
+id: run-out-of-general
+language: en
+word: "run out of"
+part_of_speech: "phrasal verb"
+meaning: "耗尽；用完某种资源。"
+example: "The cart ran out of power halfway up the hill."
+notes: |-
+  发音提示：run /rʌn/ [1]；out /aʊt/ [2]；of /əv/ [3]
+
+  风扇运转时会耗电。电量用完后，先停下耗电装置，等电量恢复。
+  玩法来源：[4]
+
+  The battery ran out. 强调电量耗尽。We ran out of batteries. 表示我们用光了电池。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2] [3]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · run verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/run_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · out adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/out_1 | US, accessed 2026-12-26
+  [3] Oxford Advanced Learner’s Dictionary · of preposition | https://www.oxfordlearnersdictionaries.com/us/definition/english/of | US, accessed 2026-12-26
+  [4] QuestFern · TotK Zonai Devices | https://questfern.com/totk/guides/zonai-devices/
+added_on: "2026-12-26"
+learning_priority: 1
+audio: run-out-of-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

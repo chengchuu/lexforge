@@ -1,0 +1,30 @@
+id: battery-life-engineering
+language: en
+word: "battery life"
+pronunciation: "/ˈbæt̬.ɚ.i ˌlaɪf/"
+part_of_speech: "noun phrase"
+meaning: "电池续航时间；一次充电能使用多久。"
+example: "How can I extend the cart's battery life?"
+notes: |-
+  要让组装的装置多运行一会儿，可以接上 Battery 临时供电。
+  玩法来源：[1]
+
+  这里关心的是能连续运行多久。讨论电池能用多少年时，battery life 也可以指使用寿命。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Kiranico · Battery | https://zelda.kiranico.com/totk/data/zonai_devices/SpObj_EnergyBank_A_01
+  [2] Cambridge Dictionary · battery life | https://dictionary.cambridge.org/us/dictionary/english/battery-life | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+prerequisites:
+  - battery-engineering
+audio: battery-life-engineering.mp3
+tags:
+  - game
+  - zelda-totk
+  - engineering
+  - phrase

@@ -1,0 +1,30 @@
+id: rice-bowl-food
+language: en
+word: "rice bowl"
+part_of_speech: "noun phrase"
+meaning: "盖饭；盛在碗里的米饭配上浇头。"
+example: "I made a rice bowl with meat and vegetables."
+notes: |-
+  发音提示：rice /raɪs/ [1]；bowl /bəʊl/ [2]
+
+  给 Argus 做饭时，先看营地的食谱。交付前核对料理名是不是 Meat and Rice Bowl。
+  玩法来源：[3]
+
+  a bowl of rice 说的是一碗米饭。菜单上的 rice bowl 往往指一份带配菜的饭。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · rice noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/rice | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · bowl noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/bowl | US, accessed 2026-12-26
+  [3] PowerPyx · Gourmets Gone Missing Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-gourmets-gone-missing-walkthrough/
+added_on: "2026-12-26"
+learning_priority: 2
+audio: rice-bowl-food.mp3
+tags:
+  - game
+  - zelda-totk
+  - food
+  - phrase

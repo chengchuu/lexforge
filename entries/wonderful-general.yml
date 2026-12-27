@@ -1,0 +1,22 @@
+id: wonderful-general
+language: en
+word: "wonderful"
+pronunciation: "/ˈwʌndərfl/"
+part_of_speech: "adjective"
+meaning: "极好的；令人愉快的。"
+example: "That's wonderful news!"
+notes: |-
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · wonderful adjective | https://www.oxfordlearnersdictionaries.com/us/definition/english/wonderful | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: wonderful-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - adjective

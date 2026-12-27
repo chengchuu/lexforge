@@ -1,0 +1,28 @@
+id: instead-of-communication
+language: en
+word: "instead of"
+pronunciation: "/ɪnˈsted əv/"
+part_of_speech: "preposition"
+meaning: "代替；说明选择了另一种做法。"
+example: "I kept trying to attach the stake instead of releasing it."
+notes: |-
+  用究极手把固定桩尖端插进能固定的表面，接着放开桩。这里练习的是松开，和用 Attach 连接两个零件的操作不同。
+  玩法来源：[1]
+
+  instead of 后面接名词或动词的 -ing 形式。也可以说 I checked the source instead of editing the generated file.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Gamer Guides · How to Use Zonai Stake Devices in Tears of the Kingdom | https://www.gamerguides.com/the-legend-of-zelda-tears-of-the-kingdom/guide/zonai-devices/types/how-to-use-zonai-stake-devices-in-tears-of-the-kingdom
+  [2] Oxford Advanced Learner’s Dictionary · instead of preposition | https://www.oxfordlearnersdictionaries.com/us/definition/english/instead-of | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: instead-of-communication.mp3
+tags:
+  - game
+  - zelda-totk
+  - communication
+  - phrase

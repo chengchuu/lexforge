@@ -1,0 +1,24 @@
+id: hate-general
+language: en
+word: "hate"
+pronunciation: "/heɪt/"
+part_of_speech: "verb"
+meaning: "讨厌；憎恨。"
+example: "I hate losing progress after a long climb."
+notes: |-
+  I hate waiting. 表达感受。描述刚才打中了什么，用 I hit the target.
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · hate verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/hate_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: hate-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

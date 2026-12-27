@@ -1,0 +1,33 @@
+id: charged-attack-combat
+language: en
+word: "charged attack"
+part_of_speech: "noun phrase"
+meaning: "蓄力攻击；积蓄力量后使出的攻击。"
+example: "How do I perform a charged attack?"
+notes: |-
+  发音提示：charged /tʃɑːrdʒd/ [1]；attack /əˈtæk/ [2]
+
+  想使出蓄力攻击，要持续按住 Y。换用不同类型的武器，可以使出不同的蓄力招式。
+  玩法来源：[3]
+
+  charge 是蓄力动作，charging 表示正在蓄力，charged 在这里修饰 attack。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · charge verb (charged) | https://www.oxfordlearnersdictionaries.com/us/definition/english/charge_2 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · attack noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/attack_1 | US, accessed 2026-12-26
+  [3] Nintendo · More tips for your The Legend of Zelda: Tears of the Kingdom adventures! | https://www.nintendo.com/en-gb/News/2023/July/More-tips-for-your-The-Legend-of-Zelda-Tears-of-the-Kingdom-adventures--2411783.html
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - charge-attack-combat
+  - attack-combat
+audio: charged-attack-combat.mp3
+tags:
+  - game
+  - zelda-totk
+  - combat
+  - phrase

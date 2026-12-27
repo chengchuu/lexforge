@@ -1,0 +1,24 @@
+id: glitter-general
+language: en
+word: "glitter"
+pronunciation: "/ˈɡlɪtər/"
+part_of_speech: "verb"
+meaning: "闪耀；反射出许多明亮的光点。"
+example: "The jewels glittered in the light."
+notes: |-
+  glitter 和 sparkle 都能形容点点闪光，glitter 常突出光亮夺目。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · glitter verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/glitter_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: glitter-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - verb

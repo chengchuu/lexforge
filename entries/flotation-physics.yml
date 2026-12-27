@@ -1,0 +1,30 @@
+id: flotation-physics
+language: en
+word: "flotation"
+pronunciation: "/fləʊˈteɪʃn/"
+part_of_speech: "noun"
+meaning: "漂浮；使物体浮在水面上的作用。"
+example: "The logs provide flotation for the raft."
+notes: |-
+  在 Rasiwak Shrine 组装渡水装置时，用浮球托住平台，再用风扇推动。浮球在这里提供的是漂浮支撑。
+  玩法来源：[1]
+
+  float 是动词，flotation 可以指使物体漂浮的作用，buoyancy 指浮力。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] PowerPyx · Rasiwak Shrine Walkthrough | https://www.powerpyx.com/zelda-tears-of-the-kingdom-rasiwak-shrine-walkthrough/
+  [2] Oxford Advanced Learner’s Dictionary · flotation noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/flotation | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+prerequisites:
+  - float-physics
+audio: flotation-physics.mp3
+tags:
+  - game
+  - zelda-totk
+  - puzzle
+  - noun

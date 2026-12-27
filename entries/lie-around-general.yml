@@ -1,0 +1,26 @@
+id: lie-around-general
+language: en
+word: "lie around"
+part_of_speech: "phrasal verb"
+meaning: "随处放着；散落在周围。"
+example: "Several spare parts were lying around near the cart."
+notes: |-
+  发音提示：lie /laɪ/ [1]；around /əˈraʊnd/ [2]
+
+  这里的 lie 表示东西放在某处。描述当时的场景可用 were lying around。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · lie1 verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/lie1_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary · around adverb | https://www.oxfordlearnersdictionaries.com/us/definition/english/around_2 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: lie-around-general.mp3
+tags:
+  - game
+  - zelda-totk
+  - general
+  - phrase

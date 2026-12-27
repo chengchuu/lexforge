@@ -1,0 +1,28 @@
+id: fill-general
+language: en
+word: "fill"
+pronunciation: "/fɪl/"
+part_of_speech: verb
+meaning: "填满；装满；填写。"
+example: "Fill in the form before paying the fee."
+notes: |-
+  fill a bottle with water 是把瓶子装满水，fill in a form 是填写表格。
+
+  听 fill /fɪl/ [1] 和 fee /fiː/ [2] 时，先辨别元音，再听词尾有没有 /l/。
+
+  Source: lexforge/20261226-Word-Distinctions-TypeScript.md. Source form: fill vs. fee.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary — fill verb | https://www.oxfordlearnersdictionaries.com/us/definition/english/fill_1 | US, accessed 2026-12-26
+  [2] Oxford Advanced Learner’s Dictionary — fee noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/fee | US, accessed 2026-12-26
+related_entries:
+  - fee-general
+added_on: "2026-12-26"
+learning_priority: 1
+audio: fill-general.mp3
+tags:
+  - general
+  - verb
+  - pronunciation-confusion

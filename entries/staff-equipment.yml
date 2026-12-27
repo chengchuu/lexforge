@@ -1,0 +1,24 @@
+id: staff-equipment
+language: en
+word: "staff"
+pronunciation: "/stæf/"
+part_of_speech: "noun"
+meaning: "长杖；行走时用来支撑身体的长棍。"
+example: "The traveler leaned on a wooden staff."
+notes: |-
+  a wooden staff 指一根木杖。the hotel staff 中的 staff 则泛指酒店员工。
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Oxford Advanced Learner’s Dictionary · staff noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/staff_1 | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 2
+audio: staff-equipment.mp3
+tags:
+  - game
+  - zelda-totk
+  - equipment
+  - noun

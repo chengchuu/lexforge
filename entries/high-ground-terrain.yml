@@ -1,0 +1,26 @@
+id: high-ground-terrain
+language: en
+word: "high ground"
+pronunciation: "/ˈhaɪ ɡraʊnd/"
+part_of_speech: "noun phrase"
+meaning: "高地；比周围更高的地方。"
+example: "We moved to high ground to get a better view."
+notes: |-
+  对付背上有平台的岩家巨人时，可以从附近高地滑翔到它背上，接近矿石弱点。
+  玩法来源：[1]
+
+  Source: game-zelda-sources/20261226-lexforge-collect.md.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] VGKAMI · How to Beat Battle Talus in Zelda: Tears of the Kingdom | https://vgkami.com/how-to-beat-battle-talus-in-zelda-tears-of-the-kingdom/
+  [2] Oxford Advanced Learner’s Dictionary · high ground noun | https://www.oxfordlearnersdictionaries.com/us/definition/english/high-ground | US, accessed 2026-12-26
+added_on: "2026-12-26"
+learning_priority: 1
+audio: high-ground-terrain.mp3
+tags:
+  - game
+  - zelda-totk
+  - terrain
+  - phrase
