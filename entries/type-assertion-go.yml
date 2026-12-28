@@ -21,7 +21,7 @@ notes: |-
   两次结果的类型断言在运行时检查接口值。值不是 int 时，结果是 0 和 false。这与 TypeScript 里编译期的 as 不同。
   Reference: [3]
 
-  Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+  Source: lexforge/SHARED_WORD_AUDIO_PLAN.md.
 
   Pronunciation source: [1] [2]
 

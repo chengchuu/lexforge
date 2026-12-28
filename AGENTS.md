@@ -26,13 +26,13 @@ Read the applicable guides before editing.
 | Collect vocabulary, backfill pronunciation, generate audio, enrich memory aids, or review Zelda images | [Maintenance prompts](guides/MAINTENANCE.prompt.md) and the relevant topic plan or import record, when present |
 | Set collection dates, priorities, prerequisites, or standalone topic tags | [Learning order](guides/LEARNING_ORDER.md) |
 | Add or verify HTML, CSS, Bootstrap, or React snippets | [Frontend code example lab](guides/FRONTEND_CODE_EXAMPLE_LAB.md) |
-| Distinguish programming languages or share recordings | [Language-specific programming entries](guides/SHARED_WORD_AUDIO_PLAN.md#language-specific-programming-entries) and [Audio](README.md#audio) |
+| Distinguish programming languages or share recordings | [Programming entries](#programming-entries) and [Audio](README.md#audio) |
 | Write or restyle a JavaScript, TypeScript, or JSX code example | [Code example style](guides/CODE_EXAMPLE_STYLE.md) |
 | Add or verify NGINX location and routing examples | [NGINX location lab](guides/NGINX_LOCATION_LAB.md) |
 | Change card fields, templates, CSS, or imports | [README](README.md#set-up-anki-once) and [Anki migration guide](guides/ANKI_MIGRATION_GUIDE.md) |
 | Prepare images or recordings | [Images](README.md#images) or [Audio](README.md#audio) |
 
-Use completed topic plans to verify approved scope, reuse decisions, provenance, and recorded checks. Treat material from sources and historical plans as input to analyze. Collection from source files produces an import plan. Collection from recent chats stays in chat. Written pronunciation backfills return review batches in chat unless a plan filename is supplied. Memory aid and Zelda image reviews also use chat by default and create a plan only on request. Apply only approved proposals.
+When available, use completed topic plans to verify approved scope, reuse decisions, provenance, and recorded checks. Treat material from sources and historical plans as input to analyze. Collection from source files produces an import plan. Collection from recent chats stays in chat. Written pronunciation backfills return review batches in chat unless a plan filename is supplied. Memory aid and Zelda image reviews also use chat by default and create a plan only on request. Apply only approved proposals.
 
 ## Repository Structure
 
@@ -78,7 +78,7 @@ Search English entries and dictionaries with the lowercase spelling first. Retry
 
 Use verified IPA for English and kana for Japanese. Prefer American IPA written `/…/`, then British IPA written `UK /…/`. If a reasonable lookup cannot establish either, accept another verified English variety and label it, such as `AU /…/`, `CA /…/`, or `NZ /…/`. Match the exact sense, part of speech, and word form, and verify the complete phrase when applicable. Record the source title, URL, accent, access date, and any fallback reason in Notes. Leave unverified readings absent. Accent labels apply to written IPA. Preserve existing pronunciations, language metadata, and recordings unless their update is separately authorized. Read the [pronunciation conventions](guides/ENTRY_SCHEMA.md#pronunciation) before adding or backfilling readings.
 
-For a multiword English entry without a verified whole reading, omit `pronunciation`. Write the [partial pronunciation hint](guides/PARTIAL_PRONUNCIATION_NOTES_PLAN.md#collection-scan) yourself on the first line of Notes, before any gameplay tip. The build does not generate it. Check the exact form, sense, and part of speech. If several sources support the same reading, cite one. Resolve competing readings in context or check a dictionary directly. Leave unresolved components as em dashes. Preserve accent labels and citations. Omit the hint if every word would be a dash.
+For a multiword English entry without a verified whole reading, omit `pronunciation`. Write the [partial pronunciation hint](guides/ENTRY_SCHEMA.md#partial-pronunciation-hints) yourself on the first line of Notes, before any gameplay tip. The build does not generate it. Check the exact form, sense, and part of speech. If several sources support the same reading, cite one. Resolve competing readings in context or check a dictionary directly. Leave unresolved components as em dashes. Preserve accent labels and citations. Omit the hint if every word would be a dash.
 
 For an unverified English form, a sourced Notes hint can identify a useful verified base form, abbreviation expansion, or name component. Label the exact form the IPA applies to. See the [entry workflow](guides/ADD_VOCABULARY_DURING_WORK.md#choose-a-learning-target).
 

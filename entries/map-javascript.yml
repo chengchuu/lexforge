@@ -22,7 +22,7 @@ notes: |-
   Map.get 在键缺失和值为 undefined 时都返回 undefined。Map.has 只说明键是否存在。
   Reference: [1] [2]
 
-  Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+  Source: lexforge/SHARED_WORD_AUDIO_PLAN.md.
 
   Pronunciation source: [3]
 

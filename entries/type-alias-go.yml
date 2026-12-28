@@ -24,7 +24,7 @@ notes: |-
   BookingID 是 TicketID 的别名，二者类型相同，可以直接赋值。%T 打印原定义类型的名字。
   Reference: [3]
 
-  Source: guides/SHARED_WORD_AUDIO_PLAN.md.
+  Source: lexforge/SHARED_WORD_AUDIO_PLAN.md.
 
   Pronunciation source: [1] [2]
 

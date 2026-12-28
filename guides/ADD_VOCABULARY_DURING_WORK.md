@@ -21,7 +21,7 @@ For useful compounds, reuse matching component entries and add missing component
 
 For [English pronunciation](ENTRY_SCHEMA.md#pronunciation), search the collection and dictionaries in lowercase first. Retry the original spelling if needed. Keep the displayed spelling and reuse a cited reading only after checking the word form, sense, part of speech, and pronunciation in context.
 
-When a new multiword English entry has no sourced reading for the whole expression and a component reading can be verified from a cited entry or directly from a dictionary, add a component-reading hint in Notes and leave `pronunciation` empty. Follow [Partial pronunciation hints](PARTIAL_PRONUNCIATION_NOTES_PLAN.md#collection-scan).
+When a new multiword English entry has no sourced reading for the whole expression and a component reading can be verified from a cited entry or directly from a dictionary, add a component-reading hint in Notes and leave `pronunciation` empty. Follow [Partial pronunciation hints](ENTRY_SCHEMA.md#partial-pronunciation-hints).
 
 If the new English entry's displayed form has no verified reading, check whether a related form offers a useful pronunciation hint. For example, for `quests` cite `quest` and label it `单数 quest`. Use the same approach for an inflected form's base form, an abbreviation's confirmed expansion, or a name's recognizable component. Open Notes with `发音提示：`, name the exact form each IPA transcription belongs to, and cite its source using the [Notes reference format](ENTRY_SCHEMA.md#notes-references). Preserve the source's accent label where applicable. Leave `pronunciation` empty until the displayed form itself is verified. Omit the hint if no useful reading can be verified.
 
