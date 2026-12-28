@@ -1,0 +1,28 @@
+id: function-javascript
+language: en
+word: "function"
+pronunciation: "/ˈfʌŋk.ʃən/"
+part_of_speech: noun
+meaning: "JavaScript 函数，箭头函数的表达式体隐式返回结果。"
+example: "This arrow function doubles its input."
+code_example: |-
+  const double = n => n * 2;
+  console.log(double(6));
+  // 12
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN Web Docs — Functions | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions
+  [2] Cambridge Dictionary — function (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/function
+audio: function-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+tags:
+  - tech
+  - programming
+  - javascript
+  - noun
+  - code-js

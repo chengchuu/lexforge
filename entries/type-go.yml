@@ -1,0 +1,36 @@
+id: type-go
+language: en
+word: "type"
+pronunciation: "/taɪp/"
+part_of_speech: noun
+meaning: "Go 类型，用 type 定义具有独立身份的命名类型。"
+example: "The new type has its own name."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  type Count int
+
+  func main() {
+      var n Count = 3
+      fmt.Printf("%T: %d\n", n, n)
+      // main.Count: 3
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] The Go Programming Language Specification | https://go.dev/ref/spec
+  [2] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+audio: type-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+tags:
+  - tech
+  - programming
+  - go
+  - noun
+  - code-go

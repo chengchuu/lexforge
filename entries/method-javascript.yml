@@ -1,0 +1,35 @@
+id: method-javascript
+language: en
+word: "method"
+pronunciation: "/ˈmɛθəd/"
+part_of_speech: noun
+meaning: "JavaScript 方法，用对象方法简写访问接收者。"
+example: "The method reads the name from the object."
+code_example: |-
+  const user = {
+    name: "Ada",
+    greet() {
+      return this.name;
+    },
+  };
+  console.log(user.greet());
+  // Ada
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN Web Docs — Working with objects | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects
+  [2] Collins Dictionary — method; method in American English | https://www.collinsdictionary.com/dictionary/english/method | (accent: US; accessed 2026-11-18).
+audio: method-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+prerequisites:
+  - function-javascript
+tags:
+  - tech
+  - programming
+  - javascript
+  - noun
+  - code-js

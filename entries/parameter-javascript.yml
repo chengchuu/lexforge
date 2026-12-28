@@ -1,0 +1,32 @@
+id: parameter-javascript
+language: en
+word: "parameter"
+pronunciation: "/pəˈræmətər/"
+part_of_speech: noun
+meaning: "JavaScript 形参，解构形参从传入的对象取值。"
+example: "The function extracts the name from its parameter."
+code_example: |-
+  function label({ name }) {
+    return name;
+  }
+  console.log(label({ name: "Ada" }));
+  // Ada
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN Web Docs — Destructuring | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring
+  [2] Collins Dictionary — parameter; parameter in American English | https://www.collinsdictionary.com/dictionary/english/parameter | (accent: US; accessed 2026-11-18).
+audio: parameter-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+prerequisites:
+  - function-javascript
+tags:
+  - tech
+  - programming
+  - javascript
+  - noun
+  - code-js

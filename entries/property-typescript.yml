@@ -1,0 +1,33 @@
+id: property-typescript
+language: en
+word: "property"
+pronunciation: "/ˈprɑpərti/"
+part_of_speech: noun
+meaning: "TypeScript 属性，在对象类型中规定成员值的类型。"
+example: "The count property must be a number."
+code_example: |-
+  const item: { count: number } = {
+    count: 3,
+  };
+  item.count += 1;
+  console.log(item.count);
+  // 4
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — Everyday types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  [2] Collins Dictionary — property; property in American English | https://www.collinsdictionary.com/dictionary/english/property | (accent: US; accessed 2026-11-18).
+audio: property-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+prerequisites:
+  - type-tech
+tags:
+  - tech
+  - programming
+  - typescript
+  - noun
+  - code-ts

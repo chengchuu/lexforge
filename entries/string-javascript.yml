@@ -1,0 +1,28 @@
+id: string-javascript
+language: en
+word: "string"
+pronunciation: "/strɪŋ/"
+part_of_speech: noun
+meaning: "JavaScript 字符串，length 统计 UTF-16 码元，展开会按码点迭代。"
+example: "The emoji takes up two code units in this string."
+code_example: |-
+  const s = "😀";
+  console.log(s.length, [...s].length);
+  // 2 1
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN Web Docs — String | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+  [2] Cambridge Dictionary — string (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/string
+audio: string-typescript.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+tags:
+  - tech
+  - programming
+  - javascript
+  - noun
+  - code-js

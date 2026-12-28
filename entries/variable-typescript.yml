@@ -1,0 +1,31 @@
+id: variable-typescript
+language: en
+word: "variable"
+pronunciation: "/ˈver.i.ə.bəl/"
+part_of_speech: noun
+meaning: "TypeScript 变量，联合类型约束后续可赋的值。"
+example: "This variable can hold a string or a number."
+code_example: |-
+  let id: string | number = 7;
+  id = "A7";
+  console.log(id);
+  // A7
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — Everyday types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  [2] Cambridge Dictionary — variable (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/variable
+audio: variable-go.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+prerequisites:
+  - type-tech
+tags:
+  - tech
+  - programming
+  - typescript
+  - noun
+  - code-ts

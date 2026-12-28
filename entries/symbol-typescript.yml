@@ -1,0 +1,33 @@
+id: symbol-typescript
+language: en
+word: "Symbol"
+pronunciation: "/ˈsɪmbəl/"
+part_of_speech: noun
+meaning: "TypeScript 的 unique symbol 类型让属性键具有唯一的类型标识。"
+example: "A unique symbol serves as a property key."
+code_example: |-
+  const key: unique symbol = Symbol();
+  const user: { [key]: number } = {
+    [key]: 7,
+  };
+  console.log(user[key]);
+  // 7
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — Symbols | https://www.typescriptlang.org/docs/handbook/symbols.html
+  [2] Collins Dictionary — symbol; American English | https://www.collinsdictionary.com/dictionary/english/symbol | (accent: US; accessed 2026-11-22).
+audio: symbol-javascript.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - type-tech
+tags:
+  - tech
+  - programming
+  - typescript
+  - noun
+  - code-ts

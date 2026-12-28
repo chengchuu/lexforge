@@ -9,6 +9,7 @@ LexForge turns vocabulary and concepts encountered during work and learning into
 - [Learning order](#learning-order)
 - [Export a plain-text word list](guides/WORD_LIST_EXPORT.md)
 - [Set up Anki once](#set-up-anki-once)
+  - [Card badges](#card-badges)
   - [Example speech](#example-speech)
   - [Larger AnkiDroid answer buttons](#larger-ankidroid-answer-buttons)
   - [Import and update](#import-and-update)
@@ -97,7 +98,25 @@ Front template:
 <script>
 (function () {
   var card = document.querySelector(".lexforge-card");
-  var badges = {"code-js": ["_code-js.png", "JavaScript"], "code-ts": ["_code-ts.png", "TypeScript"], "code-go": ["_code-go.png", "Go"]};
+  var badges = {
+    "code-js": ["_code-js.png", "JavaScript"],
+    "code-ts": ["_code-ts.png", "TypeScript"],
+    "code-go": ["_code-go.png", "Go"],
+    "code-react": ["_code-react.png", "React"],
+    "code-html": ["_code-html.png", "HTML"],
+    "code-css": ["_code-css.png", "CSS"],
+    "code-bootstrap": ["_code-bootstrap.png", "Bootstrap"],
+    "code-docker": ["_code-docker.png", "Docker"],
+    "code-nginx": ["_code-nginx.png", "NGINX"],
+    "badge-totk": ["_badge-totk.png", "TOTK"],
+    "badge-git": ["_badge-git.png", "Git"],
+    "badge-finance": ["_badge-finance.png", "Finance"],
+    "badge-anime": ["_badge-anime.png", "Anime"],
+    "badge-tokusatsu": ["_badge-tokusatsu.png", "Tokusatsu"],
+    "badge-restaurant": ["_badge-restaurant.png", "Restaurant"],
+    "badge-codex": ["_badge-codex.png", "Codex"],
+    "badge-agent-harness": ["_badge-agent-harness.png", "Agent"]
+  };
   var matched = [];
   "{{Tags}}".split(/\s+/).forEach(function (tag) {
     if (Object.prototype.hasOwnProperty.call(badges, tag)) matched.push(tag);
@@ -151,7 +170,25 @@ Back template:
 <script>
 (function () {
   var card = document.querySelector(".lexforge-card");
-  var badges = {"code-js": ["_code-js.png", "JavaScript"], "code-ts": ["_code-ts.png", "TypeScript"], "code-go": ["_code-go.png", "Go"]};
+  var badges = {
+    "code-js": ["_code-js.png", "JavaScript"],
+    "code-ts": ["_code-ts.png", "TypeScript"],
+    "code-go": ["_code-go.png", "Go"],
+    "code-react": ["_code-react.png", "React"],
+    "code-html": ["_code-html.png", "HTML"],
+    "code-css": ["_code-css.png", "CSS"],
+    "code-bootstrap": ["_code-bootstrap.png", "Bootstrap"],
+    "code-docker": ["_code-docker.png", "Docker"],
+    "code-nginx": ["_code-nginx.png", "NGINX"],
+    "badge-totk": ["_badge-totk.png", "TOTK"],
+    "badge-git": ["_badge-git.png", "Git"],
+    "badge-finance": ["_badge-finance.png", "Finance"],
+    "badge-anime": ["_badge-anime.png", "Anime"],
+    "badge-tokusatsu": ["_badge-tokusatsu.png", "Tokusatsu"],
+    "badge-restaurant": ["_badge-restaurant.png", "Restaurant"],
+    "badge-codex": ["_badge-codex.png", "Codex"],
+    "badge-agent-harness": ["_badge-agent-harness.png", "Agent"]
+  };
   var matched = [];
   "{{Tags}}".split(/\s+/).forEach(function (tag) {
     if (Object.prototype.hasOwnProperty.call(badges, tag)) matched.push(tag);
@@ -450,11 +487,37 @@ The styling uses Anki's [night-mode class](https://docs.ankiweb.net/templates/st
 
 The front shows the word, with pronunciation and audio when available. The back adds part of speech, an optional image, meaning, optional context, a prose example, a code example, memory aids, related entries, and notes. A populated `CodeExample` appears below the prose example and preserves indentation. At viewport widths of 480 CSS pixels or less, long lines wrap visually. Wider screens keep horizontal scrolling inside the code block. To apply wrapping to installed cards, replace Styling and sync. To refresh edited snippets, [reimport the export](#import-and-update) as well. Read Aloud uses only the prose example. Absent sections leave no labels, spacing, or replay controls. Japanese pronunciation uses kana.
 
-Tags remain available for Anki searches and filtering, including derived language tags such as `lang-en`, but the tag text is hidden on cards. An entry with exactly one of `code-js`, `code-ts`, or `code-go` shows that language's wordmark beside the headword on both sides. The template reads `{{Tags}}` and appends `_code-js.png`, `_code-ts.png`, or `_code-go.png`. The alternative text is JavaScript, TypeScript, or Go. An entry without one of those tags does not reserve badge space. Copy `media/_code-js.png`, `media/_code-ts.png`, and `media/_code-go.png` into the Anki media folder once; the TSV does not repeat them on each note. The per-entry `Image` field remains the learning illustration. These three files are locally drawn wordmarks, not the language vendors' logos. Replace the front template, back template, and styling in the installed note type, then sync. That update also keeps tag text hidden. It does not require a TSV reimport or audio regeneration.
-
 Both sides render pronunciation and word audio explicitly, once per side. They share a row: long readings wrap while the native replay icon stays beside the reading. Missing pronunciation or audio fields do not leave an empty row.
 
 Word and example replay controls use 24px icons inside 44px touch targets. On renderers supporting `:focus-visible`, ordinary taps do not leave an outline; keyboard focus remains visible. Older renderers retain the focus outline. To apply this styling-only update, replace **Styling** in the existing note type and sync; no TSV reimport or audio regeneration is needed.
+
+### Card badges
+
+One explicit badge tag displays a wordmark beside the headword on both sides. The templates read `{{Tags}}` and hide the tag text. Topic tags remain searchable in Anki. Without a badge tag, the card reserves no space for a wordmark. The `Image` field remains available for a learning illustration.
+
+| Label | Badge tag | Shared file |
+| --- | --- | --- |
+| JavaScript | `code-js` | `_code-js.png` |
+| TypeScript | `code-ts` | `_code-ts.png` |
+| Go | `code-go` | `_code-go.png` |
+| React | `code-react` | `_code-react.png` |
+| HTML | `code-html` | `_code-html.png` |
+| CSS | `code-css` | `_code-css.png` |
+| Bootstrap | `code-bootstrap` | `_code-bootstrap.png` |
+| Docker | `code-docker` | `_code-docker.png` |
+| NGINX | `code-nginx` | `_code-nginx.png` |
+| TOTK | `badge-totk` | `_badge-totk.png` |
+| Git | `badge-git` | `_badge-git.png` |
+| FIN (Finance) | `badge-finance` | `_badge-finance.png` |
+| Anime | `badge-anime` | `_badge-anime.png` |
+| Toku (Tokusatsu) | `badge-tokusatsu` | `_badge-tokusatsu.png` |
+| Dine (Restaurant) | `badge-restaurant` | `_badge-restaurant.png` |
+| Codex | `badge-codex` | `_badge-codex.png` |
+| Agent (Agent Harness) | `badge-agent-harness` | `_badge-agent-harness.png` |
+
+Copy the shared PNGs from `media/` into Anki's collection media folder once. The underscore prefix keeps these template assets separate from individual note references. The wordmarks are locally drawn. Use the [badge selection rules](guides/ENTRY_SCHEMA.md#card-badges) when editing entries.
+
+When upgrading, copy any missing files in the table. Replace both card templates, keep the current Styling and [reimport the complete TSV](#import-and-update) with updates matched by ID and column 19 mapped to tags. Check for stale badge tags on existing notes, then sync the note type, notes and media. No new note fields or audio files are required.
 
 ### Example speech
 

@@ -1,0 +1,34 @@
+id: bigint-typescript
+language: en
+word: "BigInt"
+part_of_speech: noun
+meaning: "TypeScript 中用 bigint 约束大整数运算的两个操作数。"
+example: "Both operands in this calculation are BigInt values."
+code_example: |-
+  function twice(n: bigint): bigint {
+    return n * 2n;
+  }
+  console.log(String(twice(3n)));
+  // 6
+notes: |-
+  发音提示：组成词 big /bɪɡ/ [1]；int 的完整形式 integer /ˈɪn.tə.dʒɚ/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — big | https://dictionary.cambridge.org/dictionary/english/big | 美式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — integer | https://dictionary.cambridge.org/dictionary/english/integer | 美式英语，查阅于 2026-12-14
+  [3] TypeScript 3.2 — BigInt | https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-2.html
+audio: bigint-javascript.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - type-tech
+tags:
+  - tech
+  - programming
+  - typescript
+  - noun
+  - code-ts

@@ -1,0 +1,29 @@
+id: variable-javascript
+language: en
+word: "variable"
+pronunciation: "/ˈver.i.ə.bəl/"
+part_of_speech: noun
+meaning: "JavaScript 变量，let 声明的绑定可以重新赋值。"
+example: "The variable holds the current count."
+code_example: |-
+  let count = 1;
+  count += 1;
+  console.log(count);
+  // 2
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN Web Docs — Grammar and types | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types
+  [2] Cambridge Dictionary — variable (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/variable
+audio: variable-go.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+tags:
+  - tech
+  - programming
+  - javascript
+  - noun
+  - code-js

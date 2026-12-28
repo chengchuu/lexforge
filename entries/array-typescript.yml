@@ -1,0 +1,31 @@
+id: array-typescript
+language: en
+word: "array"
+pronunciation: "/əˈreɪ/"
+part_of_speech: noun
+meaning: "TypeScript 数组，声明元素类型，限制可加入的值。"
+example: "This array can only hold strings."
+code_example: |-
+  const names: string[] = [ "Ada" ];
+  names.push("Lin");
+  console.log(names.length);
+  // 2
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — Everyday types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+  [2] Collins Dictionary — array; array in American English | https://www.collinsdictionary.com/dictionary/english/array | (accent: US; accessed 2026-11-18).
+audio: array-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+prerequisites:
+  - string-typescript
+tags:
+  - tech
+  - programming
+  - typescript
+  - noun
+  - code-ts

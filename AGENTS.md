@@ -48,7 +48,7 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 - Store one YAML mapping per lowercase kebab-case `.yml` file directly under `entries/`. Use two-space indentation, no tabs for indentation, and the field names from the [entry schema](guides/ENTRY_SCHEMA.md).
 - Supply nonempty `id`, `language`, `word`, and `meaning`. Omit unused optional fields. For the supported nullable text fields, follow the schema guide.
 - Use globally unique, stable lowercase kebab-case IDs. Anki matches updates by ID. Within each entry, use distinct lowercase kebab-case tags and let the exporter add the language tag. The source filename can differ from the ID.
-- Search for the same word, language, and meaning before creating an entry. Reuse matching entries and preserve unrelated fields. Use distinct IDs for distinct meanings. Repeated-word warnings compare normalized words within the same canonical language and require human evaluation of meaning.
+- Search for the same word, language, and meaning before creating an entry. For programming examples, also check the demonstrated technology. Reuse matching entries and preserve unrelated fields. Use distinct IDs for distinct meanings. Repeated-word warnings compare normalized words within the same canonical language and require human evaluation of meaning.
 - Choose useful modern senses, natural collocations, and examples suited to actual use. Prefer the technical sense where the entry is technical. Reuse existing vocabulary in examples when it fits naturally.
 - Prefer dictionary headwords and keep useful fixed expressions, grammatical forms, and naturally plural forms. Put freely assembled sentences in examples or Notes unless the phrase is itself a learning target. For compounds, reuse useful standalone components and add only meaningful missing targets within the approved scope.
 - Word can name a concept and Meaning can state its principle. Keep detailed explanation in plain-text Notes. Omit optional sections that add no value, and keep their labels and spacing conditional in templates. Add no question-and-answer fields or Notes length limit.
@@ -62,14 +62,16 @@ Run project commands from the repository root with Go 1.25 or later. See `go.mod
 
 ### Zelda gameplay checks
 
+- Use the [TOTK badge](guides/ENTRY_SCHEMA.md#tears-of-the-kingdom-badge) for game-specific learning targets. Keep general vocabulary unbadged even when tagged `zelda-totk`. Select at most one badge per card.
+
 - For every Tears of the Kingdom import, review each new, updated, or reused stable ID once, including shared entries and components. Check the intended sense and existing Notes even when the entry already has the `zelda-totk` tag. Follow the [gameplay review procedure](guides/MAINTENANCE.prompt.md#zelda-gameplay-checks).
 - Verify a concrete in-game use against evidence from this game. Preserve accurate, sourced gameplay. Add a concise Chinese paragraph and citation where useful and authorized. A game-themed example, name, image, or citation marker alone does not establish gameplay.
 - Account for every ID in the import plan or report. Distinguish proposed additions from completed edits. Report totals for added, already covered, not applicable, and deferred entries after implementation. Explain exclusions and evidence gaps outside the cards. Check the exported Notes against the approved text and citations.
 
 ### Programming entries
 
-- Reuse one entry when the rule and example apply across languages. When the rule differs, keep existing IDs and give new entries a language suffix and topic tag. Name the programming language in the meaning or context. Keep the spoken headword in `word` and its natural language in `language`.
-- Select at most one badge for the snippet with `code-js`, `code-ts`, or `code-go`. Topic tags alone do not select a badge. For example, [array-tech](entries/array-tech.yml) demonstrates JavaScript and [array-go](entries/array-go.yml) demonstrates Go. Both use `array-tech.mp3`.
+- Use one card per independently useful technology example, even when two languages share a rule. Check for an existing example in the target technology before proposing an addition. Keep existing IDs and use a technology suffix and topic tag for new entries. Name the technology in the meaning or context. Keep the spoken headword in `word` and its natural language in `language`.
+- Select one [technology badge](guides/ENTRY_SCHEMA.md#technology-badges) for the primary teaching target of an unambiguous code, command or configuration example. For example, [array-tech](entries/array-tech.yml) demonstrates JavaScript and [array-go](entries/array-go.yml) demonstrates Go. Both use `array-tech.mp3`.
 - Put runnable snippets in `code_example` when they demonstrate the concept. Use a literal YAML block (`|-`) for multiline code, without Markdown fences. Keep prose examples separate for Read Aloud. Follow the [code example style](guides/CODE_EXAMPLE_STYLE.md) for all languages. Aim for 36 columns, review lines over 60, and keep explanations above statements and expected results below them. Preserve directives and literal values.
 
 ### Pronunciation
@@ -98,7 +100,7 @@ Set `added_on` to the first collection date for new entries as a quoted `YYYY-MM
 
 ## Images
 
-- Both [card templates](README.md#set-up-anki-once) read `{{Tags}}` to show a badge beside the word. Copy `media/_code-js.png`, `media/_code-ts.png`, and `media/_code-go.png` to Anki media once during setup. Keep these shared files out of the per-entry `image` field. When changing badge support, update `codeBadgeFiles` in `entries.go` and both template mappings together.
+- Both [card templates](README.md#set-up-anki-once) read `{{Tags}}` to show a badge beside the word. Copy the [shared badge PNGs](README.md#card-badges) to Anki media once during setup. Keep these shared files out of the per-entry `image` field. When changing badge support, update `badgeFiles` in `entries.go` and both template mappings together.
 - Use one `media/<id>.jpg` or `media/<id>.png` per illustrated entry. Record provenance in Notes, identify original mnemonic illustrations, and verify redistribution terms for third-party assets before adding them. Check that the image conveys the entry's meaning at card size.
 - Use the [image workflow](README.md#images) for resizing and import. The optimizer reads lowercase `.jpg` and `.png` files directly under the input directory, rejects sources over 25 million pixels, fully decodes accepted inputs, and writes files at most 200 pixels wide and 250 KiB to a new output directory. Collection validation checks the filename, nonempty regular-file status, and format header. Check dimensions, byte size, and full decoding when reviewing actual assets.
 

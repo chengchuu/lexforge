@@ -1,0 +1,36 @@
+id: form-react
+language: en
+word: "form"
+pronunciation: "/fɔːrm/"
+part_of_speech: noun
+meaning: "React 表单，组件通过 onSubmit 处理提交并阻止页面导航。"
+example: "The form handles submission without reloading the page."
+code_example: |-
+  export default function Demo() {
+    function save(e) {
+      e.preventDefault();
+      console.log("saved");
+    }
+    return (
+      <form onSubmit={save}>
+        <button type="submit">Save</button>
+      </form>
+    );
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] React — <form> | https://react.dev/reference/react-dom/components/form
+  [2] Cambridge Dictionary — form (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/form
+audio: form-html.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+tags:
+  - tech
+  - frontend
+  - react
+  - noun
+  - code-react

@@ -3,6 +3,7 @@ package vocabulary
 import (
 	"bytes"
 	"encoding/csv"
+	"encoding/json"
 	"fmt"
 	"image"
 	"image/jpeg"
@@ -242,20 +243,20 @@ func TestSharedAudio(t *testing.T) {
 		}
 	})
 
-	t.Run("code badges", func(t *testing.T) {
+	t.Run("card badges", func(t *testing.T) {
 		pixel := image.NewRGBA(image.Rect(0, 0, 1, 1))
 		var pngImage bytes.Buffer
 		if err := png.Encode(&pngImage, pixel); err != nil {
 			t.Fatal(err)
 		}
 		root := t.TempDir()
-		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [code-unit-tech]\n")
+		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [code-unit-tech, zelda-totk, git, finance, anime, tokusatsu, restaurant, codex-cli, agent-harness]\n")
 		if _, _, err := Load(root); err != nil {
-			t.Fatalf("ordinary code tag: %v", err)
+			t.Fatalf("ordinary topic tags: %v", err)
 		}
 		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [code-js, code-go]\n")
 		_, _, err := Load(root)
-		if err == nil || !strings.Contains(err.Error(), "at most one programming badge") || !strings.Contains(err.Error(), "code-js and code-go") {
+		if err == nil || !strings.Contains(err.Error(), "at most one card badge") || !strings.Contains(err.Error(), "code-js and code-go") {
 			t.Fatalf("two badges: %v", err)
 		}
 		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [code-js]\n")
@@ -263,10 +264,30 @@ func TestSharedAudio(t *testing.T) {
 		if err == nil || !strings.Contains(err.Error(), "media/_code-js.png") {
 			t.Fatalf("missing badge: %v", err)
 		}
+		writeFile(t, root, "media/_code-js.png", "invalid")
+		if _, _, err := Load(root); err == nil || !strings.Contains(err.Error(), "valid png header") {
+			t.Fatalf("invalid badge: %v", err)
+		}
 		writeFile(t, root, "media/_code-js.png", pngImage.String())
 		entries, _, err := Load(root)
 		if err != nil || len(entries) != 1 || len(entries[0].Tags) != 1 {
 			t.Fatalf("valid badge: %v", err)
+		}
+		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [badge-totk, code-js]\n")
+		if _, _, err := Load(root); err == nil || !strings.Contains(err.Error(), "badge-totk and code-js") {
+			t.Fatalf("mixed badges: %v", err)
+		}
+		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [badge-git, badge-totk]\n")
+		if _, _, err := Load(root); err == nil || !strings.Contains(err.Error(), "badge-git and badge-totk") {
+			t.Fatalf("two context badges: %v", err)
+		}
+		writeFile(t, root, "entries/unit.yml", validEntry+"tags: [zelda-totk, badge-totk]\n")
+		if _, _, err := Load(root); err == nil || !strings.Contains(err.Error(), "media/_badge-totk.png") {
+			t.Fatalf("missing TOTK badge: %v", err)
+		}
+		writeFile(t, root, "media/_badge-totk.png", pngImage.String())
+		if _, _, err := Load(root); err != nil {
+			t.Fatalf("TOTK badge with topic tag: %v", err)
 		}
 	})
 }
@@ -285,7 +306,7 @@ func TestSharedAudioExport(t *testing.T) {
 	}
 }
 
-func TestProgrammingBadgeLookupUsesOwnProperties(t *testing.T) {
+func TestCardBadges(t *testing.T) {
 	data, err := os.ReadFile(filepath.Join("..", "..", "README.md"))
 	if err != nil {
 		t.Fatal(err)
@@ -297,6 +318,45 @@ func TestProgrammingBadgeLookupUsesOwnProperties(t *testing.T) {
 	}
 	if strings.Contains(text, "if (badges[tag])") {
 		t.Fatal("badge lookup still walks the prototype chain")
+	}
+	labels := map[string]string{
+		"code-js": "JavaScript", "code-ts": "TypeScript", "code-go": "Go",
+		"code-react": "React", "code-html": "HTML", "code-css": "CSS",
+		"code-bootstrap": "Bootstrap", "code-docker": "Docker", "code-nginx": "NGINX",
+		"badge-totk": "TOTK", "badge-git": "Git", "badge-finance": "Finance",
+		"badge-anime": "Anime", "badge-tokusatsu": "Tokusatsu", "badge-restaurant": "Restaurant",
+		"badge-codex": "Codex", "badge-agent-harness": "Agent",
+	}
+	if len(badgeFiles) != len(labels) {
+		t.Fatalf("got %d badges, want %d", len(badgeFiles), len(labels))
+	}
+	want := make(map[string][]string)
+	for tag, label := range labels {
+		file := "_" + tag + ".png"
+		if badgeFiles[tag] != file {
+			t.Errorf("%s should select %s", tag, file)
+		}
+		want[tag] = []string{file, label}
+		data, err := os.ReadFile(filepath.Join("..", "..", "media", file))
+		if err != nil {
+			t.Fatal(err)
+		}
+		if _, err := png.Decode(bytes.NewReader(data)); err != nil {
+			t.Errorf("%s: %v", file, err)
+		}
+	}
+	for _, side := range []string{"Front", "Back"} {
+		_, block, _ := strings.Cut(text, side+" template:")
+		template, _, _ := strings.Cut(block, "</script>")
+		_, declaration, _ := strings.Cut(template, "var badges = ")
+		mapping, _, _ := strings.Cut(declaration, ";")
+		var got map[string][]string
+		if err := json.Unmarshal([]byte(mapping), &got); err != nil {
+			t.Fatalf("%s badge mapping: %v", side, err)
+		}
+		if !reflect.DeepEqual(got, want) {
+			t.Errorf("%s badges: got %v, want %v", side, got, want)
+		}
 	}
 }
 

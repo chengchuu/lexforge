@@ -1,0 +1,33 @@
+id: event-handler-javascript
+language: en
+word: "event handler"
+pronunciation: "UK /ɪˈvent ˌhændlə/"
+part_of_speech: noun phrase
+meaning: "JavaScript 事件处理函数。示例中，addEventListener 注册处理函数，dispatchEvent 派发 ready 事件，触发该函数。"
+example: "The event handler prints the name of the event."
+code_example: |-
+  const target = new EventTarget();
+  target.addEventListener("ready", e => {
+    console.log(e.type);
+  });
+  target.dispatchEvent(new Event("ready"));
+  // ready
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — EventTarget.addEventListener() | https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+  [2] S. M. H. Collin — Dictionary of Computing, 5th ed., p. 128 (event handler) | https://image.slidesharecdn.com/dictionaryofcomputing-120601123423-phpapp02/75/Dictionary-of-computing-135-2048.jpg | (accent: UK; accessed 2026-11-22). No verified US transcription for the complete phrase.
+audio: event-handler-react.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - function-javascript
+tags:
+  - tech
+  - programming
+  - javascript
+  - phrase
+  - code-js

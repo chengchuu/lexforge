@@ -48,10 +48,24 @@ type Entry struct {
 
 var kebabCase = regexp.MustCompile(`^[a-z0-9]+(-[a-z0-9]+)*$`)
 
-var codeBadgeFiles = map[string]string{
-	"code-js": "_code-js.png",
-	"code-ts": "_code-ts.png",
-	"code-go": "_code-go.png",
+var badgeFiles = map[string]string{
+	"code-js":             "_code-js.png",
+	"code-ts":             "_code-ts.png",
+	"code-go":             "_code-go.png",
+	"code-react":          "_code-react.png",
+	"code-html":           "_code-html.png",
+	"code-css":            "_code-css.png",
+	"code-bootstrap":      "_code-bootstrap.png",
+	"code-docker":         "_code-docker.png",
+	"code-nginx":          "_code-nginx.png",
+	"badge-totk":          "_badge-totk.png",
+	"badge-git":           "_badge-git.png",
+	"badge-finance":       "_badge-finance.png",
+	"badge-anime":         "_badge-anime.png",
+	"badge-tokusatsu":     "_badge-tokusatsu.png",
+	"badge-restaurant":    "_badge-restaurant.png",
+	"badge-codex":         "_badge-codex.png",
+	"badge-agent-harness": "_badge-agent-harness.png",
 }
 
 // Load reads entries once, reports errors in filename order, and sorts by ID.
@@ -284,7 +298,7 @@ func validate(entry Entry, root string) error {
 			return fmt.Errorf("field %q: media/%s must be a nonempty regular file", "audio", entry.Audio)
 		}
 	}
-	if err := validateCodeBadge(root, entry); err != nil {
+	if err := validateBadge(root, entry); err != nil {
 		return err
 	}
 	if entry.Image != "" {
@@ -293,10 +307,10 @@ func validate(entry Entry, root string) error {
 	return nil
 }
 
-func validateCodeBadge(root string, entry Entry) error {
+func validateBadge(root string, entry Entry) error {
 	var found []string
 	for _, tag := range entry.Tags {
-		if _, ok := codeBadgeFiles[tag]; ok {
+		if _, ok := badgeFiles[tag]; ok {
 			found = append(found, tag)
 		}
 	}
@@ -304,9 +318,9 @@ func validateCodeBadge(root string, entry Entry) error {
 		return nil
 	}
 	if len(found) > 1 {
-		return fmt.Errorf("field %q: at most one programming badge; found %s", "tags", strings.Join(found, " and "))
+		return fmt.Errorf("field %q: at most one card badge; found %s", "tags", strings.Join(found, " and "))
 	}
-	filename := codeBadgeFiles[found[0]]
+	filename := badgeFiles[found[0]]
 	path := filepath.Join(root, "media", filename)
 	info, err := os.Lstat(path)
 	if err != nil {

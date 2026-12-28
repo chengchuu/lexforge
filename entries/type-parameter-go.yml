@@ -1,0 +1,40 @@
+id: type-parameter-go
+language: en
+word: "type parameter"
+part_of_speech: noun phrase
+meaning: "Go 类型形参，方括号中的 T 在声明中代表待确定类型。"
+example: "The type parameter stands for the type of the value in the box."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  type Box[T any] struct{ Value T }
+
+  func main() {
+      b := Box[int]{Value: 7}
+      fmt.Println(b.Value)
+      // 7
+  }
+notes: |-
+  发音提示：type /taɪp/ [1]；parameter /pəˈræmətər/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+  [2] Collins Dictionary — parameter; parameter in American English | https://www.collinsdictionary.com/dictionary/english/parameter | (accent: US; accessed 2026-11-18).
+  [3] Go tutorial — Getting started with generics | https://go.dev/doc/tutorial/generics
+audio: type-parameter-typescript.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - generic-go
+tags:
+  - tech
+  - programming
+  - go
+  - phrase
+  - code-go

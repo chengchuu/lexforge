@@ -1,0 +1,34 @@
+id: optional-parameter-javascript
+language: en
+word: "optional parameter"
+part_of_speech: noun phrase
+meaning: "JavaScript 可省略的形参，省略或传入 undefined 时可使用默认值。"
+example: "The optional parameter has a default value."
+code_example: |-
+  function greet(name = "Ada") {
+    return "Hi " + name;
+  }
+  console.log(greet());
+  // Hi Ada
+notes: |-
+  发音提示：optional /ˈɑːp.ʃən.əl/ [1]；parameter /pəˈræmətər/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — optional | https://dictionary.cambridge.org/us/dictionary/english/optional | (US, accessed 2026-11-20).
+  [2] Collins Dictionary — parameter; parameter in American English | https://www.collinsdictionary.com/dictionary/english/parameter | (accent: US; accessed 2026-11-18).
+  [3] MDN Web Docs — Default parameters | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters
+audio: optional-parameter-typescript.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - parameter-javascript
+tags:
+  - tech
+  - programming
+  - javascript
+  - phrase
+  - code-js

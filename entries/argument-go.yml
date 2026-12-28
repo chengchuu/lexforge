@@ -1,0 +1,38 @@
+id: argument-go
+language: en
+word: "argument"
+pronunciation: "/ˈɑrɡjumənt/"
+part_of_speech: noun
+meaning: "Go 实参，调用函数时传入的值。"
+example: "The function wraps its argument in square brackets."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func label(s string) string { return "[" + s + "]" }
+
+  func main() {
+      // "Ada" is the argument.
+      fmt.Println(label("Ada"))
+      // [Ada]
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] The Go Programming Language Specification | https://go.dev/ref/spec
+  [2] Collins Dictionary — argument; American English | https://www.collinsdictionary.com/dictionary/english/argument | (accent: US; accessed 2026-11-22).
+audio: argument-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+prerequisites:
+  - function-go
+tags:
+  - tech
+  - programming
+  - go
+  - noun
+  - code-go

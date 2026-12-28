@@ -1,0 +1,35 @@
+id: function-go
+language: en
+word: "function"
+pronunciation: "/ˈfʌŋk.ʃən/"
+part_of_speech: noun
+meaning: "Go 函数，签名在参数列表后声明结果类型。"
+example: "This function doubles an integer."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func double(n int) int { return n * 2 }
+
+  func main() {
+      fmt.Println(double(6))
+      // 12
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] The Go Programming Language Specification | https://go.dev/ref/spec
+  [2] Cambridge Dictionary — function (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/function
+audio: function-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+tags:
+  - tech
+  - programming
+  - go
+  - noun
+  - code-go

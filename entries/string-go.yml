@@ -1,0 +1,36 @@
+id: string-go
+language: en
+word: "string"
+pronunciation: "/strɪŋ/"
+part_of_speech: noun
+meaning: "Go 字符串，len 计算字节数，转换成 rune 切片可数码点。"
+example: "The string contains one Chinese character encoded in three bytes."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func main() {
+      s := "茶"
+      fmt.Println(len(s), len([]rune(s)))
+      // 3 1
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] The Go Programming Language Specification | https://go.dev/ref/spec
+  [2] Cambridge Dictionary — string (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/string
+audio: string-typescript.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+prerequisites:
+  - type-go
+tags:
+  - tech
+  - programming
+  - go
+  - noun
+  - code-go

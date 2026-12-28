@@ -2,6 +2,12 @@
 
 Use this guide when writing or restyling a `code_example` in any language. The [entry schema](ENTRY_SCHEMA.md) defines the field. The [frontend lab](FRONTEND_CODE_EXAMPLE_LAB.md) explains how to run an HTML, CSS, Bootstrap, or React card. Use the [NGINX lab](NGINX_LOCATION_LAB.md) for route examples.
 
+## Choose a technology
+
+Give each example one [primary badge](ENTRY_SCHEMA.md#technology-badges) when the teaching target is clear. Check the technology's documentation and use idiomatic examples. Name the technology in the meaning or context of a new card. Keep its headword natural and its example independently runnable or verifiable in the documented lab.
+
+Propose another card if the same concept is worth practicing in another technology. For example, Go calls a generic function with explicit type arguments in square brackets. TypeScript uses angle brackets. Keep each example on its own card. Skip variants that merely compile unchanged, incidental framework dependencies and overlaps created only by prerequisite tags.
+
 ## Store the snippet
 
 Put the snippet in a YAML literal block (`|-`). Indent the block two spaces. Those two spaces are YAML structure and are not part of the snippet. Do not wrap the snippet in Markdown fences. Keep the prose sentence in `example`, so Read Aloud does not speak the code.

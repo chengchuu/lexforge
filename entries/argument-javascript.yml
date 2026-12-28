@@ -1,0 +1,30 @@
+id: argument-javascript
+language: en
+word: "argument"
+pronunciation: "/ˈɑrɡjumənt/"
+part_of_speech: noun
+meaning: "JavaScript 实参，通过展开语法把数组元素依次传给函数。"
+example: "Each array element becomes a separate argument."
+code_example: |-
+  const values = [ 2, 7, 3 ];
+  console.log(Math.max(...values));
+  // 7
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN Web Docs — Spread syntax (...) | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax
+  [2] Collins Dictionary — argument; American English | https://www.collinsdictionary.com/dictionary/english/argument | (accent: US; accessed 2026-11-22).
+audio: argument-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 1
+prerequisites:
+  - function-javascript
+tags:
+  - tech
+  - programming
+  - javascript
+  - noun
+  - code-js

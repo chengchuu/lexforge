@@ -26,14 +26,66 @@ For example, `related_entries: [disclosure-workflow]` on `closure-tech` supplies
 - Put runnable snippets or configuration examples in `code_example`. Use a literal YAML block (`|-`) for multiline code and omit Markdown fences. The exporter escapes the snippet as text. The back template preserves its indentation and displays it outside Read Aloud. Use `example` for a prose sentence. Follow the [code example style](CODE_EXAMPLE_STYLE.md) in every language. At 480 CSS pixels or less, visual wrapping leaves the stored line breaks intact. Wider screens scroll inside the block. Line width is an authoring guideline only.
 - Use verified IPA for English and kana readings for Japanese. Look up pronunciation for common English words and everyday phrases; follow the [pronunciation conventions](#pronunciation). Existing samples retain their original values.
 - Set `audio` to a bare `<owner-id>.mp3` filename. The owner is the entry with that ID, and it must declare the same filename. Other entries may share the file when they use the same canonical language and the same normalized word. Add the nonempty file at `media/<owner-id>.mp3` first. Paths, a missing owner or file, chains, and cycles are rejected. Matching spelling alone does not justify sharing a recording; different spoken readings keep separate files.
-- The tags `code-js`, `code-ts`, and `code-go` select one shared programming badge. An entry may have at most one of them. The files are `media/_code-js.png`, `media/_code-ts.png`, and `media/_code-go.png`. Other tags, including `code-unit-tech`, do not select a badge.
+- Use at most one [card badge](#card-badges) in `tags`.
 - Set optional `image` to a single stable-ID filename, `<id>.jpg` or `<id>.png`, in `media/`. Record the image source in Notes and identify original memory illustrations as such. The exporter generates the image markup, and the card displays it on the back above Meaning. See [Images](../README.md#images).
 
 Validation rejects missing or blank required fields, incorrect types, invalid names or tags, duplicate IDs or tags, and invalid media references. Image validation checks the filename, regular-file status, and format header. Errors go to stderr and return a nonzero exit status.
 
 Learning metadata validation also rejects invalid priorities, malformed or repeated prerequisite IDs, missing entries, self-references, and dependency cycles. Cycle errors include the involved IDs.
 
-Repeated words within the same canonical language tag produce warnings for human review, including when their capitalization or whitespace differs. Distinct meanings remain valid. This check does not infer semantic equivalence or detect synonyms. Warnings do not block a build.
+Repeated words within the same canonical language tag produce warnings for human review, including when their capitalization or whitespace differs. Distinct meanings and independently useful examples in different technologies remain valid. This check does not infer semantic equivalence or detect synonyms. Warnings do not block a build.
+
+## Card badges
+
+Use at most one explicit badge tag across all categories. Both templates use [shared PNGs](../README.md#card-badges). Keep them out of `image`. The validator rejects multiple badge tags and checks the selected PNG header.
+
+### Technology badges
+
+For a `code_example` with a clear primary technology, choose one of `code-go`, `code-js`, `code-ts`, `code-react`, `code-html`, `code-css`, `code-bootstrap`, `code-docker` or `code-nginx`. Leave the code badge off when the example is absent, ambiguous or outside this set. Topic tags and unrelated tags such as `code-unit-tech` never select a badge.
+
+Choose the technology that explains the example. Use JS for plain JavaScript behavior and TS for type checking or inference. Use React for React components and Bootstrap for its utilities. Native markup and CSS rules keep their own badges even when a framework topic includes them as prerequisites. Use the tool's badge for its CLI or configuration, including Go toolchain commands, Docker Compose and NGINX directives.
+
+### Tears of the Kingdom badge
+
+Use `badge-totk` on a `zelda-totk` card when the learning target is a specific name, item, interface label, ability or mechanic in Tears of the Kingdom. For example, [Construct](../entries/construct-being-zelda.yml) names a being in the game. The verb [construct](../entries/construct-general.yml) keeps its ordinary meaning.
+
+Leave general vocabulary and common gaming terms unbadged even when the example or Notes describe gameplay. The topic tag `zelda-totk` and the ID suffix `-zelda` do not select a badge.
+
+### Git badge
+
+Use `badge-git` with the `git` topic tag when the card teaches a Git concept or repository workflow, such as a merge base, a pull request or an isolated worktree. A code example is optional. The `git` tag alone keeps a card searchable without displaying a badge.
+
+Use the meaning to distinguish a Git revision from a revision to a document. Leave general vocabulary such as the prefix `un-` unbadged even when the example mentions untracked files.
+
+### Finance badge
+
+Use `badge-finance` with the `finance` topic tag for financial senses, including banking, investing, trading and company reporting. For example, [margin](../entries/margin-finance.yml) in trading gets FIN, while [margin](../entries/margin-css.yml) in a stylesheet keeps CSS.
+
+Keep general vocabulary and prerequisites such as `estimate`, `fear` and `pre-` unbadged even when an example uses financial terms. The `finance` tag alone keeps these cards in the study topic.
+
+### Anime badge
+
+Use `badge-anime` with the `anime` topic tag when the work gives a name, title, concept, reading or line of dialogue its intended sense. For example, [小宇宙](../entries/kosumo-saint-seiya.yml) uses the reading コスモ in Saint Seiya.
+
+Keep everyday expressions, grammar and proverbs unbadged when the work only supplies an example. The `anime` tag alone keeps those cards searchable by topic.
+
+### Tokusatsu badge
+
+Use `badge-tokusatsu` with the `tokusatsu` topic tag when a live-action special-effects series gives a line its meaning or dramatic tone. For example, [光になれるんだ](../entries/hikari-ni-nareru-nda.yml) gets Toku for its Ultraman Tiga context. Keep [自分自身の力で](../entries/jibun-jishin-no-chikara-de.yml) unbadged because it teaches a reusable expression from the same line.
+
+### Restaurant badge
+
+Use `badge-restaurant` with the `restaurant` topic tag when a card teaches restaurant service, ordering, meal etiquette or asking for the bill. [これお願いします](../entries/kore-onegaishimasu.yml) gets Dine because the card teaches how to order by pointing at a menu. Keep [これ](../entries/kore.yml), general counters and everyday payment expressions unbadged.
+
+### Codex badge
+
+Use `badge-codex` with the `codex-cli` topic tag when a card teaches Codex itself, a command or a workflow such as managing sessions or goals. For example, [fork a session](../entries/fork-session-tech.yml) gets Codex and [fork a repository](../entries/fork-git.yml) gets Git. Keep general concepts such as [approval](../entries/approval-workflow.yml) unbadged when Codex only supplies the example.
+
+### Agent Harness badge
+
+Use `badge-agent-harness` with the `agent-harness` topic tag when a card teaches how an agent runs, coordinates work, retains information or uses tools. For example, [agent memory](../entries/memory-ai.yml) gets Agent. Keep general concepts such as [configuration](../entries/configuration-tech.yml) unbadged.
+
+When topics overlap, choose the badge for the primary learning target. [Agent](../entries/agent-ai.yml) and [compact](../entries/compact-context-tech.yml) both have the `agent-harness` and `codex-cli` tags. The first teaches the general agent concept and gets Agent. The second teaches the Codex command and keeps Codex.
 
 ## YAML formatting
 

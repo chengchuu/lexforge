@@ -1,0 +1,38 @@
+id: generic-go
+language: en
+word: "generic"
+pronunciation: "/dʒəˈnɛrɪk/"
+part_of_speech: adjective
+meaning: "泛型的。在 Go 中，泛型函数通过类型参数支持多种类型。示例中的 T 代表切片的元素类型。"
+example: "A generic function can count the elements in either slice."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func size[T any](v []T) int { return len(v) }
+
+  func main() {
+      fmt.Println(size([]int{1, 2}), size([]string{"a"}))
+      // 2 1
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go tutorial — Getting started with generics | https://go.dev/doc/tutorial/generics
+  [2] Collins Dictionary — generic; American English | https://www.collinsdictionary.com/dictionary/english/generic | (accent: US; accessed 2026-11-22).
+audio: generic-typescript.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - type-go
+  - function-go
+tags:
+  - tech
+  - programming
+  - go
+  - adjective
+  - code-go

@@ -1,0 +1,50 @@
+id: web-server-go
+language: en
+word: "web server"
+pronunciation: "/ˈweb ˌsɝː.vɚ/"
+part_of_speech: noun phrase
+meaning: "Go Web 服务器，用测试服务器实际处理一次本地 HTTP 请求。"
+example: "The test starts a local web server and sends it a request."
+code_example: |-
+  package main
+
+  import (
+      "fmt"
+      "net/http"
+      "net/http/httptest"
+  )
+
+  func main() {
+      h := http.HandlerFunc(func(
+          w http.ResponseWriter,
+          r *http.Request,
+      ) {
+          w.WriteHeader(http.StatusNoContent)
+      })
+      s := httptest.NewServer(h)
+      defer s.Close()
+      res, err := s.Client().Get(s.URL)
+      if err != nil {
+          panic(err)
+      }
+      defer res.Body.Close()
+      fmt.Println(res.StatusCode)
+      // 204
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Go — httptest.NewServer | https://pkg.go.dev/net/http/httptest#NewServer
+  [2] Cambridge Dictionary — web server | https://dictionary.cambridge.org/dictionary/english/web-server | (US, accessed 2026-11-20).
+audio: web-server-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+tags:
+  - tech
+  - programming
+  - go
+  - phrase
+  - code-go

@@ -1,0 +1,31 @@
+id: constant-typescript
+language: en
+word: "constant"
+pronunciation: "/ˈkɑːn.stənt/"
+part_of_speech: noun
+meaning: "TypeScript 常量，这里推断出的类型是字符串字面量 “GET”。"
+example: "The compiler infers a literal type for this constant."
+code_example: |-
+  const method = "GET";
+  const get: "GET" = method;
+  console.log(get);
+  // GET
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript 2.1 — Better inference for literal types | https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
+  [2] Cambridge Dictionary — constant (US, accessed 2026-11-19) | https://dictionary.cambridge.org/pronunciation/english/constant
+audio: constant-go.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - literal-type-typescript
+tags:
+  - tech
+  - programming
+  - typescript
+  - noun
+  - code-ts

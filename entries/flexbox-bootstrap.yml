@@ -1,0 +1,31 @@
+id: flexbox-bootstrap
+language: en
+word: "flexbox"
+part_of_speech: noun
+meaning: "Bootstrap 弹性布局，通过工具类启用并排列弹性项。"
+example: "Flexbox puts the two labels at opposite ends of the row."
+code_example: |-
+  <div class="d-flex justify-content-between">
+    <span>Start</span>
+    <span>End</span>
+  </div>
+notes: |-
+  发音提示：全称 flexible box layout 中的 flexible /ˈflɛk.sə.bəl/ [1]；全称 flexible box layout 中的 box /bɑːks/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Wiktionary — flexible | https://en.wiktionary.org/wiki/flexible#English | 美国、加拿大及英式英语，查阅于 2026-12-14
+  [2] Cambridge Dictionary — box | https://dictionary.cambridge.org/dictionary/english/box | 美式英语，查阅于 2026-12-14
+  [3] Bootstrap 5.3 — Flex | https://getbootstrap.com/docs/5.3/utilities/flex/
+audio: flexbox-css.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+tags:
+  - tech
+  - frontend
+  - bootstrap
+  - noun
+  - code-bootstrap

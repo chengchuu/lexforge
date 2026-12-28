@@ -1,0 +1,31 @@
+id: callback-javascript
+language: en
+word: "callback"
+pronunciation: "/ˈkɑːl.bæk/"
+part_of_speech: noun
+meaning: "JavaScript 回调函数，传给数组方法，在遍历时同步调用。"
+example: "The callback runs once for each element."
+code_example: |-
+  [ 1, 2 ].forEach(n => {
+    console.log(n * 2);
+  });
+  // 2 then 4
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] MDN — Array.prototype.forEach() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach
+  [2] Cambridge Dictionary — callback | https://dictionary.cambridge.org/pronunciation/english/callback | US, accessed 2026-12-28
+audio: callback-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - function-javascript
+tags:
+  - tech
+  - programming
+  - javascript
+  - noun
+  - code-js

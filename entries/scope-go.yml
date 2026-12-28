@@ -1,0 +1,40 @@
+id: scope-go
+language: en
+word: "scope"
+pronunciation: "/skoʊp/"
+part_of_speech: noun
+meaning: "Go 作用域，内层短声明可遮蔽外部变量。"
+example: "The inner variable goes out of scope at the closing brace."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func main() {
+      n := 1
+      {
+          n := 2
+          fmt.Println(n)
+      }
+      fmt.Println(n)
+      // 2 then 1
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] The Go Programming Language Specification | https://go.dev/ref/spec
+  [2] Cambridge Dictionary — scope | https://dictionary.cambridge.org/us/pronunciation/english/scope | US, accessed 2026-12-28
+audio: scope-lexical.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - variable-go
+tags:
+  - tech
+  - programming
+  - go
+  - noun
+  - code-go

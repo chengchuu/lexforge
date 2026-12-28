@@ -1,0 +1,32 @@
+id: callback-typescript
+language: en
+word: "callback"
+pronunciation: "/ˈkɑːl.bæk/"
+part_of_speech: noun
+meaning: "TypeScript 回调，声明回调参数和返回值的类型。"
+example: "The callback takes a number and returns nothing."
+code_example: |-
+  function run(fn: (n: number) => void) {
+    fn(3);
+  }
+  run(n => console.log(n * 2));
+  // 6
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] TypeScript Handbook — More on Functions | https://www.typescriptlang.org/docs/handbook/2/functions.html
+  [2] Cambridge Dictionary — callback | https://dictionary.cambridge.org/pronunciation/english/callback | US, accessed 2026-12-28
+audio: callback-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - function-tech
+tags:
+  - tech
+  - programming
+  - typescript
+  - noun
+  - code-ts

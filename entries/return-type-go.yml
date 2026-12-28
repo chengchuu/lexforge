@@ -1,0 +1,40 @@
+id: return-type-go
+language: en
+word: "return type"
+part_of_speech: noun phrase
+meaning: "Go 返回类型，签名可声明多个结果。"
+example: "The function lists both return types in parentheses."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func split(n int) (int, int) { return n / 10, n % 10 }
+
+  func main() {
+      fmt.Println(split(23))
+      // 2 3
+  }
+notes: |-
+  发音提示：return /rɪˈtɜrn/ [1]；type /taɪp/ [2]
+
+  Source: [3]
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Collins Dictionary — return; return in American English | https://www.collinsdictionary.com/dictionary/english/return | (accent: US; accessed 2026-11-18).
+  [2] Collins Dictionary — type; type in American English | https://www.collinsdictionary.com/dictionary/english/type | (accent: US; accessed 2026-11-18).
+  [3] The Go Programming Language Specification | https://go.dev/ref/spec
+audio: return-type-tech.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+prerequisites:
+  - function-go
+  - type-go
+tags:
+  - tech
+  - programming
+  - go
+  - phrase
+  - code-go

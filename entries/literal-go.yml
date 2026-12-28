@@ -1,0 +1,33 @@
+id: literal-go
+language: en
+word: "literal"
+pronunciation: "/ˈlɪt̬.ɚ.əl/"
+part_of_speech: noun
+meaning: "Go 字面量，用不同进制表示相同整数。"
+example: "Each integer literal represents ten."
+code_example: |-
+  package main
+
+  import "fmt"
+
+  func main() {
+      fmt.Println(0b1010, 0xA, 10)
+      // 10 10 10
+  }
+notes: |-
+  Source: [1]
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] The Go Programming Language Specification | https://go.dev/ref/spec
+  [2] Cambridge Dictionary — literal | https://dictionary.cambridge.org/pronunciation/english/literal | US, accessed 2026-12-28
+audio: literal-programming.mp3
+added_on: "2026-12-28"
+learning_priority: 2
+tags:
+  - tech
+  - programming
+  - go
+  - noun
+  - code-go
