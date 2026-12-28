@@ -3,11 +3,7 @@
 LexForge turns vocabulary and concepts encountered during work and learning into Anki cards. Each entry has a meaning, with optional context, examples, and memory aids. It supports English, Japanese, Korean, and other languages. Git tracks learning content; Anki manages review history and scheduling.
 
 - [Quick start](#quick-start)
-- [Add vocabulary during work](#add-vocabulary-during-work)
-  - [Maintenance prompts](#maintenance-prompts)
-  - [Entry schema](#entry-schema)
-- [Learning order](#learning-order)
-- [Export a plain-text word list](guides/WORD_LIST_EXPORT.md)
+- [Guides](#guides)
 - [Set up Anki once](#set-up-anki-once)
   - [Card badges](#card-badges)
   - [Example speech](#example-speech)
@@ -29,25 +25,23 @@ go run scripts/build/main.go
 
 The first run downloads uncached Go dependencies. With the toolchain and dependencies installed, both commands work offline.
 
-The build validates all entries and writes a deterministic `dist/vocabulary.tsv` in [learning order](#learning-order). Failed validation preserves the existing export.
+The build validates all entries and writes a deterministic `dist/vocabulary.tsv` in [learning order](guides/LEARNING_ORDER.md). Failed validation preserves the existing export.
 
 `dist/` is Git-ignored. Rebuild before importing a batch into Anki; never edit the TSV manually.
 
-## Add vocabulary during work
+## Guides
 
-Use the [Add vocabulary during work guide](guides/ADD_VOCABULARY_DURING_WORK.md) for the capture workflow, learning-target selection, a YAML example, and validation and export steps.
-
-### Maintenance prompts
-
-Use the [Maintenance prompts guide](guides/MAINTENANCE.prompt.md) to add vocabulary, collect learning targets from sources, generate missing audio, and plan memory-aid enrichment.
-
-### Entry schema
-
-Use the [Entry schema guide](guides/ENTRY_SCHEMA.md) for field definitions and validation rules. It covers required and optional fields, language tags, memory aids, related entries, and source formatting. JavaScript and TypeScript snippet layout is in the [code example style guide](guides/CODE_EXAMPLE_STYLE.md).
-
-## Learning order
-
-Use the [Learning order guide](guides/LEARNING_ORDER.md) to define introduction priorities and prerequisites and apply the generated order in Anki. It covers StudyOrder, new-card repositioning, and review-history preservation.
+| Guide | Purpose |
+| --- | --- |
+| [Add vocabulary during work](guides/ADD_VOCABULARY_DURING_WORK.md) | Choose learning targets, create YAML entries and validate them. |
+| [Maintenance prompts](guides/MAINTENANCE.prompt.md) | Collect vocabulary, generate missing audio and enrich memory aids. |
+| [Entry schema](guides/ENTRY_SCHEMA.md) | Check YAML fields, formatting and validation rules. |
+| [Learning order](guides/LEARNING_ORDER.md) | Set priorities and prerequisites, then apply `StudyOrder` in Anki. |
+| [Export a plain-text word list](guides/WORD_LIST_EXPORT.md) | Export a text file filtered by language and tags. |
+| [Code example style](guides/CODE_EXAMPLE_STYLE.md) | Write readable code examples for mobile cards. |
+| [Frontend code example lab](guides/FRONTEND_CODE_EXAMPLE_LAB.md) | Test HTML, CSS, Bootstrap and React examples in a browser. |
+| [NGINX location lab](guides/NGINX_LOCATION_LAB.md) | Verify NGINX location matching and routing. |
+| [Anki migration guide](guides/ANKI_MIGRATION_GUIDE.md) | Update an existing note type while preserving review history. |
 
 ## Set up Anki once
 
@@ -662,5 +656,3 @@ scripts/audio/         Local macOS pronunciation command
 scripts/images/        Image optimization command
 dist/                  Generated Anki TSV and word list, ignored by Git
 ```
-
-[AGENTS.md](AGENTS.md) defines coding-agent conventions.
