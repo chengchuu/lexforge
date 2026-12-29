@@ -27,15 +27,16 @@ code_example: |-
         ),
       [ query ],
     );
+    function onEdit(e) {
+      setQuery(e.target.value);
+    }
     return (
       <>
         <label>
           Filter{" "}
           <input
             value={query}
-            onChange={e =>
-              setQuery(e.target.value)
-            }
+            onChange={onEdit}
           />
         </label>
         <button

@@ -16,7 +16,11 @@ code_example: |-
       var p *int
       var s []int
       var ch chan int
-      fmt.Println(p == nil, s == nil, ch == nil)
+      fmt.Println(
+          p == nil,
+          s == nil,
+          ch == nil,
+      )
       // true true true
   }
 notes: |-

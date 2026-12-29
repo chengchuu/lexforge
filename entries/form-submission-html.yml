@@ -17,7 +17,9 @@ code_example: |-
   </form>
   <p>Submitted query: <output></output></p>
   <script>
-    document.querySelector('output').value =
+    const output = document
+      .querySelector('output');
+    output.value =
       location.search || '(none yet)';
   </script>
 notes: |-

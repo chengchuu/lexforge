@@ -5,13 +5,16 @@ part_of_speech: noun phrase
 meaning: "数据属性，以 data- 开头并可供脚本读取的 HTML 属性"
 example: "Use a data attribute to configure the component."
 code_example: |-
-  <p id="product" data-sku="A17">Desk lamp</p>
+  <p id="product"
+     data-sku="A17">Desk lamp</p>
   <output id="sku"></output>
   <script>
-    document.querySelector('#sku').value =
-      document.querySelector(
-        '#product',
-      ).dataset.sku;
+    const output = document
+      .querySelector('#sku');
+    const product = document
+      .querySelector('#product');
+    output.value =
+      product.dataset.sku;
   </script>
 notes: |-
   发音提示：data —；attribute /ˈæt.rɪ.bjuːt/ [1]

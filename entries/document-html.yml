@@ -8,8 +8,11 @@ example: "The document contains a heading and two paragraphs."
 code_example: |-
   <output></output>
   <script>
-    document.querySelector('output').value =
-      document.documentElement.tagName;
+    const output = document
+      .querySelector('output');
+    const root =
+      document.documentElement;
+    output.value = root.tagName;
   </script>
 notes: |-
   Source: [1]

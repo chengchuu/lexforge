@@ -19,7 +19,9 @@ code_example: |-
           w http.ResponseWriter,
           r *http.Request,
       ) {
-          w.WriteHeader(http.StatusNoContent)
+          w.WriteHeader(
+              http.StatusNoContent,
+          )
       })
       s := httptest.NewServer(h)
       defer s.Close()

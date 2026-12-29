@@ -12,7 +12,10 @@ code_example: |-
       <th scope="col">Train</th>
       <th scope="col">Time</th>
     </tr>
-    <tr><td>Northbound</td><td>08:30</td></tr>
+    <tr>
+      <td>Northbound</td>
+      <td>08:30</td>
+    </tr>
   </table>
 notes: |-
   Source: [1]

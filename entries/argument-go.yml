@@ -10,7 +10,9 @@ code_example: |-
 
   import "fmt"
 
-  func label(s string) string { return "[" + s + "]" }
+  func label(s string) string {
+      return "[" + s + "]"
+  }
 
   func main() {
       // "Ada" is the argument.

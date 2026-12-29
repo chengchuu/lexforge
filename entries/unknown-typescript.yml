@@ -8,7 +8,9 @@ example: "Treat the external input as unknown until you check its shape."
 code_example: |-
   const value: unknown = "hello";
   if (typeof value === "string") {
-    console.log(value.toUpperCase());
+    console.log(
+      value.toUpperCase(),
+    );
   }
   // Without the check, value.toUpperCase()
   // would fail type checking.

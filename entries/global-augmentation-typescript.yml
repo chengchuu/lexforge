@@ -11,7 +11,8 @@ code_example: |-
   }
   globalThis.exampleBuildId = "local";
   console.log(
-    globalThis.exampleBuildId.toUpperCase(),
+    globalThis.exampleBuildId
+      .toUpperCase(),
   );
   // The declaration describes the type. The
   // assignment creates the runtime value.

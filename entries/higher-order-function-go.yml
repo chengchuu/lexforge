@@ -9,10 +9,17 @@ code_example: |-
 
   import "fmt"
 
-  func twice(f func(int) int, n int) int { return f(f(n)) }
+  func twice(
+      f func(int) int,
+      n int,
+  ) int {
+      return f(f(n))
+  }
 
   func main() {
-      inc := func(n int) int { return n + 1 }
+      inc := func(n int) int {
+          return n + 1
+      }
       fmt.Println(twice(inc, 3))
       // 5
   }

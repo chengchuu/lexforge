@@ -22,8 +22,12 @@ code_example: |-
   }
 
   func main() {
-      err := fmt.Errorf("parse: %w", parse(""))
-      fmt.Println(errors.Is(err, errEmpty))
+      err := fmt.Errorf(
+          "parse: %w", parse(""),
+      )
+      fmt.Println(
+          errors.Is(err, errEmpty),
+      )
       // true
   }
 notes: |-

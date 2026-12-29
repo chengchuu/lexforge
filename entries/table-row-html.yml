@@ -6,7 +6,10 @@ meaning: "表格行，沿水平方向排列的一组单元格"
 example: "Each table row shows one month's figures."
 code_example: |-
   <table>
-    <tr><td>Northbound</td><td>08:30</td></tr>
+    <tr>
+      <td>Northbound</td>
+      <td>08:30</td>
+    </tr>
   </table>
 notes: |-
   发音提示：table —；row /roʊ/ [1]

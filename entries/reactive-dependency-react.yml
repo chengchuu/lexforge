@@ -14,17 +14,20 @@ code_example: |-
     const [ filter, setFilter ] =
       useState("Local");
     useEffect(() => {
-      document.title = "Filter: " + filter;
+      document.title =
+        "Filter: " + filter;
     }, [ filter ]);
+
+    function onEdit(e) {
+      setFilter(e.target.value);
+    }
 
     return (
       <label>
         Filter trains{" "}
         <input
           value={filter}
-          onChange={e =>
-            setFilter(e.target.value)
-          }
+          onChange={onEdit}
         />
       </label>
     );

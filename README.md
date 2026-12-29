@@ -164,6 +164,23 @@ Back template:
 <script>
 (function () {
   var card = document.querySelector(".lexforge-card");
+  var code = card.querySelector(".code-example code");
+  if (code) {
+    // The export separates lines with <br>. Keep the indent and first character together.
+    Array.from(code.childNodes).forEach(function (line) {
+      if (line.nodeType !== Node.TEXT_NODE) return;
+      if (line.previousSibling && line.previousSibling.nodeName !== "BR") return;
+      var start = line.data.match(/^([ \t]+)(\S)/u);
+      if (!start) return;
+      var lead = document.createElement("span");
+      lead.className = "code-start";
+      var spaces = document.createElement("span");
+      spaces.textContent = start[1];
+      lead.append(spaces, start[2]);
+      line.deleteData(0, start[0].length);
+      line.before(lead);
+    });
+  }
   var badges = {
     "code-js": ["_code-js.png", "JavaScript"],
     "code-ts": ["_code-ts.png", "TypeScript"],
@@ -262,11 +279,6 @@ Styling:
 }
 
 .word {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  column-gap: 0.25em;
-  row-gap: 0.08em;
   color: var(--color-heading);
   font-size: 48px;
   font-size: clamp(48px, 12vw, 56px);
@@ -274,15 +286,16 @@ Styling:
   line-height: 1.15;
 }
 
-.word-text {
-  min-width: 0;
-  max-width: 100%;
+/* A normal space disappears when the badge wraps to the next line. */
+.word-text::after {
+  content: " ";
 }
 
 .code-badge {
+  display: inline-block;
   height: 0.42em;
   width: auto;
-  flex: 0 0 auto;
+  vertical-align: middle;
 }
 
 .answer-divider {
@@ -467,6 +480,18 @@ Styling:
     word-break: normal;
     tab-size: 2;
   }
+
+  .code-start {
+    white-space: pre;
+  }
+
+  /* Reserve room for code while keeping the original whitespace selectable. */
+  .code-start > span {
+    display: inline-block;
+    max-width: calc(100% - 4ch);
+    overflow: hidden;
+    vertical-align: bottom;
+  }
 }
 
 @media (min-width: 700px) {
@@ -479,7 +504,11 @@ Styling:
 
 The styling uses Anki's [night-mode class](https://docs.ankiweb.net/templates/styling.html#night-mode), also supported by AnkiDroid. Font sizes adapt to the viewport and stop growing at desktop widths.
 
-The front shows the word, with pronunciation and audio when available. The back adds part of speech, an optional image, meaning, optional context, a prose example, a code example, memory aids, related entries, and notes. A populated `CodeExample` appears below the prose example and preserves indentation. At viewport widths of 480 CSS pixels or less, long lines wrap visually. Wider screens keep horizontal scrolling inside the code block. To apply wrapping to installed cards, replace Styling and sync. To refresh edited snippets, [reimport the export](#import-and-update) as well. Read Aloud uses only the prose example. Absent sections leave no labels, spacing, or replay controls. Japanese pronunciation uses kana.
+The front shows the word, with pronunciation and audio when available. The back adds part of speech, an optional image, meaning, optional context, a prose example, a code example, memory aids, related entries, and notes. Read Aloud uses only the prose example. Absent sections leave no labels, spacing, or replay controls. Japanese pronunciation uses kana.
+
+At viewport widths up to 480 CSS pixels, long lines in `CodeExample` wrap visually. The back template keeps indentation with the first character and shortens deep indents on screen when space is tight. Copying the code preserves the original indentation and line breaks. Wider screens scroll horizontally inside the code block.
+
+To update installed cards, replace **Back Template** and **Styling**, [reimport the export](#import-and-update) to refresh edited snippets, then sync.
 
 Both sides render pronunciation and word audio explicitly, once per side. They share a row: long readings wrap while the native replay icon stays beside the reading. Missing pronunciation or audio fields do not leave an empty row.
 

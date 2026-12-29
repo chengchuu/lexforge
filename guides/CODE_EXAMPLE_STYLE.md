@@ -22,7 +22,9 @@ Aim for 36 columns including indentation. Keep 37–44 columns when that makes a
 - Break long calls between arguments, markup between attributes, and configuration at valid boundaries. Keep short statements together to limit vertical scrolling. Preserve evaluation order, quoted strings, URLs, and significant whitespace.
 - Check shell continuations and HTML or JSX text spacing in the target environment. Review comments in context so that quoted text and URLs stay intact.
 
-At widths up to 480 CSS pixels the [card styling](../README.md#set-up-anki-once) wraps long lines visually and displays tabs at two-column stops. Wider viewports allow horizontal scrolling inside the code block. Check both sides of the breakpoint and copy the rendered text to verify its indentation and line breaks.
+At widths up to 480 CSS pixels the [card styling](../README.md#set-up-anki-once) wraps long lines visually and displays tabs at two-column stops. The back template keeps leading spaces and tabs with the first visible character. The displayed indent leaves at least four columns for code when space permits. The original whitespace stays selectable. Wider viewports allow horizontal scrolling inside the code block.
+
+When indentation leaves little room for an expression, consider naming an intermediate value or moving a callback out of nested markup. Keep short lines intact where possible. Avoid inserting nonbreaking spaces or HTML into the snippet to control wrapping.
 
 ## JavaScript and TypeScript
 
@@ -122,4 +124,11 @@ import {
 
 ## Check a snippet
 
-Run the snippet and compare its output with the comment or the behavior the card teaches. For a browser snippet, use the [frontend lab](FRONTEND_CODE_EXAMPLE_LAB.md). A formatting change still needs a rebuilt export before Anki shows it. Rebuild the export after changing a snippet, then build a second time and compare the bytes.
+Run the snippet and compare its output with the comment or the behavior the card teaches. For a browser snippet, use the [frontend lab](FRONTEND_CODE_EXAMPLE_LAB.md). Rebuild the export after changing a snippet, then build a second time and compare the bytes.
+
+When changing shared rendering, test the exported cards with the current back template and styling in light and dark modes.
+
+1. At 327 CSS pixels, check [receiver](../entries/receiver-go.yml) and [recover](../entries/recover-go.yml). Each `fmt.Println` should start on the row immediately after the preceding statement or opening brace. Keep the blank lines between functions.
+2. Check [table-driven test](../entries/table-driven-test-go.yml) at 180 pixels with default fonts and at 327 pixels with a 30-pixel minimum font size. The indented arguments to `t.Errorf` should wrap without an extra blank row or horizontal scrolling. Check that the code block's `scrollWidth` equals its `clientWidth`.
+3. At 480 pixels, check that long lines wrap inside the block. At 481 pixels and above, check that long lines scroll inside the block without widening the card.
+4. Copy the rendered code into a plain-text editor and compare it with the decoded YAML value. Indentation and blank lines must match, even where the displayed indent was shortened. Visual wraps must leave no extra line breaks.

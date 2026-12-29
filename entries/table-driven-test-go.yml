@@ -20,7 +20,8 @@ code_example: |-
           {-2, -4},
       }
       for _, tc := range cases {
-          if got := tc.in * 2; got != tc.want {
+          got := tc.in * 2
+          if got != tc.want {
               t.Errorf(
                   "double(%d) = %d, want %d",
                   tc.in, got, tc.want,

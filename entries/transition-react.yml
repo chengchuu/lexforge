@@ -14,25 +14,31 @@ code_example: |-
   const cities = [ "Osaka", "Kyoto", "Kobe" ];
 
   export default function Demo() {
-    const [ text, setText ] = useState("");
-    const [ query, setQuery ] = useState("");
+    const [ text, setText ] =
+      useState("");
+    const [ query, setQuery ] =
+      useState("");
     const [ pending, startTransition ] =
       useTransition();
-    function filter(value) {
+    function onEdit(e) {
+      const value = e.target.value;
       setText(value);
       startTransition(() =>
         setQuery(value),
       );
     }
+    const term = query.toLowerCase();
+    const matches = cities.filter(
+      city => city.toLowerCase()
+        .includes(term),
+    );
     return (
       <>
         <label>
           Filter stations{" "}
           <input
             value={text}
-            onChange={e =>
-              filter(e.target.value)
-            }
+            onChange={onEdit}
           />
         </label>
         {pending && (
@@ -41,17 +47,9 @@ code_example: |-
           </p>
         )}
         <ul>
-          {cities
-            .filter(city =>
-              city
-                .toLowerCase()
-                .includes(
-                  query.toLowerCase(),
-                ),
-            )
-            .map(city => (
-              <li key={city}>{city}</li>
-            ))}
+          {matches.map(city => (
+            <li key={city}>{city}</li>
+          ))}
         </ul>
       </>
     );

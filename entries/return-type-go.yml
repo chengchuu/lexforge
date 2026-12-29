@@ -9,7 +9,9 @@ code_example: |-
 
   import "fmt"
 
-  func split(n int) (int, int) { return n / 10, n % 10 }
+  func split(n int) (int, int) {
+      return n / 10, n % 10
+  }
 
   func main() {
       fmt.Println(split(23))

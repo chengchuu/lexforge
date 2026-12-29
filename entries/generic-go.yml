@@ -10,10 +10,15 @@ code_example: |-
 
   import "fmt"
 
-  func size[T any](v []T) int { return len(v) }
+  func size[T any](v []T) int {
+      return len(v)
+  }
 
   func main() {
-      fmt.Println(size([]int{1, 2}), size([]string{"a"}))
+      fmt.Println(
+          size([]int{1, 2}),
+          size([]string{"a"}),
+      )
       // 2 1
   }
 notes: |-
