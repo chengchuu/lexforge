@@ -1,0 +1,25 @@
+id: regress-tech
+language: en
+word: regress
+pronunciation: /rɪˈɡres/
+part_of_speech: verb
+meaning: 退化，原本正常的功能或性能在修改后变差。
+example: Performance regressed after the refactor.
+notes: |-
+  描述性能变差时，用性能作主语。要指出哪次改动引入了问题，可以说 The refactor introduced a regression.
+
+  Source: LexForge Incremental 10 (2027-01-01). Source form: regress.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — regress | https://dictionary.cambridge.org/pronunciation/english/regress | US, accessed 2027-01-01
+related_entries:
+  - regression-tech
+added_on: "2027-01-01"
+learning_priority: 1
+audio: regress-tech.mp3
+tags:
+  - tech
+  - testing
+  - verb

@@ -1,0 +1,25 @@
+id: backend-web
+language: en
+word: backend
+part_of_speech: noun
+meaning: Web 后端，负责处理业务逻辑、数据和服务请求的部分。
+example: The backend checks which results the user can see.
+notes: |-
+  发音提示：分写形式 back end /ˈbæk ˌend/ [1]
+
+  例如，搜索服务可以在后端检查访问权限，只把用户有权查看的结果返回给前端 [2]。
+
+  Source: LexForge Incremental 10 (2027-01-01).
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — back end (computing) | https://dictionary.cambridge.org/dictionary/english/back-end | US, accessed 2027-01-01. 仅核实了分写名词的读音。
+  [2] AWS — What Is Full Stack Development? | https://aws.amazon.com/what-is/full-stack-development/
+added_on: "2027-01-01"
+learning_priority: 1
+audio: backend-web.mp3
+tags:
+  - tech
+  - backend
+  - noun

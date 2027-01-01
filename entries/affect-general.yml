@@ -1,0 +1,24 @@
+id: affect-general
+language: en
+word: affect
+pronunciation: /əˈfekt/
+part_of_speech: verb
+meaning: 影响，使某人或某事发生变化。
+example: How does this change affect performance?
+notes: |-
+  动词 affect [1] 和名词 effect [2] 在这里都可以读 /əˈfekt/。听到 affect performance 时，performance 是动词的宾语。换成名词结构，可以问 What effect does this change have on performance?
+
+  Source: LexForge Incremental 10 (2027-01-01).
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — affect (verb) | https://dictionary.cambridge.org/pronunciation/english/affect | US, accessed 2027-01-01
+  [2] Cambridge Dictionary — effect | https://dictionary.cambridge.org/pronunciation/english/effect | US, accessed 2027-01-01
+added_on: "2027-01-01"
+learning_priority: 1
+audio: affect-general.mp3
+tags:
+  - general
+  - verb
+  - pronunciation-confusion

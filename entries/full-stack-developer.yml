@@ -1,0 +1,26 @@
+id: full-stack-developer
+language: en
+word: full-stack developer
+pronunciation: UK /ˌfʊl ˈstæk dɪˈveləpə/
+part_of_speech: noun phrase
+meaning: 全栈开发者，能够参与前端和后端开发的人员。
+example: I'm a full-stack developer working with React and Go.
+notes: |-
+  说工作范围时可以用 I work across the full stack. 修饰职业名称时，可以用连字符把 full 和 stack 连起来，写作 full-stack developer [1]。
+
+  Source: LexForge Incremental 10 (2027-01-01). Source form: Full stack.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] The Big Challenge — Tech jobs in English: vocabulary list with pronunciation | https://www.thebigchallenge.com/bl/academy/learn-english/vocabulary/tech-jobs | UK, accessed 2027-01-01. 未核实完整短语的美式音标，采用来源标明的英式读音。
+added_on: "2027-01-01"
+learning_priority: 2
+prerequisites:
+  - frontend-web
+  - backend-web
+audio: full-stack-developer.mp3
+tags:
+  - tech
+  - programming
+  - phrase

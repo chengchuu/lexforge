@@ -1,0 +1,25 @@
+id: frontend-web
+language: en
+word: frontend
+part_of_speech: noun
+meaning: Web 前端，负责呈现用户界面和处理用户交互的部分。
+example: The frontend displays the search results.
+notes: |-
+  发音提示：分写形式 front end /ˈfrʌnt ˌend/ [1]
+
+  在搜索页面上，前端接收用户输入，把查询发给后端，再显示返回的结果。这里的 frontend 指用户直接操作的部分 [2]。
+
+  Source: LexForge Incremental 10 (2027-01-01). Source form: Frontend.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — front end (computing) | https://dictionary.cambridge.org/dictionary/english/front-end | US, accessed 2027-01-01. 仅核实了分写名词的读音。
+  [2] AWS — What Is Full Stack Development? | https://aws.amazon.com/what-is/full-stack-development/
+added_on: "2027-01-01"
+learning_priority: 1
+audio: frontend-web.mp3
+tags:
+  - tech
+  - frontend
+  - noun

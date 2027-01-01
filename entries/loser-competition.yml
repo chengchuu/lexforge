@@ -1,0 +1,27 @@
+id: loser-competition
+language: en
+word: loser
+pronunciation: /ˈluː.zɚ/
+part_of_speech: noun
+meaning: 输家，在比赛或竞争中落败的人或队伍。
+example: The loser of this match will play for third place.
+notes: |-
+  loser 可以指比赛中的输家。直接用 loser 评价一个人时，可能带有贬低或侮辱意味 [1]。
+
+  Source: LexForge Incremental 10 (2027-01-01). Source form: Lose loser lost.
+
+  Pronunciation source: [2]
+
+  --- References ---
+  [1] Cambridge Dictionary — loser | https://dictionary.cambridge.org/dictionary/english/loser
+  [2] Cambridge Dictionary — loser pronunciation | https://dictionary.cambridge.org/us/pronunciation/english/loser | US, accessed 2027-01-01
+related_entries:
+  - lose-competition
+added_on: "2027-01-01"
+learning_priority: 2
+prerequisites:
+  - lose-competition
+audio: loser-competition.mp3
+tags:
+  - general
+  - noun

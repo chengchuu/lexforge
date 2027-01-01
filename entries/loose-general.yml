@@ -1,0 +1,26 @@
+id: loose-general
+language: en
+word: loose
+pronunciation: /luːs/
+part_of_speech: adjective
+meaning: 松的；未固定牢的。
+example: The cable is loose at one end.
+notes: |-
+  loose [1] 以清辅音 /s/ 结尾，lose [2] 以浊辅音 /z/ 结尾。对比 The cable is loose. 和 I don't want to lose the cable. 前一句说线松了，后一句说不想把线弄丢。
+
+  Source: LexForge Incremental 10 (2027-01-01).
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — loose | https://dictionary.cambridge.org/pronunciation/english/loose | US, accessed 2027-01-01
+  [2] Cambridge Dictionary — lose | https://dictionary.cambridge.org/pronunciation/english/lose | US, accessed 2027-01-01
+related_entries:
+  - lose-general
+added_on: "2027-01-01"
+learning_priority: 1
+audio: loose-general.mp3
+tags:
+  - general
+  - adjective
+  - pronunciation-confusion

@@ -1,0 +1,25 @@
+id: effect-general
+language: en
+word: effect
+pronunciation: /əˈfekt/
+part_of_speech: noun
+meaning: 影响；效果；某种行为或变化产生的结果。
+example: The change had no effect on performance.
+notes: |-
+  在 have an effect on something 中，effect 是名词，可以用 little、no 或 a strong 来说明影响的程度。例句也可以说 The change didn't affect performance.
+
+  Source: LexForge Incremental 10 (2027-01-01). Source form: Effect.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — effect | https://dictionary.cambridge.org/pronunciation/english/effect | US, accessed 2027-01-01
+related_entries:
+  - affect-general
+added_on: "2027-01-01"
+learning_priority: 1
+audio: effect-general.mp3
+tags:
+  - general
+  - noun
+  - pronunciation-confusion

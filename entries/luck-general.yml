@@ -1,0 +1,26 @@
+id: luck-general
+language: en
+word: luck
+pronunciation: /lʌk/
+part_of_speech: noun
+meaning: 运气；机遇。
+example: Good luck with your interview!
+notes: |-
+  luck [1] 和 lock [2] 都以 /l/ 开头、以 /k/ 结尾。听中间的元音，luck 读 /ʌ/，lock 读 /ɑː/。可以交替练习 good luck 和 lock the door。
+
+  Source: LexForge Incremental 10 (2027-01-01). Source form: Luck vs. lock.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — luck | https://dictionary.cambridge.org/us/pronunciation/english/luck | US, accessed 2027-01-01
+  [2] Cambridge Dictionary — lock | https://dictionary.cambridge.org/us/pronunciation/english/lock | US, accessed 2027-01-01
+related_entries:
+  - lock-fastening
+added_on: "2027-01-01"
+learning_priority: 1
+audio: luck-general.mp3
+tags:
+  - general
+  - noun
+  - pronunciation-confusion

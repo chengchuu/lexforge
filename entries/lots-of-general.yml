@@ -1,0 +1,28 @@
+id: lots-of-general
+language: en
+word: lots of
+part_of_speech: quantifier
+meaning: 许多；大量。可修饰可数名词复数或不可数名词。
+example: We have lots of work to do.
+notes: |-
+  发音提示：lots /lɑts/ [1]；of /əv/ [2]
+
+  lots of files 指很多个文件，lots of work 指大量工作 [3]。听 I lost lots of files. 时，先听 lost 结尾的 /st/ [4]，再听 lots 结尾的 /ts/ [1]。
+
+  Source: LexForge Incremental 10 (2027-01-01). Source form: Lose lost lots.
+
+  Pronunciation source: [1] [2]
+
+  --- References ---
+  [1] Collins Dictionary — lots | https://www.collinsdictionary.com/dictionary/english/lots | US, accessed 2027-01-01. 未核实标明口音的完整短语音标。
+  [2] Cambridge Dictionary — of | https://dictionary.cambridge.org/pronunciation/english/of | US weak form, accessed 2027-01-01
+  [3] Cambridge Grammar — Much, many, a lot of, lots of: quantifiers | https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers
+  [4] Cambridge Dictionary — lost | https://dictionary.cambridge.org/pronunciation/english/lost | US, accessed 2027-01-01
+added_on: "2027-01-01"
+learning_priority: 1
+audio: lots-of-general.mp3
+tags:
+  - general
+  - grammar
+  - phrase
+  - pronunciation-confusion

@@ -1,0 +1,28 @@
+id: compiler-frontend-tech
+language: en
+word: compiler frontend
+part_of_speech: noun phrase
+meaning: 编译器前端，读取源代码并进行词法、语法和语义分析的部分。
+example: The compiler frontend reports a type error on line five.
+notes: |-
+  发音提示：compiler /kəmˈpaɪlər/ [1]；frontend —
+
+  以 Clang 为例，解析器根据词法单元分析代码结构，语义分析会检查表达式的类型。这个阶段会生成抽象语法树 [2]。
+
+  Source: LexForge Incremental 10 (2027-01-01).
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Collins Dictionary — compiler | https://www.collinsdictionary.com/us/dictionary/english/compiler | US, accessed 2027-01-01. 未核实完整术语及连写形式 frontend 的读音。
+  [2] Clang Command Guide — Parsing and Semantic Analysis | https://clang.llvm.org/docs/CommandGuide/clang.html
+added_on: "2027-01-01"
+learning_priority: 2
+prerequisites:
+  - compiler-tech
+  - source-code-tech
+audio: compiler-frontend-tech.mp3
+tags:
+  - tech
+  - compiler
+  - phrase

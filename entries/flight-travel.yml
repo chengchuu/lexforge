@@ -1,0 +1,26 @@
+id: flight-travel
+language: en
+word: flight
+pronunciation: /flaɪt/
+part_of_speech: noun
+meaning: 飞行；航班。
+example: We left early to catch our flight.
+notes: |-
+  flight [1] 和 fight [2] 的元音相同。读 flight 时，在 /f/ 和 /aɪ/ 之间加上 /l/。听到 catch a flight 时，想想赶飞机的场景。
+
+  Source: LexForge Incremental 10 (2027-01-01). Source form: Flight vs. Fight.
+
+  Pronunciation source: [1]
+
+  --- References ---
+  [1] Cambridge Dictionary — flight | https://dictionary.cambridge.org/pronunciation/english/flight | US, accessed 2027-01-01
+  [2] Cambridge Dictionary — fight | https://dictionary.cambridge.org/pronunciation/english/fight | US, accessed 2027-01-01
+related_entries:
+  - fight-combat
+added_on: "2027-01-01"
+learning_priority: 1
+audio: flight-travel.mp3
+tags:
+  - travel
+  - noun
+  - pronunciation-confusion
